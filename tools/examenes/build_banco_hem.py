@@ -22,11 +22,17 @@ def info(rel):
         en = re.search(r'hreflang="en" href="' + re.escape(DOM) + r'/([^"]*)"', s)
         cache[rel] = (t, en.group(1) if en else None)
     return cache[rel]
+# Enunciados repetidos entre lotes: se reformulan aquí para que cada pregunta sea única en el banco.
+REWORD = {(2, "farmacos/emicizumab-y-nuevos-farmacos-de-la-hemofilia/", "¿Cómo actúa el emicizumab en la hemofilia A?"):
+          ("¿Qué tipo de fármaco es el emicizumab, usado en la profilaxis de la hemofilia A?",
+           "What kind of drug is emicizumab, used for prophylaxis in haemophilia A?")}
 seen = set()
 for n in range(1, 6):
     qs = load(os.path.join(ROOT, "tools", "exam", "out", f"lote{n}"))
     out = []
     for q in qs:
+        rw = REWORD.get((n, q["ref"], q["es"]["q"]))
+        if rw: q["es"]["q"], q["en"]["q"] = rw
         assert q["cat"] in cats, q["cat"]; assert q["lvl"] in LEVELS, q["lvl"]
         t_es, en = info(q["ref"]); t_en = info(en)[0] if en else t_es
         qid = hashlib.sha1((q["ref"] + q["es"]["q"]).encode()).hexdigest()[:10]
@@ -36,7 +42,7 @@ for n in range(1, 6):
                     "en": {"q": q["en"]["q"], "o": q["en"]["o"], "x": q["en"]["x"], "url": f"{DOM}/{en or q['ref']}", "t": t_en}})
     bid = "hematologia" if n == 1 else f"hematologia-l{n}"
     d = {"id": bid, "spec": "hematologia", "lot": n, "version": "2026-12-12", "reviewer": "Alejandro Rosàs Navarro",
-         "name": ["Hematología", "Haematology"], "site": DOM, "cats": cats, "questions": out}
+         "name": ["Hematología y hemoterapia", "Haematology and transfusion medicine"], "site": DOM, "cats": cats, "questions": out}
     if n == 1: d.pop("spec"); d.pop("lot")
     json.dump(d, open(os.path.join(OUT, bid + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(bid, len(out))
