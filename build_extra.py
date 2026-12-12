@@ -145,6 +145,7 @@ def home(lang, g, allsec):
         return (f"../{ses}/{slug}/", True) if es_ok else (None, False)
 
     S_MENU = {a[0]: b[2] for a, b in zip(g["SECTIONS"]["es"], g["SECTIONS"][lang])}
+    S_SHORT = {a[0]: b[1] for a, b in zip(g["SECTIONS"]["es"], g["SECTIONS"][lang])}
 
     def sec_url(ses):
         """Índice de la sección; si aún no tiene fichas, el buscador con su nombre (nunca un enlace roto)."""
@@ -195,13 +196,28 @@ def home(lang, g, allsec):
         "enfermedades", "hemostasia", "oncologia", "transfusion-y-trasplante", "pruebas", "tratamientos", "farmacos", "urgencias", "la-sangre", "historia", "personajes"))
     n_area = {a: sum(len(groups[k]) for k in ks) for a, ks in AREAS.items()}
 
+    def more(ses, n=None):
+        return f'<a class="ocardmore" href="{sec_url(ses)}">{L(f"Ver las {n} fichas de {S_SHORT[ses]} →" if n else f"Ver todo {S_SHORT[ses]} →", f"See all {n} articles in {S_SHORT[ses]} →" if n else f"See all of {S_SHORT[ses]} →")}</a>'
+
     def card(key):
+        """Tarjeta de un grupo: título, descripción y número de fichas; toda la tarjeta lleva a la sección."""
         rows = groups[key]
         ses, ge = key.split("|")
         d = GROUP_DESC.get(key, ("", ""))
         h = L(d[2], d[3]) if len(d) > 2 else L(ge, rows[0][8])
-        return (f'<article class="ocard"><div class="ocardtop"><span class="otag">{E(S_MENU[ses])}</span><span class="ocnt">{len(rows)}</span></div>'
-                f'<h3>{E(h)}</h3><p>{E(L(d[0], d[1]))}</p><div class="otopics">{"".join(topic(rw) for rw in rows)}</div></article>')
+        return (f'<a class="ocard ocardlink" href="{sec_url(ses)}"><div class="ocardtop"><span class="otag">{E(S_MENU[ses])}</span><span class="ocnt">{len(rows)} {L("fichas", "articles")}</span></div>'
+                f'<h3>{E(h)}</h3><p>{E(L(d[0], d[1]))}</p></a>')
+
+    def picks(keys, k=6):
+        """Fichas representativas: la primera de cada grupo, luego la segunda… hasta k."""
+        out, i = [], 0
+        while len(out) < k and any(i < len(groups[x]) for x in keys):
+            for x in keys:
+                if i < len(groups[x]) and len(out) < k:
+                    out.append(groups[x][i])
+            i += 1
+        return f'<h3 class="osub">{L("Fichas destacadas", "Featured articles")}</h3><div class="otopics two">{"".join(topic(rw) for rw in out)}</div>'
+
 
     def zoombtn(fn, t, alt, label):
         return f'<button type="button" class="ozoombtn" data-zoom="{r}assets/img/{fn}" data-zoom-title="{E(t)}" data-zoom-alt="{E(alt)}">{label}</button>'
@@ -209,8 +225,7 @@ def home(lang, g, allsec):
     # ----- héroe con la lámina de portada: la sangre y el coágulo -----
     chips = [("Anemia ferropénica", "Iron deficiency anaemia", "enfermedades/anemia-ferropenica"), ("Trombosis venosa", "Deep vein thrombosis", "hemostasia/trombosis-venosa-profunda"),
              ("Sintrom e INR", "Warfarin and INR", "hemostasia/control-del-sintrom-y-la-warfarina-el-inr"), ("Hemofilia", "Haemophilia", "hemostasia/hemofilia-a"),
-             ("Plaquetas bajas", "Low platelets", "sintomas/plaquetas-bajas"), ("Leucemia", "Leukaemia", "oncologia/cancer-de-la-sangre-vision-general"),
-             ("Donar sangre", "Giving blood", "transfusion-y-trasplante/donacion-de-sangre-quien-puede-y-como-se-hace")]
+             ("Leucemia", "Leukaemia", "oncologia/cancer-de-la-sangre-vision-general")]
     chips_h = "".join(f'<a href="{href(ref)}">{E(L(a, b))}</a>' for a, b, ref in chips)
     PARTS = [("Glóbulos rojos y hemoglobina", "Red cells and haemoglobin", "la-sangre/los-globulos-rojos-y-la-hemoglobina"),
              ("Glóbulos blancos y defensa", "White cells and defence", "la-sangre/los-globulos-blancos-y-la-defensa-del-organismo"),
@@ -234,7 +249,7 @@ def home(lang, g, allsec):
            f'<p>{L("Unos cinco litros en un adulto: plasma con proteínas y factores de la coagulación, hematíes que llevan el oxígeno, leucocitos que defienden y plaquetas que, junto con la fibrina, cierran una herida en minutos.", "About five litres in an adult: plasma carrying proteins and clotting factors, red cells that carry oxygen, white cells that defend and platelets that, together with fibrin, seal a wound within minutes.")}</p>'
            f'<p class="olegh">{L("Partes de la sangre", "Parts of the blood")}</p><ol class="oear-legend">{legend}</ol>'
            f'<p class="ocredit">{L("Ilustración: Hematopedia", "Illustration: Hematopedia")}</p></figcaption></figure>')
-    stats = [(str(n_all), L(f"fichas en {n_secs} secciones, en español y en inglés", f"articles in {n_secs} sections, in Spanish and English")),
+    stats = [(str(n_all), L(f"fichas temáticas en {n_secs} secciones, cada una en español y en inglés", f"topic articles in {n_secs} sections, each in Spanish and English")),
              (str(n_hem), L("fichas de hemostasia, trombosis y anticoagulación", "articles on haemostasis, thrombosis and anticoagulation")),
              (str(n_onc), L("fichas de leucemias, linfomas y mieloma", "articles on leukaemia, lymphoma and myeloma")),
              (f"{n_pru} + {n_tra}", L("pruebas y tratamientos", "tests and treatments"))]
@@ -244,6 +259,9 @@ def home(lang, g, allsec):
             f'<p class="olead">{L("Una mirada integral a la hematología: desde las anemias y la coagulación hasta las neoplasias hematológicas, la transfusión y las terapias celulares. Para profesionales, estudiantes y personas que quieren comprender su salud, con fuentes científicas citadas.", "A comprehensive view of haematology: from anaemia and coagulation to blood cancers, transfusion and cell therapies. For professionals, students and anyone seeking to understand their health, with cited scientific sources.")}</p>'
             f'<form class="search" id="hero-search" role="search"><label class="olabel" for="hero-q">{L("¿Qué quieres comprender?", "What would you like to understand?")}</label>'
             f'<div class="osearch"><input id="hero-q" type="search" placeholder="{L("Buscar una enfermedad, una prueba o un tratamiento…", "Search for a condition, test or treatment…")}" autocomplete="off"><button type="submit">{L("Buscar", "Search")}</button></div></form>'
+            f'<div class="oroutes3"><a href="{sec_url("pruebas")}"><b>{L("Entender un resultado del análisis", "Understand a blood test result")}</b><span>{L("Hemograma, ferritina, INR, dímero D… qué mide cada prueba", "Blood count, ferritin, INR, D-dimer… what each test measures")}</span></a>'
+            f'<a href="{"temas/" if es else "topics/"}"><b>{L("Consultar una enfermedad o tratamiento", "Look up a condition or treatment")}</b><span>{L("Todos los temas de la A a la Z", "Every topic from A to Z")}</span></a>'
+            f'<a href="{"examenes/" if es else "exams/"}"><b>{L("Practicar preguntas de hematología", "Practise haematology questions")}</b><span>{L("Tipo test con explicación y la ficha para repasar", "Multiple choice with explanations and the article to revise")}</span></a></div>'
             f'<div class="ochips">{chips_h}</div>'
             f'<div class="oa11y" role="group" aria-label="{L("Lectura accesible", "Accessible reading")}"><span class="oa11y-t"><b aria-hidden="true">Aa</b> {L("Lectura accesible", "Accessible reading")}</span>'
             f'<button type="button" data-a11y="fs-" aria-label="{L("Reducir el texto", "Smaller text")}">A−</button><span class="a11yv" aria-live="polite">100 %</span><button type="button" data-a11y="fs+" aria-label="{L("Aumentar el texto", "Larger text")}">A+</button>'
@@ -252,15 +270,15 @@ def home(lang, g, allsec):
             f'{fig}</div><div class="ostats">{stats_h}</div></div></section>')
 
     # ----- tres portales (H, C, O) -----
-    PORT = [("ear", "H", L("Hematología no oncológica", "Non-malignant haematology"), L("Enfermedades<br>de la sangre", "Blood<br>disorders"), L("Anemias, hemólisis, citopenias y fallo medular.", "Anaemia, haemolysis, cytopenias and bone marrow failure."), L("Explorar enfermedades de la sangre", "Explore blood disorders"), "#sangre", n_area["sangre"]),
-            ("nose", "C", L("Hemostasia", "Haemostasis"), L("Coagulación<br>y trombosis", "Coagulation<br>and thrombosis"), L("Plaquetas, trastornos hemorrágicos, enfermedad tromboembólica y anticoagulación.", "Platelets, bleeding disorders, venous thromboembolism and anticoagulation."), L("Explorar hemostasia", "Explore haemostasis"), "#hemostasia", n_hem),
-            ("throat", "O", L("Hematología oncológica", "Haematological oncology"), L("Neoplasias<br>hematológicas", "Blood<br>cancers"), L("Leucemias, linfomas, mieloma y neoplasias mieloides.", "Leukaemia, lymphoma, myeloma and myeloid neoplasms."), L("Explorar hematología oncológica", "Explore blood cancers"), "#oncologia", n_onc)]
+    PORT = [("ear", "H", L("Hematología no oncológica", "Non-malignant haematology"), L("Enfermedades<br>de la sangre", "Blood<br>disorders"), L("Anemias, hemólisis, citopenias y fallo medular.", "Anaemia, haemolysis, cytopenias and bone marrow failure."), L("Explorar enfermedades de la sangre", "Explore blood disorders"), "#sangre", L(f"{n_enf} fichas de enfermedades y {count('sintomas')} de síntomas", f"{n_enf} condition and {count('sintomas')} symptom articles")),
+            ("nose", "C", L("Hemostasia", "Haemostasis"), L("Coagulación<br>y trombosis", "Coagulation<br>and thrombosis"), L("Plaquetas, trastornos hemorrágicos, enfermedad tromboembólica y anticoagulación.", "Platelets, bleeding disorders, venous thromboembolism and anticoagulation."), L("Explorar hemostasia", "Explore haemostasis"), "#hemostasia", L(f"{n_hem} fichas", f"{n_hem} articles")),
+            ("throat", "O", L("Hematología oncológica", "Haematological oncology"), L("Neoplasias<br>hematológicas", "Blood<br>cancers"), L("Leucemias, linfomas, mieloma y neoplasias mieloides.", "Leukaemia, lymphoma, myeloma and myeloid neoplasms."), L("Explorar hematología oncológica", "Explore blood cancers"), "#oncologia", L(f"{n_onc} fichas", f"{n_onc} articles"))]
     portals = '<div class="wrap"><div class="oportals">' + "".join(
-        f'<a class="oportal {c}" href="{u}" data-letter="{lt}"><div><span class="eyebrow">{ey}</span><h2>{h}</h2><p>{p}</p></div><strong>{s} · {n} {L("fichas", "articles")}</strong></a>' for c, lt, ey, h, p, s, u, n in PORT) + '</div>'
+        f'<a class="oportal {c}" href="{u}" data-letter="{lt}"><div><span class="eyebrow">{ey}</span><h2>{h}</h2><p>{p}</p></div><strong>{s} · {n}</strong></a>' for c, lt, ey, h, p, s, u, n in PORT) + '</div>'
     alert = (f'<div class="oalert" id="urgente"><strong>{L("Un resultado analítico necesita contexto clínico.", "A laboratory result needs clinical context.")}</strong>'
              f'<p>{L("Esta web no interpreta resultados ni genera diagnósticos: la valoración depende de la historia clínica, la exploración, las unidades y los intervalos de referencia de cada laboratorio. Son urgencias, en cambio, la fiebre durante una quimioterapia, un sangrado que no cede en quien toma anticoagulantes o tiene hemofilia, una pierna hinchada con falta de aire o dolor en el pecho y los puntos rojos en la piel con sangrado o confusión: llama al 112.", "This site does not interpret results or make diagnoses: assessment depends on the clinical history, the examination, and each laboratory’s units and reference ranges. These, however, are emergencies: fever during chemotherapy, bleeding that will not stop in someone taking anticoagulants or with haemophilia, a swollen leg with breathlessness or chest pain, and pinpoint red spots on the skin with bleeding or confusion: call 112 in Europe or your local emergency number.")}</p>'
              f'<p class="olinks">{alink("urgencias/fiebre-en-el-paciente-con-neutropenia")} · {alink("urgencias/sangrado-en-una-persona-anticoagulada")} · {alink("urgencias/sospecha-de-trombosis-venosa-profunda-o-embolia-pulmonar")} · '
-             f'<a href="#urgencias">{L(f"Las {n_urg} urgencias hematológicas ↓", f"All {n_urg} haematological emergencies ↓")}</a></p></div></div>')
+             f'<a href="{sec_url("urgencias")}">{L(f"Las {n_urg} urgencias →", f"All {n_urg} emergencies →")}</a></p></div></div>')
 
     # ----- atlas en tres láminas -----
     plates_h = ""
@@ -285,10 +303,12 @@ def home(lang, g, allsec):
 
     # ----- las áreas -----
     def area(aid, label, h2, intro, foot, how, keys=None):
-        cards = "".join(card(k) for k in (keys or AREAS[aid]))
-        foot_h = " · ".join(alink(ref, L(a, b)) for a, b, ref in foot)
+        ks = keys or AREAS[aid]
+        cards = "".join(card(k) for k in ks)
+        secs = list(dict.fromkeys(k.split("|")[0] for k in ks))
+        foot_h = " · ".join(f'<a href="{sec_url(x)}">{L(f"Las {count(x)} fichas de {S_SHORT[x]} →", f"All {count(x)} {S_SHORT[x]} articles →")}</a>' for x in secs)
         return (f'<section class="osec oarea-{aid}" id="{aid}"><div class="wrap"><div class="ohead"><div><span class="oalabel">{label}</span><h2>{h2}</h2></div><p>{intro}</p></div>'
-                f'<div class="ogrid2">{cards}</div><p class="oafoot">{foot_h} · {alink(how, L("Cómo funciona →", "How it works →"))}</p></div></section>')
+                f'<div class="ogrid2">{cards}</div>{picks(ks)}<p class="omore">{foot_h}</p></div></section>')
     sangre = area("sangre", L("Serie roja · Serie blanca · Médula ósea", "Red cells · White cells · Bone marrow"), L("Enfermedades de la sangre", "Blood disorders"),
                   L("Anemias, enfermedades hereditarias, alteraciones de los leucocitos y fallo medular, con los síntomas y los resultados del análisis que llevan a consultar. Un hallazgo analítico no es un diagnóstico clínico.", "Anaemias, inherited disorders, white cell abnormalities and bone marrow failure, plus the symptoms and test results that bring people to the clinic. A laboratory finding is not a clinical diagnosis."),
                   [("Hemograma", "Full blood count", "pruebas/hemograma-y-formula-leucocitaria"), ("Frotis de sangre", "Blood film", "pruebas/frotis-de-sangre-periferica"), ("Estudio del hierro", "Iron studies", "pruebas/estudio-del-hierro-y-ferritina"), ("Hierro oral e intravenoso", "Oral and intravenous iron", "tratamientos/hierro-oral-e-intravenoso")],
@@ -313,7 +333,7 @@ def home(lang, g, allsec):
                  f'<h3 class="osub">{L("Para empezar", "Start here")}</h3><div class="otopics two">{basics_h}</div></div>'
                  f'<div><div class="ocard oaudcard"><div class="ocardtop"><span class="otag">{E(S_MENU["hemostasia"])}</span><span class="ocnt">{len(anti_rows)}</span></div><h3>{E(L("Anticoagulación en la práctica", anti_rows[0][8]))}</h3>'
                  f'<p>{E(L(*GROUP_DESC["hemostasia|Anticoagulación en la práctica"]))}</p>'
-                 f'<div class="otopics two">{"".join(topic(rw) for rw in anti_rows)}</div></div><div class="owho">{who_h}</div></div></div></section>')
+                 f'<div class="otopics two">{"".join(topic(rw) for rw in anti_rows[:6])}</div>{more("hemostasia", n_hem)}</div><div class="owho">{who_h}</div></div></div></section>')
     hemostasia = area("hemostasia-areas", L("Plaquetas · Hemorragia · Trombosis", "Platelets · Bleeding · Thrombosis"), L("Coagulación y trombosis", "Coagulation and thrombosis"),
                       L("Un área propia para la hemostasia: desde la función plaquetaria y las coagulopatías hasta la enfermedad tromboembólica y las situaciones especiales.", "A dedicated area for haemostasis: from platelet function and coagulopathies to venous thromboembolism and special situations."),
                       [("Estudio de von Willebrand", "Von Willebrand testing", "pruebas/estudio-de-von-willebrand"), ("Trombofilia: cuándo sí y cuándo no", "Thrombophilia testing: when and when not", "pruebas/estudio-de-trombofilia-cuando-si-y-cuando-no"),
@@ -340,10 +360,10 @@ def home(lang, g, allsec):
                 f'<p class="mini">{L("Sin promesas de acreditación oficial. Las preguntas no sustituyen el temario de ningún examen oficial (MIR, EIR u otros).", "No claim of official accreditation. The questions do not replace the syllabus of any official examination.")}</p></div></section>')
 
     # ----- urgencias -----
-    urg_h = "".join(f'<a href="{href(f"{rw[0]}/{rw[3]}")}"><span>{i:02d}</span><strong>{E(rw[5] if es else rw[6])} →</strong></a>' for i, rw in enumerate(groups["urgencias|Urgencias hematológicas"], 1))
+    urg_h = "".join(f'<a href="{href(f"{rw[0]}/{rw[3]}")}"><span>{i:02d}</span><strong>{E(rw[5] if es else rw[6])} →</strong></a>' for i, rw in enumerate(groups["urgencias|Urgencias hematológicas"][:6], 1))
     urg = (f'<section class="osec" id="urgencias"><div class="wrap"><div class="ohead"><div><span class="oalabel">{L("Urgencias", "Emergencies")}</span><h2>{L("Cuándo ir ya.", "When to go now.")}</h2></div>'
            f'<p>{L("Qué hacer y qué no hacer mientras llega la ayuda. No clasifican la gravedad de tu caso: ante la duda, urgencias o 112.", "What to do and what not to do while help arrives. They do not grade the severity of your case: if in doubt, go to A&E or call emergency services.")}</p></div>'
-           f'<div class="oroutes">{urg_h}</div></div></section>')
+           f'<div class="oroutes">{urg_h}</div><p class="omore"><a href="{sec_url("urgencias")}">{L(f"Las {n_urg} urgencias hematológicas →", f"All {n_urg} haematological emergencies →")}</a></p></div></section>')
 
     # ----- pruebas y tratamientos, por grupos -----
     def grouped(sec):
@@ -351,18 +371,23 @@ def home(lang, g, allsec):
         for rw in cat:
             if rw[0] == sec and rw[7] not in seen:
                 seen.append(rw[7])
-        for ge in seen:
-            rows = groups[f"{sec}|{ge}"]
-            out += f'<h3 class="osub">{E(L(ge, rows[0][8]))}</h3><div class="ocard otopics two">{"".join(topic(rw) for rw in rows)}</div>'
+        picks = []
+        while len(picks) < 6 and any(groups[f"{sec}|{ge}"][len([p for p in picks if p[7] == ge]):] for ge in seen):
+            for ge in seen:
+                rows = groups[f"{sec}|{ge}"]
+                i = len([p for p in picks if p[7] == ge])
+                if i < len(rows) and len(picks) < 6:
+                    picks.append(rows[i])
+        return f'<div class="ocard otopics two">{"".join(topic(rw) for rw in picks)}</div>'
         return out
     pru = (f'<section class="osec" id="pruebas"><div class="wrap"><div class="ointro"><span class="oalabel">{L("Diagnóstico", "Diagnosis")}</span><h2>{L("De la muestra<br>al diagnóstico.", "From the sample<br>to diagnosis.")}</h2>'
            f'<p>{L(f"Hemograma, morfología, hemostasia, médula ósea y diagnóstico molecular. {n_pru} fichas para comprender qué estudia cada prueba, cómo se prepara, qué puede alterar el resultado y qué no permite concluir.", f"Blood count, morphology, haemostasis, bone marrow and molecular diagnosis. {n_pru} articles explaining what each test looks at, how to prepare, what can distort the result and what it cannot tell you.")}</p></div>'
-           f'{grouped("pruebas")}<p class="omore"><a href="{sec_url("pruebas")}">{L("Todas las pruebas →", "All tests →")}</a></p></div></section>')
+           f'{grouped("pruebas")}<p class="omore"><a href="{sec_url("pruebas")}">{L(f"Las {n_pru} pruebas →", f"All {n_pru} tests →")}</a></p></div></section>')
     tra = (f'<section class="osec" id="tratamientos"><div class="wrap"><div class="ointro"><span class="oalabel">{L("Tratamiento", "Treatment")}</span><h2>{L("De la indicación<br>a la recuperación.", "From clinical indication<br>to recovery.")}</h2>'
            f'<p>{L(f"Hierro y vitaminas, transfusión, tratamientos de la hemostasia, quimioterapia, inmunoterapia, trasplante y terapias celulares. Cada una de las {n_tra} fichas de tratamientos y {n_far} de fármacos explica indicaciones, alternativas, riesgos y seguimiento, con bibliografía.", f"Iron and vitamins, transfusion, haemostatic treatments, chemotherapy, immunotherapy, transplantation and cell therapies. Each of the {n_tra} treatment and {n_far} medicine articles explains indications, alternatives, risks and follow-up, with references.")}</p></div>'
-           f'{grouped("tratamientos")}<h3 class="osub">{E(S_MENU["farmacos"])}</h3><div class="ocard otopics two">{"".join(topic(rw) for rw in cat if rw[0] == "farmacos")}</div>'
+           f'{grouped("tratamientos")}'
            f'<p class="onotice">{L("Las fichas no dan pautas, dosis ni indicaciones individualizadas: remiten a la ficha técnica y a tu profesional. Nunca cambies ni suspendas un anticoagulante o un antiagregante sin consultarlo.", "The articles give no individual prescriptions, doses or treatment indications: they refer you to the product information and your clinician. Never change or stop an anticoagulant or antiplatelet drug without advice.")}</p>'
-           f'<p class="omore"><a href="{sec_url("tratamientos")}">{L("Todos los tratamientos →", "All treatments →")}</a> · <a href="{sec_url("farmacos")}">{L("Todos los fármacos →", "All medicines →")}</a></p></div></section>')
+           f'<p class="omore"><a href="{sec_url("tratamientos")}">{L(f"Los {n_tra} tratamientos →", f"All {n_tra} treatments →")}</a> · <a href="{sec_url("farmacos")}">{L(f"Los {n_far} fármacos →", f"All {n_far} medicines →")}</a></p></div></section>')
 
     # ----- historia y personajes: cronología breve -----
     TL = [("1674", "Antonie van Leeuwenhoek describe los glóbulos rojos con sus microscopios caseros.", "Antonie van Leeuwenhoek describes red blood cells with his home-made microscopes.", ["personajes/antonie-van-leeuwenhoek", "historia/historia-de-la-hematologia-de-los-humores-al-microscopio"]),
@@ -377,7 +402,7 @@ def home(lang, g, allsec):
           ("1957-1990", "E. Donnall Thomas realiza los primeros trasplantes de médula ósea y recibe el Nobel en 1990.", "E. Donnall Thomas performs the first bone marrow transplants and receives the Nobel Prize in 1990.", ["personajes/edward-donnall-thomas", "historia/historia-del-trasplante-de-medula-osea"]),
           ("1973-2001", "Janet Rowley identifica la translocación del cromosoma Filadelfia y Brian Druker lleva el imatinib a la leucemia mieloide crónica.", "Janet Rowley identifies the Philadelphia chromosome translocation and Brian Druker brings imatinib to chronic myeloid leukaemia.", ["personajes/janet-rowley", "personajes/brian-druker"]),
           ("2017-2023", "Llegan las células CAR-T, la terapia génica de la hemofilia y la edición genética CRISPR para la drepanocitosis.", "CAR-T cells, gene therapy for haemophilia and CRISPR gene editing for sickle cell disease arrive.", ["personajes/carl-june", "novedades/terapia-genica-en-hemofilia-donde-estamos", "novedades/edicion-genetica-crispr-en-drepanocitosis-y-talasemia"])]
-    tl_h = "".join(f'<li><time>{y}</time><p>{E(L(a, b))}</p><p class="otl-l">' + " · ".join(alink(x) for x in refs) + '</p></li>' for y, a, b, refs in TL)
+    tl_h = "".join(f'<li><time>{y}</time><p>{E(L(a, b))}</p><p class="otl-l">' + alink(refs[0]) + '</p></li>' for y, a, b, refs in TL)
     historia = (f'<section class="osec ohist" id="historia"><div class="wrap"><div class="ohead"><div><span class="oalabel">{L("Historia y personajes", "History and people")}</span><h2>{L("Del microscopio de Leeuwenhoek<br>a la edición genética.", "From Leeuwenhoek’s microscope<br>to gene editing.")}</h2></div>'
                 f'<p>{L("Tres siglos y medio de hematología en doce momentos. Cada uno enlaza con su historia y con las personas que lo hicieron posible.", "Three and a half centuries of haematology in twelve moments. Each one links to its history and to the people who made it possible.")}</p></div>'
                 f'<ol class="otl">{tl_h}</ol><p class="omore"><a href="{sec_url("historia")}">{L(f"Las {n_his} fichas de historia →", f"All {n_his} history articles →")}</a> · <a href="{sec_url("personajes")}">{L(f"Los {n_per} personajes →", f"All {n_per} people →")}</a></p></div></section>')
@@ -403,7 +428,7 @@ def home(lang, g, allsec):
     faq_rows = [rw for rw in cat if rw[0] == "preguntas-frecuentes"]
     faq = (f'<section class="osec" id="preguntas"><div class="wrap ofaq"><div><span class="oalabel">{L("Preguntas frecuentes", "Frequently asked questions")}</span><h2>{L("Respuestas cortas<br>a dudas de siempre.", "Short answers<br>to common questions.")}</h2>'
            f'<p class="omuted">{L("¿Ferritina baja sin anemia? ¿Ibuprofeno con anticoagulantes? ¿Un dímero D alto es una trombosis? Cada respuesta enlaza con las fichas completas.", "Low ferritin without anaemia? Ibuprofen with anticoagulants? Does a raised D-dimer mean a clot? Every answer links to the full articles.")}</p>'
-           f'<p class="omore"><a href="{sec_url("preguntas-frecuentes")}">{L("Todas las preguntas →", "All questions →")}</a></p></div><div class="ocard otopics two">{"".join(topic(rw) for rw in faq_rows)}</div></div></section>')
+           f'<p class="omore"><a href="{sec_url("preguntas-frecuentes")}">{L("Todas las preguntas →", "All questions →")}</a></p></div><div class="ocard otopics two">{"".join(topic(rw) for rw in faq_rows[:6])}</div></div></section>')
 
     # ----- preparar la consulta -----
     checks = [("Cuándo empezaron los síntomas y cómo han cambiado", "When the symptoms started and how they have changed"), ("Sangrados, moratones, trombosis o transfusiones previas, propios y en la familia", "Previous bleeding, bruising, clots or transfusions, yours and in the family"),
@@ -433,8 +458,8 @@ def home(lang, g, allsec):
                  f'<a class="obtn" href="{P1}/">{L("Ver el enfoque editorial", "Read the editorial approach")}</a></aside></div></section>')
 
     body = ('<div class="och">' + hero + portals + alert + laminas + sangre + hemo_spot + hemostasia + oncologia + trans + aprender + urg + pru + tra + historia
-            + bl + guias + faq + consulta + consulta_js + red + editorial + zoom_dlg + '</div>')
-    title = L("Hematopedia · Comprender la sangre. Conectar el conocimiento: hematología y hemostasia", "Hematopedia · Understand blood. Connect the knowledge: haematology and haemostasis")
+            + bl + guias + faq + consulta + consulta_js + editorial + zoom_dlg + '</div>')
+    title = L("Hematopedia | Hematología, coagulación y enfermedades de la sangre", "Hematopedia | Haematology, coagulation and blood disorders")
     desc = L("Enciclopedia de hematología en español y en inglés: enfermedades de la sangre, hemostasia, trombosis y anticoagulación, leucemias, linfomas y mieloma, transfusión y trasplante, urgencias, pruebas, tratamientos y fármacos, con fuentes científicas actuales.",
              "An encyclopedia of haematology in English and Spanish: blood disorders, haemostasis, thrombosis and anticoagulation, leukaemia, lymphoma and myeloma, transfusion and transplantation, emergencies, tests, treatments and medicines, with up-to-date scientific sources.")
     g["write"](path, g["page"](lang, path, title, desc, body, full_title=True))

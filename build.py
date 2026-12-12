@@ -36,7 +36,7 @@ SECTIONS = {
         ("sintomas", "Síntomas", "Síntomas y resultados del análisis", "Del síntoma o del resultado al contexto: cansancio y palidez, moratones, petequias, sangrado de encías o nariz, pierna hinchada, ganglios, fiebre, sudores nocturnos, picor, ictericia, y hemoglobina, leucocitos, plaquetas, ferritina, VCM o coagulación alterados en un análisis. Qué puede significar, signos de alarma y quién lo valora.", "s-sintomas"),
         ("enfermedades", "Enfermedades", "Enfermedades de la sangre", "Hematología no oncológica: anemias y metabolismo del hierro, hemólisis y hemoglobinopatías (talasemias, drepanocitosis, G6PD, esferocitosis, HPN), citopenias y fallo medular, y alteraciones de los leucocitos, el bazo y los histiocitos.", "s-enfermedades"),
         ("hemostasia", "Hemostasia", "Hemostasia: coagulación, hemorragia y trombosis", "El área prioritaria de Hematopedia: plaquetas y microangiopatías (PTI, TIH, PTT, SHU), trastornos hemorrágicos (hemofilia, von Willebrand y déficits raros), trombosis y trombofilia (TVP, embolia pulmonar, síndrome antifosfolípido), hemostasia en situaciones especiales (CID, hemorragia mayor, embarazo, cirugía, hígado) y anticoagulación en la práctica.", "s-hemostasia"),
-        ("oncologia", "Oncología", "Hematología oncológica", "Neoplasias hematológicas y sus condiciones precursoras: leucemias agudas y crónicas, linfomas de Hodgkin y no Hodgkin, gammapatías monoclonales, mieloma y amiloidosis, síndromes mielodisplásicos, neoplasias mieloproliferativas y mastocitosis, clasificación OMS e ICC y vida con un cáncer de la sangre.", "s-oncologia"),
+        ("oncologia", "Oncohematología", "Hematología oncológica", "Neoplasias hematológicas y sus condiciones precursoras: leucemias agudas y crónicas, linfomas de Hodgkin y no Hodgkin, gammapatías monoclonales, mieloma y amiloidosis, síndromes mielodisplásicos, neoplasias mieloproliferativas y mastocitosis, clasificación OMS e ICC y vida con un cáncer de la sangre.", "s-oncologia"),
         ("transfusion-y-trasplante", "Transfusión y trasplante", "Transfusión, trasplante y terapia celular", "Hemoterapia: donación, grupos sanguíneos, componentes, reacciones y gestión de la sangre del paciente. Trasplante de progenitores hematopoyéticos, sangre de cordón y terapia CAR-T con sus complicaciones. E infancia, embarazo, fertilidad, nutrición, cuidados paliativos, consejo genético, ensayos clínicos y enfermería hematológica.", "s-transfusion"),
         ("urgencias", "Urgencias", "Urgencias hematológicas", "Cuándo ir ya: fiebre con neutropenia, sangrado en anticoagulados o en hemofilia, sospecha de trombosis o embolia, plaquetas muy bajas, PTT, crisis drepanocítica, anemia grave, hiperviscosidad, compresión medular en el mieloma, leucemia promielocítica y reacción transfusional. Qué hacer y qué no hacer.", "s-urgencias"),
         ("pruebas", "Pruebas", "Pruebas y diagnóstico en hematología", "Hemograma, índices eritrocitarios, reticulocitos, frotis, hierro, B12 y hemólisis, Coombs, hemoglobinopatías; TP, INR, TTPa, fibrinógeno, dímero D, factores, von Willebrand, función plaquetaria, trombofilia y anticoagulante lúpico; médula ósea, citometría, citogenética, secuenciación, enfermedad residual medible y pruebas pretransfusionales: qué mide cada una y qué no permite concluir.", "s-pruebas"),
@@ -74,7 +74,7 @@ PROJECT = {
 MEGA = {
     "es": [("Sangre", ["la-sangre", "sintomas", "enfermedades", "urgencias"]),
            ("Hemostasia", ["hemostasia"]),
-           ("Oncología", ["oncologia"]),
+           ("Oncohematología", ["oncologia"]),
            ("Transfusión y trasplante", ["transfusion-y-trasplante"]),
            ("Diagnóstico y tratamiento", ["pruebas", "tratamientos", "farmacos", "guias", "novedades"]),
            ("Aprender", ["historia", "personajes", "preguntas-frecuentes", "blog", "examenes"])],
@@ -85,8 +85,8 @@ MEGA = {
            ("Diagnosis and treatment", ["tests", "treatments", "drugs", "guidelines", "advances"]),
            ("Learn", ["history", "people", "faq", "blog", "exams"])],
 }
-TOPNAV = {"es": ["la-sangre", "hemostasia", "oncologia", "pruebas", "tratamientos", "guias"],
-          "en": ["the-blood", "haemostasis", "blood-cancers", "tests", "treatments", "guidelines"]}
+TOPNAV = {"es": ["la-sangre", "hemostasia", "oncologia", "pruebas", "urgencias", "examenes"],
+          "en": ["the-blood", "haemostasis", "blood-cancers", "tests", "emergencies", "exams"]}
 NOINDEX_FOLLOW = {"buscar/", "en/search/"}  # páginas útiles para navegar pero fuera del índice y del sitemap
 PAIR = {"": "", "quien-esta-detras/": "about/", "enfoque-editorial/": "editorial-approach/", "aviso-legal/": "legal-notice/",
         "privacidad/": "privacy/", "cookies/": "cookies/", "fuentes/": "sources/", "examenes/": "exams/", "temas/": "topics/", "buscar/": "search/"}

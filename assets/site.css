@@ -349,7 +349,7 @@ a.gl{text-decoration-style:dotted;text-underline-offset:3px}
 @media (max-width:860px){.article.has-ficha .aside{order:-1}.article.has-ficha .aside .box:not(.ficha){display:none}.ficha img{max-height:300px}}
 .card.person .cimg.ph{display:flex;align-items:center;justify-content:center;font:700 54px/1 Georgia,serif;color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));letter-spacing:.04em}
 .card.person .cimg{max-width:none;aspect-ratio:auto}
-@media (min-width:901px) and (max-width:1100px){.menu a.mtop,.mbtn{padding:8px 9px}}
+@media (min-width:901px) and (max-width:1340px){.menu a.mtop,.mbtn{padding:8px 7px}}
 .tl p.sum{color:var(--ink);font-weight:500}
 .tl p.det{margin-top:6px;color:var(--mute);font-size:16.5px;line-height:1.6}
 .tl li{padding-bottom:26px}
@@ -895,7 +895,7 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
 .och .ompband .obtn.mpfree{background:#f0b77e;border:1px solid #f0b77e;color:#1d3a5c}
 .och .ompband .obtn:hover{filter:brightness(1.1)}
 /* urgencias */
-.och .oroutes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.och .oroutes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .och .oroutes a{border:1px solid var(--line);border-radius:6px;padding:16px;min-height:118px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;text-decoration:none;color:var(--ink);background:var(--card)}
 .och .oroutes a:hover{border-color:#b6583b;background:var(--oc-alert)}
 .och .oroutes span{color:#b6583b;font:19px Georgia,serif}
@@ -1004,3 +1004,14 @@ img,video,iframe,svg{max-width:100%}
 header.top .wrap>.burger,header.top .wrap>.a11yb,header.top .wrap>.srch-btn,header.top .wrap>.lang{flex-shrink:0}
 header.top .srch-btn svg{flex:0 0 16px}
 @media(max-width:420px){header.top .brand{font-size:18px;gap:6px;min-width:0}header.top .brand .sym{width:32px;height:32px;flex-basis:32px}header.top .brand .sym img{width:32px!important;height:32px!important}header.top .a11yb{margin-right:0;padding:6px 9px}header.top .burger{padding-left:10px;padding-right:10px}}
+/* portada: tres accesos junto al buscador y enlace a la sección en cada tarjeta */
+.och .oroutes3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.och .oroutes3 a{display:flex;flex-direction:column;gap:4px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:12px 14px;background:var(--card);color:var(--ink);text-decoration:none}
+.och .oroutes3 a b{font:700 15px/1.25 var(--sans);color:var(--accent)}
+.och .oroutes3 a span{font-size:13px;line-height:1.35;color:var(--muted,#5b6470)}
+.och .oroutes3 a:hover{background:var(--soft)}
+.och .ocardmore{display:inline-block;margin-top:12px;font:600 14px var(--sans);color:var(--accent)}
+@media (max-width:700px){.och .oroutes3{grid-template-columns:1fr}.och .oroutes{grid-template-columns:1fr}}
+.och a.ocardlink{display:block;text-decoration:none;color:var(--ink)}
+.och a.ocardlink:hover{border-color:var(--accent)}
+.och a.ocardlink h3{color:var(--ink)}
