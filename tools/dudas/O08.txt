@@ -1,0 +1,31 @@
+Dudas O08 (datos no verificados del todo; redactados de forma prudente)
+
+29 Amiloidosis AL
+- Incidencia 9-14 por millón/año y estimación española (400-600/año) por extrapolación propia; sin registro nacional.
+- Porcentajes de afectación orgánica (corazón 70-75 %, riñón 60-70 %, etc.), sensibilidad de la grasa abdominal (75-85 %) y frecuencia de t(11;14) (40-60 %): cifras de revisiones, rangos aproximados.
+- ANDROMEDA análisis final: HR 0,62 y SG a 5 años 76,1 % vs 64,7 % (verificado en resumen ASH 2024/búsqueda); la cita en Blood 2025 figura «in press», sin volumen ni DOI.
+- Birtamimab: fracaso de AFFIRM-AL en mayo de 2025 confirmado solo por fuente secundaria; situación de anselamimab no verificada (se dice «sigue en evaluación»).
+- Wechalekar et al., Amyloid 2023;30:3-17 (EHA-ISA) y Sanchorawala NEJM 2024;390:2295-307: volumen/páginas de memoria.
+- Mortalidad del trasplante autólogo < 5 % en centros expertos y «20 % candidatos»: aproximaciones.
+- Medianas Mayo 2012 (≈8 años estadio I; < 6 meses estadio IV): de memoria (94 y 5,8 meses).
+
+30 Macroglobulinemia de Waldenström
+- Incidencia 3-7 por millón y estimación española 150-300/año (extrapolación). Cifra del Reino Unido («unos pocos cientos») no verificada.
+- Páginas de Buske (Semin Hematol 2023), Pratt (BSH, BJH 2022), Dimopoulos ASPEN final (JCO 2023) y Buske ECWM-1 (JCO 2023) omitidas por no estar seguro.
+- ASPEN: se evitan cifras exactas de MBRP. iNNOVATE «reducción del riesgo unas 5 veces» (HR ≈0,20) aproximado.
+- Frecuencias de hiperviscosidad (10-30 %), neuropatía (20-25 %), transformación (2-10 %) y progresión GMSI IgM (1,5-2 %/año): rangos de revisiones.
+- Umbral de IgM ≥ 40 g/L para omitir rituximab: varía entre guías (40-50 g/L).
+
+31 Síndrome POEMS
+- Frecuencias de cada rasgo: rangos orientativos combinando series; no verificadas una a una.
+- Umbrales de VEGF no se dan a propósito (dependen de la técnica).
+- Nasu et al. JNNP 2012: páginas omitidas. Se retiró un abstract de Jaccard (fase II lenalidomida) por no poder verificar la cita.
+- No hay cifras de España ni Reino Unido.
+
+32 Crioglobulinemia
+- Prevalencia ≈1/100.000 y proporción de crioglobulinas en VHC (hasta 50 %, síntomas en 5-15 %): estimaciones de revisiones.
+- Recomendaciones GISC sobre rituximab (Quartuccio et al., Clin Rheumatol): año 2022 o 2023 no confirmado; se cita como 2023 sin volumen.
+- KDIGO 2022 VHC en ERC: páginas S129-205 de memoria.
+- Frecuencias de manifestaciones (tabla) y reparto de tipos I/II/III: rangos clásicos aproximados.
+
+Revisión 12-12-2026: no se pudo revisar este lote; el cupo del buscador de la sesión estaba agotado. Todo lo anterior sigue SIN COMPROBAR.

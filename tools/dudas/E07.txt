@@ -1,0 +1,40 @@
+DUDAS E07 (datos no verificados del todo; revisar antes de publicar)
+
+25 Aplasia pura de serie roja
+- Proporción de APSR asociada a timoma (5-10 %): cifra orientativa de series clásicas, de memoria.
+- Respuestas orientativas a corticoides (30-60 %), ciclosporina (~2/3; serie japonesa Sawada 2007 ~74 % en idiopática) y ciclofosfamida (~50 %): de memoria.
+- Epidemia de APSR por anticuerpos anti-EPO "varios centenares de casos", pico 2001-2002: orientativo.
+- Hirokawa M et al., Haematologica 2008;93(1):27-33 y Sawada 2007;92(8):1021-8: comprobar paginación.
+- Uso de daratumumab en APSR tras trasplante ABO incompatible: series de casos; no se citan referencias concretas.
+- Contenido de hierro por concentrado (200-250 mg) y umbral de 20 unidades para quelación: orientativo.
+
+26 Neutropenia
+- Andersen CL et al., J Intern Med 2016;279(6):566-75 (base CopDiff): se describe la conclusión de forma cualitativa; comprobar.
+- Merz LE et al., Blood Adv 2023;7(3): título y volumen confirmados; paginación 317-20 sin confirmar.
+- Mortalidad hospitalaria de la neutropenia febril ~10 % (Kuderer, Cancer 2006: 9,5 %): de memoria.
+- Límites inferiores orientativos de neutrófilos por edad: valores aproximados de la literatura pediátrica.
+- Producción diaria de neutrófilos (> 10^11/día) y maduración 10-14 días: datos de libro, aproximados.
+- Guía EHA-EuNet-INNOCHRON (Fioredda, HemaSphere 2023;7(4):e872): confirmada por búsqueda web; no se leyó el texto completo (definición de crónica > 3 meses tomada de memoria).
+
+27 Agranulocitosis por fármacos
+- Incidencia europea 1,6-15 por millón/año atribuida a Andersohn 2007: no confirmada (la revisión es de casos publicados; la cifra podría proceder de estudios poblacionales citados en ella). Mortalidad ya corregida.
+- Evaluación europea del metamizol (PRAC/CMDh, septiembre de 2024): confirmada por búsqueda web (balance favorable, contraindicaciones, suspender ante síntomas, no reintroducir). La búsqueda sugería que ya no se recomienda el control analítico rutinario, pero el texto estaba truncado: no se afirma en la ficha.
+- Nota AEMPS 2018 sobre metamizol (tratamientos cortos, no usar si no puede hacerse seguimiento): contenido de memoria; referencia citada sin número de nota.
+- Ibáñez L et al., Eur J Clin Pharmacol 2005;60(11):821-9: comprobar paginación.
+- Incidencia de agranulocitosis por clozapina 0,8 % (Alvir 1993) y por antitiroideos 0,2-0,5 %: de memoria.
+- Umbrales adaptados al genotipo Duffy nulo en el Reino Unido: no verificado (se formula de forma general).
+- Andrès E et al., Expert Rev Hematol 2011;4(2):143-51: comprobar.
+- Asociaciones HLA (HLA-B*38:02, HLA-DRB1*08:03 con antitiroideos en población asiática): de memoria.
+
+28 Neutropenia congénita y cíclica
+- Prevalencia Orphanet 1-9/1.000.000 (SCN) y ~1/millón (cíclica): orientativas.
+- ELANE ~50 % de las SCN con diagnóstico genético en Europa/Norteamérica; SBDS como segunda causa en series europeas: de memoria.
+- Incidencia acumulada de SMD/LMA 21 % a 10 años (Rosenberg, Blood 2006): de memoria.
+- Mavorixafor: situación en EMA/MHRA no verificada (FDA abril de 2024 y Badolato 2024 confirmados).
+- Bux 1998 (240 casos; incidencia ~1/100.000 niños; diagnóstico ~8 meses): de memoria.
+- Recomendación de la guía europea 2023 de médula anual con NGS (CSF3R, RUNX1) y de médula antes del G-CSF: de memoria; no se leyó el texto completo.
+- Vacunas: BCG desaconsejada en defectos de fagocitos (criterio general CDC/expertos); comprobar en la guía.
+- GeneReviews "ELANE-related neutropenia" (Dale, Makaryan): citado sin URL ni fecha de actualización.
+
+CORREGIDO (12-12-2026): Means 2023 confirmado (+DOI); Badolato 2024 y aprobación FDA de mavorixafor confirmados (+DOI); REMS de clozapina retirado por la FDA en febrero de 2025 confirmado (URL real y matiz de que sigue recomendando vigilar neutrófilos); mortalidad de la agranulocitosis corregida (Andersohn: ~10 % con nadir < 0,1 × 10⁹/L frente a 3 %, descenso 1966-2006) en 3 lugares de ES y EN.
+NOTA: el cupo de búsquedas web de la sesión se agotó durante este lote (y PubMed/PMC no son accesibles con WebFetch); el resto queda sin comprobar.

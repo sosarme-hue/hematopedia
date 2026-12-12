@@ -1,0 +1,41 @@
+REVISIÓN 12-12-2026: no realizada; el cupo del buscador se agotó antes de empezar este lote. Todo lo siguiente sigue pendiente.
+
+Lote T06 - datos no verificados del todo (solo 2 búsquedas web: guía ASCO 2025 de preservación de la fertilidad y guía ESC 2025 de embarazo; lo demás, de memoria)
+
+21 Hematología pediátrica
+- Intervalos orientativos de Hb y VCM por edad: aproximados de manuales (Nathan and Oski's, Harriet Lane), no cotejados con una tabla concreta.
+- Umbrales OMS 2024 por edad (10,5 g/dL a 6-23 meses; 11,0; 11,5; 12,0): de memoria.
+- RETI-SEHOP: «unos 1.100 cánceres/año en < 15 años», leucemias ~30 %, linfomas algo > 10 %: cifras aproximadas, sin consultar el informe más reciente.
+- Incidencia de PTI infantil 2-5/100.000/año y resolución en 2/3-3/4 en 12 meses: aproximadas.
+- «Más del 90 % de las trombosis pediátricas tienen desencadenante»: cifra habitual en revisiones, sin cita concreta.
+- Inclusión del cribado neonatal de drepanocitosis por la Orden SSI/2065/2014: de memoria.
+- Referencias EINSTEIN-Jr, DIVERSITY, TOP, ETTNO, Monagle 2018 (volumen/páginas) de memoria.
+- EN: «alrededor de 1.800-1.900 cánceres/año en niños de 0-14 años en el Reino Unido» (CRUK) aproximado; resumen de NICE NG12 para niños (hemograma muy urgente en 48 h, derivación inmediata por petequias o hepatoesplenomegalia inexplicadas) de memoria.
+
+22 Hematología y embarazo
+- Prevalencia mundial de anemia en embarazadas «~36 % en 2019» (OMS): de memoria (36,5 %).
+- Intervalos orientativos del tercer trimestre (tabla): aproximados.
+- Riesgo de ETV ×4-5 en el embarazo, incidencia 1-2/1.000 embarazos, hemorragia posparto en 5-10 % de partos: cifras habituales sin cita concreta.
+- WOMAN: 1,5 % frente a 1,9 % de muertes por hemorragia (de memoria). E-MOTIVE: no se da la cifra (RR ~0,40) por prudencia.
+- Guía ESC 2025 de enfermedad cardiovascular y embarazo: existencia y DOI 10.1093/eurheartj/ehaf193 verificados por búsqueda; no se leyeron sus recomendaciones concretas sobre válvulas mecánicas (texto formulado de forma genérica). Hay una corrección de diciembre de 2025.
+- RCOG Green-top 37a: citada como edición 2015; no comprobé si se ha publicado una actualización.
+- Recomendación de la ASH/ISTH 2021 sobre FVW para anestesia neuroaxial: omitida por no recordar el umbral exacto.
+
+23 Fragilidad y paciente mayor
+- Escala GAH: «30 ítems en 8 dominios» y la referencia (Bonanad, J Geriatr Oncol 2015;6:353-61) de memoria.
+- Prevalencia de anemia 10-11 % en > 65 (Guralnik 2004) y CHIP > 10 % a partir de los 70: de memoria.
+- INE 2024: «más del 20 % de la población con ≥ 65 años»: aproximado. EN: «uno de cada cinco en el Reino Unido»: aproximado.
+- VIALE-A 14,7 frente a 9,6 meses; R-miniCHOP supervivencia global a 2 años 59 %: de memoria.
+- FRAIL-AF (Joosten, Circulation 2024;149:279-89): volumen y páginas de memoria; resultado (más hemorragias al cambiar a ACOD) seguro.
+- GAP70+ y GAIN (Lancet 2021 y JAMA Oncol 2021): referencias de memoria.
+- ASCO 2023 (Dale W, J Clin Oncol 2023;41:4293-312): páginas de memoria.
+
+24 Fertilidad y preservación
+- Guía ASCO 2025: verificada por búsqueda (J Clin Oncol 2025;43:1488-515; primera autora Su HI según resúmenes secundarios; tiene correcciones publicadas en mayo y junio de 2025).
+- Tabla de riesgo gonadotóxico: orientativa, elaborada a partir de categorías clásicas de ASCO/ESHRE; no contrastada con una tabla concreta.
+- HD21 (Borchmann, Lancet 2024;404:341-52): páginas de memoria; «mejor recuperación de la función gonadal» con BrECADD, de memoria.
+- PanCareLIFE/IGHG (Mulder RL, Lancet Oncol 2021;22:e45-56 y e57-67): autores y páginas de memoria.
+- Inclusión de la preservación de gametos en la cartera común del SNS mediante la Orden SSI/2065/2014: de memoria.
+- Documento de la SEF sobre preservación citado de forma genérica, sin año.
+- «Varios cientos de nacimientos tras trasplante de tejido ovárico en el mundo»: formulación prudente sin cifra exacta.
+- EN: financiación del NHS y papel de la HFEA según NICE CG156: formulado de forma general.

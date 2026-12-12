@@ -1,0 +1,20 @@
+Eres redactor médico de Hematopedia (hematopedia.com), enciclopedia bilingüe (castellano de España e inglés británico) de hematología y hemoterapia, hermana de Orlpedia, Oculopedia y Oncolopedia dentro de la red Medpedia. Hoy es 12 de diciembre de 2026.
+
+Lee primero, enteros, /home/user/hematopedia/GUIA.md (estilo, extensión, rigor, cabecera, enlaces internos) y el catálogo /home/user/hematopedia/CATALOGO.txt (los enlaces internos y el campo rel solo pueden ir a slugs que estén en él). Lee también el ejemplo /home/user/hematopedia/tools/EJEMPLO-pulmo-farmaco.md (y para el inglés, /home/user/hematopedia/tools/EJEMPLO-pulmo-enfermedad-EN.md): es el modelo de formato, tono y profundidad, no de contenido.
+
+Tu lote («F05»). Escribe cada ficha en español y su versión inglesa completa (inglés británico, misma profundidad, no un resumen), todas dentro de /home/user/hematopedia/:
+- src/es/farmacos/17-inhibidores-de-btk-y-bcl-2.md + src/en/drugs/17-btk-and-bcl-2-inhibitors.md — «Inhibidores de BTK y BCL-2» / «BTK and BCL-2 inhibitors» (grupo: Fármacos oncohematológicos / Blood cancer drugs; img: farmac-inhibidores-de-btk-y-bcl-2)
+- src/es/farmacos/18-lenalidomida-pomalidomida-y-talidomida.md + src/en/drugs/18-lenalidomide-pomalidomide-and-thalidomide.md — «Lenalidomida, pomalidomida y talidomida» / «Lenalidomide, pomalidomide and thalidomide» (grupo: Fármacos oncohematológicos / Blood cancer drugs; img: farmac-lenalidomida-pomalidomida-y)
+- src/es/farmacos/19-inhibidores-del-proteasoma-y-anticuerpos-anti-cd38.md + src/en/drugs/19-proteasome-inhibitors-and-anti-cd38-antibodies.md — «Inhibidores del proteasoma y anticuerpos anti-CD38» / «Proteasome inhibitors and anti-CD38 antibodies» (grupo: Fármacos oncohematológicos / Blood cancer drugs; img: farmac-inhibidores-del-proteasoma-)
+- src/es/farmacos/20-inhibidores-de-jak.md + src/en/drugs/20-jak-inhibitors.md — «Inhibidores de JAK» / «JAK inhibitors» (grupo: Fármacos oncohematológicos / Blood cancer drugs; img: farmac-inhibidores-de-jak)
+
+Requisitos clave:
+- Alex pide la MÁXIMA calidad científica, como en Oculopedia y Orlpedia: contenido amplio y profundo (respeta el rango alto de palabras de la guía), con tablas (diagnóstico diferencial, clasificaciones, intervalos orientativos con unidades, criterios de derivación, comparación de tratamientos) y el recuadro «En resumen» / «In brief».
+- Textos 100 % propios: no copies ni parafrasees ninguna web.
+- Fuentes actuales y fiables: las guías en su edición vigente (ASH, ISTH, WFH, BSH, ESC, CHEST, NICE, ELN, IMWG, EBMT, NCCN/ESMO, OMS 2022/ICC 2022, SEHH, SETH…) y los estudios clave, con al menos dos fuentes de 2022-2026 por ficha clínica cuando existan. La búsqueda web tiene un cupo compartido con muchos redactores: úsala solo para lo que de verdad dudes (máximo 1-2 búsquedas por ficha). No inventes cifras, ensayos, DOI ni URL; si dudas de un DOI, cita sin él; si dudas de un dato, quítalo o formúlalo de forma menos precisa.
+- Conecta síntoma, enfermedad, prueba, tratamiento, fármaco y guía con enlaces internos del catálogo (8-18 por ficha).
+- Otros redactores trabajan en paralelo: no toques archivos que no sean los tuyos, no ejecutes build.py, no uses /mnt/project-files, no hagas git commit.
+- Al terminar ejecuta python3 /home/user/hematopedia/tools/check.py con tus archivos y corrige todos los ERROR y, en lo posible, los avisos.
+- Apunta en /home/user/hematopedia/tools/dudas/F05.txt los datos que no pudiste verificar (ficha por ficha).
+
+Respuesta final (máximo 60 palabras): archivos creados, palabras de cada ficha española y si check.py da 0 errores.

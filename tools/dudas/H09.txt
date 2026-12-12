@@ -1,0 +1,35 @@
+H09 — Datos no verificados con fuente primaria (revisar)
+
+33 Síndrome postrombótico
+- Cifras SOX (14,2 % frente a 12,7 %), ATTRACT (47/48 %; hemorragia mayor 1,7/0,3 %; SPT moderado-grave 18/24 %) y CaVenT a 5 años (43/71 %): citadas de memoria.
+- Rango de compresión 20-40 mmHg y cifras de presión venosa del tobillo (80-90 mmHg): orientativas.
+- Paginación de Comerota 2019 (Circulation 139:1162-73) y de Kahn CMAJ 2011 sin comprobar.
+- Afirmación de que ESVS 2022 (enfermedad venosa crónica) aborda el SPT/stent venoso: no comprobada en el texto.
+- Impacto en calidad de vida comparable a angina/EPOC: dato de estudios de calidad de vida, sin cita concreta.
+
+34 HPTEC
+- REHAP (Escribano-Subías, ERJ 2012): incidencia 0,9/millón/año y prevalencia ~3/millón; título exacto del artículo sin comprobar.
+- RACE y MR BPA (Lancet Respir Med 2022;10): sin páginas; resultados descritos de forma cualitativa.
+- CHEST-1: diferencia de unos 46 m en la marcha de 6 minutos (de memoria).
+- Antifosfolípido en 10-20 % de pacientes con HPTEC; ~25 % sin embolia previa; HP residual tras endarterectomía "alrededor de un tercio en algunas series": orientativos.
+- Existencia de CSUR de "hipertensión pulmonar compleja" en España: no comprobada en el listado vigente del Ministerio.
+- Centro nacional único de endarterectomía en el Reino Unido (versión inglesa): de memoria.
+- Treprostinil subcutáneo autorizado en la UE para HPTEC inoperable (no se menciona fecha en el texto): no comprobado.
+- No se citó ningún documento del 7.º Simposio Mundial de HP (2024) por no poder comprobar la referencia.
+
+35 Trombosis venosa superficial
+- STEPH (incidencia ~0,64/1.000 personas-año; JTH 2014;12:831-8) y paginación sin comprobar.
+- CALISTO: NNT ~88 para TVP/EP; SURPRISE: 472 pacientes. De memoria.
+- Que ESVS 2021 contemple el rivaroxabán a dosis baja como alternativa: no comprobado en el texto de la guía.
+- Proporción de TVS sobre varices (80-90 %): orientativa.
+- NICE CG168: recomendación de derivar tras tromboflebitis superficial con varices (versión inglesa), de memoria.
+- Revisión Di Nisio et al., Healthcare 2024;12:1517 (comprobada por búsqueda web).
+
+36 Trombosis de miembros superiores y por catéter
+- Incidencia ~3/100.000 y 5-10 % de todas las TVP (Kucher NEJM 2011): de memoria.
+- Embolia pulmonar en ~5-10 % (RIETE, Muñoz Chest 2008): cifra aproximada; paginación sin comprobar.
+- Paget-Schroetter 1-2/100.000/año y SPT del brazo 5-25 %: orientativos.
+- ASCO 2023 (Key NS, JCO 2023;41:3063-71) y ESC cardio-oncología 2022 (páginas 4229-361): paginación sin comprobar.
+- MAGIC (Chopra, Ann Intern Med 2015;163 Suppl 6:S1-40): de memoria.
+
+REVISIÓN 12-12-2026: NO REVISADO. Se agotó el cupo de búsquedas web (límite compartido de la sesión) antes de empezar este lote; todos los puntos anteriores siguen sin comprobar.

@@ -1,0 +1,31 @@
+Lote N03 — datos no verificados del todo (12-12-2026)
+
+09 Enfermedad residual medible
+- E1910 (Litzow, NEJM 2024): supervivencia global a 3 años 85 % vs 68 % COMPROBADA (12-12-2026, búsqueda); paginación 391:320-333 sin comprobar.
+- Ampliación FDA de blinatumomab a consolidación con independencia de la ERM: junio de 2024 (de memoria).
+- MASTER (Costa, JCO 2022): paginación no comprobada.
+- EURO-SKI: "alrededor de la mitad sin recaída molecular a 2 años", cifra aproximada.
+- ODAC de la FDA sobre ERM en mieloma: 12 de abril de 2024, voto unánime (de memoria).
+
+10 Hematopoyesis clonal y riesgo cardiovascular
+- Díez-Díez M et al., Nat Med 2024 (cohorte PESA, CNIC): autores y alcance exacto de la conclusión sin comprobar; formulado de forma general.
+- Bick et al., Circulation 2020;141:124-131 y Svensson et al., JAMA Cardiol 2022;7:521-528: paginación de memoria.
+- Prevalencia 10-20 % en > 70 años y riesgo de progresión 0,5-1 %/año: cifras orientativas de la literatura.
+- Ensayos de ziltivekimab (ZEUS y otros): no se citan resultados; no comprobado si ya se han publicado.
+
+11 Inteligencia artificial en el frotis y la médula
+- Matek et al., Blood 2021: "más de 170.000 células de casi 1.000 pacientes, 21 categorías" de memoria.
+- Mannino et al., Nat Commun 2018: error de unos ±2-2,5 g/dL, aproximado.
+- Sidhom (npj Precis Oncol 2021;5:38), Eckardt (Leukemia 2022;36:111-118), Nagata (Blood 2020;136:2249-2262): referencias de memoria, sin cifras de rendimiento para no inventar.
+- Calendario de aplicación del Reglamento de IA (2025-2027) para productos sanitarios: resumido.
+
+12 Nuevos tratamientos de la anemia
+- Mitapivat en talasemia: FDA diciembre de 2025 (confirmado por búsqueda); fecha exacta de la autorización de la Comisión Europea no confirmada (fuentes discrepan entre finales de 2025 y mayo de 2026); se escribe sin fecha.
+- ENERGIZE/ENERGIZE-T: publicación en Lancet 2025 sin referencia completa; no se dan cifras.
+- Luspatercept: ampliación UE a primera línea en SMD "en 2024" y aprobación UE en talasemia no dependiente de transfusión, de memoria.
+- APPLY-PNH: "alrededor de dos tercios" con Hb ≥ 12 g/dL (de memoria, ~69 %); 97 pacientes.
+- ALPHA (danicopán): diferencia de ~2,4 g/dL frente a placebo a 12 semanas, de memoria; autorización FDA/UE 2024.
+- Iptacopán: Comisión Europea mayo de 2024 (de memoria).
+- Financiación en España (BIFIMED) de cada indicación no comprobada; se remite a CIMA/BIFIMED.
+
+Revisión 12-12-2026: se agotó el cupo del buscador (límite de la sesión) tras 1 búsqueda; revisión NO realizada, todo lo anterior sigue pendiente. Corregido: nada.

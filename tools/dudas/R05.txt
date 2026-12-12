@@ -1,0 +1,38 @@
+Dudas R05 (datos no verificados con fuente primaria; formulados con prudencia)
+
+17 Antifibrinolíticos y desmopresina
+- PATCH-Trauma (NEJM 2023;389:127-36): paginación y que la mortalidad precoz fuera menor (cifras no dadas en el texto).
+- WOMAN-2 (Lancet 2024): resultado negativo citado sin volumen/páginas.
+- E-MOTIVE (NEJM 2023;389:11-21): paginación.
+- Cifras de WOMAN en < 3 h (1,7 % vs 1,2 %) y POISE-3 (9,1/11,7 %; 14,2/13,9 %): de memoria.
+- Reducción de pérdida menstrual con tranexámico ("un tercio a la mitad"): orientativa.
+- Respuesta a desmopresina en hemofilia A leve con FVIII basal > 5-10 %: umbral orientativo.
+- Rossaint 2023 Crit Care 27:80 y ATACAS 2017 376:136-48: paginación de memoria.
+- Disponibilidad en UK del tranexámico oral en farmacia sin receta (P) para sangrado menstrual: de memoria.
+
+18 Tromboprofilaxis
+- Padua: ~11 % de TEV en riesgo alto sin profilaxis (Barbar 2010): de memoria.
+- ENDORSE: proporciones aproximadas (59 % quirúrgicos, 40 % médicos).
+- CRISTAL (JAMA 2022;328:719-27): 3,45 % vs 1,82 %; paginación.
+- PREVENT CLOT (NEJM 2023;388:203-13): mortalidad similar, algo más TVP con aspirina; paginación.
+- ASCO 2023 (Key, JCO 41:3063-71) e ITAC 2022 (Lancet Oncol 23:e334-47): paginación.
+- ASH 2018 sobre viajeros: recomendación de medias o HBPM en riesgo alto (y aspirina si no son factibles, omitido).
+- Duraciones orientativas por cirugía (fractura de cadera 4-5 semanas).
+
+19 Fibrinólisis, trombectomía y filtros
+- Guía AHA/ACC 2026 de embolia pulmonar: existencia confirmada por búsqueda; no se detallan sus categorías.
+- PEERLESS (Circulation 2025, Jaber WA): resultados tomados de resumen secundario; autor principal y año a confirmar.
+- Pruszczyk P et al., EuroIntervention 2022 (consenso ESC percutáneo): referencia de memoria.
+- Hemorragia mayor ~10 % e intracraneal ~2 % con fibrinólisis en metaanálisis: orientativo.
+- CaVenT 41 % vs 56 %, CAVA (Notten, Lancet Haematol 2020;7:e40-9), TO-ACT 2020: de memoria.
+- "En muchos registros se retira menos de la mitad de los filtros": orientativo.
+- SIR 2020 (Kaufman, JVIR 31:1529-44): paginación.
+
+20 Medias de compresión
+- Clases RAL-GZG y BS 6612 (mmHg): de memoria; difieren entre fuentes.
+- Umbrales de ITB (< 0,5 contraindica; 0,5-0,8 compresión reducida): práctica habitual británica, varían entre guías.
+- Revisión Cochrane de pasajeros (Clarke): año de la última actualización (2021?) y cifras (3-4 % a < 0,5 %).
+- GAPS (BMJ 2020;369:m1309), IDEAL DVT (Thromb Haemost 2018;118:1324-31), ESVS 2022 (63:184-267), ESC 2024 PAAD (45:3538-700): paginación de memoria.
+- Financiación pública de medias terapéuticas en España: no verificada (texto deliberadamente genérico). Prescripción NHS en UK: de memoria.
+
+REVISIÓN 12-12-2026: no revisado; el cupo del buscador (límite compartido de la sesión) se agotó antes de empezar este lote y PubMed no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.

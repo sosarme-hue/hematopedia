@@ -1,0 +1,37 @@
+REVISIÓN 12-12-2026: NO revisado; el cupo del buscador se agotó antes de empezar este lote (PubMed tampoco accesible). Corregido: nada. Todo lo de abajo sigue pendiente.
+
+Dudas del lote K02 (personajes 07-12). Datos que no pude verificar con una fuente primaria en esta sesión:
+
+07 Minot, Murphy y Whipple
+- Whipple GH, Robscheit-Robbins FS, Am J Physiol 1925: cito sin volumen ni páginas (es una serie de artículos con ese título).
+- Okuda K, J Gastroenterol Hepatol 1999;14(4):301-308: referencia de memoria, comprobar volumen y páginas.
+- Diagnóstico de diabetes de Minot en 1921 e insulina en 1922-1923: dato habitual en biografías, no contrastado con fuente primaria.
+- Fechas de los extractos de hígado de Edwin Cohn (1928-1930) aproximadas.
+
+08 Linus Pauling
+- La anécdota del tren con William Castle (1945) procede del propio relato de Pauling.
+- Propuesta de 1968 de marcar a los portadores: fuente secundaria (artículo de Pauling en UCLA Law Review, 1968, no consultado).
+- Cifra de 7,7 millones de personas con drepanocitosis (GBD 2021, Lancet Haematol 2023;10(8):e585-e599): comprobar páginas.
+- Cribado neonatal de la drepanocitosis en España: formulado de forma prudente («buena parte de las comunidades autónomas»); no comprobé si ya está en la cartera común de todo el SNS.
+
+09 Max Perutz
+- Perutz y Lehmann, Nature 1968;219:902-909: comprobar páginas.
+- Fecha y nombre exacto de la unidad del MRC (1947).
+- Retirada del voxelotor (Oxbryta) en septiembre de 2024 y recomendación de suspensión de la EMA: recuerdo seguro del hecho, sin la URL exacta de la nota de prensa.
+
+10 Frederic Durán i Jordà
+- Búsqueda web: inicio en agosto de 1936, primer envío de unos 7 litros al frente de Aragón a mediados de septiembre, más de 20.000 donaciones y unos 9.000 litros (revista del IEC), muerte en Manchester el 30-3-1957 (Wikipedia). Las cifras difieren entre fuentes.
+- Artículo de The Lancet de 1939: cito sin número ni páginas (no verificados).
+- Fecha exacta de nacimiento (1905) y su actividad concreta en Manchester (se dice solo que siguió ejerciendo e investigando).
+- Detalles técnicos (mezcla de hasta varios donantes, ampollas de vidrio, 2-4 °C, camiones refrigerados): bibliografía secundaria, sin cifras exactas.
+
+11 Norman Bethune
+- Primera transfusión en el frente en diciembre de 1936 y cambio de nombre a Instituto Hispano-Canadiense: fechas aproximadas.
+- Servicio en la marina en 1917 y el papel de Thomas Worsley: de biografías, no contrastado.
+- Stewart R, Phoenix (McGill-Queen's, 2011) y la edición revisada de Allan y Gordon (Dundurn, 2009): comprobar años de edición.
+
+12 Charles Drew
+- «Primer examinador afroamericano del American Board of Surgery»: dato habitual en biografías, no contrastado.
+- Fin del etiquetado racial de la sangre en la Cruz Roja «hacia 1950»: aproximado.
+- No pongo cifras de unidades de plasma de Blood for Britain (las fuentes no coinciden).
+- Guía de la FDA de mayo de 2023 sobre la evaluación individual del riesgo: título citado de memoria.

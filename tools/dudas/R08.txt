@@ -1,0 +1,17 @@
+Lote R08 - datos no verificados del todo (una búsqueda web: resultados del ensayo CAVA)
+
+29 Catéteres venosos centrales y reservorios / Central venous catheters and ports
+- CAVA (Moss JG, Lancet 2021;398:403-15): cifras de complicaciones (29 % vs 43 %; 32 % vs 47 %; 52 % vs 49 %) comprobadas en resúmenes secundarios; páginas de memoria.
+- PACER (van Baarle FLF, NEJM 2023;388:1956-65): "más que duplicó los sangrados" (4,8 % vs 11,9 % grado 2-4) de memoria; título abreviado en la cita.
+- Maki DG, Mayo Clin Proc 2006;81:1159-71: tasas por 1.000 días de catéter (0,1; 1,6; 2,1; 2,7) de memoria.
+- Chopra V, Lancet 2013;382:311-25: OR ≈ 2,5 de trombosis con PICC, de memoria.
+- Trombosis sintomática por catéter "en torno al 5 %" en series oncológicas: cifra orientativa, sin una referencia concreta.
+- Lavado de reservorios no usados cada 4 semanas y estudios que apoyan intervalos más largos (8-12 semanas): práctica habitual, sin cita concreta.
+- Palomar M, Crit Care Med 2013;41:2364-72 (Bacteriemia Zero): reducción "de la mitad o más" de memoria (≈3,07 a 1,12 por 1.000 días de CVC).
+- ESMO 2015 (Sousa B): no comprobé si existe una actualización posterior de la guía ESMO de acceso venoso central.
+- No cité umbral concreto de plaquetas para colocar un CVC (BSH 2017 / AABB-ICTMG 2025) por no poder verificarlo; se formula como "cada centro fija un umbral".
+- Goossens GA, Ann Oncol 2013;24:1892-9 y O'Grady 2011 / actualización CDC 2017: referencias de memoria.
+- Flebitis Zero: mencionado como programa español sin fecha ni cita.
+- EN: epic3 (Loveday HP, J Hosp Infect 2014;86 Suppl 1:S1-70) citado como vigente; puede haber actualización (epic4) no comprobada.
+
+REVISIÓN 12-12-2026: NO REVISADO. El cupo de búsquedas web de la sesión se agotó (límite compartido alcanzado) antes de empezar este lote, y PubMed/PMC no son accesibles con WebFetch en esta sesión. Todo lo anterior sigue sin comprobar; no se ha corregido nada.

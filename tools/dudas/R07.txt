@@ -1,0 +1,40 @@
+REVISIÓN 12-12-2026: NO revisado; el cupo del buscador se agotó antes de empezar este lote (PubMed tampoco accesible). Corregido: nada. Todo lo de abajo sigue pendiente.
+
+R07 — Datos no verificados del todo (revisar cuando sea posible)
+
+25 Radioterapia en hematología
+- Dosis orientativas de la tabla (linfoma NK/T ≈50 Gy, LPSNC 23-36 Gy, piel total 8-12 Gy, plasmocitoma 40-50 Gy): de memoria a partir de las guías ILROG; no contrastadas una a una.
+- FORT: referencia de la actualización a largo plazo (Lancet Oncol 2021;22:332-40) citada de memoria.
+- HD17: cifra de SLP a 5 años «en torno al 95 %» aproximada.
+- Recaídas extra al omitir RT con PET negativa (3-10 %) es un rango aproximado de RAPID/H10/HD16.
+- EBMT Handbook 2024 como «8.ª edición»: comprobar numeración de la edición.
+- Yegya-Raman, Blood Adv 2025 (ILROG, 172 pacientes): verificado por búsqueda; falta volumen y páginas.
+- Inicio del cribado de mama tras RT torácica (8 años / 25-30 años): orientativo.
+- EN: «two national NHS proton beam centres» y programa de cribado de mama de alto riesgo de NHS England: de memoria.
+
+26 Trasplante de progenitores: el proceso
+- Actividad: «más de 40.000 TPH/año en Europa» (EBMT) y «más de 3.000/año en España» (ONT): formulado a la baja, sin cifra exacta del último año.
+- «Más de 40 millones de donantes» en la red mundial (WMDA): aproximado.
+- BMT CTN 1703: SLEICR-SLR al año ~53 % vs 35 %, citado de memoria.
+- Penack, Lancet Haematol 2024;11:e147-59 y Snowden, Bone Marrow Transplant 2022;57:1217-39: volumen/páginas de memoria.
+- Mortalidad relacionada con el trasplante (1-3 % autólogo; 10-20 % alogénico): rangos orientativos.
+- Referencia «Passweg JR, et al.» genérica (encuestas EBMT 2023-2025) sin título exacto.
+
+27 Terapias CAR-T: el proceso
+- FDA 2025: reducción de plazos de proximidad y de conducción (a 2 semanas) para CAR-T autólogos anti-CD19/anti-BCMA y retirada del REMS (junio de 2025): de memoria; en el texto no se dan cifras.
+- Fichas técnicas europeas: proximidad 4 semanas y no conducir 8 semanas; comprobar si la EMA las ha modificado en 2025-2026.
+- ARI-0001: autorización AEMPS en 2021 por exención hospitalaria para adultos con LLA B en recaída (en algunas fuentes «mayores de 25 años»); referencia Ortiz-Maldonado, Mol Ther 2021;29:636-44 de memoria.
+- Liso-cel en LLC autorizado por la FDA (2024): de memoria.
+- «30-40 % de LBDCG en tercera línea en remisión a largo plazo»: aproximación de ZUMA-1/JULIET/TRANSCEND.
+- Advertencia de neoplasias T secundarias: FDA 2024 seguro; detalle de la EMA (PRAC 2024) no comprobado.
+- Hayden, Ann Oncol 2022;33:259-75 y Rejeski, Blood 2023;142:865-77: páginas de memoria.
+
+28 Terapia génica y edición genética en hemoglobinopatías
+- Financiación de exa-cel en España (SNS) y centros designados: NO encontrada en la búsqueda; el texto remite a la unidad de referencia.
+- NICE: TDT 2024 vía Innovative Medicines Fund (verificado); drepanocitosis 2025 con acuerdo de acceso gestionado (solo titular de prensa).
+- Lovo-cel HGB-206 grupo C: resultado formulado cualitativamente («la mayoría»).
+- Retirada de beti-cel del mercado europeo (2021-2022) por motivos comerciales: de memoria.
+- Precio de lista en EE. UU. (> 2 millones de dólares): aproximado.
+- Prevalencia de drepanocitosis en Reino Unido (15.000-17.000) en la versión inglesa: aproximada.
+- Injerto de neutrófilos «hacia la 3.ª-4.ª semana»: orientativo (medianas de CLIMB de memoria).
+- Kanter, Blood Adv 2021;5:3668-89 (guía ASH de trasplante en drepanocitosis): páginas de memoria.

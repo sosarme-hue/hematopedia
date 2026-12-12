@@ -1,0 +1,38 @@
+SIN REVISAR (12-12-2026): el cupo de búsqueda web se agotó antes de empezar este lote y PubMed/NCBI no es accesible desde la sesión; no se ha hecho ninguna corrección. Siguen pendientes todos los puntos de abajo.
+
+Dudas G01 (redactor G01, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada.
+
+01 SEHH y SETH / SEHH and SETH
+- Año de fundación de la SEHH: no confirmado; se ha omitido.
+- SETH: 50.º aniversario en 2024 (noticia de prensa de octubre de 2024); primer congreso nacional en 1985 (Elsevier). No se da año de fundación.
+- RIETE: inicio en 2001 y "más de 100.000 pacientes": de memoria, no comprobado con la cifra actual.
+- Orden SCO/3254/2006 (programa formativo de Hematología y Hemoterapia, 4 años): de memoria; confirmar fecha exacta (2 de octubre de 2006).
+- Vivas D et al. Rev Esp Cardiol 2018;71(7):553-64: paginación de memoria.
+- Lozano ML et al. (GEPTI) Med Clin (Barc) 2021: título exacto, volumen y páginas sin verificar.
+- Recomendaciones SETH/SEHH de tromboprofilaxis en COVID-19 (2020): sin referencia bibliográfica exacta.
+- Lista de grupos cooperativos (GESMD, GEPTI incluidos) y su vinculación formal con la SEHH: comprobar en sehh.es.
+- URL rieteregistry.com: no comprobada.
+
+02 Guías de la ASH / ASH guidelines
+- Paginación de todas las guías ASH (Lim 2018, Ortel 2020, Cuker 2018, Lyman 2021, Middeldorp 2023, Neunert 2019, James/Connell 2021, Brandow/Chou/DeBaun 2020): de memoria.
+- TEV pediátrica 2024 (Blood Adv 2025;9(10):2587-636): confirmada por búsqueda; primer autor no verificado (citada sin autor).
+- VWD 2021: objetivo de 1,50 UI/mL para anestesia neuroaxial en el parto (condicional): de memoria.
+- Cáncer 2021: umbral Khorana >= 2 para profilaxis ambulatoria: de memoria.
+- Tabla comparativa ASH/CHEST/ESC/NICE sobre TEV no provocada: formulada de forma general.
+- Fundación ASH en 1958: de memoria.
+
+03 Guías de la ISTH / ISTH guidance
+- Fundación de la ISTH en 1969: de memoria.
+- Puntuación CID (Taylor 2001), SIC (Iba 2019), umbrales ISTH-BAT: de memoria, coherentes con la literatura.
+- ISTH COVID-19 2022 (Schulman, JTH 2022;20:2214-25): paginación de memoria; resumen de recomendaciones simplificado.
+- Rezende SM et al. JTH 2024: DOI de la búsqueda (10.1016/j.jtha.2024.06.002); volumen y páginas sin verificar; título abreviado en la ficha WFH.
+- Análisis crítico Haemophilia 2024 (doi:10.1111/hae.15135): autores no identificados; citado sin autor.
+- Paginación de Kaatz 2015, Kearon 2016, Devreese 2020, Martin 2021, Zheng 2020, Blanchette 2014: de memoria.
+
+04 Guías de la WFH / WFH guidelines
+- Pierce GF et al., guía de terapia génica AAV 2025 (Haemophilia, epub octubre 2025): confirmada por búsqueda; contenido detallado (criterios de selección, modelo de centros) resumido de forma general sin acceso al texto completo.
+- "Unas 3.000 personas con hemofilia en España" (FEDHEMO): cifra recordada, no verificada.
+- Cribado de inhibidores: se ha dejado en "sobre todo en los primeros 50 días de exposición" (no se dan intervalos exactos).
+- Nivel valle objetivo "3-5 % o más" y tratar en las 2 primeras horas: de memoria de la guía 2020.
+- Iorio 2019: prevalencias al nacer de memoria (17,1; 6,0; 3,8; 1,1 por 100.000 varones) y ">1,1 millones de varones".
+- Número de países miembros de la WFH ("más de cien"): aproximado.

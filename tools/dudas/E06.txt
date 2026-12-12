@@ -1,0 +1,32 @@
+Lote E06 - datos no verificados del todo (12-12-2026)
+REVISIÓN 12-12-2026: revisión interrumpida tras 2 búsquedas porque se agotó el cupo del buscador (y PubMed no es accesible desde esta sesión). Corregido: COMMODORE 2 (Röth A, He G, Tong H, et al. Am J Hematol 2024;99:1768-77, doi 10.1002/ajh.27412; control de hemólisis 79,3 % vs 79,0 %, añadido a la tabla), ALPHA con autores, estimación de casos en España 50-100 -> 50-70 (ES y EN). Lo demás sigue pendiente:
+
+21 Rasgo talasémico y portadores
+- Prevalencia de beta talasemia heterocigota en España "0,1-2 %" y cifras de Menorca/comunidad gitana: proceden de un editorial antiguo (An Med Interna); no hay cifra nacional actualizada.
+- REHem-AR (Ann Hematol 2024): citado sin autores ni volumen/páginas.
+- TIF: se cita la 4.ª ed. (2021) de la guía de TDT; puede existir una 5.ª ed. (2025) no comprobada. Guía NTDT 3.ª ed. 2023 (editores) no comprobada en detalle.
+- Rangos orientativos de HbS (35-40 %), HbC (30-40 %), HbE (25-30 %) y VCM por tipo de portador: de memoria (BSH 2010, textos de referencia).
+- Inclusión del cribado neonatal de drepanocitosis en la cartera común del SNS: dato conocido, no reverificado (año exacto no indicado).
+- URL del programa NHS de cribado (gov.uk) no comprobada.
+
+22 Hemoglobinuria paroxística nocturna
+- Incidencia (1-1,5/millón/año) y prevalencia (~16/millón, estudio de Yorkshire) de memoria.
+- "50-70 casos nuevos/año en España": estimación propia por extrapolación (rebajada de 50-100).
+- Consenso español: Villegas A, et al. Med Clin (Barc) 2016;146:278.e1-7 — título exacto y paginación no verificados.
+- ALPHA (danicopán) Lancet Haematol 2023;10:e955-65: paginación no verificada.
+- Fechas de autorización UE: crovalimab confirmado (agosto de 2024); iptacopán 2024 de memoria.
+- Servicio nacional de HPN del NHS en Leeds y Londres: de memoria.
+
+23 Metahemoglobinemia
+- Porcentaje de dapsona (~42 %) en la serie de Ash-Bernal 2004: de memoria.
+- Recomendación AESAN sobre espinacas/acelgas en menores de 1 año: conocida, URL genérica (página principal).
+- URL de la advertencia de la FDA de mayo de 2018: genérica (sección de seguridad), no el enlace exacto.
+- Tabla de síntomas por % de MetHb: orientativa, adaptada de revisiones; umbrales de tratamiento (20-30 %) varían entre fuentes.
+- Edición/año de StatPearls ("actualización 2023") no verificados.
+
+24 Anemia aplásica
+- Guía BSH 2024 (Kulasekararaj, BJH 2024;204:784-804, doi 10.1111/bjh.19236): verificada por búsqueda; contenido concreto (umbrales de edad para trasplante, definición de pancitopenia) tomado de la guía de 2016 / conocimiento general, no del texto completo de 2024.
+- Cifras de RACE (RC 3 meses 22 % vs 10 %; RG 6 meses 68 % vs 41 %) y Scheinberg 2011 (68 % vs 37 %): de memoria.
+- Evolución clonal "10-15 % a 10 años", recaídas "~30 %", supervivencia >70-80 %: cifras aproximadas de revisiones.
+- "~100 casos nuevos/año en España": extrapolación propia.
+- EBMT Handbook 2024 citado como 8.ª edición (no verificado el número de edición).

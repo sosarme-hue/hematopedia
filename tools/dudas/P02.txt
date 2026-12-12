@@ -1,0 +1,37 @@
+Dudas P02 (redactor P02, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada.
+
+05 Velocidad de sedimentación y viscosidad / ESR and viscosity
+- Intervalo de viscosidad plasmática 1,50-1,72 mPa·s a 37 °C y viscosidad sérica relativa 1,4-1,8 (síntomas > 4-5): cifras de manual, orientativas; varían según el método.
+- "Alrededor de un 5 % de las arteritis de células gigantes confirmadas tiene VSG normal": estimación habitual en revisiones, no releída en fuente primaria.
+- Fincher y Page 1986 (Arch Intern Med 146:1581-3): ">90 % con causa identificable" recordado de memoria; paginación de memoria.
+- Kratz 2017 (ICSH) y Jou 2011 (ICSH): paginación de memoria. Tiempos de estabilidad de la muestra (4 h ambiente / 24 h refrigerada) orientativos.
+- Pratt G et al. BSH Waldenström 2022 (Br J Haematol 197:171-87) y Gertz 2023 (Am J Hematol 98:348-58): volumen/páginas de memoria.
+- Discrepancia de métodos automáticos "sobre todo por encima de 60-80 mm/h": formulación aproximada.
+
+06 Estudio del hierro y ferritina / Iron studies and ferritin
+- Mast AE et al. Clin Chem 1998: sensibilidad ~92 % y especificidad ~98 % de ferritina ≤ 30 µg/L, recordadas de memoria.
+- "El hierro sérico varía hasta un 30 % a lo largo del día": cifra aproximada.
+- Umbral OMS 2020 de sobrecarga (> 150 µg/L mujeres, > 200 µg/L hombres en adultos sanos) y < 70 µg/L con inflamación: recordados, no releídos.
+- BSH 2022 (Fletcher et al., Br J Haematol 196:523-9): no comprobado el umbral exacto que recomienda (se ha formulado como < 15 confirma y < 30 umbral práctico citando también BSG 2021).
+- GBD 2021 Anaemia Collaborators, Lancet Haematol 2023;10:e713-34: título y paginación de memoria.
+- KDIGO: se cita la guía de 2012 (IST ≤ 30 %, ferritina ≤ 500); no se ha comprobado si hay una actualización KDIGO 2025 de anemia en ERC ya publicada.
+- ESC 2023 focused update HF (Eur Heart J 44:3627-39): paginación de memoria.
+
+07 Vitamina B12, folato y marcadores funcionales / Vitamin B12, folate and functional markers
+- Umbrales NICE NG239 (B12 total < 180 / 180-350 / > 350 ng/L; holoTC < 25 / 25-70 / > 70 pmol/L; AMM como prueba de confirmación y primera opción con óxido nitroso): confirmados por búsqueda en fuentes secundarias (labmed.org.uk, resumen BMJ).
+- Resumen en BMJ 2024;385:q1019: citado sin autores (no comprobados); comprobar autoría y título exacto.
+- Umbral de AMM "en torno a 0,3-0,45 µmol/L": dependiente del laboratorio; formulado de forma amplia a propósito.
+- Folato eritrocitario < 151 µg/L (340 nmol/L) y folato sérico < 3 µg/L (7 nmol/L) (OMS 2015): recordados, no releídos.
+- Sensibilidad de anticuerpos anti-FI 40-60 % y anti-célula parietal 80-90 %: cifras habituales de revisiones, aproximadas.
+- Lenti MV et al. Nat Rev Dis Primers 2020;6:56 y Green R et al. 2017;3:17040: datos de memoria.
+- Langan & Goodbred, Am Fam Physician 2017;96:384-9: paginación de memoria.
+
+08 Estudio de hemólisis / Haemolysis work-up
+- Revisión de Clinical Medicine 2022 (PMC9135086): localizada por búsqueda; no se han comprobado autores, título exacto ni volumen, por eso se cita de forma genérica con enlace a PMC.
+- Zini G et al. ICSH 2021 esquistocitos (Int J Lab Hematol 43:1264-71) y umbral > 1 %: umbral confirmado en la versión 2012; paginación de la actualización de memoria.
+- Gammal RS et al. CPIC G6PD, Clin Pharmacol Ther 2023;113:973-85: autores y paginación de memoria.
+- Hill QA et al. BSH 2017 (dos guías): paginación y título exacto de la segunda (fármacos y secundaria) de memoria.
+- Reticulocitopenia "en una parte importante" de las AHAI: la revisión de Barcellini 2015 da 20-40 %; se ha dejado sin cifra.
+- Intervalos de haptoglobina (0,3-2,0 g/L), LDH (hasta ~250 U/L) y reticulocitos (25-100 × 10⁹/L): orientativos, dependen del laboratorio.
+
+--- Revisión 12-12-2026: cupo de búsqueda web agotado (límite compartido) al empezar; PubMed no accesible desde la sesión. Sin correcciones; todo lo anterior sigue pendiente de comprobar.

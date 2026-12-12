@@ -1,0 +1,39 @@
+Lote H13 — datos no verificados con búsqueda web (redactados de memoria, conviene comprobarlos)
+
+49 Hemostasia perioperatoria / Perioperative haemostasis
+- «En torno a 1 de cada 10 anticoagulados interrumpe el tratamiento cada año por cirugía/procedimiento»: cifra atribuida a las estimaciones recogidas en CHEST 2022; no comprobada literalmente.
+- Weiser TG et al., Bull World Health Organ 2016;94:201-9F: 312,9 millones de operaciones en 2012 (redondeado a 313). Comprobar paginación.
+- PAUSE: hemorragia mayor < 2 % e ictus < 1 % (de memoria: 0,9-1,85 % y 0,16-0,6 %).
+- POISE-3: 9.535 pacientes; hemorragia compuesta 9,1 % vs 11,7 % (de memoria).
+- Suspensión de acenocumarol unos 3 días (consenso español Vivas 2018) y ticagrelor 3-5 días (ESC 2022): comprobar.
+- Documento Sevilla de consenso (actualización 2013): mencionado sin referencia completa.
+- Wikkelsø 2016 Cochrane CD007871: número de suplemento/año a comprobar.
+- Prevalencia de von Willebrand ~1 % en cribados poblacionales: dato clásico (Rodeghiero 1987, Werner 1993), no citado formalmente.
+
+50 Trombosis y embarazo / Thrombosis and pregnancy
+- Cita ESC 2025 (De Backer J, Haugaa KH, et al., Eur Heart J 2025) sin volumen ni páginas; comprobar autores y que recoge los algoritmos diagnósticos de EP.
+- «80-90 % de las TVP del embarazo en la pierna izquierda» y «riesgo hasta ~20 veces en el puerperio»: cifras clásicas de revisiones, no verificadas en fuente concreta.
+- ARTEMIS: 498 mujeres, angio-TC evitada en 39 % (65 % en primer trimestre) — de memoria.
+- Highlow: 1.110 mujeres, recurrencia 2 % vs 3 % — de memoria.
+- Nacimientos en España ~320.000 (INE 2023: 322.075 aprox.) y la estimación derivada de «varios centenares de episodios»: cálculo propio.
+- MBRRACE-UK: trombosis entre las primeras causas directas de muerte materna (cita genérica sin informe concreto).
+- RCOG Green-top 37a/37b citadas en su edición de 2015; comprobar si el RCOG ha publicado una revisión posterior.
+- ALIFE2 Lancet 2023;402:54-61 y criterios ACR/EULAR 2023 (Arthritis Rheumatol 2023;75:1687-702): paginación de memoria.
+
+51 Sangrado menstrual abundante / Heavy menstrual bleeding
+- Prevalencia 10-30 % en edad fértil: rango amplio de la literatura, sin fuente única.
+- Weyand JAMA 2023: ferropenia 38,6 % y anemia ferropénica 6,3 % — de memoria.
+- Eficacias orientativas (DIU-LNG > 70-90 %, ácido tranexámico ~40-50 %): aproximaciones de revisiones Cochrane, no extraídas literalmente.
+- Que la revisión FIGO 2018 trasladó los anticoagulantes de «C» a «I»: de memoria.
+- NICE NG88: fecha de la última actualización no comprobada (citada como «2018, actualizada»).
+- Recomendación ASH-ISTH-NHF-WFH 2021 (tratamiento hormonal o tranexámico antes que desmopresina en SMA con VWD): de memoria.
+- Martinelli Blood 2016: más sangrado uterino con rivaroxabán que con enoxaparina/AVK (sin cifras).
+
+52 Coagulopatía de la enfermedad hepática / Coagulopathy in liver disease
+- Trombosis portal en candidatos a trasplante 10-25 %: rango aproximado.
+- Umbrales de corrección en procedimientos de alto riesgo (plaquetas < 50 × 10⁹/L, fibrinógeno < 1-1,2 g/L): formulados como «algunos expertos consideran»; EASL 2022 no fija umbrales firmes.
+- De Pietri Hepatology 2016;63:566-73, Terrault Gastroenterology 2018;155:705-18, Peck-Radosavljevic Hepatology 2019;70:1336-48, Afdhal NEJM 2012;367:716-24, Lisman Hepatology 2006;44:53-61: paginación de memoria.
+- Contraindicación de rivaroxabán en Child-Pugh B y C (ficha técnica UE) y «evitar ACOD en Child-Pugh C»: comprobar en CIMA.
+- No se dio cifra española de cirrosis por no disponer de un dato fiable.
+
+Revisión 12-12-2026: no realizada; el buscador agotó el cupo (límite compartido de búsquedas) antes de empezar este lote. Sin correcciones; todo lo anterior sigue pendiente.

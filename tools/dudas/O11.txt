@@ -1,0 +1,38 @@
+REVISIÓN 12-12-2026: NO revisado; el cupo del buscador se agotó antes de empezar este lote (PubMed tampoco accesible). Corregido: nada. Todo lo de abajo sigue pendiente.
+
+Dudas O11 (redactor O11, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada. No se hicieron búsquedas web; todo de memoria.
+
+41 Hematopoyesis clonal / Clonal haematopoiesis
+- Prevalencia ~10 % en > 70 años (Jaiswal/Genovese 2014) y "> 30.000 personas en conjunto": cifras recordadas, no releídas.
+- "DNMT3A + TET2 ≈ dos tercios de los casos": aproximación de revisiones.
+- Riesgo de progresión "0,5-1 % anual" y "unas diez veces más": estimación habitual, no verificada en fuente primaria.
+- CHRS (Weeks 2023, NEJM Evid 2023;2(5)): lista de factores y umbrales (VAF ≥ 20 %, edad ≥ 65, VCM ≥ 100, ADE ≥ 15 %) de memoria; no se dan los porcentajes de riesgo a 10 años por inseguridad. Sin número de artículo ni DOI.
+- Umbral ≥ 4 % para genes del X en varones: recordado de OMS 2022; confirmar si ICC lo recoge igual.
+- CANTOS (análisis exploratorio TET2 y canakinumab): citado sin referencia concreta.
+- Paginaciones de Coombs 2017, Gibson 2017, Bolton 2020, Bick 2020, Bouzid 2023, Malcovati 2017, Jaiswal & Ebert 2019: de memoria.
+
+42 Predisposición germinal / Germline predisposition
+- Feurstein 2022 (Blood 2022;140:2533-48): "> 4.000 adultos" y "~7 %": recordados; verificar.
+- DDX41 "2-5 % de LMA/SMD según la serie": aproximación.
+- Tabla de riesgos de por vida por gen (RUNX1 ~1/3 o más, GATA2 muy alto, ANKRD26 un dígito, etc.): orientativa, formulada de forma imprecisa a propósito.
+- Baliakas P et al., guías nórdicas: revista (HemaSphere 2019;3:e321) no confirmada.
+- Luo X et al. Blood Adv 2019;3:2962-79 (ClinGen RUNX1): paginación de memoria.
+- Porter CC et al. Clin Cancer Res 2017;23:e14-22 (AACR): paginación de memoria.
+- Makishima 2023 (Blood 141:534-49) y Sébert 2019 (Blood 134:1441-4): paginación de memoria.
+- Inclusión de predisposición hematológica en el NHS National Genomic Test Directory (ficha inglesa): dato general, no comprobado en la versión vigente.
+
+43 Clasificaciones OMS/ICC / WHO and ICC classifications
+- Globocan 2022: "> 1,3 millones" de leucemias + linfomas (Hodgkin y no Hodgkin) + mielomas: suma aproximada (≈ 487.000 + 553.000 + 188.000 + 82.000).
+- OMS 2022: LMA con CEBPA y con BCR::ABL1 exigen ≥ 20 % blastos; ICC ≥ 10 % para anomalías recurrentes salvo BCR::ABL1: de memoria, revisar.
+- ICC añade RUNX1 a los genes de LMA-MR: recordado; verificar.
+- OMS 2022 suprime la leucemia prolinfocítica B y la ICC la mantiene: verificar.
+- Libro azul OMS 5.ª ed., vol. 11, IARC 2024: año de publicación impresa no confirmado.
+- Falini 2023 (Am J Hematol 98:481-92) y Huber 2023 (Leukemia 37:1413-20): paginación de memoria.
+
+44 Estadificación y pronóstico / Staging and prognosis
+- Supervivencias a 5 años (SEER: Hodgkin ~90 %, LLC ~85-90 %, LNH ~75 %, LMC ~70 %, mieloma ~60 %, LMA ~30 %): aproximadas; periodo exacto de SEER no indicado. Cifras de EUROCARE/REDECAN/registros británicos "del mismo orden" sin verificar.
+- ELN 2024 para tratamiento menos intensivo (Döhner, Blood 2024): mencionada sin cita en fuentes; confirmar referencia.
+- IPSS-M "reclasifica casi la mitad" (≈ 46 % en Bernard 2022): de memoria.
+- R2-ISS: factores y pesos de memoria (en el texto no se dan los pesos).
+- Definición IMWG de mieloma de alto riesgo: se formula de forma genérica porque no se pudo verificar el consenso más reciente (2025).
+- Umbral de masa voluminosa en LNH (6-10 cm): rango orientativo.

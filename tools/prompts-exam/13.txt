@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Hematopedia (parte 1 de 4). Lee primero /home/user/hematopedia/tools/prompt-exam-hem.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/hematopedia/tools/exam/out/lote4/q1.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/la-sangre/13-la-sangre-a-lo-largo-de-la-vida-del-recien-nacido-a-la-vejez.md  → ref `la-sangre/la-sangre-a-lo-largo-de-la-vida-del-recien-nacido-a-la-vejez/`  → cat `sangre-sintomas-urgencias`  (La sangre a lo largo de la vida: del recién nacido a la vejez)
+- src/es/sintomas/14-bazo-grande-o-molestia-en-el-costado-izquierdo.md  → ref `sintomas/bazo-grande-o-molestia-en-el-costado-izquierdo/`  → cat `sangre-sintomas-urgencias`  (Bazo grande o molestia en el costado izquierdo)
+- src/es/enfermedades/10-anemia-en-la-persona-mayor.md  → ref `enfermedades/anemia-en-la-persona-mayor/`  → cat `anemias`  (Anemia en la persona mayor)
+- src/es/enfermedades/30-anemia-de-fanconi.md  → ref `enfermedades/anemia-de-fanconi/`  → cat `citopenias`  (Anemia de Fanconi)
+- src/es/hemostasia/06-trombocitopenias-hereditarias.md  → ref `hemostasia/trombocitopenias-hereditarias/`  → cat `plaquetas`  (Trombocitopenias hereditarias)
+- src/es/hemostasia/26-trastornos-del-fibrinogeno.md  → ref `hemostasia/trastornos-del-fibrinogeno/`  → cat `hemorragicos`  (Trastornos del fibrinógeno)
+- src/es/hemostasia/46-coagulacion-intravascular-diseminada.md  → ref `hemostasia/coagulacion-intravascular-diseminada/`  → cat `hemorragicos`  (Coagulación intravascular diseminada)
+- src/es/oncologia/03-leucemia-promielocitica-aguda.md  → ref `oncologia/leucemia-promielocitica-aguda/`  → cat `leucemias`  (Leucemia promielocítica aguda)
+- src/es/oncologia/23-gammapatia-monoclonal-de-significado-incierto.md  → ref `oncologia/gammapatia-monoclonal-de-significado-incierto/`  → cat `linfomas-mieloma`  (Gammapatía monoclonal de significado incierto (GMSI))
+- src/es/oncologia/43-clasificaciones-de-la-oms-y-del-icc-como-se-ordenan-las-neoplasias-hematologicas.md  → ref `oncologia/clasificaciones-de-la-oms-y-del-icc-como-se-ordenan-las-neoplasias-hematologicas/`  → cat `leucemias`  (Clasificaciones de la OMS y del ICC: cómo se ordenan las neoplasias hematológicas)
+- src/es/transfusion-y-trasplante/17-sindrome-de-liberacion-de-citocinas.md  → ref `transfusion-y-trasplante/sindrome-de-liberacion-de-citocinas/`  → cat `transfusion-trasplante`  (Síndrome de liberación de citocinas)
+- src/es/urgencias/08-anemia-grave-de-instauracion-rapida.md  → ref `urgencias/anemia-grave-de-instauracion-rapida/`  → cat `sangre-sintomas-urgencias`  (Anemia grave de instauración rápida)
+- src/es/pruebas/14-estudio-de-factores-de-la-coagulacion-e-inhibidores.md  → ref `pruebas/estudio-de-factores-de-la-coagulacion-e-inhibidores/`  → cat `pruebas-tratamientos-farmacos`  (Estudio de factores de la coagulación e inhibidores)
+- src/es/tratamientos/02-reposicion-de-vitamina-b12-y-folato.md  → ref `tratamientos/reposicion-de-vitamina-b12-y-folato/`  → cat `pruebas-tratamientos-farmacos`  (Reposición de vitamina B12 y folato)
+- src/es/tratamientos/22-terapias-dirigidas-e-inhibidores.md  → ref `tratamientos/terapias-dirigidas-e-inhibidores/`  → cat `pruebas-tratamientos-farmacos`  (Terapias dirigidas e inhibidores)
+- src/es/farmacos/13-quelantes-del-hierro.md  → ref `farmacos/quelantes-del-hierro/`  → cat `pruebas-tratamientos-farmacos`  (Quelantes del hierro)
+- src/es/guias/11-guias-de-transfusion-y-gestion-de-la-sangre-del-paciente.md  → ref `guias/guias-de-transfusion-y-gestion-de-la-sangre-del-paciente/`  → cat `guias-historia`  (Guías de transfusión y gestión de la sangre del paciente)
+- src/es/historia/05-la-tragedia-de-la-sangre-contaminada-vih-y-hepatitis-c.md  → ref `historia/la-tragedia-de-la-sangre-contaminada-vih-y-hepatitis-c/`  → cat `guias-historia`  (La tragedia de la sangre contaminada: VIH y hepatitis C)
+- src/es/personajes/12-charles-drew.md  → ref `personajes/charles-drew/`  → cat `guias-historia`  (Charles Drew)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de hemostasia, coagulación, trombosis y anticoagulación, que Alex considera el área principal. De las 50, exactamente 10 deben ser de laboratorio y enfermería (nivel `lab`, con la cat indicada para la ficha): preanalítica y tubos, interpretación del hemograma, frotis y coagulación, control del INR, administración de heparina, cuidados de catéteres, seguridad transfusional, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/hematopedia && python3 tools/examenes/parse.py tools/exam/out/lote4 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

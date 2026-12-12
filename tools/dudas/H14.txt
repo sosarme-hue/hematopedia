@@ -1,0 +1,28 @@
+REVISIÓN 12-12-2026: NO REVISADO. El cupo de búsqueda web se agotó antes de empezar este lote; sin correcciones. Todo lo siguiente sigue PENDIENTE.
+
+H14 - Datos no verificados (sin búsqueda web; redactado con conocimiento previo)
+
+53 Hemostasia en la enfermedad renal
+- "Más de 60.000 personas en tratamiento renal sustitutivo en España, algo más de la mitad con trasplante": cifra aproximada del REER, no comprobada con el último informe.
+- Prevalencia de FA en hemodiálisis "una de cada siete u ocho": orientativa, de series observacionales.
+- Biopsia renal (Poggio 2020): transfusión ~1-2 % e intervención < 0,5 % citadas de memoria (el metaanálisis da ~1,6 % y ~0,3 %).
+- Tiempos de acción de desmopresina (1 h; 4-8 h) y estrógenos conjugados (horas-1 día; hasta ~2 semanas): de revisiones clásicas.
+- Porcentajes de eliminación renal de los ACOD (80/50/33/27 %) y umbrales de ficha técnica: comprobar en CIMA/SmPC vigentes.
+- Umbral de albúmina 20-25 g/L de KDIGO 2021 para profilaxis en membranosa: formulado de forma general.
+- Páginas exactas de Lutz 2014 y Boccardo 2004 no verificadas.
+
+54 Trombosis en localizaciones inusuales
+- Incidencias (TVC 1-2/100.000/año; Budd-Chiari ~1/millón/año; TVP de MMSS 5-10 %; trombosis portal en cirrosis 10-25 %) y proporción de NMP en Budd-Chiari (1/3-1/2) y trombosis portal no cirrótica (15-30 %): aproximadas, de memoria.
+- "Cuatro de cada cinco" con TVC se recuperan sin secuelas importantes (ISCVT ~79 %): no reverificado.
+- Saposnik 2024 (AHA, Stroke 2024;55:e77-e90): referencia de memoria; comprobar paginación.
+
+55 Coagulación y COVID-19
+- ETHIC y OVID citados como "2022" sin referencia completa.
+- Recomendación de NICE NG191 sobre heparina terapéutica en pacientes con oxígeno de bajo flujo: no comprobada en la versión vigente.
+- Afirmación sobre la "tendencia a peor evolución" en críticos con heparina terapéutica: resumen cualitativo.
+
+56 Vivir con anticoagulantes
+- "1,5-2 % de la población española anticoagulada": estimación habitual (FEASAN y otras), no verificada con dato oficial reciente.
+- Frase en la versión inglesa sobre anticoagulantes entre los fármacos de alto riesgo más prescritos en el Reino Unido: general, sin cifra.
+- Reglas de olvido de dosis (6 h / 12 h) de la guía práctica EHRA 2021: de memoria.
+- Umbral "INR > 8-10" para derivación urgente: orientativo; depende de los protocolos locales.

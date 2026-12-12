@@ -1,0 +1,40 @@
+Revisión 12-12-2026 (verificador): NO REVISADO. El cupo del buscador web se agotó antes de empezar este lote; todo lo de abajo sigue pendiente.
+
+Dudas P01 (redactor P01, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada. Única búsqueda web: confirmada la guía BSH de paludismo (Rogers et al., Br J Haematol 2022;197(3):271-282).
+
+01 Hemograma y fórmula leucocitaria / Full blood count and differential
+- Intervalos de referencia del adulto (tabla): orientativos de manual (Williams/Hoffbrand), no de una fuente única.
+- Umbrales OMS 2024: el de 105 g/L en el 2.º trimestre del embarazo y los de 2-4 años (110) y 12-14 años (120) se citan de memoria; revisar en la guía original.
+- Reglas de Barnes et al. 2005 (41 reglas): los ejemplos (leucocitos <4/>30, plaquetas <100/>1000, Hb <70 g/L, VCM <75/>105) se citan de memoria.
+- Frecuencia de seudotrombocitopenia por EDTA «≈1/1.000»: estimación habitual (0,07-0,2 % en la literatura).
+- CV de los analizadores «<2-3 %»: orientativo.
+- NICE NG12: hemograma muy urgente (48 h) para leucemia en adultos; lista de signos resumida de memoria; año de la última actualización no comprobado.
+- Merz LE et al. Blood Adv 2023;7(3):317-320: volumen/páginas de memoria.
+- GBD 2021 Lancet Haematol 2023;10(9):e713-e734: paginación de memoria.
+- Williams Hematology 10.ª ed. (2021): orden de editores de memoria.
+
+02 Índices eritrocitarios / Red cell indices
+- Wintrobe: índices «a finales de los años veinte» y clasificación de 1934 (fecha exacta de los índices no comprobada).
+- Iolascon A et al. HemaSphere 2024;8(7):e108 (recomendaciones EHA sobre ferropenia): volumen y número de artículo de memoria.
+- Umbrales BSH 2013 (Thomas et al.) de %HYPO >6 % y CHr <29 pg: de memoria.
+- HCM <27 pg como disparador del cribado prenatal de talasemia del NHS: de memoria.
+- Fórmulas England-Fraser y Shine-Lal y sus puntos de corte: de memoria.
+- Tabla de Bessman (VCM/ADE): reproducida de forma simplificada.
+- Intervalos pediátricos de VCM y regla «70 + edad»: orientativos.
+
+03 Reticulocitos / Reticulocyte count
+- Valores absolutos 25-100 × 10⁹/L y Ret-He ≈28-35 pg: orientativos, varían según analizador.
+- Factores de maduración (Hillman y Finch) y umbral IPR 2-3: de memoria.
+- Hillman RS, Finch CA. Red Cell Manual, 7.ª ed., FA Davis, 1996: edición y año no comprobados.
+- Cinética tras hemorragia (inicio 3-5 días, pico 7-10) y tras tratamiento (pico 5-10 días): orientativa.
+- Proporción de AHAI con reticulocitopenia: formulada como «minoría apreciable» (sin cifra).
+- Que las recomendaciones EHA 2024 citen el Ret-He como marcador útil: de memoria.
+- CLSI H44-A2 (2004): título exacto de memoria.
+
+04 Frotis de sangre periférica / Peripheral blood smear
+- ICSH 2021 (Zini et al.) umbral de esquistocitos >1 %: de memoria; paginación de memoria.
+- Definición de neutrófilos hipersegmentados (≥5 % con 5 lóbulos o ≥1 con 6): criterio habitual de manual.
+- Plazo ideal de extensión «2-3 horas» tras la extracción: orientativo.
+- Romanowsky 1891 y Ehrlich (finales del s. XIX): fechas de historia de la medicina, no releídas.
+- Autores de Khoury 2022, Alaggio 2022 y Arber 2022: de memoria (tercer autor).
+- CLSI H20-A2 (2007): título exacto de memoria.

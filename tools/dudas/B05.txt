@@ -1,0 +1,26 @@
+B05 - Datos no verificados (12/12/2026)
+REVISIÓN 12-12-2026: interrumpida al agotarse el cupo del buscador (3 búsquedas útiles). Revisada solo en parte la ficha 17; fichas 18 y 19 sin revisar.
+Corregido (17, ES y EN): donaciones en España 2024 (1.678.345; 34,7/1.000 hab., Informe de actividad 2024 del Ministerio); exclusiones por tatuaje/piercing/endoscopia, cirugía mayor y transfusión (4 meses con NAT VHC negativa, 6 sin ella) y parto (6 meses) según RD 1088/2005 anexo II; Guía EDQM actualizada a la 22.ª ed. (2025). Quitado «similar en el Reino Unido» para el plazo de tatuaje.
+Pendiente:
+
+17 Donar sangre, plasma y médula
+- Límites de plasmaféresis (volumen 600-650 mL, frecuencia según EDQM): no se dan cifras exactas de frecuencia.
+- Proporción de O negativo en España (6-9 %) y "en torno al 80 %" de donaciones de progenitores por sangre periférica: aproximaciones.
+- Dependencia de plasma de EE. UU. formulada sin porcentaje (no verificado).
+- EN: intervalos NHSBT (12/16 semanas), edad de inicio 17, edades de registro Anthony Nolan (16-30) y NHS (17-40), reintroducción del plasma británico para fraccionamiento en 2021 y cribado universal de hepatitis E en Reino Unido: de memoria.
+- Verificado por búsqueda: REDMO 505.505 donantes a final de 2024, 30.010 inscritos en 2024, edad media 28 (memoria REDMO 2024); edad de inscripción 18-40.
+
+18 Infecciones, vacunas y personas sin bazo
+- Riesgo anual de OPSI (<1 %) y mortalidad (30-50 %): formulación prudente de las revisiones citadas, sin cifra exacta comprobada.
+- Pauta neumocócica en adultos de riesgo en España (VNC20 dosis única): la búsqueda solo encontró documentos autonómicos (Madrid, Aragón, Baleares 2023), no el documento nacional para asplenia. Pauta del Reino Unido no detallada (remite al Green Book).
+- MenACWY: dos dosis separadas 8 semanas y refuerzo cada 5 años; MenB con refuerzos: de memoria (GT-GR 2018).
+- Criterios BSH de profilaxis de por vida (<16 o >50 años, etc.): de memoria de la guía de 2011; puede existir actualización BSH posterior.
+- Kobayashi MMWR 2024;73:793-8 (PCV21): paginación no verificada.
+- Iptacopán y exigencia de vacunación frente a encapsuladas: de memoria de la ficha técnica.
+
+19 Quién hace qué
+- ESC 2024 FA: paginación 3314-414 no verificada.
+- Sans-Sabrafen 6.ª ed.: año de edición no confirmado (se cita sin año).
+- Modelo de control de AVK por comunidades autónomas: descrito de forma genérica, sin cifras.
+- Número de anticoagulados en España: no se da cifra (no verificada).
+- Probabilidad del 64 % de al menos un resultado alterado con 20 pruebas: cálculo teórico (1-0,95^20), asume independencia.

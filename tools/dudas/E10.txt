@@ -1,0 +1,41 @@
+DUDAS E10 (datos no verificados del todo; revisar antes de publicar)
+
+37 Síndrome hipereosinofílico
+- Incidencia SEER 0,036/100.000 (Crane, JACI 2010;126:179-81): de memoria; comprobar cifra y paginación.
+- Proporción de FIP1L1::PDGFRA "en torno al 10 % o menos" de las hipereosinofilias primarias: orientativo.
+- Mepolizumab: referencia de Roufosse (JACI 2020;146(6):1397-405, doi 10.1016/j.jaci.2020.08.037) COMPROBADA en la revisión de 12-12-2026; cifras de brotes 28 % vs 56 % aún sin confirmar. Fecha de autorización UE (2021) no verificada con exactitud.
+- Benralizumab NATRON: HR 0,35, reducción 65 %, brotes 19,4 % vs 42,4 %, 133 pacientes: confirmado por búsqueda web (nota de AstraZeneca, nov 2025). Una sola fuente mencionaba aprobación FDA (mayo 2026): NO verificada, no se afirma en la ficha. Publicación completa (¿Nature Medicine?) no citada.
+- Pemigatinib FDA 2022 para neoplasias con FGFR1: de memoria.
+- Referencias Valent (Allergy 2023;78:47-59), Shomali y Gotlib (AJH 2024;99:946-68), Klion (ASH Educ 2022:47-54), Butt (BJH 2017;176:553-72): paginación de memoria.
+- Umbral "5-10 × 10⁹/L" como ejemplo de cifra muy alta: orientativo, no es un umbral de guía.
+
+38 Monocitosis
+- Incidencia de LMMC ~0,4/100.000 y ratio varón:mujer ~2:1: orientativos (Patnaik y Tefferi, AJH 2024; paginación no verificada, se cita sin páginas).
+- Frecuencias de mutaciones TET2 ~60 %, SRSF2 ~50 %, ASXL1 ~40 %: aproximadas.
+- Monocitos clásicos ≥ 94 % (Selimoglu-Buet, Blood 2015;125:3618-26): de memoria.
+- "Monocitosis clonal de significado incierto" en OMS 2022: de memoria.
+- Respuesta a hipometilantes 30-40 %, mediana de supervivencia 2-3 años y transformación a LMA 15-30 %: rangos orientativos.
+- LMMJ 1-2 por millón de niños: orientativo.
+- Itzykson (HemaSphere 2018;2:e150), Valent (Haematologica 2019;104:1935-49), Elena (Blood 2016;128:1408-17): referencias de memoria.
+- Hoffbrand's Postgraduate Haematology 8.ª ed.: año no verificado; citado sin año.
+- Registro del GESMD: existencia confirmada de memoria; no se dan cifras.
+
+39 Esplenomegalia e hiperesplenismo
+- Curovic Rotbain (PLoS One 2017;12:e0186674): no se verificó el orden exacto de causas; se formula de forma genérica.
+- Rotura esplénica en mononucleosis "1-5 por 1.000" y esplenomegalia en "alrededor de la mitad": orientativos.
+- Brote de Fuenlabrada "centenares de casos": formulado de forma prudente (cifras publicadas en torno a 600-700 casos, sin verificar).
+- Secuestro de hasta 80-90 % de las plaquetas en bazos masivos: dato clásico, orientativo.
+- COMFORT-I 41,9 % vs 0,7 %: de memoria (Verstovsek, NEJM 2012;366:799-807).
+- Baveno VII (J Hepatol 2022;76:959-74) y Tefferi (AJH 2023;98:801-21): paginación de memoria.
+- Retorno a deportes tras mononucleosis "mínimo 3-4 semanas": consenso orientativo.
+
+40 Asplenia e hipoesplenismo
+- Guía BSH 2024 (Ladhani y cols., BJH, doi 10.1111/bjh.19361): existencia y DOI confirmados por búsqueda web; título exacto no verificado (aparece como "absent or hypofunctional/dysfunctional spleen"); recomendaciones concretas no leídas en el texto completo (se dan de forma general, basadas en la guía de 2011 y prácticas habituales).
+- Incidencia OPSI 0,2-0,5 %/año, riesgo de por vida ~5 %, mortalidad hasta 50 %: cifras clásicas de revisiones, orientativas.
+- Recuento de "pits" > 4 % hipoesplenismo y > 10-15 % asplenia funcional: orientativo.
+- Pauta neumocócica (VNC20 ± VNP23) en España: depende del calendario vigente de cada comunidad; no se verificó el documento más reciente del Ministerio (enlace a la página general de grupos de riesgo).
+- PROPS: reducción del 84 % (Gaston, NEJM 1986;314:1593-9): de memoria.
+- Lenti (Nat Rev Dis Primers 2022;8:71) y Di Sabatino (Lancet 2011;378:86-97): de memoria.
+- Implantación del cribado neonatal de drepanocitosis en "la mayoría de las comunidades": no verificado en detalle.
+
+REVISIÓN 12-12-2026: interrumpida tras 1 búsqueda por agotarse el cupo del buscador (límite compartido de la sesión). Comprobado: referencia Roufosse 2020 (correcta, sin cambios). Corregido: nada. Todo lo demás sigue pendiente.

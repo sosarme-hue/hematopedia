@@ -1,0 +1,38 @@
+REVISIÓN 12-12-2026: no realizada; el cupo del buscador se agotó antes de empezar este lote. Todo lo siguiente sigue pendiente.
+
+Dudas G02 (redactor G02, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada.
+
+05 Guías de enfermedad tromboembólica / VTE guidelines
+- No se encontró una guía ESC de EP posterior a 2019 (búsqueda dic-2026); se presenta ESC 2019 como vigente. Comprobar si la ESC ha publicado o anunciado una actualización en 2026.
+- Guía multisociedad AHA/ACC/ACCP 2026 de EP aguda: confirmada (Circulation, mar-2026; JACC 2026;87:1626-1710). No se detallan sus nuevas "categorías clínicas" (número y definición no verificados); lista completa de sociedades firmantes no comprobada.
+- CHEST: se da como vigente la 2.ª actualización de 2021; no se comprobó si existe una actualización posterior específica de tratamiento de la TEV.
+- ASH-ISTH pediátrica: Blood Adv 2025;9(10):2587-2636 (confirmada por búsqueda); lista de autores abreviada.
+- API-CAT (Mahé I et al., NEJM 2025): volumen y páginas no verificados; resultado resumido de memoria.
+- NICE NG158: contenido exacto de la actualización de agosto de 2023 no verificado; recomendación de ajuste del dímero D por edad ("considerar") de memoria.
+- PERC en ESC 2019, criterios de vigilancia en TVP distal y EP subsegmentaria de CHEST 2021: formulados de forma general, de memoria.
+- Paginación de Konstantinides 2020, Stevens 2021, Ortel 2020, Lim 2018, Lyman 2021, Middeldorp 2023 y Bates 2018: de memoria.
+
+06 Guías británicas de la BSH / BSH guidelines
+- Año de fundación de la BSH (1960): de memoria.
+- Guía BSH de tratamiento de la LLC 2025 (BJH 2025;207:2296-312, doi 10.1111/bjh.70100) y guía de lisis tumoral 2025 (BJH 2025;207(4), doi 10.1111/bjh.70092): confirmadas por búsqueda, pero autores y contenido detallado no leídos; el resumen de su contenido es genérico.
+- Guía de mielofibrosis 2024 (doi 10.1111/bjh.19186): confirmada; autores y páginas no verificados.
+- Adenda BSH 2020 sobre ACOD en síndrome antifosfolípido: existencia y referencia exacta no verificadas (se cita sin referencia propia).
+- Umbrales de plaquetas antes de procedimientos (Estcourt 2017) y umbrales de Hb en embarazo (Pavord 2020): de memoria.
+- No se comprobó si alguna de las guías antiguas citadas (CID 2009, TIH 2012, trombosis en localizaciones inusuales 2012, AHAI 2017) ha sido archivada o sustituida en 2024-2026.
+- Paginación de todas las referencias anteriores a 2022: de memoria.
+
+07 ELN: recomendaciones de leucemias / ELN leukaemia recommendations
+- ELN LMC 2025 (Leukemia 2025;39:1797-1813): confirmada; los hitos de la tabla son los de ELN 2020; no se verificó si la versión 2025 modifica los valores numéricos de los hitos o de alerta.
+- ELN 2024 para tratamientos menos intensivos (Döhner H et al., Blood 2024): grupos de riesgo descritos de forma aproximada (TP53 adverso; ausencia de FLT3-ITD/NRAS/KRAS/TP53 favorable); volumen y páginas no verificados.
+- ELN LLA 2024 (Gökbuget N et al., Blood 2024): título, volumen y páginas no verificados; contenido resumido de forma general.
+- No se comprobó si existe una actualización ELN de neoplasias mieloproliferativas posterior a 2018.
+- Origen de la ELN (red de excelencia financiada por la UE a comienzos de los 2000): formulado de forma aproximada.
+- Curación de la LPA ">80-90 %" y "aproximadamente la mitad mantiene la remisión sin tratamiento" (EURO-SKI): cifras aproximadas.
+
+08 Guías de mieloma / Myeloma guidelines
+- EHA-EMN 2025 (Nat Rev Clin Oncol 2025;22:680-700): confirmada; sus recomendaciones concretas por línea (tabla) se han inferido de los ensayos y no se han leído en el texto completo.
+- Definición IMWG de alto riesgo 2025 (Avet-Loiseau et al., J Clin Oncol 2025): componentes resumidos de memoria; no se cita como referencia numerada.
+- AQUILA (Dimopoulos MA et al., NEJM 2025): volumen y páginas no verificados; estado de aprobación EMA/FDA del daratumumab en mieloma quiescente no verificado (no se afirma).
+- CEPHEUS (Usmani et al., Nat Med 2025), GMMG-HD7, MagnetisMM-3, MonumenTAL-1, DREAMM-8, E3A06: citados en la tabla sin referencia completa.
+- Versión exacta vigente de la guía NCCN de mieloma en dic-2026 no comprobada.
+- Criterios de derivación de GMSI de bajo riesgo (control a los 6 meses y luego periódico): basados en IMWG 2010, de memoria.

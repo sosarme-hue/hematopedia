@@ -1,0 +1,20 @@
+Lote I05 - Datos no verificados (sin búsqueda web específica)
+
+historia/13-historia-de-la-donacion-de-sangre-en-espana (y en/history/13-history-of-blood-donation-in-spain)
+- Verificado por web: cifras del Ministerio de Sanidad (2024: 1.678.345 donaciones, índice 34,66/1000 [32,09 SC + 2,57 aféresis]; 2025: 1.070.169 donantes, índice 33,96/1000; 2023: Extremadura y Castilla y León > 45/1000). Nota: el dato preliminar de 2024 era 35,37/1000; se usa el del informe anual.
+- Número y fecha exactos del Real Decreto 1945/1985, de 9 de octubre (hemodonación y bancos de sangre) y su contenido sobre altruismo.
+- Decreto de 1975 sobre hemodonación y bancos de sangre (creo que Decreto 1574/1975); citado sin número.
+- Fecha de obligatoriedad del cribado anti-VIH en España (1985-1987) y de NAT (finales 90/principios 2000): formulados de forma aproximada. Fecha de introducción del HBsAg ("años setenta") aproximada.
+- Ayudas: Real Decreto-ley 9/1993 (VIH en sistema sanitario público) y Ley 14/2002 (hemofilia y hepatitis C): citados solo por año.
+- Orden SCO/322/2007 y Real Decreto 1343/2007 (calidad, trazabilidad, hemovigilancia): números de memoria.
+- Instituto Grifols: banco de sangre privado en los años cuarenta y presentación de la plasmaféresis a comienzos de los cincuenta (fuente: historia corporativa, no contrastada).
+- Hermandades de donantes desde los años 50-60 y constitución de la Federación Española de Donantes de Sangre "a finales de los setenta": fechas aproximadas.
+- Servicio de Bethune en Madrid a finales de 1936 y su paso a Sanidad Militar; papel de Carlos Elósegui en la zona sublevada (eliminado del texto por no poder confirmarlo).
+- Referencia Durán Jordá F. Lancet 1939 citada sin volumen ni páginas.
+- ConPlas-19 (Avendaño-Solá et al., J Clin Invest 2021): citado sin volumen ni número de artículo.
+- Reglamento (UE) 2024/1938: fecha de adopción 13/06/2024, publicación 17/07/2024 y aplicación agosto de 2027 (de memoria).
+- Plan Nacional de Médula Ósea de la ONT desde 2012; REDMO 1991.
+- España "de los primeros países europeos" en evaluar conducta de riesgo individual (HSH) desde 2005; Reino Unido en 2021 (versión inglesa).
+- Infected Blood Inquiry, informe final mayo 2024 (versión inglesa).
+
+REVISIÓN 12-12-2026: no revisado; el cupo del buscador (límite compartido de la sesión) se agotó antes de empezar este lote y PubMed no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.

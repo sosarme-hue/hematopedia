@@ -1,0 +1,35 @@
+REVISIÓN 12-12-2026: cupo del buscador agotado (límite global de WebSearch alcanzado) al empezar la revisión; no se pudo comprobar nada de este lote y no se ha corregido nada. Todo lo que sigue queda PENDIENTE.
+Corregido: nada.
+
+Lote R02 — datos no verificados del todo (12-12-2026)
+
+05 Corticoides e inmunosupresores
+- Lozano ML et al. (GEPTI), Med Clin (Barc) 2021;157:191-8: volumen/páginas citados de memoria.
+- Kulasekararaj A et al., guía BSH de anemia aplásica del adulto, Br J Haematol 2024: citada sin volumen ni páginas.
+- Tasas de respuesta a prednisona en AHAI (70-85 %) y en PTI (60-80 %): cifras orientativas de revisiones/libros, no de un estudio concreto.
+- Umbral de toxicidad «más de 3 meses por encima de 5-7,5 mg/día de prednisona»: orientativo.
+- Humphrey MB et al. (ACR GIOP 2022), Arthritis Rheumatol 2023;75:2088-102: páginas de memoria.
+
+06 Inmunoglobulinas intravenosas
+- Criterios EMA para inmunodeficiencia secundaria (infecciones graves/recurrentes + antibiótico ineficaz + fallo vacunal o IgG < 4 g/L): revisión de la ficha técnica básica «a finales de la década de 2010» (no confirmé número de revisión ni año exacto).
+- Respuesta en PTI «alrededor del 80 %» y duración 2-4 semanas: orientativo.
+- Brotes de hepatitis C por algunos lotes a comienzos de los noventa: formulado de forma general.
+- Dependencia europea del plasma estadounidense: formulada sin cifra.
+- Efgartigimod en PTI «resultados aún discretos»: formulación prudente, no verifiqué el estado regulatorio actual.
+- EN: mención genérica a los criterios de NHS England para inmunoglobulina, sin año.
+
+07 Sangrías y quelación
+- Rusfertide: ensayo VERIFY publicado en J Clin Oncol 2026 (Kuykendall et al.) según búsqueda; una fuente secundaria mencionaba aprobación FDA en agosto de 2026, no confirmada: el texto dice que la disponibilidad en Europa está pendiente de confirmar. Cita sin volumen ni páginas.
+- TIF 5.ª ed. (2025) confirmada por búsqueda; los umbrales concretos (inicio tras 10-20 transfusiones o ferritina > 1.000 µg/L, ferritina objetivo 500-1.000, LIC y T2*) son los clásicos de la TIF 2021, no comprobados en el PDF de 2025.
+- Cappellini MD et al., TIF 2021 en HemaSphere 2022: sin volumen.
+- McMullin MF et al., BSH 2019, Br J Haematol 2019;184:161-75 (situaciones específicas en PV y eritrocitosis secundaria): páginas de memoria.
+- Donación de sangre por personas con hemocromatosis en España: no verificado; formulado como «depende de los criterios vigentes y del centro».
+- Objetivo de mantenimiento EASL 2022 (ferritina 50-100 µg/L, saturación < 50 %): de memoria.
+
+08 Esplenectomía
+- Kojouri 2004: respuesta duradera en ~2/3 y mortalidad 0,2 % laparoscópica frente a 1 % abierta, de memoria.
+- Bazos accesorios en el 10-15 %: cifra orientativa.
+- Mortalidad de la sepsis fulminante «hasta el 50 % en series clásicas»: orientativa.
+- Duración de la profilaxis antibiótica: resumen general de BSH 2011 y otras guías; las pautas españolas pueden variar por comunidad.
+- Vacuna antineumocócica VNC20 en grupos de riesgo en España: formulada como «o la pauta del calendario vigente»; no verifiqué el documento del Ministerio más reciente.
+- Tarjeta de esplenectomía del NHS (EN): mención general.

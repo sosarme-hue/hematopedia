@@ -1,0 +1,36 @@
+Dudas H05 (datos no verificados del todo; revisar si es posible)
+
+17 Portadoras de hemofilia y mujeres con hemofilia
+- Hermans C, Johnsen JM, Curry N. Haemophilia 2024;30(Suppl 3):45-51: autores, volumen y páginas vistos en búsqueda; el título exacto del artículo NO se ha comprobado (citado con título descriptivo).
+- Plug 2006: "más de 270 portadoras" y "alrededor de un 30 % con niveles < 40-50 %" de memoria; cifras aproximadas.
+- "Alrededor de un tercio de las hemofilias sin antecedentes familiares" (cifra clásica, no comprobada en fuente concreta).
+- Inversión del intrón 22 en "casi la mitad" de la hemofilia A grave (dato clásico ~45 %).
+- Umbral de FVIII/FIX >= 50 % para anestesia neuroaxial y medición en semanas 28-34: práctica habitual (RCOG/WFH), sin comprobar el texto literal.
+- Determinación del sexo fetal en sangre materna "desde la semana 9" aprox.
+- Detalles de van Galen et al. Haemophilia 2021;27:837-47 (principios EAHAD) y páginas de RCOG Green-top 71 (BJOG 2017;124:e193-e263) de memoria.
+- FEDHEMO: no se da cifra; Reino Unido (NHD) mencionado sin cifra.
+
+18 Artropatía hemofílica
+- Ní Áinle F, et al. J Thromb Haemost 2024 (documento complementario de la guía ISTH): existencia vista en búsqueda; título exacto, coautores y páginas sin comprobar (citado sin DOI).
+- Joint Outcome Study: 93 % frente a 55 % y riesgo ~6 veces menor (de memoria, datos clásicos).
+- SPINART: referencia (J Thromb Haemost 2013;11:1119-27) de memoria.
+- Rangos de escalas: HJHS máximo 124, HEAD-US 0-8 por articulación, Pettersson 0-13: de memoria.
+- Isótopos de sinoviortesis (itrio-90 rodilla; renio-186 codo/tobillo): práctica habitual, sin verificar.
+- Feldman 2011 (HJHS, Arthritis Care Res 63:223-30) y Roosendaal & Lafeber 2006 (Haemophilia 12 Suppl 3:117-21): páginas de memoria.
+
+19 Inhibidores en la hemofilia
+- Fechas FDA: concizumab con inhibidores (diciembre de 2024) y fitusirán (marzo de 2025): de memoria, no verificadas en esta sesión. Situación EMA/España no indicada (remite a CIMA).
+- Marstacimab: "autorizado inicialmente sin inhibidor; cohorte con inhibidor en evaluación" — puede haber cambiado en 2025-2026.
+- Cifras de ensayos (HAVEN 1: 2,9 vs 23,3; explorer7: 1,7 vs 11,8; ATLAS-INH: 1,7 vs 18,1; SIPPET 44,5 % vs 26,8 %; INSIGHT 6,7 %/13,3 %) de memoria.
+- Calendario de cribado de inhibidores (cada 5 DE hasta 20, cada 10 hasta 50, dos veces/año hasta 150) atribuido a WFH 2020: comprobar redacción exacta.
+- Éxito de ITI en hemofilia B "en torno al 30 %" y criterios de éxito (recuperación >= 66 %, vida media >= 6 h): de memoria.
+- HAVEN 1: 3 MAT y 2 eventos trombóticos con CCPa: de memoria.
+
+20 Enfermedad de von Willebrand
+- Seidizadeh et al. Nat Rev Dis Primers 2024;10:51: confirmado en repositorio; las cifras de prevalencia 1/1.000 y 1/10.000 atribuidas a esa revisión son datos clásicos que probablemente recoge, sin haber leído el texto completo.
+- Leebeek 2022 Blood 140:89-98: páginas de memoria (estudio confirmado).
+- Recomendación ASH 2021 de objetivo FVW 50-150 UI/dL para anestesia neuroaxial en el parto: de memoria, comprobar formulación.
+- Grupo O con niveles 25-30 % más bajos; tipo 3 0,5-5 por millón: datos clásicos.
+- Werner 1993 citado en el texto pero no en Fuentes (J Pediatr 1993;123:893-8, de memoria).
+
+REVISIÓN 12-12-2026: NO REVISADO. El cupo de búsquedas web de la sesión se agotó (límite compartido alcanzado) antes de empezar este lote, y PubMed/PMC no son accesibles con WebFetch en esta sesión. Todo lo anterior sigue sin comprobar; no se ha corregido nada.

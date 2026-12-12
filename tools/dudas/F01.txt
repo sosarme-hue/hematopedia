@@ -1,0 +1,36 @@
+Lote F01 — datos no verificados del todo (revisar antes de publicar)
+
+01 Heparinas
+- Cifras farmacológicas (biodisponibilidad HNF ~30 %, vidas medias, % reversión con protamina ~60 %, TIH 1-5 % con HNF quirúrgica) tomadas de memoria de Garcia 2012 (CHEST) y ASH 2018; orientativas.
+- Intervalos de anti-Xa para HBPM (0,5-1,0 / 1,0-2,0 / 0,2-0,5 UI/mL): orientativos, varían por preparado y laboratorio.
+- Intervalos neuroaxiales (12 h profiláctica / 24 h terapéutica) atribuidos a ESAIC/ESRA 2022: los intervalos siguen sin comprobar. La referencia (Kietaibl S et al., Eur J Anaesthesiol 2022;39(2):100-132, PMID 34980845) SÍ quedó comprobada el 12-12-2026.
+- NICE NG89: año de la última actualización (2019) no comprobado.
+- Guía AHA/ACC 2026 de embolia pulmonar: confirmada por búsqueda (Circulation 2026;153:e977-e1051). No se ha encontrado nueva guía ESC de embolia pulmonar posterior a 2019.
+
+02 Antivitamina K
+- Vidas medias de acenocumarol (8-11 h) y warfarina (36-42 h): de memoria.
+- Estudio PAULA (Barrios, Rev Esp Cardiol 2015;68:769-76): páginas sin comprobar; no se da cifra concreta de mal control.
+- Criterios del IPT 2016 de ACOD (TRT <65 % Rosendaal o <60 % método directo): de memoria.
+- PROACT Xa (Wang, NEJM Evid 2023): volumen/páginas no puestos. Guía ESC/EACTS 2025 de valvulopatías (Praz F, Eur Heart J 2025) citada sin páginas.
+- FRAIL-AF (Circulation 2024;149:279-89): páginas sin comprobar. No se afirma una recomendación ESC concreta sobre no cambiar en frágiles.
+- NICE NG196: año 2021 (posible actualización posterior no comprobada); umbral TTR 65 % de NICE de memoria (solo en la versión inglesa).
+- Frecuencia de controles en el Reino Unido (hasta 12 semanas): orientativa.
+
+03 ACOD
+- Porcentajes de eliminación renal y vidas medias: de memoria (fichas técnicas/EHRA 2021).
+- Andexanet: retirada del mercado de EE. UU. en diciembre de 2025 y renovación de la autorización condicional en la UE en 2025, según búsqueda web; comprobar estado actual en EMA/España.
+- ANNEXA-I (NEJM 2024;390:1745-55) y ARTESIA (NEJM 2024;390:107-17): páginas de memoria.
+- Dispepsia con dabigatrán "1 de cada 10" en RE-LY: aproximado.
+- Regla de dosis olvidada (6 h / 12 h): según EHRA 2021, de memoria.
+- Versión inglesa: guía nacional de NHS England sobre elección de ACOD más coste-efectivo, de memoria.
+- No se afirma disponibilidad de genéricos de ACOD en España.
+
+04 Fondaparinux, argatrobán y bivalirudina
+- Intervalo neuroaxial del fondaparinux (≥36 h tras dosis profiláctica) de memoria; comprobar en ESAIC/ESRA 2022.
+- Disponibilidad en España de argatrobán (uso hospitalario) y de danaparoide (irregular): no verificada.
+- OASIS-5: "menos mortalidad a 30 días" de memoria (diferencia significativa en el análisis a 30 días).
+- BRIGHT-4 (Lancet 2022;400:1847-57): resultado descrito sin cifras; páginas de memoria.
+- Lewis 2001 (Circulation 103:1838-43) y Turpie 2002 (Arch Intern Med 162:1833-40): páginas de memoria; reducción ~55 % de TEV flebográfica de memoria.
+- Postura de la guía ESC 2023 sobre fondaparinux y bivalirudina formulada de forma general.
+
+Revisión 12-12-2026: se agotó el cupo del buscador (límite compartido) tras 1 búsqueda útil; PubMed/NCBI no accesibles desde la sesión. Corregido: nada (la cita Kietaibl 2022 era correcta). Todo lo demás sigue pendiente.

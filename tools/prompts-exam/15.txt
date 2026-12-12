@@ -1,0 +1,27 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 4 de Hematopedia (parte 3 de 4). Lee primero /home/user/hematopedia/tools/prompt-exam-hem.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/hematopedia/tools/exam/out/lote4/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/la-sangre/15-prevenir-la-anemia-por-falta-de-hierro.md  → ref `la-sangre/prevenir-la-anemia-por-falta-de-hierro/`  → cat `sangre-sintomas-urgencias`  (Prevenir la anemia por falta de hierro)
+- src/es/sintomas/16-cara-roja-y-dolor-de-cabeza-por-exceso-de-sangre.md  → ref `sintomas/cara-roja-y-dolor-de-cabeza-por-exceso-de-sangre/`  → cat `sangre-sintomas-urgencias`  (Cara roja y dolor de cabeza por exceso de sangre)
+- src/es/enfermedades/12-anemias-hemoliticas-vision-general.md  → ref `enfermedades/anemias-hemoliticas-vision-general/`  → cat `anemias`  (Anemias hemolíticas: visión general)
+- src/es/enfermedades/32-anemia-de-diamond-blackfan.md  → ref `enfermedades/anemia-de-diamond-blackfan/`  → cat `citopenias`  (Anemia de Diamond-Blackfan)
+- src/es/hemostasia/08-sindrome-de-bernard-soulier.md  → ref `hemostasia/sindrome-de-bernard-soulier/`  → cat `plaquetas`  (Síndrome de Bernard-Soulier)
+- src/es/hemostasia/28-telangiectasia-hemorragica-hereditaria.md  → ref `hemostasia/telangiectasia-hemorragica-hereditaria/`  → cat `hemorragicos`  (Telangiectasia hemorrágica hereditaria)
+- src/es/hemostasia/48-hemorragia-obstetrica.md  → ref `hemostasia/hemorragia-obstetrica/`  → cat `hemorragicos`  (Hemorragia obstétrica)
+- src/es/oncologia/05-leucemia-linfoblastica-aguda-t.md  → ref `oncologia/leucemia-linfoblastica-aguda-t/`  → cat `leucemias`  (Leucemia linfoblástica aguda T)
+- src/es/oncologia/25-mieloma-quiescente.md  → ref `oncologia/mieloma-quiescente/`  → cat `linfomas-mieloma`  (Mieloma quiescente)
+- src/es/oncologia/45-sindrome-de-lisis-tumoral-e-hiperleucocitosis.md  → ref `oncologia/sindrome-de-lisis-tumoral-e-hiperleucocitosis/`  → cat `leucemias`  (Síndrome de lisis tumoral e hiperleucocitosis)
+- src/es/transfusion-y-trasplante/19-infecciones-tras-el-trasplante-y-en-el-paciente-inmunodeprimido.md  → ref `transfusion-y-trasplante/infecciones-tras-el-trasplante-y-en-el-paciente-inmunodeprimido/`  → cat `transfusion-trasplante`  (Infecciones tras el trasplante y en el paciente inmunodeprimido)
+- src/es/urgencias/10-compresion-medular-e-hipercalcemia-en-el-mieloma.md  → ref `urgencias/compresion-medular-e-hipercalcemia-en-el-mieloma/`  → cat `sangre-sintomas-urgencias`  (Compresión medular e hipercalcemia en el mieloma)
+- src/es/pruebas/16-funcion-plaquetaria.md  → ref `pruebas/funcion-plaquetaria/`  → cat `pruebas-tratamientos-farmacos`  (Función plaquetaria)
+- src/es/tratamientos/04-factores-de-crecimiento-granulocitario.md  → ref `tratamientos/factores-de-crecimiento-granulocitario/`  → cat `pruebas-tratamientos-farmacos`  (Factores de crecimiento granulocitario)
+- src/es/tratamientos/24-inmunomoduladores-y-agentes-hipometilantes.md  → ref `tratamientos/inmunomoduladores-y-agentes-hipometilantes/`  → cat `pruebas-tratamientos-farmacos`  (Inmunomoduladores y agentes hipometilantes)
+- src/es/farmacos/15-farmacos-que-alteran-la-sangre-hematotoxicidad.md  → ref `farmacos/farmacos-que-alteran-la-sangre-hematotoxicidad/`  → cat `pruebas-tratamientos-farmacos`  (Fármacos que alteran la sangre: hematotoxicidad)
+- src/es/guias/13-guias-de-drepanocitosis-y-talasemia.md  → ref `guias/guias-de-drepanocitosis-y-talasemia/`  → cat `guias-historia`  (Guías de drepanocitosis y talasemia)
+- src/es/historia/07-historia-de-la-anemia-perniciosa-y-la-vitamina-b12.md  → ref `historia/historia-de-la-anemia-perniciosa-y-la-vitamina-b12/`  → cat `guias-historia`  (Historia de la anemia perniciosa y la vitamina B12)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de hemostasia, coagulación, trombosis y anticoagulación, que Alex considera el área principal. De las 50, exactamente 10 deben ser de laboratorio y enfermería (nivel `lab`, con la cat indicada para la ficha): preanalítica y tubos, interpretación del hemograma, frotis y coagulación, control del INR, administración de heparina, cuidados de catéteres, seguridad transfusional, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/hematopedia && python3 tools/examenes/parse.py tools/exam/out/lote4 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

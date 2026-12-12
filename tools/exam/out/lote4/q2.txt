@@ -1,0 +1,699 @@
+@sangre-sintomas-urgencias|est|la-sangre/alimentacion-y-salud-de-la-sangre/|análogos inactivos
+Q: Una joven vegana pregunta si puede cubrir sus necesidades de vitamina B12 tomando algas y espirulina. ¿Qué se le debe responder?
+= No sirven, porque contienen sobre todo análogos inactivos; necesita un suplemento de B12 o alimentos enriquecidos fiables
+- Sí sirven, porque las algas son una de las fuentes vegetales de B12 más biodisponibles
+- Sí sirven si las combina con vitamina C, que multiplica la absorción de la B12 vegetal
+- No hacen falta, porque las bacterias intestinales fabrican toda la B12 que absorbe un adulto
+X: La B12 solo llega a la dieta con alimentos de origen animal o enriquecidos; las algas, la espirulina y los fermentados contienen sobre todo análogos inactivos que no sirven y pueden falsear los análisis. Por eso quien sigue una dieta vegana necesita un suplemento de B12.
+q: A young vegan woman asks whether she can meet her vitamin B12 needs by eating seaweed and spirulina. What should she be told?
+= They are not adequate, because they mainly contain inactive analogues; she needs a B12 supplement or reliably fortified foods
+- They are adequate, because seaweed is one of the most bioavailable plant sources of B12
+- They are adequate if combined with vitamin C, which multiplies the absorption of plant B12
+- They are unnecessary, because gut bacteria make all the B12 that an adult absorbs
+x: B12 only enters the diet through animal-derived or fortified foods; seaweed, spirulina and fermented foods mainly contain inactive analogues, which are useless and can distort test results. That is why anyone following a vegan diet needs a B12 supplement.
+
+@sangre-sintomas-urgencias|lab|la-sangre/alimentacion-y-salud-de-la-sangre/|mantener una ingesta estable
+Q: Hombre de 74 años en tratamiento con acenocumarol pregunta a la enfermera del control de INR si debe dejar de comer espinacas y acelgas. ¿Cuál es el consejo adecuado?
+= Puede comerlas; lo importante es mantener una ingesta estable de vitamina K y avisar si cambia mucho su dieta
+- Debe suprimir por completo las verduras de hoja verde mientras tome el anticoagulante
+- Debe comerlas solo los días en que el INR salga por debajo del intervalo terapéutico
+- Puede comerlas sin límite, porque la dieta no influye en el efecto del acenocumarol
+X: Los antagonistas de la vitamina K bloquean su reciclaje, de modo que los cambios bruscos de vitamina K en la dieta mueven el INR. La recomendación no es eliminar las verduras, sino mantener una ingesta estable y avisar a quien controla el INR si la dieta cambia de forma importante.
+q: A 74-year-old man taking acenocoumarol asks the INR clinic nurse whether he should stop eating spinach and chard. What is the appropriate advice?
+= He can eat them; what matters is keeping a stable vitamin K intake and reporting any major change in his diet
+- He must cut out green leafy vegetables completely while taking the anticoagulant
+- He should eat them only on days when his INR is below the therapeutic range
+- He can eat them without limit, because diet does not influence the effect of acenocoumarol
+x: Vitamin K antagonists block vitamin K recycling, so abrupt changes in dietary vitamin K shift the INR. The advice is not to cut out vegetables but to keep intake stable and tell whoever monitors the INR about any major dietary change.
+
+@sangre-sintomas-urgencias|est|la-sangre/alimentacion-y-salud-de-la-sangre/|El zinc bloquea la absorción del cobre
+Q: Mujer de 66 años que lleva meses usando una crema adhesiva para dentadura con zinc presenta anemia, neutropenia y alteración de la marcha con B12 normal. ¿Qué déficit hay que sospechar?
+= Déficit de cobre, porque el zinc bloquea su absorción
+- Déficit de folato, porque el zinc acelera su eliminación renal
+- Déficit de vitamina K, porque el zinc inactiva la carboxilasa hepática
+- Déficit de hierro, porque el zinc compite con él por la transferrina
+X: Los suplementos de zinc durante meses o el uso excesivo de cremas para dentadura con zinc pueden causar déficit de cobre, con anemia, neutropenia y una mielopatía que se confunde con el déficit de B12. El folato no produce este cuadro neurológico.
+q: A 66-year-old woman who has been using a zinc-containing denture adhesive for months presents with anaemia, neutropenia and gait disturbance, with normal B12. Which deficiency should be suspected?
+= Copper deficiency, because zinc blocks its absorption
+- Folate deficiency, because zinc speeds up its renal excretion
+- Vitamin K deficiency, because zinc inactivates the hepatic carboxylase
+- Iron deficiency, because zinc competes with it for transferrin
+x: Months of zinc supplements or overuse of zinc-containing denture creams can cause copper deficiency, with anaemia, neutropenia and a myelopathy that mimics B12 deficiency. Folate deficiency does not cause this neurological picture.
+
+@sangre-sintomas-urgencias|est|sintomas/hormigueo-entumecimiento-y-glositis/|el óxido nitroso inactiva la B12
+Q: Varón de 20 años con hormigueos en ambos pies e inestabilidad al caminar desde hace tres semanas reconoce consumir globos de «gas de la risa» con frecuencia. ¿Cuál es el mecanismo más probable?
+= El óxido nitroso inactiva la vitamina B12 y produce una mielopatía
+- El óxido nitroso destruye directamente las plaquetas y causa hematomas medulares
+- El óxido nitroso provoca un déficit de hierro que lesiona los nervios periféricos
+- El óxido nitroso desencadena una neuropatía diabética por hiperglucemia aguda
+X: El óxido nitroso inactiva la B12; su consumo recreativo se asocia a mielopatía en jóvenes, con B12 normal o baja y homocisteína y ácido metilmalónico altos. Es un cuadro grave que requiere valoración preferente-urgente y retirar el tóxico.
+q: A 20-year-old man with tingling in both feet and unsteady gait for three weeks admits to frequently inhaling "laughing gas" balloons. What is the most likely mechanism?
+= Nitrous oxide inactivates vitamin B12 and causes a myelopathy
+- Nitrous oxide directly destroys platelets and causes spinal haematomas
+- Nitrous oxide causes iron deficiency that damages the peripheral nerves
+- Nitrous oxide triggers diabetic neuropathy through acute hyperglycaemia
+x: Nitrous oxide inactivates B12; recreational use is associated with myelopathy in young people, with normal or low B12 and raised homocysteine and methylmalonic acid. It is a serious condition requiring urgent referral and removal of the toxin.
+
+@sangre-sintomas-urgencias|est|sintomas/hormigueo-entumecimiento-y-glositis/|un hemograma normal
+Q: En una persona con parestesias en «calcetín y guante» y glositis, el hemograma muestra hemoglobina y VCM normales. ¿Qué afirmación es correcta?
+= Un hemograma normal no descarta el déficit de B12, que puede dar síntomas neurológicos sin anemia ni macrocitosis
+- El déficit de B12 queda descartado, porque siempre produce macrocitosis antes que síntomas neurológicos
+- La glositis con hemograma normal indica siempre una candidiasis y no requiere más estudio
+- Debe iniciarse ácido fólico solo, ya que corrige tanto la anemia como la neuropatía
+X: En una proporción importante de personas con déficit de B12 los síntomas neurológicos aparecen sin anemia ni macrocitosis, sobre todo si toman ácido fólico. Dar ácido fólico solo puede corregir la anemia y dejar avanzar la lesión nerviosa.
+q: In a person with "glove and stocking" paraesthesia and glossitis, the full blood count shows normal haemoglobin and MCV. Which statement is correct?
+= A normal blood count does not rule out B12 deficiency, which can cause neurological symptoms without anaemia or macrocytosis
+- B12 deficiency is ruled out, because it always causes macrocytosis before neurological symptoms
+- Glossitis with a normal blood count always indicates candidiasis and needs no further work-up
+- Folic acid alone should be started, as it corrects both the anaemia and the neuropathy
+x: In a substantial proportion of people with B12 deficiency, neurological symptoms appear without anaemia or macrocytosis, especially if they take folic acid. Giving folic acid alone may correct the anaemia while nerve damage progresses.
+
+@sangre-sintomas-urgencias|lab|sintomas/hormigueo-entumecimiento-y-glositis/|puede bajar el potasio
+Q: La enfermera va a administrar las primeras inyecciones de B12 a una paciente con anemia megaloblástica grave. ¿Qué parámetro puede alterarse al iniciar el tratamiento y a veces se controla?
+= El potasio, que puede bajar al iniciar el tratamiento de una anemia grave
+- El sodio, que suele subir de forma brusca tras la primera inyección
+- La glucosa, que cae por el consumo de los eritroblastos en división
+- El calcio, que desciende por el depósito óseo de la vitamina B12
+X: Al iniciar el tratamiento de una anemia grave puede bajar el potasio, por lo que a veces se controla. La enfermera también vigila la respuesta y recuerda que en la anemia perniciosa el tratamiento es de por vida.
+q: The nurse is about to give the first B12 injections to a patient with severe megaloblastic anaemia. Which parameter may change when treatment starts and is sometimes monitored?
+= Potassium, which can fall when treatment of severe anaemia begins
+- Sodium, which usually rises abruptly after the first injection
+- Glucose, which falls because of consumption by dividing erythroblasts
+- Calcium, which falls because vitamin B12 is deposited in bone
+x: When treatment of severe anaemia begins, potassium can fall, so it is sometimes monitored. The nurse also checks the response and reminds patients that treatment of pernicious anaemia is lifelong.
+
+@anemias|est|enfermedades/sobrecarga-de-hierro-y-hemocromatosis/|es lo primero que se altera
+Q: ¿Qué parámetro del estudio del hierro es el primero que se altera en la hemocromatosis y obliga a pensar en ella cuando supera el 45 %?
+= El índice de saturación de transferrina
+- La ferritina sérica
+- El volumen corpuscular medio
+- El hierro sérico aislado
+X: El índice de saturación de transferrina > 45 % es lo primero que se altera y obliga a pensar en hemocromatosis. La ferritina refleja los depósitos, pero sube también con la inflamación, el alcohol y el hígado graso, por lo que es menos específica.
+q: Which iron study parameter is the first to become abnormal in haemochromatosis and should raise suspicion when it exceeds 45 %?
+= Transferrin saturation
+- Serum ferritin
+- Mean corpuscular volume
+- Serum iron alone
+x: Transferrin saturation > 45 % is the first abnormality and should prompt consideration of haemochromatosis. Ferritin reflects stores but also rises with inflammation, alcohol and fatty liver, making it less specific.
+
+@anemias|est|enfermedades/sobrecarga-de-hierro-y-hemocromatosis/|hiperferritinemia metabólica
+Q: Varón de 55 años con obesidad, hipertensión e hígado graso tiene una ferritina de 600 µg/L con índice de saturación de transferrina normal. ¿Cuál es la actitud más adecuada?
+= Pensar en hiperferritinemia metabólica, abordar el síndrome metabólico y el alcohol y repetir en unos meses
+- Diagnosticar hemocromatosis e iniciar sangrías semanales sin más estudios
+- Pedir directamente el estudio genético de HFE antes de repetir el análisis
+- Derivar de forma urgente para biopsia hepática por sospecha de cirrosis
+X: Una ferritina alta con IST normal casi nunca es hemocromatosis HFE; lo más probable es la hiperferritinemia metabólica, el alcohol o la inflamación. No deben hacerse sangrías sin sobrecarga demostrada ni pedirse la genética sin un IST elevado.
+q: A 55-year-old man with obesity, hypertension and fatty liver has a ferritin of 600 µg/L with normal transferrin saturation. What is the most appropriate approach?
+= Consider metabolic hyperferritinaemia, address the metabolic syndrome and alcohol, and repeat in a few months
+- Diagnose haemochromatosis and start weekly venesection without further tests
+- Request HFE genetic testing straight away before repeating the blood test
+- Refer urgently for liver biopsy because of suspected cirrhosis
+x: A high ferritin with normal transferrin saturation is almost never HFE haemochromatosis; metabolic hyperferritinaemia, alcohol or inflammation are more likely. Venesection should not be done without proven overload, and genetic testing should not be requested without a raised saturation.
+
+@anemias|lab|enfermedades/sobrecarga-de-hierro-y-hemocromatosis/|Antes de cada sangría se comprueba la hemoglobina
+Q: La enfermera de hospital de día va a realizar una sangría a un paciente con hemocromatosis en fase de inducción. ¿Qué debe comprobar antes de cada extracción?
+= La hemoglobina, para ajustar el ritmo si aparece anemia o mala tolerancia
+- El índice de saturación de transferrina, que debe ser inferior al 20 %
+- La resonancia hepática, que se repite antes de cada sesión
+- El estudio genético de HFE, para confirmar la indicación cada vez
+X: Antes de cada sangría se comprueba la hemoglobina y se ajusta el ritmo si aparece anemia o mala tolerancia; la enfermera controla además la tensión y educa sobre hidratación. El objetivo de la inducción es una ferritina de unos 50 µg/L.
+q: The day-unit nurse is about to perform a venesection on a patient with haemochromatosis in the induction phase. What must be checked before each procedure?
+= Haemoglobin, so the frequency can be adjusted if anaemia or poor tolerance appears
+- Transferrin saturation, which must be below 20 %
+- Liver MRI, which is repeated before every session
+- HFE genetic testing, to confirm the indication each time
+x: Haemoglobin is checked before each venesection and the frequency adjusted if anaemia or poor tolerance appears; the nurse also monitors blood pressure and advises on hydration. The induction target is a ferritin of about 50 µg/L.
+
+@citopenias|est|enfermedades/trastornos-de-la-biologia-telomerica/|Longitud de los telómeros por flow-FISH
+Q: ¿Qué prueba es la clave para el diagnóstico de un trastorno de la biología telomérica?
+= La longitud de los telómeros por flow-FISH en subpoblaciones de leucocitos
+- La prueba de fragilidad cromosómica con diepoxibutano
+- La longitud telomérica por PCR en una muestra de saliva
+- El cariotipo convencional de sangre periférica
+X: La longitud de los telómeros por flow-FISH es la prueba clave: por debajo del percentil 1 para la edad en linfocitos es muy sugestiva. Las técnicas por PCR son menos precisas para el diagnóstico individual, y la fragilidad cromosómica orienta a la anemia de Fanconi.
+q: Which test is key to diagnosing a telomere biology disorder?
+= Telomere length by flow-FISH in leucocyte subsets
+- The chromosomal breakage test with diepoxybutane
+- Telomere length by PCR on a saliva sample
+- Conventional peripheral blood karyotype
+x: Telomere length by flow-FISH is the key test: below the 1st centile for age in lymphocytes is highly suggestive. PCR-based methods are less accurate for individual diagnosis, and chromosomal breakage points to Fanconi anaemia.
+
+@citopenias|est|enfermedades/trastornos-de-la-biologia-telomerica/|Poco eficaz
+Q: Varón de 24 años con pancitopenia, médula hipocelular, uñas distróficas y canas desde los 20 años; su padre tiene fibrosis pulmonar. ¿Qué afirmación sobre su tratamiento es correcta?
+= La inmunosupresión con ATG y ciclosporina es poco eficaz, por lo que importa confirmar antes el trastorno telomérico
+- Debe iniciarse ATG y ciclosporina cuanto antes, porque es el tratamiento más eficaz en estos casos
+- El trasplante debe hacerse con acondicionamiento mieloablativo con irradiación corporal total
+- Un hermano compatible puede ser donante sin estudio previo, porque la enfermedad no es hereditaria
+X: En los trastornos teloméricos la inmunosupresión es poco eficaz; por eso importa diagnosticarlos antes de tratar una aplasia. Si se trasplanta, se usa acondicionamiento de intensidad reducida y hay que descartar el trastorno en el hermano donante.
+q: A 24-year-old man has pancytopenia, a hypocellular marrow, dystrophic nails and grey hair since age 20; his father has pulmonary fibrosis. Which statement about his treatment is correct?
+= Immunosuppression with ATG and ciclosporin is poorly effective, so the telomere disorder should be confirmed first
+- ATG and ciclosporin should be started as soon as possible, as it is the most effective treatment in these cases
+- Transplantation should use myeloablative conditioning with total body irradiation
+- A matched sibling can donate without prior testing, because the disease is not inherited
+x: In telomere biology disorders immunosuppression is poorly effective, so they should be diagnosed before treating aplasia. If transplantation is performed, reduced-intensity conditioning is used and the sibling donor must be tested for the disorder.
+
+@citopenias|est|enfermedades/trastornos-de-la-biologia-telomerica/|anticipación genética
+Q: En una familia, el abuelo tuvo fibrosis pulmonar a los 65 años, el padre plaquetopenia a los 45 y el nieto aplasia medular a los 15. ¿Qué fenómeno explica este patrón?
+= La anticipación genética, porque cada generación hereda telómeros más cortos
+- La penetrancia incompleta ligada al X, que solo afecta a los varones
+- El mosaicismo somático, que aparece al azar en cada generación
+- La impronta genómica materna, que silencia el gen en los hijos
+X: En las formas dominantes, cada generación hereda telómeros más cortos, de modo que la enfermedad aparece antes y con más gravedad en los hijos que en los padres: es la anticipación genética. El patrón descrito es típico.
+q: In one family, the grandfather had pulmonary fibrosis at 65, the father thrombocytopenia at 45 and the grandson aplastic anaemia at 15. Which phenomenon explains this pattern?
+= Genetic anticipation, because each generation inherits shorter telomeres
+- X-linked incomplete penetrance, which only affects males
+- Somatic mosaicism, which arises at random in each generation
+- Maternal genomic imprinting, which silences the gene in the children
+x: In dominant forms each generation inherits shorter telomeres, so the disease appears earlier and more severely in children than in parents: this is genetic anticipation. The pattern described is typical.
+
+@plaquetas|est|hemostasia/trombastenia-de-glanzmann/|salvo ristocetina
+Q: Niña de 12 años, hija de padres consanguíneos, con epistaxis desde la infancia y menarquia muy abundante. Plaquetas en número y tamaño normales, TP y TTPa normales; la agregometría muestra ausencia de agregación con todos los agonistas salvo ristocetina. ¿Cuál es el diagnóstico?
+= Trombastenia de Glanzmann
+- Síndrome de Bernard-Soulier
+- Enfermedad de Von Willebrand tipo 3
+- Hemofilia A leve
+X: La ausencia de agregación con todos los agonistas fisiológicos con aglutinación por ristocetina conservada es casi diagnóstica de trombastenia de Glanzmann, por falta de la integrina αIIbβ3. En el Bernard-Soulier las plaquetas son bajas y gigantes y la ristocetina es la que falla.
+q: A 12-year-old girl born to consanguineous parents has had nosebleeds since infancy and a very heavy menarche. Platelet count and size are normal, PT and APTT are normal; aggregometry shows absent aggregation with all agonists except ristocetin. What is the diagnosis?
+= Glanzmann thrombasthenia
+- Bernard-Soulier syndrome
+- Type 3 von Willebrand disease
+- Mild haemophilia A
+x: Absent aggregation with all physiological agonists with preserved ristocetin agglutination is almost diagnostic of Glanzmann thrombasthenia, due to lack of the αIIbβ3 integrin. In Bernard-Soulier platelets are low and giant and it is ristocetin that fails.
+
+@plaquetas|lab|hemostasia/trombastenia-de-glanzmann/|aparecen aisladas, sin formar grumos
+Q: Al revisar el frotis de sangre sin anticoagulante de un paciente con sospecha de trombastenia de Glanzmann, ¿qué hallazgo plaquetario es característico?
+= Plaquetas de tamaño normal que aparecen aisladas, sin formar grumos
+- Plaquetas gigantes y escasas, del tamaño de un hematíe
+- Grandes agregados plaquetarios que simulan una plaquetopenia
+- Plaquetas grises sin gránulos alfa visibles
+X: En la trombastenia el número y el tamaño de las plaquetas son normales y, en el frotis sin anticoagulante, aparecen aisladas sin formar grumos porque no pueden unirse entre sí. Las plaquetas gigantes y escasas orientan al Bernard-Soulier.
+q: When reviewing a non-anticoagulated blood film from a patient with suspected Glanzmann thrombasthenia, which platelet finding is characteristic?
+= Normal-sized platelets that appear isolated, without forming clumps
+- Giant, scanty platelets the size of a red cell
+- Large platelet clumps that mimic thrombocytopenia
+- Grey platelets with no visible alpha granules
+x: In thrombasthenia platelet count and size are normal and, on a non-anticoagulated film, platelets appear isolated without clumping because they cannot bind to each other. Giant, scanty platelets suggest Bernard-Soulier syndrome.
+
+@plaquetas|est|hemostasia/trombastenia-de-glanzmann/|anticuerpos y refractariedad a plaquetas
+Q: Mujer de 30 años con trombastenia de Glanzmann y anticuerpos anti-HLA tiene una epistaxis grave que no ha respondido a transfusiones de plaquetas previas. ¿Qué tratamiento hemostático está indicado?
+= Factor VII activado recombinante
+- Desmopresina intravenosa
+- Concentrado de factor VIII
+- Plasma fresco congelado
+X: El factor VII activado recombinante está autorizado en la UE para la trombastenia con anticuerpos y refractariedad a plaquetas. La desmopresina es poco útil en esta enfermedad y no es de elección.
+q: A 30-year-old woman with Glanzmann thrombasthenia and anti-HLA antibodies has a severe nosebleed that has not responded to previous platelet transfusions. Which haemostatic treatment is indicated?
+= Recombinant activated factor VII
+- Intravenous desmopressin
+- Factor VIII concentrate
+- Fresh frozen plasma
+x: Recombinant activated factor VII is licensed in the EU for thrombasthenia with antibodies and refractoriness to platelets. Desmopressin is of little use in this condition and is not the treatment of choice.
+
+@hemorragicos|est|hemostasia/deficit-de-vitamina-k-y-enfermedad-hemorragica-del-recien-nacido/|Hemorragia intracraneal en un 30-60 %
+Q: Lactante de 6 semanas con lactancia materna exclusiva, cuyos padres rechazaron la vitamina K al nacer, acude por vómitos, somnolencia y fontanela abombada. ¿Cuál es la sospecha principal?
+= Forma tardía de hemorragia por déficit de vitamina K con hemorragia intracraneal
+- Forma precoz de hemorragia por déficit de vitamina K por fármacos maternos
+- Hemofilia A grave con hemartrosis de rodilla
+- Ictericia de la lactancia sin repercusión sobre la coagulación
+X: La forma tardía aparece entre la semana 2 y la 12 en lactantes con lactancia materna exclusiva sin profilaxis y se manifiesta con hemorragia intracraneal en un 30-60 %, a menudo como primer signo. La forma precoz aparece en las primeras 24 horas.
+q: A 6-week-old exclusively breastfed infant, whose parents declined vitamin K at birth, presents with vomiting, drowsiness and a bulging fontanelle. What is the main suspicion?
+= Late vitamin K deficiency bleeding with intracranial haemorrhage
+- Early vitamin K deficiency bleeding due to maternal drugs
+- Severe haemophilia A with knee haemarthrosis
+- Breast milk jaundice with no effect on coagulation
+x: The late form appears between weeks 2 and 12 in exclusively breastfed infants without prophylaxis and presents with intracranial haemorrhage in 30-60 % of cases, often as the first sign. The early form appears within the first 24 hours.
+
+@hemorragicos|est|hemostasia/deficit-de-vitamina-k-y-enfermedad-hemorragica-del-recien-nacido/|Bajo en la insuficiencia hepática
+Q: Ante un TP muy alargado, ¿qué factor de la coagulación ayuda a distinguir el déficit de vitamina K de la coagulopatía de la enfermedad hepática?
+= El factor V, normal en el déficit de vitamina K y bajo en la insuficiencia hepática
+- El factor VII, normal en la insuficiencia hepática y bajo en el déficit de vitamina K
+- El factor VIII, bajo en el déficit de vitamina K y alto en la hepatopatía
+- El factor XIII, ausente en ambos trastornos por igual
+X: El factor V no depende de la vitamina K: es normal en su déficit y bajo en la insuficiencia hepática, lo que lo convierte en la clave diferencial. El factor VII baja en ambos y es el primero en alargar el TP.
+q: Faced with a markedly prolonged PT, which coagulation factor helps to distinguish vitamin K deficiency from the coagulopathy of liver disease?
+= Factor V, normal in vitamin K deficiency and low in liver failure
+- Factor VII, normal in liver failure and low in vitamin K deficiency
+- Factor VIII, low in vitamin K deficiency and high in liver disease
+- Factor XIII, equally absent in both disorders
+x: Factor V does not depend on vitamin K: it is normal in vitamin K deficiency and low in liver failure, making it the key differentiator. Factor VII falls in both and is the first to prolong the PT.
+
+@hemorragicos|lab|hemostasia/deficit-de-vitamina-k-y-enfermedad-hemorragica-del-recien-nacido/|Inyección intramuscular única al nacer
+Q: En el paritorio, unos padres piden a la matrona que en lugar de la inyección se dé a su hijo «una sola dosis de vitamina K por boca». ¿Qué información es correcta?
+= La pauta recomendada es una inyección intramuscular única al nacer; una sola dosis oral es insuficiente frente a la forma tardía
+- Una sola dosis oral protege igual que la inyección y es la pauta preferida por la AEP
+- La vitamina K puede omitirse si el bebé va a recibir lactancia materna exclusiva
+- Basta con que la madre tome suplementos de vitamina K durante la lactancia
+X: La inyección intramuscular única al nacer previene casi todas las formas clásicas y tardías y es la pauta recomendada; una sola dosis oral es insuficiente. La leche materna aporta poca vitamina K y la suplementación materna no sustituye la profilaxis del bebé.
+q: In the delivery room, parents ask the midwife to give their baby "a single oral dose of vitamin K" instead of the injection. What information is correct?
+= The recommended regimen is a single intramuscular injection at birth; a single oral dose is inadequate against the late form
+- A single oral dose protects as well as the injection and is the regimen preferred by the Spanish Paediatric Association
+- Vitamin K can be omitted if the baby is to be exclusively breastfed
+- It is enough for the mother to take vitamin K supplements while breastfeeding
+x: A single intramuscular injection at birth prevents almost all classic and late forms and is the recommended regimen; a single oral dose is inadequate. Breast milk provides little vitamin K and maternal supplementation does not replace the baby's prophylaxis.
+
+@hemorragicos|est|hemostasia/hemorragia-mayor-y-coagulopatia-del-trauma/|en las 3 primeras horas
+Q: Motorista de 32 años con traumatismo abdominal grave y signos de shock llega al hospital. Según el ensayo CRASH-2, ¿qué condición determina el beneficio del ácido tranexámico?
+= Administrarlo en las 3 primeras horas tras el traumatismo, ya que después puede perjudicar
+- Administrarlo solo cuando el fibrinógeno sea inferior a 1 g/L en el laboratorio
+- Administrarlo después de controlar quirúrgicamente el foco hemorrágico
+- Administrarlo únicamente si el paciente tiene un traumatismo craneoencefálico asociado
+X: CRASH-2 mostró menor mortalidad global y por hemorragia con el ácido tranexámico, con beneficio si se da en las 3 primeras horas y posible perjuicio después. No hay que esperar a resultados de laboratorio ni al control quirúrgico.
+q: A 32-year-old motorcyclist with severe abdominal trauma and signs of shock arrives at hospital. According to the CRASH-2 trial, which condition determines the benefit of tranexamic acid?
+= Giving it within the first 3 hours after injury, as later administration may cause harm
+- Giving it only when laboratory fibrinogen is below 1 g/L
+- Giving it after surgical control of the bleeding source
+- Giving it only if the patient has an associated traumatic brain injury
+x: CRASH-2 showed lower overall and bleeding mortality with tranexamic acid, with benefit if given within the first 3 hours and possible harm afterwards. There is no need to wait for laboratory results or surgical control.
+
+@hemorragicos|est|hemostasia/hemorragia-mayor-y-coagulopatia-del-trauma/|primer factor que cae a niveles críticos
+Q: En la coagulopatía inducida por el trauma, ¿qué factor de la coagulación es el primero en caer a niveles críticos y cuyo descenso precoz predice mortalidad?
+= El fibrinógeno
+- El factor VIII
+- El factor de von Willebrand
+- El factor XIII
+X: El fibrinógeno es el primer factor que cae a niveles críticos en la coagulopatía del trauma y su descenso precoz predice mortalidad; por eso se busca mantenerlo por encima de 1,5-2 g/L durante el sangrado.
+q: In trauma-induced coagulopathy, which coagulation factor is the first to fall to critical levels, with an early decline that predicts mortality?
+= Fibrinogen
+- Factor VIII
+- Von Willebrand factor
+- Factor XIII
+x: Fibrinogen is the first factor to fall to critical levels in trauma coagulopathy and its early decline predicts mortality; it is therefore kept above 1.5-2 g/L during bleeding.
+
+@hemorragicos|lab|hemostasia/hemorragia-mayor-y-coagulopatia-del-trauma/|el citrato de los componentes sanguíneos lo secuestra
+Q: Durante un protocolo de transfusión masiva, la enfermera de cuidados intensivos vigila el calcio iónico del paciente. ¿Por qué tiende a bajar?
+= Porque el citrato de los componentes sanguíneos lo secuestra
+- Porque el plasma transfundido contiene quelantes de calcio añadidos
+- Porque la hipotermia aumenta su eliminación renal
+- Porque el ácido tranexámico se une al calcio circulante
+X: El calcio es imprescindible para la coagulación y el citrato de los componentes sanguíneos lo secuestra; junto con hipotermia, acidosis y coagulopatía forma el «diamante letal». Enfermería calienta los componentes y vigila calcio, temperatura y diuresis.
+q: During a massive transfusion protocol, the intensive care nurse monitors the patient's ionised calcium. Why does it tend to fall?
+= Because the citrate in blood components binds it
+- Because transfused plasma contains added calcium chelators
+- Because hypothermia increases its renal excretion
+- Because tranexamic acid binds circulating calcium
+x: Calcium is essential for coagulation and the citrate in blood components binds it; together with hypothermia, acidosis and coagulopathy it forms the "lethal diamond". Nurses warm the components and monitor calcium, temperature and urine output.
+
+@pruebas-tratamientos-farmacos|lab|pruebas/estudio-de-von-willebrand/|a temperatura ambiente, no en hielo
+Q: Un técnico de laboratorio recibe una muestra en tubo de citrato para estudio de von Willebrand. ¿Cómo debe transportarse?
+= A temperatura ambiente, no en hielo, porque el frío puede reducir el factor y hacer perder multímeros grandes
+- En hielo picado, para evitar la degradación del factor VIII durante el traslado
+- Refrigerada a 4 °C durante 24 horas antes de separar el plasma
+- En tubo de EDTA a temperatura ambiente, que conserva mejor los multímeros
+X: La muestra se transporta a temperatura ambiente, no en hielo: el frío puede reducir el FvW y el FVIII y hacer perder multímeros grandes, simulando una enfermedad que no existe. El tubo es de citrato sódico al 3,2 %, lleno al menos al 90 %.
+q: A laboratory technician receives a citrate sample for von Willebrand testing. How should it be transported?
+= At room temperature, not on ice, because cold can lower the factor and cause loss of large multimers
+- On crushed ice, to prevent factor VIII degradation in transit
+- Refrigerated at 4 °C for 24 hours before separating the plasma
+- In an EDTA tube at room temperature, which preserves multimers better
+x: The sample is transported at room temperature, not on ice: cold can lower VWF and FVIII and cause loss of large multimers, mimicking a disease that is not present. The tube is 3.2 % sodium citrate, filled to at least 90 %.
+
+@pruebas-tratamientos-farmacos|est|pruebas/estudio-de-von-willebrand/|Enfermedad de von Willebrand tipo 1
+Q: Mujer de 26 años con reglas abundantes desde la menarquia, ferropenia y una ISTH-BAT de 8. Su FvW:Ag es de 38 UI/dL, con cociente actividad/antígeno de 0,9 y multímeros normales. Según la guía ASH-ISTH-NHF-WFH 2021, ¿cuál es el diagnóstico?
+= Enfermedad de von Willebrand tipo 1
+- FvW bajo sin enfermedad, solo con vigilancia
+- Enfermedad de von Willebrand tipo 2A
+- Enfermedad de von Willebrand tipo 3
+X: Un nivel de 30-50 UI/dL con sangrado anormal se clasifica como enfermedad de von Willebrand tipo 1; el cociente ≥ 0,7 y los multímeros normales apoyan el tipo 1. Sin sangrado, ese nivel se llamaría «FvW bajo».
+q: A 26-year-old woman has had heavy periods since menarche, iron deficiency and an ISTH-BAT score of 8. Her VWF:Ag is 38 IU/dL, with an activity/antigen ratio of 0.9 and normal multimers. According to the 2021 ASH-ISTH-NHF-WFH guideline, what is the diagnosis?
+= Type 1 von Willebrand disease
+- Low VWF without disease, needing only monitoring
+- Type 2A von Willebrand disease
+- Type 3 von Willebrand disease
+x: A level of 30-50 IU/dL with abnormal bleeding is classified as type 1 von Willebrand disease; a ratio ≥ 0.7 and normal multimers support type 1. Without bleeding, that level would be called "low VWF".
+
+@pruebas-tratamientos-farmacos|est|pruebas/estudio-de-von-willebrand/|orienta a tipo 2A, 2B o 2M
+Q: ¿Qué orienta un cociente actividad/antígeno del factor von Willebrand inferior a 0,7?
+= Una variante tipo 2 (2A, 2B o 2M)
+- Una enfermedad de von Willebrand tipo 1 con aclaramiento rápido
+- Una variante tipo 2N con factor VIII bajo
+- Una muestra normal de una persona del grupo O
+X: Un cociente actividad/antígeno < 0,7 orienta a los tipos 2A, 2B o 2M, en los que la función está desproporcionadamente baja. En el tipo 1, el 1C y el 2N el cociente es ≥ 0,7.
+q: What does a von Willebrand factor activity/antigen ratio below 0.7 suggest?
+= A type 2 variant (2A, 2B or 2M)
+- Type 1 von Willebrand disease with rapid clearance
+- A type 2N variant with low factor VIII
+- A normal sample from a blood group O individual
+x: An activity/antigen ratio < 0.7 points to types 2A, 2B or 2M, in which function is disproportionately low. In types 1, 1C and 2N the ratio is ≥ 0.7.
+
+@guias-historia|est|historia/historia-de-los-anticoagulantes-del-trebol-dulce-a-los-anticoagulantes-directos/|como raticida
+Q: ¿Cuál fue el primer uso comercial de la warfarina, desarrollada por el equipo de Karl Paul Link en 1948?
+= Raticida
+- Antiagregante en el infarto
+- Conservante de la sangre para transfusión
+- Antídoto de la heparina
+X: La warfarina, derivado número 42 sintetizado por el equipo de Link, era tan potente que se comercializó en 1948 como raticida; solo se autorizó para uso humano en 1954. El antídoto de la heparina es la protamina.
+q: What was the first commercial use of warfarin, developed by Karl Paul Link's team in 1948?
+= Rat poison
+- Antiplatelet agent in myocardial infarction
+- Blood preservative for transfusion
+- Heparin antidote
+x: Warfarin, derivative number 42 synthesised by Link's team, was so potent that it was marketed in 1948 as a rat poison; it was only licensed for human use in 1954. The heparin antidote is protamine.
+
+@guias-historia|est|historia/historia-de-los-anticoagulantes-del-trebol-dulce-a-los-anticoagulantes-directos/|corrige esa variabilidad
+Q: ¿Por qué la OMS adoptó en 1983 el cociente normalizado internacional (INR)?
+= Para corregir la variabilidad de las tromboplastinas entre laboratorios en el tiempo de protrombina
+- Para sustituir el tiempo de protrombina por una medida directa del factor Xa
+- Para controlar el tratamiento con heparina no fraccionada en el hospital
+- Para medir la actividad de los anticoagulantes orales directos
+X: Los reactivos del tiempo de protrombina de Quick variaban mucho, de modo que el mismo paciente podía estar bien controlado en un país y sobreanticoagulado en otro; el INR corrige esa variabilidad. La heparina no fraccionada se controla con TTPa o anti-Xa.
+q: Why did the WHO adopt the international normalised ratio (INR) in 1983?
+= To correct the variability of thromboplastins between laboratories in the prothrombin time
+- To replace the prothrombin time with a direct measurement of factor Xa
+- To monitor unfractionated heparin treatment in hospital
+- To measure the activity of direct oral anticoagulants
+x: The reagents for Quick's prothrombin time varied widely, so the same patient could be well controlled in one country and over-anticoagulated in another; the INR corrects this variability. Unfractionated heparin is monitored with the APTT or anti-Xa.
+
+@guias-historia|est|historia/historia-de-los-anticoagulantes-del-trebol-dulce-a-los-anticoagulantes-directos/|Válvulas mecánicas
+Q: Mujer de 58 años portadora de una válvula cardiaca mecánica, anticoagulada con acenocumarol, pregunta si puede cambiar a un anticoagulante oral directo. ¿Qué se le debe explicar?
+= En las válvulas mecánicas los antagonistas de la vitamina K siguen siendo de elección
+- Debe cambiar a un anticoagulante oral directo, que es de elección en todas las indicaciones
+- Puede cambiar a dabigatrán, que demostró superioridad en el ensayo RE-ALIGN
+- Puede suspender la anticoagulación si mantiene un INR estable durante un año
+X: Las válvulas mecánicas siguen siendo una indicación en la que los antagonistas de la vitamina K son de elección; el ensayo RE-ALIGN (2013) recordó que son insustituibles en algunos casos. Los anticoagulantes directos se prefieren en la fibrilación auricular no valvular.
+q: A 58-year-old woman with a mechanical heart valve, anticoagulated with acenocoumarol, asks whether she can switch to a direct oral anticoagulant. What should she be told?
+= In mechanical valves, vitamin K antagonists remain the treatment of choice
+- She should switch to a direct oral anticoagulant, which is preferred in all indications
+- She can switch to dabigatran, which proved superior in the RE-ALIGN trial
+- She can stop anticoagulation if her INR is stable for a year
+x: Mechanical valves remain an indication in which vitamin K antagonists are the treatment of choice; the RE-ALIGN trial (2013) showed they are irreplaceable in some cases. Direct anticoagulants are preferred in non-valvular atrial fibrillation.
+
+@leucemias|est|oncologia/leucemia-linfoblastica-aguda-b/|sin descartar antes una leucemia
+Q: Niña de 5 años con dolor articular y cojera de dos semanas, fiebre y palidez; se sospecha una artritis idiopática juvenil. ¿Qué debe hacerse antes de iniciar corticoides?
+= Descartar una leucemia con hemograma y frotis, porque los corticoides pueden enmascarar el diagnóstico
+- Iniciar corticoides de inmediato y pedir el hemograma si no mejora en un mes
+- Pautar antiinflamatorios a dosis altas y revisar en tres meses
+- Solicitar solo una radiografía de las articulaciones afectadas
+X: No se deben dar corticoides ante un dolor articular o adenopatías sin descartar antes una leucemia, porque pueden enmascarar el diagnóstico y empeorar el pronóstico. En niños con LLA el dolor óseo y la cojera son muy característicos.
+q: A 5-year-old girl has had joint pain and limping for two weeks, with fever and pallor; juvenile idiopathic arthritis is suspected. What must be done before starting corticosteroids?
+= Rule out leukaemia with a blood count and film, because corticosteroids can mask the diagnosis
+- Start corticosteroids immediately and request a blood count if there is no improvement within a month
+- Prescribe high-dose anti-inflammatories and review in three months
+- Request only an X-ray of the affected joints
+x: Corticosteroids should not be given for joint pain or lymphadenopathy without first ruling out leukaemia, as they can mask the diagnosis and worsen the prognosis. In children with ALL, bone pain and limping are very characteristic.
+
+@leucemias|est|oncologia/leucemia-linfoblastica-aguda-b/|El factor pronóstico más potente
+Q: En la leucemia linfoblástica aguda B, ¿cuál es el factor pronóstico más potente?
+= La enfermedad residual medible al final de la inducción y de la consolidación
+- La cifra de hemoglobina en el momento del diagnóstico
+- El sexo del paciente
+- La presencia de dolor óseo al diagnóstico
+X: El factor pronóstico más potente es la enfermedad residual medible al final de la inducción y de la consolidación; su negatividad por debajo de 10⁻⁴ se asocia a curaciones muy altas. También influyen el subtipo genético, la edad y el recuento inicial.
+q: In B-cell acute lymphoblastic leukaemia, what is the most powerful prognostic factor?
+= Measurable residual disease at the end of induction and consolidation
+- Haemoglobin level at diagnosis
+- The patient's sex
+- Bone pain at diagnosis
+x: The most powerful prognostic factor is measurable residual disease at the end of induction and consolidation; negativity below 10⁻⁴ is associated with very high cure rates. Genetic subtype, age and initial count also matter.
+
+@leucemias|est|oncologia/leucemia-linfoblastica-aguda-b/|inhibidor de tirosina cinasa
+Q: Varón de 56 años diagnosticado de leucemia linfoblástica aguda B con BCR::ABL1 (cromosoma Filadelfia). ¿Qué fármaco ha transformado el pronóstico de esta forma?
+= Un inhibidor de tirosina cinasa, como imatinib, dasatinib o ponatinib
+- Un agente hipometilante, como azacitidina
+- Un inhibidor de BTK, como ibrutinib
+- Un anticuerpo anti-CD20, como rituximab en monoterapia
+X: La combinación de un inhibidor de tirosina cinasa con corticoides, quimioterapia de menor intensidad o blinatumomab ha transformado el pronóstico de la LLA B Filadelfia, antes muy desfavorable. Este subtipo es mucho más frecuente en adultos.
+q: A 56-year-old man is diagnosed with B-cell acute lymphoblastic leukaemia with BCR::ABL1 (Philadelphia chromosome). Which drug has transformed the prognosis of this form?
+= A tyrosine kinase inhibitor, such as imatinib, dasatinib or ponatinib
+- A hypomethylating agent, such as azacitidine
+- A BTK inhibitor, such as ibrutinib
+- An anti-CD20 antibody, such as rituximab as monotherapy
+x: Combining a tyrosine kinase inhibitor with corticosteroids, lower-intensity chemotherapy or blinatumomab has transformed the prognosis of Philadelphia-positive B-ALL, previously very poor. This subtype is much more common in adults.
+
+@linfomas-mieloma|est|oncologia/gammapatias-monoclonales-de-significado-clinico/|la biopsia es imprescindible
+Q: Un diabético de 68 años con una gammapatía monoclonal IgG kappa conocida presenta proteinuria de 2 g/día y deterioro progresivo de la función renal. ¿Qué paso es clave para saber si la proteína monoclonal causa el daño renal?
+= La biopsia renal con inmunofluorescencia y microscopía electrónica
+- Atribuirlo a la nefropatía diabética y seguir el control habitual de la GMSI
+- Iniciar directamente un tratamiento estándar de mieloma múltiple
+- Repetir el proteinograma cada tres meses hasta que aumente el pico
+X: En las personas con gammapatía y enfermedad renal, solo una parte tiene una lesión causada por la proteína y el resto tiene otra causa, como la diabetes; por eso la biopsia es imprescindible. No debe tratarse una GMSR como un mieloma estándar sin biopsia.
+q: A 68-year-old diabetic man with a known IgG kappa monoclonal gammopathy has proteinuria of 2 g/day and progressive decline in renal function. Which step is key to determine whether the monoclonal protein is causing the kidney damage?
+= Renal biopsy with immunofluorescence and electron microscopy
+- Attribute it to diabetic nephropathy and continue routine MGUS follow-up
+- Start standard multiple myeloma treatment straight away
+- Repeat serum electrophoresis every three months until the paraprotein rises
+x: Among people with a gammopathy and kidney disease, only some have a lesion caused by the protein and the rest have another cause such as diabetes; biopsy is therefore essential. An MGRS should not be treated as standard myeloma without a biopsy.
+
+@linfomas-mieloma|est|oncologia/gammapatias-monoclonales-de-significado-clinico/|síndrome de Schnitzler, con respuestas rápidas
+Q: Mujer de 59 años con habones que no pican ni responden a antihistamínicos, fiebre recurrente, dolor óseo y un componente monoclonal IgM kappa. ¿Qué tratamiento específico suele lograr respuestas rápidas?
+= El bloqueo de la interleucina 1 con anakinra o canakinumab
+- Los antihistamínicos a dosis cuádruple de forma indefinida
+- El recambio plasmático semanal
+- Los inhibidores del complemento como primera línea
+X: El cuadro corresponde al síndrome de Schnitzler, en el que el bloqueo de la interleucina 1 (anakinra, canakinumab) produce respuestas rápidas y llamativas. El recambio plasmático se reserva para la hiperviscosidad o la crioglobulinemia grave.
+q: A 59-year-old woman has non-itchy wheals unresponsive to antihistamines, recurrent fever, bone pain and an IgM kappa paraprotein. Which specific treatment usually achieves rapid responses?
+= Interleukin-1 blockade with anakinra or canakinumab
+- Quadruple-dose antihistamines indefinitely
+- Weekly plasma exchange
+- Complement inhibitors as first line
+x: This picture is Schnitzler syndrome, in which interleukin-1 blockade (anakinra, canakinumab) produces rapid and striking responses. Plasma exchange is reserved for hyperviscosity or severe cryoglobulinaemia.
+
+@leucemias|est|oncologia/estadificacion-y-pronostico-en-hematologia-oncologica/|hemoglobina < 100 g/L o plaquetas < 100
+Q: Varón de 72 años con leucemia linfocítica crónica, adenopatías en dos áreas, hemoglobina de 92 g/L y plaquetas de 140 × 10⁹/L. ¿En qué estadio de Binet se encuentra?
+= Estadio C
+- Estadio A
+- Estadio B
+- Estadio 0
+X: En el sistema de Binet, el estadio C se define por hemoglobina < 100 g/L o plaquetas < 100 × 10⁹/L, con independencia del número de áreas linfoides. El A y el B dependen solo del número de áreas afectadas; el estadio 0 pertenece al sistema de Rai.
+q: A 72-year-old man with chronic lymphocytic leukaemia has lymphadenopathy in two areas, haemoglobin 92 g/L and platelets 140 × 10⁹/L. What is his Binet stage?
+= Stage C
+- Stage A
+- Stage B
+- Stage 0
+x: In the Binet system, stage C is defined by haemoglobin < 100 g/L or platelets < 100 × 10⁹/L, regardless of the number of lymphoid areas. Stages A and B depend only on the number of areas involved; stage 0 belongs to the Rai system.
+
+@leucemias|est|oncologia/estadificacion-y-pronostico-en-hematologia-oncologica/|respuesta metabólica completa
+Q: En la PET-TC de reevaluación de un linfoma de Hodgkin se aplica la escala de Deauville. ¿Qué puntuaciones se consideran habitualmente respuesta metabólica completa?
+= De 1 a 3
+- Solo la puntuación 1
+- De 3 a 5
+- Solo las puntuaciones 4 y 5
+X: La escala de Deauville compara la captación del linfoma con la del mediastino y el hígado en cinco puntos: 1-3 se considera habitualmente respuesta metabólica completa y 4-5, enfermedad activa. Se usa en la PET intermedia y en la final.
+q: On the restaging PET-CT of a Hodgkin lymphoma, the Deauville scale is applied. Which scores are usually considered a complete metabolic response?
+= 1 to 3
+- Score 1 only
+- 3 to 5
+- Scores 4 and 5 only
+x: The Deauville scale compares lymphoma uptake with that of the mediastinum and liver on a five-point scale: 1-3 is usually considered a complete metabolic response and 4-5 active disease. It is used for interim and end-of-treatment PET.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/neurotoxicidad-asociada-a-celulas-efectoras-inmunes/|tratar con corticoides a partir del grado 2
+Q: Varón de 61 años, seis días después de recibir un CAR-T anti-CD19 por un linfoma, tiene dificultad para nombrar objetos y escribir. Está afebril, despierta con la voz y su puntuación ICE es de 5. ¿Cuál es la actitud indicada?
+= ICANS de grado 2: iniciar corticoides (dexametasona) con EEG y neuroimagen
+- ICANS de grado 1: solo vigilancia, sin tratamiento específico
+- Administrar tocilizumab en monoterapia, que es el tratamiento de elección del ICANS aislado
+- Pautar un sedante para la agitación y reevaluar en 48 horas
+X: Una ICE de 3-6 o despertar con la voz corresponden al grado 2 de la ASTCT, y las guías indican tratar con corticoides a partir del grado 2. El tocilizumab no sirve para el ICANS aislado y los sedantes pueden enmascarar el cuadro.
+q: A 61-year-old man, six days after receiving anti-CD19 CAR-T therapy for lymphoma, has difficulty naming objects and writing. He is afebrile, wakes to voice and his ICE score is 5. What is the appropriate management?
+= Grade 2 ICANS: start corticosteroids (dexamethasone) with EEG and neuroimaging
+- Grade 1 ICANS: monitoring only, with no specific treatment
+- Give tocilizumab alone, which is the treatment of choice for isolated ICANS
+- Prescribe a sedative for agitation and reassess in 48 hours
+x: An ICE score of 3-6 or waking to voice corresponds to ASTCT grade 2, and guidelines recommend corticosteroids from grade 2 onwards. Tocilizumab does not work for isolated ICANS and sedatives can mask the picture.
+
+@transfusion-trasplante|lab|transfusion-y-trasplante/neurotoxicidad-asociada-a-celulas-efectoras-inmunes/|al menos dos veces al día
+Q: La enfermera de la unidad de CAR-T aplica la escala ICE durante el periodo de riesgo de neurotoxicidad. ¿Qué afirmación sobre esta escala es correcta?
+= Se aplica al menos dos veces al día y valora orientación, denominación, órdenes, escritura y atención, sobre 10 puntos
+- Se aplica una vez por semana y mide la fuerza muscular y los reflejos, sobre 15 puntos
+- Se aplica solo si hay fiebre y valora la tensión arterial y la saturación de oxígeno
+- Se usa en lactantes y niños pequeños en lugar de la escala CAPD
+X: La escala ICE se aplica al menos dos veces al día (más si hay SLC) y puntúa de 0 a 10 orientación, denominación de objetos, obediencia a órdenes, escritura y atención; 10 es normal. En menores de 12 años se usa la escala CAPD.
+q: The CAR-T unit nurse applies the ICE score during the neurotoxicity risk period. Which statement about this score is correct?
+= It is applied at least twice a day and assesses orientation, naming, following commands, writing and attention, out of 10 points
+- It is applied once a week and measures muscle strength and reflexes, out of 15 points
+- It is applied only if there is fever and assesses blood pressure and oxygen saturation
+- It is used in infants and young children instead of the CAPD scale
+x: The ICE score is applied at least twice daily (more often if CRS is present) and scores orientation, naming objects, following commands, writing and attention from 0 to 10; 10 is normal. In children under 12 the CAPD scale is used.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/neurotoxicidad-asociada-a-celulas-efectoras-inmunes/|apenas atraviesa la barrera
+Q: ¿Por qué el tocilizumab, eficaz en el síndrome de liberación de citocinas, no mejora el ICANS aislado?
+= Porque apenas atraviesa la barrera hematoencefálica, mientras que los corticoides sí penetran
+- Porque el ICANS no tiene ningún componente inflamatorio
+- Porque el tocilizumab destruye las células CAR-T en el sistema nervioso central
+- Porque el ICANS solo aparece cuando la IL-6 en sangre es normal
+X: El tocilizumab bloquea el receptor de la IL-6 en la sangre pero apenas atraviesa la barrera, por lo que no mejora el ICANS e incluso podría empeorarlo transitoriamente; los corticoides sí penetran y son el tratamiento principal.
+q: Why does tocilizumab, which is effective in cytokine release syndrome, not improve isolated ICANS?
+= Because it barely crosses the blood-brain barrier, whereas corticosteroids do penetrate
+- Because ICANS has no inflammatory component
+- Because tocilizumab destroys CAR-T cells in the central nervous system
+- Because ICANS only occurs when blood IL-6 is normal
+x: Tocilizumab blocks the IL-6 receptor in the blood but barely crosses the barrier, so it does not improve ICANS and may even worsen it transiently; corticosteroids do penetrate and are the mainstay of treatment.
+
+@sangre-sintomas-urgencias|est|urgencias/hiperviscosidad-y-leucostasis/|recambio plasmático urgente
+Q: Varón de 70 años con macroglobulinemia de Waldenström e IgM muy elevada acude por visión borrosa, cefalea, epistaxis que no cede y somnolencia. El fondo de ojo muestra venas «en salchicha». ¿Cuál es el tratamiento inmediato?
+= Hidratación intravenosa y recambio plasmático urgente
+- Rituximab en monoterapia como primera medida
+- Aspirina para mejorar la fluidez de la sangre
+- Diuréticos intravenosos y transfusión rápida de hematíes
+X: La hiperviscosidad sintomática por IgM se trata con hidratación y recambio plasmático urgente, que reduce la viscosidad en horas (categoría I de la ASFA). El rituximab en monoterapia puede subir transitoriamente la IgM, y la aspirina puede aumentar el sangrado.
+q: A 70-year-old man with Waldenström macroglobulinaemia and a very high IgM presents with blurred vision, headache, a nosebleed that will not stop and drowsiness. Fundoscopy shows "sausage-like" veins. What is the immediate treatment?
+= Intravenous hydration and urgent plasma exchange
+- Rituximab monotherapy as the first measure
+- Aspirin to improve blood flow
+- Intravenous diuretics and rapid red cell transfusion
+x: Symptomatic IgM hyperviscosity is treated with hydration and urgent plasma exchange, which reduces viscosity within hours (ASFA category I). Rituximab monotherapy can transiently raise IgM, and aspirin can increase bleeding.
+
+@sangre-sintomas-urgencias|lab|urgencias/hiperviscosidad-y-leucostasis/|Pseudohiperpotasemia
+Q: En el laboratorio se recibe la bioquímica de un paciente con leucemia aguda y 250 × 10⁹/L leucocitos, con un potasio de 7,8 mmol/L sin alteraciones en el ECG. ¿Qué debe sospecharse y cómo se confirma?
+= Pseudohiperpotasemia por rotura de células en el tubo; medir en sangre heparinizada procesada sin demora o en gasómetro
+- Hiperpotasemia real por lisis tumoral, que debe tratarse sin repetir la determinación
+- Error por tubo de citrato; repetir la muestra al día siguiente en tubo seco
+- Hemólisis por frío; enviar la muestra refrigerada en hielo para repetirla
+X: Con leucocitos muy altos las células se rompen en el tubo y liberan potasio (pseudohiperpotasemia); conviene medirlo en sangre heparinizada procesada sin demora o en gasómetro. No debe tratarse una hiperpotasemia sin descartar que sea falsa.
+q: The laboratory receives biochemistry from a patient with acute leukaemia and a white cell count of 250 × 10⁹/L, showing potassium of 7.8 mmol/L with a normal ECG. What should be suspected and how is it confirmed?
+= Pseudohyperkalaemia from cell lysis in the tube; measure in heparinised blood processed without delay or on a blood gas analyser
+- True hyperkalaemia from tumour lysis, to be treated without repeating the test
+- Error due to a citrate tube; repeat the sample the next day in a plain tube
+- Cold-induced haemolysis; send the repeat sample refrigerated on ice
+x: With very high white counts, cells rupture in the tube and release potassium (pseudohyperkalaemia); it should be measured in heparinised blood processed promptly or on a blood gas analyser. Hyperkalaemia should not be treated without ruling out a spurious result.
+
+@sangre-sintomas-urgencias|est|urgencias/hiperviscosidad-y-leucostasis/|No transfundir glóbulos rojos de forma rápida
+Q: Mujer de 45 años con leucemia mieloide aguda recién diagnosticada, 180 × 10⁹/L leucocitos, disnea e infiltrados pulmonares, tiene una hemoglobina de 75 g/L. ¿Qué medida debe evitarse?
+= Transfundir glóbulos rojos de forma rápida antes de reducir los leucocitos
+- Iniciar hidroxiurea mientras se confirma el diagnóstico
+- Prevenir el síndrome de lisis tumoral con hidratación y alopurinol o rasburicasa
+- Transfundir plaquetas para mantener cifras seguras
+X: No hay que transfundir glóbulos rojos de forma rápida antes de reducir la viscosidad o los leucocitos: la anemia protege en parte al reducir la viscosidad total. La hidroxiurea, la prevención de la lisis y el soporte con plaquetas sí están indicados.
+q: A 45-year-old woman with newly diagnosed acute myeloid leukaemia, a white cell count of 180 × 10⁹/L, breathlessness and pulmonary infiltrates has a haemoglobin of 75 g/L. Which measure should be avoided?
+= Rapid red cell transfusion before the white cell count is reduced
+- Starting hydroxycarbamide while the diagnosis is confirmed
+- Preventing tumour lysis syndrome with hydration and allopurinol or rasburicase
+- Transfusing platelets to maintain safe counts
+x: Red cells should not be transfused rapidly before viscosity or the white count is reduced: anaemia partly protects by lowering overall viscosity. Hydroxycarbamide, tumour lysis prevention and platelet support are indicated.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/agentes-estimulantes-de-la-eritropoyesis/|Sin hierro suficiente, la EPO no funciona
+Q: ¿Cuál es la causa más frecuente de falta de respuesta a los agentes estimulantes de la eritropoyesis?
+= La ferropenia, absoluta o funcional
+- La aparición de anticuerpos anti-EPO con aplasia pura de serie roja
+- El hiperparatiroidismo secundario
+- El déficit de vitamina B12
+X: Sin hierro suficiente la EPO no funciona: la ferropenia es la causa más frecuente de falta de respuesta, por lo que debe corregirse antes de empezar. La aplasia pura por anticuerpos anti-EPO es muy rara.
+q: What is the most common cause of poor response to erythropoiesis-stimulating agents?
+= Iron deficiency, absolute or functional
+- Development of anti-EPO antibodies with pure red cell aplasia
+- Secondary hyperparathyroidism
+- Vitamin B12 deficiency
+x: Without enough iron, EPO does not work: iron deficiency is the most common cause of poor response, so it must be corrected before starting. Pure red cell aplasia due to anti-EPO antibodies is very rare.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/agentes-estimulantes-de-la-eritropoyesis/|se reduce o se interrumpe la dosis
+Q: Hombre de 66 años con enfermedad renal crónica, tratado con darbepoetina, pasa en un mes de 11 a 13,2 g/dL de hemoglobina. ¿Qué debe hacerse?
+= Reducir o interrumpir la dosis, porque buscar hemoglobinas normales aumenta el riesgo de ictus y trombosis
+- Mantener la dosis, ya que el objetivo es normalizar la hemoglobina por encima de 13,5 g/dL
+- Aumentar la dosis para consolidar la respuesta antes de espaciarla
+- Añadir hierro intravenoso para mantener la subida
+X: Si la Hb sube más de 1-2 g/dL en un mes o se acerca al límite, se reduce o se interrumpe la dosis; ensayos como CHOIR y TREAT mostraron más eventos cardiovasculares e ictus al buscar hemoglobinas normales, y las guías aconsejan no superar 13 g/dL.
+q: A 66-year-old man with chronic kidney disease treated with darbepoetin has a rise in haemoglobin from 11 to 13.2 g/dL in one month. What should be done?
+= Reduce or interrupt the dose, because targeting normal haemoglobin increases the risk of stroke and thrombosis
+- Continue the dose, as the goal is to normalise haemoglobin above 13.5 g/dL
+- Increase the dose to consolidate the response before spacing it out
+- Add intravenous iron to sustain the rise
+x: If Hb rises by more than 1-2 g/dL in a month or approaches the limit, the dose is reduced or interrupted; trials such as CHOIR and TREAT showed more cardiovascular events and strokes when targeting normal haemoglobin, and guidelines advise not exceeding 13 g/dL.
+
+@pruebas-tratamientos-farmacos|lab|tratamientos/anticuerpos-monoclonales-conjugados-y-biespecificos/|interfiere con las pruebas de compatibilidad transfusional
+Q: En el banco de sangre, el escrutinio de anticuerpos irregulares de un paciente con mieloma sale positivo con todos los hematíes del panel. Recibe daratumumab. ¿Cuál es la explicación y qué se recomienda?
+= El anti-CD38 se une al CD38 de los hematíes; debe avisarse del tratamiento y hacer un fenotipo ampliado antes de la primera dosis
+- Se trata de un autoanticuerpo caliente que contraindica cualquier transfusión
+- Indica una hemólisis aguda por daratumumab que obliga a suspenderlo de inmediato
+- Es un error de muestra; basta con repetirla sin informar del tratamiento
+X: Los anti-CD38 interfieren con las pruebas de compatibilidad transfusional: se unen al CD38 de los hematíes y positivizan el escrutinio, lo que puede ocultar un aloanticuerpo real. Antes de la primera dosis se hace un fenotipo o genotipo ampliado y el laboratorio puede usar ditiotreitol.
+q: In the blood bank, the antibody screen of a patient with myeloma is positive with every panel cell. The patient is receiving daratumumab. What is the explanation and what is recommended?
+= The anti-CD38 antibody binds CD38 on red cells; the blood bank must be told and an extended phenotype done before the first dose
+- It is a warm autoantibody that contraindicates any transfusion
+- It indicates acute haemolysis due to daratumumab, which must be stopped immediately
+- It is a sample error; simply repeating it without mentioning the treatment is enough
+x: Anti-CD38 antibodies interfere with transfusion compatibility testing: they bind CD38 on red cells and make the screen positive, which can mask a true alloantibody. An extended phenotype or genotype is done before the first dose and the laboratory can use dithiothreitol.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/anticuerpos-monoclonales-conjugados-y-biespecificos/|Enfermedad venooclusiva hepática
+Q: Mujer de 38 años con leucemia linfoblástica aguda B en recaída recibe inotuzumab ozogamicina como puente a un trasplante. ¿Qué toxicidad característica hay que vigilar?
+= La enfermedad venooclusiva hepática (síndrome de obstrucción sinusoidal)
+- La toxicidad corneal con visión borrosa
+- La alteración del gusto con lesiones en uñas
+- La interferencia con las pruebas cruzadas transfusionales
+X: El inotuzumab, conjugado anti-CD22, se asocia a enfermedad venooclusiva hepática, sobre todo si después se hace un trasplante; se manifiesta con aumento de peso, dolor en hipocondrio derecho e ictericia. La toxicidad corneal es propia del belantamab.
+q: A 38-year-old woman with relapsed B-cell acute lymphoblastic leukaemia receives inotuzumab ozogamicin as a bridge to transplant. Which characteristic toxicity should be monitored?
+= Hepatic veno-occlusive disease (sinusoidal obstruction syndrome)
+- Corneal toxicity with blurred vision
+- Taste disturbance with nail changes
+- Interference with transfusion crossmatching
+x: Inotuzumab, an anti-CD22 conjugate, is associated with hepatic veno-occlusive disease, especially if transplantation follows; it presents with weight gain, right upper quadrant pain and jaundice. Corneal toxicity is typical of belantamab.
+
+@pruebas-tratamientos-farmacos|est|farmacos/rituximab-en-hematologia-no-oncologica/|Es obligatorio estudiar HBsAg y anti-HBc
+Q: Una paciente de 42 años con trombocitopenia inmune primaria dependiente de corticoides va a iniciar rituximab. ¿Qué estudio es obligatorio antes de empezar?
+= La serología de hepatitis B con HBsAg y anti-HBc
+- El estudio de anticuerpos antiplaquetarios específicos
+- La biopsia de médula ósea
+- La determinación de la actividad de ADAMTS13
+X: El rituximab puede reactivar la hepatitis B y causar una hepatitis fulminante; es obligatorio estudiar HBsAg y anti-HBc antes de empezar, y los portadores reciben profilaxis antiviral durante el tratamiento y muchos meses después.
+q: A 42-year-old woman with corticosteroid-dependent primary immune thrombocytopenia is about to start rituximab. Which test is mandatory before starting?
+= Hepatitis B serology with HBsAg and anti-HBc
+- Specific antiplatelet antibody testing
+- Bone marrow biopsy
+- ADAMTS13 activity
+x: Rituximab can reactivate hepatitis B and cause fulminant hepatitis; HBsAg and anti-HBc must be tested before starting, and carriers receive antiviral prophylaxis during treatment and for many months afterwards.
+
+@pruebas-tratamientos-farmacos|est|farmacos/rituximab-en-hematologia-no-oncologica/|al menos dos semanas antes
+Q: Un paciente con anemia hemolítica autoinmune va a recibir rituximab en un mes. Su médico de familia revisa el calendario vacunal. ¿Qué recomendación es correcta?
+= Poner las vacunas inactivadas al menos dos semanas antes y evitar las vivas durante la depleción de linfocitos B
+- Esperar a terminar el rituximab para vacunar, porque la respuesta será mejor
+- Administrar vacunas vivas atenuadas justo después de la primera dosis
+- No vacunar en ningún caso, porque el rituximab anula los anticuerpos previos
+X: El rituximab anula durante 6-12 meses la respuesta a las vacunas, por lo que las inactivadas deben ponerse al menos dos semanas antes; las vivas están contraindicadas mientras dure la depleción. Los anticuerpos frente a infecciones pasadas suelen mantenerse.
+q: A patient with autoimmune haemolytic anaemia is due to receive rituximab in a month. The GP reviews the vaccination schedule. Which recommendation is correct?
+= Give inactivated vaccines at least two weeks beforehand and avoid live vaccines during B-cell depletion
+- Wait until rituximab is finished to vaccinate, because the response will be better
+- Give live attenuated vaccines just after the first dose
+- Do not vaccinate at all, because rituximab abolishes pre-existing antibodies
+x: Rituximab abolishes vaccine responses for 6-12 months, so inactivated vaccines should be given at least two weeks beforehand; live vaccines are contraindicated while B-cell depletion lasts. Antibodies against past infections are usually maintained.
+
+@pruebas-tratamientos-farmacos|est|farmacos/rituximab-en-hematologia-no-oncologica/|solo o combinado con bendamustina
+Q: Mujer de 74 años con enfermedad por crioaglutininas y anemia sintomática pese a evitar el frío. ¿Qué tratamiento de base es el adecuado?
+= Rituximab, solo o combinado con bendamustina
+- Corticoides orales a dosis altas de forma prolongada
+- Esplenectomía como primera opción
+- Transfusiones periódicas de hematíes sin tratamiento específico
+X: En la enfermedad por crioaglutininas los corticoides no funcionan, y el rituximab, solo o combinado con bendamustina, es el tratamiento de base cuando hay anemia sintomática; el sutimlimab es otra opción autorizada desde 2022.
+q: A 74-year-old woman with cold agglutinin disease has symptomatic anaemia despite avoiding the cold. What is the appropriate disease-directed treatment?
+= Rituximab, alone or combined with bendamustine
+- Prolonged high-dose oral corticosteroids
+- Splenectomy as first choice
+- Regular red cell transfusions without specific treatment
+x: In cold agglutinin disease corticosteroids do not work, and rituximab, alone or with bendamustine, is the disease-directed treatment when anaemia is symptomatic; sutimlimab is another option licensed since 2022.
+
+@guias-historia|est|guias/guias-de-anemia-ferropenica-y-hierro/|endoscopias en varones y mujeres posmenopáusicas
+Q: Varón de 63 años con anemia microcítica y ferritina de 8 µg/L, sin síntomas digestivos. Según las guías BSG 2021 y AGA 2020, ¿qué estudio de la causa está indicado?
+= Gastroscopia y colonoscopia, además de serología de celiaquía
+- Ninguno; basta con hierro oral y revisar en un año
+- Solo una ecografía abdominal
+- Estudio de médula ósea con tinción de hierro
+X: En varones y mujeres posmenopáusicas con anemia ferropénica las guías exigen endoscopias (gastroscopia y colonoscopia) y serología de celiaquía en todos los adultos, porque puede ser la primera pista de un cáncer digestivo. No hay que tratar sin buscar la causa.
+q: A 63-year-old man has microcytic anaemia and a ferritin of 8 µg/L, with no gastrointestinal symptoms. According to the BSG 2021 and AGA 2020 guidelines, which investigation of the cause is indicated?
+= Gastroscopy and colonoscopy, plus coeliac serology
+- None; oral iron and a review in a year are sufficient
+- An abdominal ultrasound only
+- Bone marrow examination with iron staining
+x: In men and postmenopausal women with iron deficiency anaemia, guidelines require endoscopy (gastroscopy and colonoscopy) and coeliac serology in all adults, as it may be the first sign of gastrointestinal cancer. Treatment should not be given without looking for the cause.
+
+@guias-historia|est|guias/guias-de-anemia-ferropenica-y-hierro/|reduce la absorción de la siguiente
+Q: ¿Por qué las guías actuales recomiendan el hierro oral una vez al día o en días alternos en lugar de varias tomas diarias?
+= Porque cada toma eleva la hepcidina durante unas 24 horas y reduce la absorción de la siguiente
+- Porque el hierro oral se acumula en el hígado si se toma más de una vez al día
+- Porque las tomas repetidas producen hipofosfatemia grave
+- Porque el intestino solo absorbe hierro por la mañana
+X: Cada toma de hierro eleva la hepcidina unas 24 horas y reduce la absorción de la siguiente (Stoffel, 2017); las dosis repetidas en el mismo día no mejoran la absorción y aumentan los efectos digestivos. La hipofosfatemia es propia de la carboximaltosa férrica intravenosa.
+q: Why do current guidelines recommend oral iron once daily or on alternate days rather than several doses a day?
+= Because each dose raises hepcidin for about 24 hours and reduces absorption of the next
+- Because oral iron accumulates in the liver if taken more than once a day
+- Because repeated doses cause severe hypophosphataemia
+- Because the gut only absorbs iron in the morning
+x: Each iron dose raises hepcidin for about 24 hours and reduces absorption of the next (Stoffel, 2017); repeated doses on the same day do not improve absorption and increase gastrointestinal side effects. Hypophosphataemia is typical of intravenous ferric carboxymaltose.
+
+@guias-historia|est|guias/guias-de-anemia-ferropenica-y-hierro/|a veces prolongada y sintomática
+Q: Mujer de 35 años con enfermedad de Crohn recibe carboximaltosa férrica intravenosa y semanas después refiere cansancio intenso y dolor óseo. ¿Qué efecto adverso característico de este preparado debe sospecharse?
+= Hipofosfatemia, a veces prolongada y sintomática
+- Sobrecarga de hierro con ferritina mayor de 1.000 µg/L
+- Hiperpotasemia por liberación celular de potasio
+- Trombocitosis reactiva con trombosis venosa
+X: La carboximaltosa férrica produce con frecuencia hipofosfatemia, a veces prolongada y sintomática; en los ensayos PHOSPHARE afectó a cerca de tres cuartas partes de los pacientes, frente a menos del 10 % con derisomaltosa férrica.
+q: A 35-year-old woman with Crohn's disease receives intravenous ferric carboxymaltose and weeks later reports severe tiredness and bone pain. Which characteristic adverse effect of this preparation should be suspected?
+= Hypophosphataemia, sometimes prolonged and symptomatic
+- Iron overload with ferritin above 1,000 µg/L
+- Hyperkalaemia from cellular potassium release
+- Reactive thrombocytosis with venous thrombosis
+x: Ferric carboxymaltose frequently causes hypophosphataemia, sometimes prolonged and symptomatic; in the PHOSPHARE trials it affected about three quarters of patients, compared with under 10 % with ferric derisomaltose.

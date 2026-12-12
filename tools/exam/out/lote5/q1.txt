@@ -1,0 +1,699 @@
+@sangre-sintomas-urgencias|est|la-sangre/donar-sangre-plasma-y-medula/|sin empeorar la calidad de vida
+Q: ¿Qué mostró el ensayo INTERVAL al acortar el intervalo entre donaciones de sangre completa?
+= Se recogía más sangre sin empeorar la calidad de vida, pero aumentaban la ferritina baja y las exclusiones por hemoglobina
+- Se recogía más sangre sin ningún efecto sobre el hierro, por lo que se aconsejó donar cada mes
+- Empeoraba la función cognitiva a dos años, por lo que se prohibió acortar el intervalo
+- Disminuía la cantidad de sangre recogida porque muchos donantes abandonaban el programa
+X: INTERVAL, con unos 45.000 donantes, mostró más sangre recogida sin peor calidad de vida ni función cognitiva, pero con más ferritina baja, exclusiones por hemoglobina baja y cansancio. Por eso muchos servicios miden la ferritina en los donantes frecuentes.
+q: What did the INTERVAL trial show when the interval between whole blood donations was shortened?
+= More blood was collected without worse quality of life, but low ferritin and haemoglobin deferrals increased
+- More blood was collected with no effect on iron, so donating every month was recommended
+- Cognitive function worsened at two years, so shortening the interval was banned
+- The amount of blood collected fell because many donors left the programme
+x: INTERVAL, with about 45,000 donors, showed more blood collected without worse quality of life or cognitive function, but with more low ferritin, low-haemoglobin deferrals and tiredness. That is why many services measure ferritin in frequent donors.
+
+@sangre-sintomas-urgencias|est|la-sangre/donar-sangre-plasma-y-medula/|más fallo de injerto con médula
+Q: En el ensayo BMT CTN 0201 con donantes no emparentados, ¿qué diferencia hubo entre los progenitores de sangre periférica y la médula ósea?
+= Supervivencia similar, con más EICR crónica con sangre periférica y más fallo de injerto con médula
+- Mejor supervivencia con sangre periférica y menos EICR crónica que con médula ósea
+- Mejor supervivencia con médula ósea y menos fallo de injerto que con sangre periférica
+- Supervivencia similar, con más fallo de injerto con sangre periférica y más EICR crónica con médula
+X: El ensayo de Anasetti (2012) mostró supervivencia similar con ambas fuentes, con más enfermedad injerto contra receptor crónica con sangre periférica y más fallo de injerto con médula. Por eso el equipo elige la fuente según el paciente.
+q: In the BMT CTN 0201 trial with unrelated donors, what difference was seen between peripheral blood stem cells and bone marrow?
+= Similar survival, with more chronic GVHD with peripheral blood and more graft failure with marrow
+- Better survival with peripheral blood and less chronic GVHD than with bone marrow
+- Better survival with bone marrow and less graft failure than with peripheral blood
+- Similar survival, with more graft failure with peripheral blood and more chronic GVHD with marrow
+x: Anasetti's trial (2012) showed similar survival with both sources, with more chronic graft-versus-host disease with peripheral blood and more graft failure with marrow. The transplant team therefore chooses the source for each patient.
+
+@sangre-sintomas-urgencias|est|sintomas/hemoglobina-o-hematocrito-altos/|si el hematocrito supera el 54
+Q: Hombre de 48 años en tratamiento con testosterona por hipogonadismo, asintomático, con hematocrito del 56 % confirmado en dos análisis con buena hidratación. ¿Cuál es la actitud más adecuada?
+= Revisar la testosterona con quien la prescribe, ya que la Endocrine Society aconseja suspenderla por encima del 54 %
+- Iniciar aspirina a dosis bajas y mantener la testosterona sin cambios, porque la eritrocitosis es esperable
+- Derivar de forma urgente a hematología para iniciar hidroxiurea por sospecha de policitemia vera
+- Programar sangrías periódicas para mantener el hematocrito por debajo del 45 % sin tocar el tratamiento
+X: La testosterona es una causa frecuente y fácil de corregir de eritrocitosis; la guía de la Endocrine Society aconseja suspenderla si el hematocrito supera el 54 %. En la eritrocitosis secundaria lo prioritario es tratar la causa, y el objetivo del 45 % con sangrías es propio de la policitemia vera.
+q: A 48-year-old man on testosterone for hypogonadism, asymptomatic, has a haematocrit of 56 % confirmed on two well-hydrated samples. What is the most appropriate approach?
+= Review the testosterone with the prescriber, as the Endocrine Society advises stopping it above 54 %
+- Start low-dose aspirin and continue testosterone unchanged, as erythrocytosis is expected
+- Refer urgently to haematology to start hydroxyurea for suspected polycythaemia vera
+- Schedule regular venesections to keep the haematocrit below 45 % without changing treatment
+x: Testosterone is a common and easily corrected cause of erythrocytosis; the Endocrine Society guideline advises stopping it if the haematocrit exceeds 54 %. In secondary erythrocytosis the priority is to treat the cause, and the 45 % target with venesection belongs to polycythaemia vera.
+
+@sangre-sintomas-urgencias|est|sintomas/hemoglobina-o-hematocrito-altos/|Baja: orienta a policitemia vera
+Q: En el estudio de una eritrocitosis persistente, ¿cómo se interpreta la eritropoyetina sérica?
+= Baja orienta a policitemia vera; normal o alta, a causa secundaria, aunque una EPO normal no la descarta
+- Alta orienta a policitemia vera; baja, a hipoxia crónica por tabaco o apnea del sueño
+- Normal descarta por completo la policitemia vera y evita estudiar la mutación JAK2
+- No aporta información y solo se pide si la biopsia de médula ósea es dudosa
+X: En la policitemia vera la médula produce hematíes sin necesitar EPO, por lo que esta suele estar baja; en las causas secundarias es normal o alta. Una EPO normal no excluye la policitemia vera, por eso se estudia también JAK2 V617F.
+q: When investigating persistent erythrocytosis, how is serum erythropoietin interpreted?
+= Low points to polycythaemia vera; normal or high to a secondary cause, although a normal EPO does not rule it out
+- High points to polycythaemia vera; low points to chronic hypoxia from smoking or sleep apnoea
+- Normal completely rules out polycythaemia vera and avoids JAK2 mutation testing
+- It adds no information and is only requested if the bone marrow biopsy is equivocal
+x: In polycythaemia vera the marrow makes red cells without needing EPO, so EPO is usually low; in secondary causes it is normal or high. A normal EPO does not exclude polycythaemia vera, which is why JAK2 V617F is also tested.
+
+@sangre-sintomas-urgencias|est|sintomas/hemoglobina-o-hematocrito-altos/|por debajo del 45
+Q: Mujer de 63 años con policitemia vera JAK2 V617F positiva recién diagnosticada. Según el ensayo CYTO-PV, ¿qué objetivo de hematocrito se debe mantener con sangrías?
+= Por debajo del 45 %, porque reduce las muertes cardiovasculares y las trombosis graves
+- Entre el 45 y el 50 %, porque un objetivo más bajo aumenta la ferropenia sin beneficio
+- Por debajo del 52 %, que es el umbral que la BSH propone para empezar a estudiar
+- Por debajo del 55 %, ya que solo por encima de esa cifra aparece hiperviscosidad
+X: CYTO-PV (NEJM, 2013) demostró que mantener el hematocrito por debajo del 45 % reduce de forma importante las muertes cardiovasculares y las trombosis graves frente a un objetivo de 45-50 %. El 52 % es el umbral de estudio de la BSH en hombres, no un objetivo terapéutico.
+q: A 63-year-old woman has newly diagnosed JAK2 V617F-positive polycythaemia vera. According to the CYTO-PV trial, what haematocrit target should be maintained with venesection?
+= Below 45 %, because it reduces cardiovascular deaths and major thrombosis
+- Between 45 and 50 %, because a lower target increases iron deficiency without benefit
+- Below 52 %, which is the threshold the BSH proposes for starting investigations
+- Below 55 %, since hyperviscosity only appears above that level
+x: CYTO-PV (NEJM, 2013) showed that keeping the haematocrit below 45 % markedly reduces cardiovascular deaths and major thrombosis compared with a 45-50 % target. 52 % is the BSH investigation threshold in men, not a treatment target.
+
+@anemias|lab|enfermedades/enfermedad-por-crioaglutininas/|desde la extracción hasta separar el suero
+Q: El laboratorio recibe una petición de crioaglutininas por sospecha de enfermedad por crioaglutininas. ¿Cómo debe manejarse la muestra?
+= Mantenerla a 37 °C desde la extracción hasta separar el suero
+- Refrigerarla a 4 °C de inmediato para conservar el anticuerpo IgM
+- Dejarla a temperatura ambiente varias horas para que se separe el suero
+- Congelar la sangre total antes de enviarla para evitar la hemólisis
+X: Si la muestra se enfría, la IgM se queda pegada a los hematíes del tubo y el título sale falsamente bajo; por eso se mantiene a 37 °C hasta separar el suero. Refrigerarla, la opción más tentadora, es precisamente lo que la ficha indica no hacer.
+q: The laboratory receives a request for cold agglutinins in suspected cold agglutinin disease. How should the sample be handled?
+= Keep it at 37 °C from venepuncture until the serum is separated
+- Refrigerate it at 4 °C immediately to preserve the IgM antibody
+- Leave it at room temperature for several hours so the serum separates
+- Freeze the whole blood before sending it to avoid haemolysis
+x: If the sample cools, the IgM stays bound to the red cells in the tube and the titre is falsely low; it is therefore kept at 37 °C until the serum is separated. Refrigerating it, the most tempting option, is exactly what should not be done.
+
+@anemias|est|enfermedades/enfermedad-por-crioaglutininas/|la destrucción ocurre en el hígado
+Q: Mujer de 74 años con anemia, acrocianosis en invierno, Coombs directo positivo para C3d e IgG negativa, y crioaglutininas a título 1/512. ¿Por qué no está indicada la esplenectomía?
+= Porque la destrucción de los hematíes recubiertos de C3b ocurre sobre todo en el hígado
+- Porque la hemólisis es siempre intravascular y el bazo no participa
+- Porque el bazo está siempre muy aumentado y la cirugía tiene un riesgo prohibitivo
+- Porque la esplenectomía solo está contraindicada mientras se toman corticoides
+X: En la enfermedad por crioaglutininas los macrófagos del hígado reconocen el C3b y destruyen los hematíes (hemólisis extravascular), por lo que la esplenectomía no sirve. La hemólisis intravascular solo aparece cuando la activación del complemento es intensa.
+q: A 74-year-old woman has anaemia, acrocyanosis in winter, a direct Coombs test positive for C3d and negative for IgG, and cold agglutinins at a titre of 1/512. Why is splenectomy not indicated?
+= Because C3b-coated red cells are destroyed mainly in the liver
+- Because the haemolysis is always intravascular and the spleen is not involved
+- Because the spleen is always very enlarged and surgery carries a prohibitive risk
+- Because splenectomy is only contraindicated while corticosteroids are being taken
+x: In cold agglutinin disease liver macrophages recognise C3b and destroy the red cells (extravascular haemolysis), so splenectomy does not help. Intravascular haemolysis only occurs when complement activation is intense.
+
+@anemias|est|enfermedades/enfermedad-por-crioaglutininas/|el efecto desaparece al suspenderlo
+Q: ¿Qué característica del sutimlimab en la enfermedad por crioaglutininas es correcta?
+= Bloquea C1s de la vía clásica, sube la hemoglobina en semanas y su efecto desaparece al suspenderlo
+- Elimina el clon B de la médula y logra remisiones duraderas tras pocas dosis
+- Mejora de forma notable la acrocianosis aunque apenas modifica la hemoglobina
+- Se administra por vía oral a diario y no requiere vacunación previa
+X: El sutimlimab es un anti-C1s que sube la hemoglobina unos 2,5 g/dL en semanas, pero no actúa sobre el clon B, su efecto desaparece al suspenderlo y no mejora la acrocianosis. Se da por vía intravenosa cada dos semanas con vacunación previa frente a bacterias encapsuladas.
+q: Which feature of sutimlimab in cold agglutinin disease is correct?
+= It blocks C1s of the classical pathway, raises haemoglobin within weeks and its effect wears off when stopped
+- It eliminates the marrow B-cell clone and achieves lasting remissions after a few doses
+- It markedly improves acrocyanosis although it barely changes haemoglobin
+- It is taken orally every day and requires no prior vaccination
+x: Sutimlimab is an anti-C1s antibody that raises haemoglobin by about 2.5 g/dL within weeks, but it does not act on the B-cell clone, its effect wears off when stopped and it does not improve acrocyanosis. It is given intravenously every two weeks after vaccination against encapsulated bacteria.
+
+@citopenias|est|enfermedades/leucocitosis-y-reaccion-leucemoide/|Se normaliza al tratar la causa
+Q: Hombre de 70 años ingresado por neumonía grave con leucocitos de 62 × 10⁹/L, neutrófilos maduros y cayados con granulaciones tóxicas, basófilos normales y bazo no palpable. ¿Qué es lo más probable?
+= Una reacción leucemoide, que se normaliza al tratar la causa
+- Una leucemia mieloide crónica, que exige iniciar un inhibidor de tirosina cinasa
+- Una hiperleucocitosis por leucemia aguda, que requiere leucoaféresis inmediata
+- Una seudoleucocitosis por crioglobulinas, que se corrige calentando la muestra
+X: Una leucocitosis reactiva intensa con causa evidente, neutrófilos maduros con granulaciones tóxicas, basófilos normales y bazo normal orienta a reacción leucemoide, que se normaliza al tratar la causa. La leucemia mieloide crónica suele tener basofilia, pico de mielocitos y esplenomegalia.
+q: A 70-year-old man admitted with severe pneumonia has a white cell count of 62 × 10⁹/L, mature and band neutrophils with toxic granulation, normal basophils and no palpable spleen. What is most likely?
+= A leukaemoid reaction, which resolves when the cause is treated
+- Chronic myeloid leukaemia, requiring a tyrosine kinase inhibitor
+- Hyperleucocytosis from acute leukaemia, requiring immediate leukapheresis
+- Pseudoleucocytosis from cryoglobulins, corrected by warming the sample
+x: Marked reactive leucocytosis with an obvious cause, mature neutrophils with toxic granulation, normal basophils and a normal spleen point to a leukaemoid reaction, which resolves when the cause is treated. Chronic myeloid leukaemia usually shows basophilia, a myelocyte peak and splenomegaly.
+
+@citopenias|lab|enfermedades/leucocitosis-y-reaccion-leucemoide/|agregados de plaquetas
+Q: Un analizador hematológico informa una leucocitosis inesperada en un paciente asintomático. ¿Qué causa de falsa leucocitosis debe buscar el técnico en el frotis?
+= Agregados de plaquetas, eritroblastos o crioglobulinas contados como leucocitos
+- Esquistocitos contados como leucocitos por su pequeño tamaño
+- Reticulocitos contados como linfocitos por su contenido en ARN
+- Hematíes falciformes contados como neutrófilos en banda
+X: Los analizadores pueden contar como leucocitos los eritroblastos, los agregados de plaquetas o las crioglobulinas; el frotis de sangre periférica lo aclara. La ficha no menciona los esquistocitos como causa de falsa leucocitosis.
+q: A haematology analyser reports unexpected leucocytosis in an asymptomatic patient. Which cause of false leucocytosis should the scientist look for on the blood film?
+= Platelet clumps, nucleated red cells or cryoglobulins counted as white cells
+- Schistocytes counted as white cells because of their small size
+- Reticulocytes counted as lymphocytes because of their RNA content
+- Sickle cells counted as band neutrophils
+x: Analysers can count nucleated red cells, platelet clumps or cryoglobulins as white cells; the peripheral blood film clarifies this. The leaflet does not list schistocytes as a cause of false leucocytosis.
+
+@citopenias|est|enfermedades/leucocitosis-y-reaccion-leucemoide/|elevan neutrófilos y bajan linfocitos
+Q: Mujer de 66 años con polimialgia reumática que empezó prednisona hace tres semanas; ahora tiene leucocitos de 14 × 10⁹/L con neutrofilia, linfocitos y eosinófilos bajos y frotis normal. ¿Cómo se interpreta?
+= Es un efecto esperable de los corticoides, que elevan neutrófilos y bajan linfocitos y eosinófilos
+- Sugiere una infección bacteriana oculta y obliga a iniciar antibióticos de forma empírica
+- Indica una neoplasia mieloproliferativa y requiere estudiar BCR::ABL1 de forma preferente
+- Es una reacción leucoeritroblástica que exige aspirado de médula ósea
+X: Los corticoides despegan los neutrófilos del pool marginal y elevan su cifra durante semanas, a la vez que bajan linfocitos y eosinófilos. Con una causa evidente y frotis normal se controla en primaria; no se dan antibióticos para bajar los leucocitos sin infección.
+q: A 66-year-old woman with polymyalgia rheumatica started prednisolone three weeks ago; she now has a white cell count of 14 × 10⁹/L with neutrophilia, low lymphocytes and eosinophils and a normal blood film. How should this be interpreted?
+= It is an expected effect of corticosteroids, which raise neutrophils and lower lymphocytes and eosinophils
+- It suggests occult bacterial infection and requires empirical antibiotics
+- It indicates a myeloproliferative neoplasm and requires urgent BCR::ABL1 testing
+- It is a leucoerythroblastic reaction requiring bone marrow aspiration
+x: Corticosteroids release neutrophils from the marginal pool and raise their count for weeks, while lowering lymphocytes and eosinophils. With an obvious cause and a normal film it can be monitored in primary care; antibiotics are not given to lower white cells without infection.
+
+@plaquetas|est|hemostasia/purpura-trombotica-trombocitopenica/|no se transfunden plaquetas
+Q: Acude a urgencias una mujer de 34 años con petequias, confusión fluctuante, hemoglobina de 8 g/dL, plaquetas de 12 × 10⁹/L, esquistocitos, LDH muy alta y TP y TTPa normales. ¿Qué medida debe evitarse salvo hemorragia con riesgo vital?
+= Transfundir plaquetas, porque pueden alimentar los microtrombos
+- Iniciar recambio plasmático antes de conocer la actividad de ADAMTS13
+- Administrar corticoides junto con el recambio plasmático
+- Extraer una muestra para ADAMTS13 antes de cualquier plasma
+X: El cuadro sugiere una PTT, una urgencia en la que no se transfunden plaquetas salvo hemorragia con riesgo vital o procedimiento imprescindible, porque pueden alimentar los microtrombos. El recambio plasmático no debe retrasarse a la espera de ADAMTS13.
+q: A 34-year-old woman attends the emergency department with petechiae, fluctuating confusion, haemoglobin 8 g/dL, platelets 12 × 10⁹/L, schistocytes, very high LDH and normal PT and APTT. Which measure should be avoided unless there is life-threatening bleeding?
+= Platelet transfusion, because it may fuel the microthrombi
+- Starting plasma exchange before the ADAMTS13 activity is known
+- Giving corticosteroids together with plasma exchange
+- Taking a sample for ADAMTS13 before any plasma is given
+x: The picture suggests TTP, an emergency in which platelets are not transfused except for life-threatening bleeding or an essential procedure, because they may fuel the microthrombi. Plasma exchange should not be delayed while awaiting ADAMTS13.
+
+@plaquetas|lab|hemostasia/purpura-trombotica-trombocitopenica/|antes del primer recambio plasmático
+Q: Ante una sospecha de PTT, ¿cuándo debe extraerse la muestra para medir la actividad de ADAMTS13?
+= Antes del primer recambio plasmático o de cualquier transfusión de plasma
+- Tras el tercer recambio plasmático, cuando la cifra de plaquetas ya se ha estabilizado
+- Solo cuando el paciente alcanza la respuesta clínica, para confirmar la remisión
+- En cualquier momento, porque el plasma donado no modifica el resultado de la prueba
+X: El plasma donado aporta ADAMTS13 y falsearía el resultado, por eso la muestra se obtiene antes del primer recambio o de cualquier transfusión de plasma. El tratamiento, sin embargo, no espera al resultado si la sospecha es alta.
+q: When TTP is suspected, when should the sample for ADAMTS13 activity be taken?
+= Before the first plasma exchange or any plasma transfusion
+- After the third plasma exchange, once the platelet count has stabilised
+- Only when the patient reaches clinical response, to confirm remission
+- At any time, because donor plasma does not alter the test result
+x: Donor plasma supplies ADAMTS13 and would distort the result, so the sample is taken before the first exchange or any plasma transfusion. Treatment, however, does not wait for the result if suspicion is high.
+
+@plaquetas|est|hemostasia/purpura-trombotica-trombocitopenica/|dominio A1 del factor de von Willebrand
+Q: ¿Cuál es el mecanismo de acción del caplacizumab en la PTT inmune y su efecto adverso principal?
+= Bloquea el dominio A1 del factor de von Willebrand, impide que capte plaquetas y causa sangrado mucocutáneo
+- Elimina los linfocitos B productores del anticuerpo y causa reacciones a la infusión
+- Aporta ADAMTS13 recombinante y causa hipocalcemia por el citrato
+- Inhibe la vía clásica del complemento y aumenta las infecciones por bacterias encapsuladas
+X: El caplacizumab es un nanoanticuerpo contra el dominio A1 del factor de von Willebrand que impide la captación de plaquetas; su riesgo principal es el sangrado mucocutáneo (epistaxis, encías). Eliminar linfocitos B es el mecanismo del rituximab.
+q: What is the mechanism of action of caplacizumab in immune TTP and its main adverse effect?
+= It blocks the A1 domain of von Willebrand factor, prevents platelet capture and causes mucocutaneous bleeding
+- It depletes the B cells producing the antibody and causes infusion reactions
+- It supplies recombinant ADAMTS13 and causes hypocalcaemia from citrate
+- It inhibits the classical complement pathway and increases infections with encapsulated bacteria
+x: Caplacizumab is a nanobody against the A1 domain of von Willebrand factor that prevents platelet capture; its main risk is mucocutaneous bleeding (nosebleeds, gums). B-cell depletion is the mechanism of rituximab.
+
+@trombosis|est|hemostasia/enfermedad-tromboembolica-venosa-vision-general/|un resultado normal descarta la ETV con seguridad
+Q: Mujer de 41 años con dolor en la pantorrilla tras un partido de tenis; la escala de Wells indica probabilidad baja y el dímero D es normal. ¿Cuál es la conclusión correcta?
+= La TVP queda descartada con seguridad y no es necesaria una prueba de imagen
+- Debe hacerse ecografía de compresión igualmente, porque el dímero D no descarta nada
+- Debe iniciarse anticoagulación empírica durante tres meses por precaución
+- Debe solicitarse un estudio de trombofilia para completar la valoración
+X: Con probabilidad clínica no alta, un dímero D normal descarta la ETV con seguridad. Lo que no sirve es lo contrario: un dímero D alto no confirma la trombosis, y el estudio de trombofilia no está indicado de forma sistemática.
+q: A 41-year-old woman has calf pain after a tennis match; the Wells score indicates low probability and the D-dimer is normal. What is the correct conclusion?
+= DVT is safely ruled out and imaging is not needed
+- Compression ultrasound should be done anyway, as D-dimer rules nothing out
+- Empirical anticoagulation should be started for three months as a precaution
+- Thrombophilia testing should be requested to complete the assessment
+x: With a clinical probability that is not high, a normal D-dimer safely rules out VTE. The reverse does not apply: a raised D-dimer does not confirm thrombosis, and thrombophilia testing is not routinely indicated.
+
+@trombosis|lab|hemostasia/enfermedad-tromboembolica-venosa-vision-general/|no pedir estudios de trombofilia en fase aguda
+Q: Un paciente ingresado por una embolia pulmonar hace dos días, ya anticoagulado, recibe una petición de estudio completo de trombofilia. ¿Qué debe comentar el laboratorio al clínico?
+= Que no conviene pedirlo en fase aguda ni con anticoagulación, porque los resultados no son fiables
+- Que es obligatorio en toda ETV y debe procesarse de inmediato con la muestra disponible
+- Que solo es válido si se extrae en las primeras 24 horas, antes de cualquier heparina
+- Que puede hacerse sin restricciones porque los anticoagulantes no alteran ninguna prueba
+X: La ficha recomienda no pedir estudios de trombofilia en fase aguda o con anticoagulación, y reservarlos para casos seleccionados. Tampoco es una prueba sistemática en toda ETV.
+q: A patient admitted two days ago with a pulmonary embolism, already anticoagulated, has a request for a full thrombophilia screen. What should the laboratory advise the clinician?
+= It should not be requested in the acute phase or on anticoagulation, because the results are unreliable
+- It is mandatory in all VTE and must be processed immediately with the available sample
+- It is only valid if taken within the first 24 hours, before any heparin
+- It can be done without restriction because anticoagulants do not affect any test
+x: The leaflet advises against thrombophilia testing in the acute phase or on anticoagulation, reserving it for selected cases. Nor is it a routine test in all VTE.
+
+@trombosis|est|hemostasia/enfermedad-tromboembolica-venosa-vision-general/|Síndrome antifosfolípido triple positivo
+Q: Hombre de 45 años con una TVP proximal no provocada en el que se confirma un síndrome antifosfolípido triple positivo. ¿Qué anticoagulante es el adecuado a largo plazo?
+= Un antagonista de la vitamina K con INR objetivo de 2-3
+- Apixabán, por ser el anticoagulante de primera elección en la mayoría de las ETV
+- Rivaroxabán, porque puede iniciarse sin heparina desde el primer día
+- Aspirina a dosis bajas, porque los trombos venosos son ricos en plaquetas
+X: Los ACOD no se recomiendan en el síndrome antifosfolípido de alto riesgo; en el triple positivo se usan antagonistas de la vitamina K con INR 2-3. Los trombos venosos son ricos en fibrina, por eso se tratan con anticoagulantes y no con antiagregantes.
+q: A 45-year-old man with an unprovoked proximal DVT is confirmed to have triple-positive antiphospholipid syndrome. Which long-term anticoagulant is appropriate?
+= A vitamin K antagonist with a target INR of 2-3
+- Apixaban, as it is the first-choice anticoagulant in most VTE
+- Rivaroxaban, because it can be started without heparin from day one
+- Low-dose aspirin, because venous thrombi are rich in platelets
+x: DOACs are not recommended in high-risk antiphospholipid syndrome; in triple-positive disease vitamin K antagonists are used with an INR of 2-3. Venous thrombi are rich in fibrin, which is why they are treated with anticoagulants rather than antiplatelets.
+
+@trombosis|est|hemostasia/trombosis-y-embarazo/|al menos 6 semanas tras el parto
+Q: Gestante de 30 semanas con una trombosis venosa profunda iliofemoral izquierda confirmada por ecografía. ¿Cuál es el tratamiento recomendado?
+= Heparina de bajo peso molecular el resto del embarazo y al menos 6 semanas tras el parto, con un mínimo de 3 meses
+- Un anticoagulante oral directo hasta el parto y heparina después durante la lactancia
+- Warfarina hasta la semana 36 y después heparina no fraccionada hasta el parto
+- Heparina de bajo peso molecular solo hasta el parto, ya que el riesgo desaparece al dar a luz
+X: La HBPM no atraviesa la placenta y se mantiene el resto del embarazo y al menos 6 semanas tras el parto, con un mínimo de 3 meses en total. El riesgo es máximo precisamente en las 6 semanas del puerperio, y los ACOD están contraindicados en el embarazo.
+q: A woman at 30 weeks' gestation has a left iliofemoral deep vein thrombosis confirmed on ultrasound. What is the recommended treatment?
+= Low-molecular-weight heparin for the rest of pregnancy and at least 6 weeks after delivery, with a minimum of 3 months
+- A direct oral anticoagulant until delivery and heparin afterwards while breastfeeding
+- Warfarin until 36 weeks and then unfractionated heparin until delivery
+- Low-molecular-weight heparin only until delivery, as the risk disappears after giving birth
+x: LMWH does not cross the placenta and is continued for the rest of pregnancy and at least 6 weeks after delivery, with a minimum of 3 months in total. The risk is actually highest in the 6 weeks after birth, and DOACs are contraindicated in pregnancy.
+
+@trombosis|lab|hemostasia/trombosis-y-embarazo/|no se pone la siguiente dosis
+Q: La matrona enseña la autoinyección de heparina de bajo peso molecular a dosis terapéutica a una gestante con trombosis. ¿Qué debe hacer la paciente si el parto empieza de forma espontánea?
+= No ponerse la siguiente dosis y avisar de que usa heparina al llegar al hospital
+- Ponerse una dosis doble antes de salir para estar protegida durante el parto
+- Mantener la pauta habitual, porque la heparina no influye en la anestesia epidural
+- Tomar un comprimido de aspirina para sustituir la dosis que coincide con el parto
+X: Si el parto empieza de forma espontánea, la mujer no se pone la siguiente dosis y avisa al llegar, para que la epidural sea segura. En el parto planificado se suspende unas 24 horas antes con dosis terapéutica y unas 12 horas con dosis profiláctica.
+q: The midwife teaches a pregnant woman with thrombosis to self-inject treatment-dose low-molecular-weight heparin. What should she do if labour starts spontaneously?
+= Not give the next dose and tell staff she is on heparin when she arrives at hospital
+- Give a double dose before leaving so she is protected during labour
+- Continue the usual schedule, because heparin does not affect epidural anaesthesia
+- Take an aspirin tablet to replace the dose that coincides with labour
+x: If labour starts spontaneously, the woman does not give the next dose and tells staff on arrival, so that an epidural can be given safely. In planned delivery it is stopped about 24 hours before with a treatment dose and about 12 hours with a prophylactic dose.
+
+@trombosis|est|hemostasia/trombosis-y-embarazo/|embriopatía entre las semanas 6 y 12
+Q: Mujer de 31 años anticoagulada con acenocumarol por una trombosis previa que desea quedarse embarazada. ¿Qué se le debe recomendar?
+= Cambiar a heparina antes de la semana 6, porque la antivitamina K causa embriopatía entre las semanas 6 y 12
+- Pasar a un anticoagulante oral directo, que es seguro durante todo el embarazo
+- Mantener el acenocumarol todo el embarazo y cambiar a heparina solo para el parto
+- Suspender cualquier anticoagulante al confirmar el embarazo, porque la gestación protege de la trombosis
+X: Las antivitaminas K deben evitarse por la embriopatía entre las semanas 6 y 12 y el riesgo de sangrado fetal, por lo que se cambian por heparina antes de la semana 6. Los ACOD están contraindicados porque pasan la placenta.
+q: A 31-year-old woman anticoagulated with acenocoumarol for a previous thrombosis wishes to become pregnant. What should she be advised?
+= Switch to heparin before week 6, because vitamin K antagonists cause embryopathy between weeks 6 and 12
+- Switch to a direct oral anticoagulant, which is safe throughout pregnancy
+- Continue acenocoumarol throughout pregnancy and switch to heparin only for delivery
+- Stop all anticoagulation once pregnancy is confirmed, as pregnancy protects against thrombosis
+x: Vitamin K antagonists should be avoided because of embryopathy between weeks 6 and 12 and the risk of fetal bleeding, so they are replaced by heparin before week 6. DOACs are contraindicated because they cross the placenta.
+
+@pruebas-tratamientos-farmacos|lab|pruebas/anticoagulante-lupico-y-anticuerpos-antifosfolipido/|doble centrifugación
+Q: ¿Qué error preanalítico puede dar un falso negativo del anticoagulante lúpico y cómo se evita?
+= Dejar plaquetas residuales en el plasma, que neutralizan el anticoagulante lúpico; se evita con doble centrifugación
+- Extraer la muestra en tubo de suero, que activa el anticoagulante lúpico; se evita con tubo de EDTA
+- Procesar la muestra demasiado rápido; se evita dejándola 24 horas a temperatura ambiente
+- Llenar el tubo de citrato por completo; se evita dejando un tercio del tubo vacío
+X: Las plaquetas residuales aportan fosfolípidos que neutralizan el anticoagulante lúpico; por eso se recomienda tubo de citrato lleno, doble centrifugación y procesado rápido o congelación correcta. Un tubo mal llenado es, al contrario, un error.
+q: Which pre-analytical error can cause a false-negative lupus anticoagulant result, and how is it avoided?
+= Residual platelets left in the plasma, which neutralise the lupus anticoagulant; avoided by double centrifugation
+- Collecting the sample in a serum tube, which activates the lupus anticoagulant; avoided with an EDTA tube
+- Processing the sample too quickly; avoided by leaving it 24 hours at room temperature
+- Filling the citrate tube completely; avoided by leaving a third of the tube empty
+x: Residual platelets supply phospholipid that neutralises the lupus anticoagulant; a fully filled citrate tube, double centrifugation and rapid processing or correct freezing are therefore recommended. An underfilled tube is, on the contrary, an error.
+
+@pruebas-tratamientos-farmacos|est|pruebas/anticoagulante-lupico-y-anticuerpos-antifosfolipido/|debe confirmarse al menos 12 semanas después
+Q: Mujer de 32 años con una TVP no provocada a la que se detecta un anticoagulante lúpico positivo en una única determinación. ¿Qué se debe hacer antes de diagnosticar un síndrome antifosfolípido?
+= Repetir el estudio al menos 12 semanas después para confirmar que es persistente
+- Diagnosticar ya el síndrome antifosfolípido, porque el anticoagulante lúpico es el marcador más específico
+- Repetir el estudio a los 7 días para descartar un error de laboratorio
+- Solicitar anticuerpos IgA, que son imprescindibles para confirmar el diagnóstico
+X: Los anticuerpos antifosfolípido aparecen de forma transitoria en infecciones, con fármacos y en la inflamación, por lo que cualquier positivo debe confirmarse al menos 12 semanas después. Los anticuerpos IgA no forman parte de los criterios.
+q: A 32-year-old woman with an unprovoked DVT has a positive lupus anticoagulant on a single test. What should be done before diagnosing antiphospholipid syndrome?
+= Repeat the testing at least 12 weeks later to confirm it is persistent
+- Diagnose antiphospholipid syndrome now, as lupus anticoagulant is the most specific marker
+- Repeat the testing after 7 days to rule out a laboratory error
+- Request IgA antibodies, which are essential to confirm the diagnosis
+x: Antiphospholipid antibodies appear transiently with infections, drugs and inflammation, so any positive result must be confirmed at least 12 weeks later. IgA antibodies are not part of the criteria.
+
+@pruebas-tratamientos-farmacos|est|pruebas/anticoagulante-lupico-y-anticuerpos-antifosfolipido/|los inmunoensayos no se afectan
+Q: Hombre de 55 años en tratamiento con rivaroxabán tras una trombosis, con un dRVVT positivo. ¿Cómo debe interpretarse?
+= Puede ser un falso positivo por el ACOD; la anticardiolipina y la anti-β2-glicoproteína I no se alteran
+- Confirma un anticoagulante lúpico, porque el rivaroxabán no interfiere en el dRVVT
+- Indica una hemofilia adquirida y obliga a derivar de forma urgente
+- Invalida también la anticardiolipina, que deberá repetirse sin anticoagulación
+X: Los ACOD causan falsos positivos frecuentes del anticoagulante lúpico, sobre todo en el dRVVT con rivaroxabán y dabigatrán; los inmunoensayos no se afectan y pueden medirse en cualquier momento. Se recomienda no estudiar con ACOD o usar adsorbentes en el laboratorio.
+q: A 55-year-old man on rivaroxaban after a thrombosis has a positive dRVVT. How should this be interpreted?
+= It may be a false positive due to the DOAC; anticardiolipin and anti-β2-glycoprotein I are unaffected
+- It confirms lupus anticoagulant, because rivaroxaban does not interfere with the dRVVT
+- It indicates acquired haemophilia and requires urgent referral
+- It also invalidates anticardiolipin testing, which must be repeated off anticoagulation
+x: DOACs frequently cause false-positive lupus anticoagulant results, especially in the dRVVT with rivaroxaban and dabigatran; immunoassays are unaffected and can be measured at any time. Testing on a DOAC should be avoided, or DOAC adsorbents used in the laboratory.
+
+@leucemias|est|oncologia/leucemia-mieloide-cronica/|Protege frente a la progresión
+Q: Varón de 52 años con leucemia mieloide crónica en fase crónica tratado con imatinib; a los 12 meses su BCR::ABL1 en escala internacional es del 0,08 %. ¿Cómo se interpreta?
+= Ha alcanzado la respuesta molecular mayor, que protege frente a la progresión y es óptima a los 12 meses
+- Es un fracaso del tratamiento, porque a los 12 meses el tránscrito debería ser indetectable
+- Cumple ya los criterios para suspender el imatinib e intentar una remisión sin tratamiento
+- Indica resistencia y obliga a buscar la mutación T315I antes de cambiar de fármaco
+X: Un BCR::ABL1 ≤ 0,1 % es la respuesta molecular mayor (MR3); con ella el riesgo de fase blástica es mínimo, y alcanzarla a los 12 meses se considera respuesta óptima. Para suspender el ITC hacen falta respuesta profunda (MR4 o mejor) mantenida al menos 2 años y 4-5 años de tratamiento.
+q: A 52-year-old man with chronic-phase chronic myeloid leukaemia on imatinib has a BCR::ABL1 of 0.08 % on the international scale at 12 months. How is this interpreted?
+= He has achieved major molecular response, which protects against progression and is optimal at 12 months
+- It is treatment failure, because the transcript should be undetectable at 12 months
+- He already meets the criteria to stop imatinib and attempt treatment-free remission
+- It indicates resistance and requires testing for the T315I mutation before switching drug
+x: A BCR::ABL1 ≤ 0.1 % is major molecular response (MR3); with it the risk of blast phase is minimal, and reaching it at 12 months is considered an optimal response. Stopping the TKI requires deep response (MR4 or better) sustained for at least 2 years and 4-5 years of treatment.
+
+@leucemias|est|oncologia/leucemia-mieloide-cronica/|mantenida durante al menos 2 años
+Q: ¿Cuál de estos requisitos forma parte de los criterios ELN para intentar suspender el inhibidor de tirosina cinasa en la leucemia mieloide crónica?
+= Respuesta molecular profunda (MR4 o mejor) mantenida durante al menos 2 años
+- Respuesta molecular mayor alcanzada en algún momento, aunque sea durante pocos meses
+- Al menos 12 meses de tratamiento con un inhibidor de segunda generación
+- Antecedente de resistencia a imatinib resuelta con un segundo inhibidor
+X: ELN exige fase crónica sin resistencia previa, tránscrito típico, al menos 4-5 años de tratamiento y respuesta profunda (MR4 o mejor) mantenida al menos 2 años, con PCR mensual los primeros 6 meses. La respuesta molecular mayor aislada no basta.
+q: Which of these requirements is part of the ELN criteria for attempting to stop the tyrosine kinase inhibitor in chronic myeloid leukaemia?
+= Deep molecular response (MR4 or better) sustained for at least 2 years
+- Major molecular response achieved at some point, even if only for a few months
+- At least 12 months of treatment with a second-generation inhibitor
+- A history of imatinib resistance overcome with a second inhibitor
+x: ELN requires chronic phase without prior resistance, a typical transcript, at least 4-5 years of treatment and deep response (MR4 or better) sustained for at least 2 years, with monthly PCR for the first 6 months. Major molecular response alone is not enough.
+
+@leucemias|est|oncologia/leucemia-mieloide-cronica/|reducen la absorción de dasatinib
+Q: Mujer de 61 años con leucemia mieloide crónica en tratamiento con dasatinib consulta a su médico de familia por pirosis. ¿Qué debe tenerse en cuenta antes de pautar un inhibidor de la bomba de protones?
+= Que los inhibidores de la bomba de protones reducen la absorción de dasatinib, nilotinib y bosutinib
+- Que los inhibidores de la bomba de protones aumentan mucho los niveles de dasatinib y su toxicidad
+- Que el dasatinib debe suspenderse siempre mientras dure cualquier tratamiento digestivo
+- Que no existe ninguna interacción relevante entre los ITC y los fármacos de uso común
+X: Los inhibidores de la bomba de protones reducen la absorción de dasatinib, nilotinib y bosutinib, por lo que pueden restarles eficacia. Además, muchos ITC se metabolizan por el CYP3A4 y el ITC no debe suspenderse por cuenta propia.
+q: A 61-year-old woman with chronic myeloid leukaemia on dasatinib sees her GP for heartburn. What should be considered before prescribing a proton pump inhibitor?
+= That proton pump inhibitors reduce the absorption of dasatinib, nilotinib and bosutinib
+- That proton pump inhibitors greatly increase dasatinib levels and toxicity
+- That dasatinib must always be stopped during any digestive treatment
+- That there is no relevant interaction between TKIs and commonly used drugs
+x: Proton pump inhibitors reduce the absorption of dasatinib, nilotinib and bosutinib, which may reduce their efficacy. In addition, many TKIs are metabolised by CYP3A4, and the TKI should not be stopped without advice.
+
+@linfomas-mieloma|est|oncologia/enfermedad-osea-y-renal-del-mieloma/|no hay actividad osteoblástica
+Q: ¿Por qué la gammagrafía ósea convencional no se recomienda para estudiar la enfermedad ósea del mieloma?
+= Porque las lesiones son puramente líticas y suele ser normal al no haber actividad osteoblástica
+- Porque detecta demasiadas lesiones pequeñas y sobrestima la extensión del mieloma
+- Porque irradia más que la TC de cuerpo entero de baja dosis
+- Porque solo es útil cuando hay compresión medular confirmada
+X: Las células del mieloma segregan DKK1 y esclerostina, que apagan a los osteoblastos; sin actividad osteoblástica, la gammagrafía suele ser normal. El estudio inicial recomendado es la TC de cuerpo entero de baja dosis o la PET-TC.
+q: Why is conventional bone scintigraphy not recommended to assess myeloma bone disease?
+= Because the lesions are purely lytic and it is usually normal as there is no osteoblastic activity
+- Because it detects too many small lesions and overestimates the extent of myeloma
+- Because it delivers more radiation than low-dose whole-body CT
+- Because it is only useful when spinal cord compression is confirmed
+x: Myeloma cells secrete DKK1 and sclerostin, which switch off osteoblasts; with no osteoblastic activity, the bone scan is usually normal. The recommended initial study is low-dose whole-body CT or PET-CT.
+
+@linfomas-mieloma|est|oncologia/enfermedad-osea-y-renal-del-mieloma/|que no necesita ajuste por función renal
+Q: Hombre de 69 años con mieloma recién diagnosticado, insuficiencia renal aguda y cadenas ligeras libres kappa muy elevadas, con poca albúmina en orina. ¿Qué base de tratamiento recomiendan el IMWG y la EHA-EMN?
+= Un esquema con bortezomib, que no necesita ajuste por función renal, iniciado cuanto antes
+- Recambio plasmático como primera medida, por su beneficio demostrado en el ensayo MERIT
+- Lenalidomida a dosis plenas, porque no se elimina por el riñón
+- Alcalinizar la orina de forma sistemática y retrasar el tratamiento del mieloma
+X: En la nefropatía por cilindros hay que reducir rápido las cadenas ligeras con un esquema basado en bortezomib, que no necesita ajuste renal. El recambio plasmático no demostró beneficio claro en MERIT, y la lenalidomida se elimina por el riñón.
+q: A 69-year-old man with newly diagnosed myeloma has acute kidney injury and very high free kappa light chains, with little albumin in the urine. What treatment backbone do the IMWG and EHA-EMN recommend?
+= A bortezomib-based regimen, which needs no renal dose adjustment, started as soon as possible
+- Plasma exchange as the first measure, given its proven benefit in the MERIT trial
+- Full-dose lenalidomide, because it is not cleared by the kidney
+- Routine urine alkalinisation and delaying myeloma treatment
+x: In cast nephropathy the light chains must be lowered quickly with a bortezomib-based regimen, which needs no renal adjustment. Plasma exchange showed no clear benefit in MERIT, and lenalidomide is cleared by the kidney.
+
+@linfomas-mieloma|est|oncologia/enfermedad-osea-y-renal-del-mieloma/|riesgo de fracturas vertebrales por rebote
+Q: Mujer de 66 años con mieloma e insuficiencia renal que recibe denosumab como tratamiento óseo. ¿Qué precaución es importante si se plantea retirarlo?
+= No suspenderlo sin plan, por el riesgo de fracturas vertebrales por rebote; se suele dar un bisfosfonato al retirarlo
+- Suspenderlo de forma brusca en cuanto el dolor mejore, porque no tiene efectos al retirarlo
+- Sustituirlo por suplementos de calcio a dosis altas sin vitamina D
+- Retirarlo solo si aparece hipercalcemia, que es su efecto adverso más frecuente
+X: Al suspender el denosumab hay riesgo de fracturas vertebrales por rebote, por lo que no debe retirarse sin un plan de transición, habitualmente con una dosis de bisfosfonato. Su efecto adverso típico es la hipocalcemia, no la hipercalcemia.
+q: A 66-year-old woman with myeloma and renal impairment receives denosumab for bone protection. What precaution matters if stopping it is considered?
+= Do not stop it without a plan, because of the risk of rebound vertebral fractures; a bisphosphonate is usually given on withdrawal
+- Stop it abruptly once pain improves, as it has no withdrawal effects
+- Replace it with high-dose calcium supplements without vitamin D
+- Only withdraw it if hypercalcaemia occurs, which is its commonest adverse effect
+x: Stopping denosumab carries a risk of rebound vertebral fractures, so it should not be withdrawn without a transition plan, usually a bisphosphonate dose. Its typical adverse effect is hypocalcaemia, not hypercalcaemia.
+
+@transfusion-trasplante|lab|transfusion-y-trasplante/donacion-de-sangre-quien-puede-y-como-se-hace/|reduce la contaminación por bacterias de la piel
+Q: Durante la extracción de una donación de sangre completa, la enfermera desvía los primeros mililitros a una bolsa aparte. ¿Cuál es el objetivo de esta desviación de la primera alícuota?
+= Reducir la contaminación por bacterias de la piel y obtener las muestras para los análisis
+- Eliminar el citrato del sistema antes de que la sangre llegue a la bolsa principal
+- Comprobar la hemoglobina del donante antes de completar la extracción
+- Desechar los leucocitos del donante para que el componente quede leucorreducido
+X: Los primeros mililitros arrastran bacterias de la piel; desviarlos reduce la contaminación del componente y sirven para los análisis. La leucorreducción se hace después, por filtración, y la hemoglobina se mide antes con una gota del dedo.
+q: During a whole blood donation, the nurse diverts the first few millilitres into a separate pouch. What is the purpose of this initial diversion?
+= To reduce contamination by skin bacteria and to obtain the samples for testing
+- To clear citrate from the line before blood reaches the main bag
+- To check the donor's haemoglobin before completing the collection
+- To discard the donor's white cells so the component is leucodepleted
+x: The first millilitres carry skin bacteria; diverting them reduces contamination of the component and they are used for testing. Leucodepletion is done later by filtration, and haemoglobin is measured beforehand with a finger-prick drop.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/donacion-de-sangre-quien-puede-y-como-se-hace/|Las plaquetas del donante no funcionarían
+Q: Hombre de 54 años que toma ácido acetilsalicílico a diario pregunta en el centro de salud si puede donar. ¿Qué se le debe responder?
+= Puede donar sangre completa, pero no plaquetas durante unos días, porque sus plaquetas no funcionarían
+- No puede donar ningún componente mientras tome antiagregantes, por riesgo de hematoma
+- Puede donar plaquetas por aféresis, pero no sangre completa, porque el fármaco pasa al plasma
+- Debe suspender el ácido acetilsalicílico de forma permanente si quiere ser donante habitual
+X: Los antiagregantes permiten donar sangre completa, pero no plaquetas durante unos días, porque las plaquetas del donante no funcionarían. La exclusión mientras se toman afecta a los anticoagulantes, por riesgo de hematoma.
+q: A 54-year-old man who takes aspirin daily asks at his health centre whether he can donate. What should he be told?
+= He can donate whole blood, but not platelets for a few days, because his platelets would not work
+- He cannot donate any component while taking antiplatelets, because of the risk of bruising
+- He can donate platelets by apheresis but not whole blood, because the drug passes into the plasma
+- He must stop aspirin permanently if he wants to be a regular donor
+x: Antiplatelet drugs allow whole blood donation but not platelet donation for a few days, because the donor's platelets would not work. Deferral while taking the drug applies to anticoagulants, because of the risk of bruising.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/donacion-de-sangre-quien-puede-y-como-se-hace/|obliga a buscar una pérdida digestiva
+Q: Mujer posmenopáusica de 58 años a la que se pospone la donación por una hemoglobina capilar de 11,8 g/dL. Acude a su médico de familia. ¿Cuál es la actitud adecuada?
+= Estudiar una posible anemia ferropénica y, si se confirma, buscar una pérdida digestiva
+- Tranquilizarla, porque es una cifra normal en mujeres y podrá donar en dos meses
+- Recomendarle donar plasma por aféresis, que no requiere hemoglobina mínima
+- Repetir solo la medición capilar en otro centro de transfusión la semana siguiente
+X: Una hemoglobina por debajo del umbral (12,5 g/dL en mujeres) pospone la donación y puede ser una anemia ferropénica que merece estudio; en hombres y mujeres posmenopáusicas obliga a buscar una pérdida digestiva.
+q: A 58-year-old postmenopausal woman is deferred from donating because of a finger-prick haemoglobin of 11.8 g/dL. She sees her GP. What is the appropriate approach?
+= Investigate possible iron deficiency anaemia and, if confirmed, look for gastrointestinal loss
+- Reassure her, as this is normal for women and she can donate in two months
+- Advise her to donate plasma by apheresis, which needs no minimum haemoglobin
+- Simply repeat the finger-prick test at another blood centre the following week
+x: A haemoglobin below the threshold (12.5 g/dL in women) defers donation and may be iron deficiency anaemia that deserves investigation; in men and postmenopausal women it requires a search for gastrointestinal loss.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/hematologia-pediatrica/|observación sin tratamiento
+Q: Niño de 4 años, previamente sano, con petequias y moratones tres semanas después de una viriasis; tiene plaquetas de 9 × 10⁹/L, sin sangrado mucoso, con el resto del hemograma normal y frotis sin blastos. ¿Qué recomienda la guía de la ASH de 2019?
+= Observación sin tratamiento, porque solo hay sangrado cutáneo aunque las plaquetas sean muy bajas
+- Corticoides de inmediato, porque cualquier cifra inferior a 20 × 10⁹/L exige tratar
+- Transfusión de plaquetas profiláctica hasta superar los 50 × 10⁹/L
+- Esplenectomía programada, porque la PTI infantil rara vez se resuelve sola
+X: En la PTI infantil sin sangrado o con sangrado solo cutáneo, la ASH 2019 recomienda observar sin tratamiento aunque las plaquetas sean muy bajas; dos tercios a tres cuartas partes se resuelven en menos de 12 meses. Corticoides o inmunoglobulinas se reservan para el sangrado mucoso relevante.
+q: A previously healthy 4-year-old boy has petechiae and bruising three weeks after a viral illness; platelets are 9 × 10⁹/L, with no mucosal bleeding, an otherwise normal blood count and no blasts on the film. What does the 2019 ASH guideline recommend?
+= Observation without treatment, as there is only skin bleeding even though platelets are very low
+- Immediate corticosteroids, because any count below 20 × 10⁹/L must be treated
+- Prophylactic platelet transfusion until the count exceeds 50 × 10⁹/L
+- Elective splenectomy, because childhood ITP rarely resolves on its own
+x: In childhood ITP with no bleeding or only skin bleeding, ASH 2019 recommends observation without treatment even with very low platelets; two thirds to three quarters resolve within 12 months. Corticosteroids or immunoglobulin are reserved for relevant mucosal bleeding.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/hematologia-pediatrica/|linfocitos predominan sobre los neutrófilos
+Q: Niña de 3 años sana a la que se hace un hemograma preoperatorio: la fórmula muestra más linfocitos que neutrófilos, con cifras absolutas dentro de los intervalos pediátricos. ¿Cómo se interpreta?
+= Es fisiológico, porque los linfocitos predominan sobre los neutrófilos hasta los 4-6 años
+- Es una linfocitosis que obliga a descartar una leucemia linfoblástica aguda
+- Sugiere una neutropenia congénita y requiere estudio genético preferente
+- Indica una infección vírica activa y conviene aplazar la cirugía
+X: Entre los primeros meses y los 4-6 años los linfocitos predominan sobre los neutrófilos, algo que a veces se confunde con una linfocitosis. Por eso el hemograma infantil se interpreta siempre con intervalos pediátricos y no con las tablas del adulto.
+q: A healthy 3-year-old girl has a preoperative blood count: the differential shows more lymphocytes than neutrophils, with absolute counts within paediatric ranges. How is this interpreted?
+= It is physiological, because lymphocytes outnumber neutrophils until 4-6 years of age
+- It is lymphocytosis requiring exclusion of acute lymphoblastic leukaemia
+- It suggests congenital neutropenia and needs urgent genetic testing
+- It indicates an active viral infection and surgery should be postponed
+x: From the first months until 4-6 years lymphocytes outnumber neutrophils, which is sometimes mistaken for lymphocytosis. That is why a child's blood count is always interpreted with paediatric ranges and not adult tables.
+
+@sangre-sintomas-urgencias|lab|urgencias/reaccion-transfusional-aguda/|mantener la vía venosa abierta con suero salino
+Q: A los diez minutos de iniciar un concentrado de hematíes, un paciente refiere escalofríos y dolor lumbar. ¿Qué debe hacer primero la enfermera?
+= Detener la transfusión, mantener la vía con suero salino con un equipo nuevo y comprobar la identidad a pie de cama
+- Reducir la velocidad de infusión a la mitad y administrar paracetamol antes de avisar
+- Retirar la bolsa y el equipo y desecharlos en el contenedor de residuos biológicos
+- Completar la unidad lo antes posible para no desperdiciar el componente y avisar después
+X: Ante cualquier síntoma nuevo la primera medida es detener la transfusión, mantener la vía con suero salino con un equipo nuevo y comprobar la identidad frente a la bolsa. La bolsa y el equipo no se tiran: se devuelven al banco de sangre para el estudio.
+q: Ten minutes after starting a unit of red cells, a patient reports rigors and loin pain. What should the nurse do first?
+= Stop the transfusion, keep the line open with saline through a new giving set and check identity at the bedside
+- Halve the infusion rate and give paracetamol before calling for help
+- Remove the bag and giving set and discard them in the clinical waste bin
+- Complete the unit as quickly as possible so the component is not wasted, then report it
+x: With any new symptom, the first step is to stop the transfusion, keep the line open with saline through a new giving set and check identity against the bag. The bag and set are not discarded: they are returned to the blood bank for investigation.
+
+@sangre-sintomas-urgencias|est|urgencias/reaccion-transfusional-aguda/|Sentar a la persona, oxígeno
+Q: Mujer de 84 años con insuficiencia cardiaca que recibe dos unidades de hematíes seguidas; a la hora presenta disnea, crepitantes, tensión arterial alta, ingurgitación yugular y NT-proBNP elevado, sin fiebre. ¿Cuál es el diagnóstico y el tratamiento principal?
+= Sobrecarga circulatoria (TACO): sentarla, oxígeno y diuréticos
+- Lesión pulmonar aguda (TRALI): soporte respiratorio y evitar diuréticos
+- Reacción anafiláctica: adrenalina intramuscular y no reanudar la transfusión
+- Reacción hemolítica aguda: sueros abundantes para mantener la diuresis
+X: Tensión alta, ingurgitación yugular, péptidos natriuréticos elevados y ausencia de fiebre orientan a TACO, que se trata sentando a la persona, con oxígeno y diuréticos. En la TRALI la tensión suele estar baja, hay fiebre y los diuréticos pueden empeorarla.
+q: An 84-year-old woman with heart failure receives two consecutive units of red cells; an hour later she has breathlessness, crackles, high blood pressure, raised jugular venous pressure and raised NT-proBNP, without fever. What is the diagnosis and main treatment?
+= Transfusion-associated circulatory overload (TACO): sit her up, oxygen and diuretics
+- Transfusion-related acute lung injury (TRALI): respiratory support and avoid diuretics
+- Anaphylaxis: intramuscular adrenaline and do not restart the transfusion
+- Acute haemolytic reaction: generous fluids to maintain urine output
+x: High blood pressure, raised JVP, raised natriuretic peptides and no fever point to TACO, treated by sitting the patient up, oxygen and diuretics. In TRALI blood pressure is usually low, there is fever and diuretics may make it worse.
+
+@sangre-sintomas-urgencias|est|urgencias/reaccion-transfusional-aguda/|retirar otros componentes del mismo donante
+Q: Hombre de 45 años con leucemia aguda y neutropenia que, durante una transfusión de plaquetas, presenta fiebre de 40 °C, escalofríos intensos e hipotensión. Además de detener la transfusión, ¿qué es prioritario?
+= Hemocultivos y antibióticos intravenosos de amplio espectro de inmediato, y avisar al banco para retirar otros componentes del mismo donante
+- Paracetamol y reanudar la transfusión más despacio, porque es una reacción febril no hemolítica
+- Antihistamínico y reanudar con la misma bolsa si la fiebre cede en una hora
+- Diuréticos intravenosos, porque la causa más probable es una sobrecarga de volumen
+X: Fiebre muy alta con escalofríos e hipotensión durante una transfusión de plaquetas, que se conservan a temperatura ambiente, sugiere contaminación bacteriana: hemocultivos, antibióticos de amplio espectro y aviso al banco para retirar otros componentes del mismo donante. Una fiebre así no debe tratarse como reacción leve.
+q: A 45-year-old man with acute leukaemia and neutropenia develops a temperature of 40 °C, severe rigors and hypotension during a platelet transfusion. Besides stopping the transfusion, what is the priority?
+= Blood cultures and immediate broad-spectrum intravenous antibiotics, and alerting the blood bank to withdraw other components from the same donor
+- Paracetamol and restarting the transfusion more slowly, as it is a febrile non-haemolytic reaction
+- An antihistamine and restarting the same bag if the fever settles within an hour
+- Intravenous diuretics, because the most likely cause is volume overload
+x: Very high fever with rigors and hypotension during a transfusion of platelets, which are stored at room temperature, suggests bacterial contamination: blood cultures, broad-spectrum antibiotics and alerting the blood bank to withdraw other components from the same donor. Such a fever must not be treated as a mild reaction.
+
+@pruebas-tratamientos-farmacos|lab|tratamientos/inmunoglobulinas-intravenosas/|aumenta la velocidad de forma escalonada
+Q: En el hospital de día, una enfermera va a administrar inmunoglobulina intravenosa a un hombre de 78 años con factores de riesgo cardiovascular. ¿Qué práctica es correcta?
+= Iniciar la perfusión lenta, aumentar la velocidad de forma escalonada, vigilar constantes y registrar el lote
+- Perfundir a la máxima velocidad para acortar la estancia y reducir las reacciones
+- Restringir los líquidos antes de la perfusión para evitar una sobrecarga de volumen
+- Omitir el registro del lote, porque las inmunoglobulinas no se consideran hemoderivados
+X: Las reacciones dependen de la velocidad de perfusión; en mayores con riesgo trombótico se hidrata y se perfunde despacio, aumentando de forma escalonada. Es un hemoderivado, por lo que la trazabilidad del lote es obligatoria.
+q: In the day unit, a nurse is about to give intravenous immunoglobulin to a 78-year-old man with cardiovascular risk factors. Which practice is correct?
+= Start the infusion slowly, increase the rate stepwise, monitor observations and record the batch number
+- Infuse at the maximum rate to shorten the stay and reduce reactions
+- Restrict fluids before the infusion to avoid volume overload
+- Skip recording the batch, because immunoglobulins are not considered blood products
+x: Reactions depend on the infusion rate; in older people with thrombotic risk the patient is hydrated and the infusion given slowly, increasing stepwise. It is a plasma-derived product, so batch traceability is mandatory.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/inmunoglobulinas-intravenosas/|serologías falsamente positivas
+Q: Mujer de 38 años con PTI que recibió inmunoglobulina intravenosa hace dos semanas; en una analítica rutinaria aparecen anticuerpos frente a la hepatitis B y una prueba de antiglobulina directa positiva. ¿Cuál es la explicación más probable?
+= Una interferencia por la inmunoglobulina, que puede dar serologías falsamente positivas y Coombs directo positivo durante semanas
+- Una hepatitis B transmitida por el producto, que obliga a notificar el lote y a tratar
+- Una anemia hemolítica autoinmune nueva que requiere iniciar corticoides
+- Un error de identificación de la muestra, porque la inmunoglobulina no altera los análisis
+X: Tras la perfusión pueden aparecer serologías falsamente positivas (hepatitis B, citomegalovirus) durante semanas y una prueba de antiglobulina directa positiva. Con los procesos actuales no se han documentado transmisiones de hepatitis B o C por inmunoglobulinas.
+q: A 38-year-old woman with ITP received intravenous immunoglobulin two weeks ago; routine bloods show hepatitis B antibodies and a positive direct antiglobulin test. What is the most likely explanation?
+= Interference from the immunoglobulin, which can cause false-positive serology and a positive direct Coombs test for weeks
+- Hepatitis B transmitted by the product, requiring batch notification and treatment
+- New autoimmune haemolytic anaemia requiring corticosteroids
+- A sample identification error, because immunoglobulin does not affect test results
+x: After the infusion, false-positive serology (hepatitis B, cytomegalovirus) may appear for weeks along with a positive direct antiglobulin test. With current processes no transmission of hepatitis B or C by immunoglobulins has been documented.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/inmunoglobulinas-intravenosas/|tratamiento antibiótico ineficaz
+Q: Hombre de 72 años con leucemia linfocítica crónica y una IgG de 3,5 g/L, sin infecciones en los últimos años. ¿Está indicada la inmunoglobulina sustitutiva según la ficha técnica europea de la EMA?
+= No: exige infecciones graves o recurrentes, tratamiento antibiótico ineficaz y además fallo vacunal o IgG < 4 g/L
+- Sí: cualquier IgG inferior a 4 g/L justifica la terapia sustitutiva aunque no haya infecciones
+- Sí: la terapia sustitutiva mejora la supervivencia en todas las personas con leucemia linfocítica crónica
+- No: la inmunoglobulina está contraindicada en las inmunodeficiencias secundarias a neoplasias
+X: La EMA limita el uso sustitutivo en las inmunodeficiencias secundarias a personas con infecciones graves o recurrentes, tratamiento antibiótico ineficaz y fallo vacunal o IgG < 4 g/L. Indicarla solo por una IgG baja sin infecciones es un error frecuente; en la LLC no se ha demostrado mejor supervivencia.
+q: A 72-year-old man with chronic lymphocytic leukaemia has an IgG of 3.5 g/L and no infections in recent years. Is replacement immunoglobulin indicated according to the EMA core summary of product characteristics?
+= No: it requires severe or recurrent infections, ineffective antibiotic treatment and also vaccine failure or IgG < 4 g/L
+- Yes: any IgG below 4 g/L justifies replacement therapy even without infections
+- Yes: replacement therapy improves survival in everyone with chronic lymphocytic leukaemia
+- No: immunoglobulin is contraindicated in immunodeficiency secondary to cancer
+x: The EMA restricts replacement use in secondary immunodeficiency to people with severe or recurrent infections, ineffective antibiotic treatment and vaccine failure or IgG < 4 g/L. Prescribing it just for a low IgG without infections is a common error; no survival benefit has been shown in CLL.
+
+@pruebas-tratamientos-farmacos|lab|tratamientos/trasplante-de-progenitores-hematopoyeticos-el-proceso/|sobre todo al manipular el catéter
+Q: La enfermera de trasplante educa al cuidador de un paciente recién dado de alta tras un trasplante alogénico, portador de un catéter venoso central. ¿Qué situación debe hacerles acudir a urgencias o llamar al centro sin esperar?
+= Fiebre de 38 °C o escalofríos, sobre todo al manipular el catéter
+- Olor a ajo o maíz en el aliento durante uno o dos días
+- Cansancio leve al subir escaleras durante las primeras semanas
+- Sequedad de piel en zonas expuestas al sol sin otros síntomas
+X: Tras el alta, la fiebre ≥ 38 °C o los escalofríos, sobre todo al manipular el catéter, son señal de alarma porque en el inmunodeprimido una infección puede agravarse en horas. El olor a ajo o maíz se debe al DMSO de los productos congelados y aparece justo tras la infusión del día 0.
+q: The transplant nurse educates the carer of a patient just discharged after an allogeneic transplant who has a central venous catheter. Which situation should prompt them to attend the emergency department or call the centre without waiting?
+= A temperature of 38 °C or rigors, especially when the catheter is handled
+- A garlic or sweetcorn smell on the breath for one or two days
+- Mild tiredness climbing stairs during the first weeks
+- Dry skin in sun-exposed areas with no other symptoms
+x: After discharge, a temperature ≥ 38 °C or rigors, especially when the catheter is handled, are warning signs because in an immunocompromised patient infection can worsen within hours. The garlic or sweetcorn smell comes from the DMSO in frozen products and appears just after the day 0 infusion.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/trasplante-de-progenitores-hematopoyeticos-el-proceso/|el primero de 3 días seguidos
+Q: ¿Cómo se define por convención el injerto de neutrófilos tras un trasplante de progenitores hematopoyéticos?
+= El primero de 3 días seguidos con neutrófilos ≥ 0,5 × 10⁹/L
+- El primer día con leucocitos totales por encima de 1 × 10⁹/L
+- El día en que el quimerismo muestra un 100 % de células del donante
+- El primero de 7 días seguidos con neutrófilos ≥ 1,5 × 10⁹/L sin factores de crecimiento
+X: El injerto de neutrófilos se define como el primero de 3 días seguidos con neutrófilos ≥ 0,5 × 10⁹/L; el de plaquetas, como ≥ 20 × 10⁹/L sin transfundir durante 7 días. El quimerismo se comprueba después en el alogénico, pero no define el injerto.
+q: By convention, how is neutrophil engraftment defined after haematopoietic stem cell transplantation?
+= The first of 3 consecutive days with neutrophils ≥ 0.5 × 10⁹/L
+- The first day with a total white cell count above 1 × 10⁹/L
+- The day chimerism shows 100 % donor cells
+- The first of 7 consecutive days with neutrophils ≥ 1.5 × 10⁹/L without growth factors
+x: Neutrophil engraftment is defined as the first of 3 consecutive days with neutrophils ≥ 0.5 × 10⁹/L; platelet engraftment as ≥ 20 × 10⁹/L without transfusion for 7 days. Chimerism is checked later in allogeneic transplants but does not define engraftment.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/trasplante-de-progenitores-hematopoyeticos-el-proceso/|El tratamiento de primera línea son los corticoides
+Q: Hombre de 50 años en el día +40 de un trasplante alogénico que presenta erupción en palmas y plantas y diarrea abundante. ¿Cuál es el tratamiento de primera línea de la complicación más probable?
+= Corticoides, y si no responde, ruxolitinib
+- Ruxolitinib en monoterapia desde el inicio, sin corticoides
+- Suspender toda la inmunosupresión para favorecer el efecto injerto contra leucemia
+- Defibrotida, por tratarse de un síndrome de obstrucción sinusoidal
+X: Erupción en palmas y plantas y diarrea en los primeros 100 días orientan a EICR aguda, cuya primera línea son los corticoides y, si no responde, ruxolitinib (ensayo REACH2). La defibrotida trata el síndrome de obstrucción sinusoidal, que cursa con aumento de peso, ictericia y dolor en el hipocondrio derecho.
+q: A 50-year-old man on day +40 after an allogeneic transplant develops a rash on the palms and soles and profuse diarrhoea. What is the first-line treatment for the most likely complication?
+= Corticosteroids, and ruxolitinib if there is no response
+- Ruxolitinib alone from the outset, without corticosteroids
+- Stopping all immunosuppression to enhance the graft-versus-leukaemia effect
+- Defibrotide, as this is sinusoidal obstruction syndrome
+x: A rash on the palms and soles with diarrhoea in the first 100 days points to acute GVHD, whose first line is corticosteroids and, if there is no response, ruxolitinib (REACH2 trial). Defibrotide treats sinusoidal obstruction syndrome, which presents with weight gain, jaundice and right upper quadrant pain.
+
+@pruebas-tratamientos-farmacos|est|farmacos/inhibidores-de-btk-y-bcl-2/|No es un fracaso del tratamiento
+Q: Varón de 74 años con leucemia linfocítica crónica que empezó un inhibidor covalente de BTK hace cuatro semanas; los ganglios se han reducido, pero los linfocitos en sangre han subido mucho. ¿Cómo se interpreta?
+= Es una linfocitosis inicial por redistribución de las células; no es un fracaso del tratamiento
+- Indica resistencia por mutación C481S y obliga a cambiar a pirtobrutinib
+- Sugiere una transformación a linfoma agresivo y requiere biopsia urgente
+- Es un síndrome de lisis tumoral incipiente que exige suspender el fármaco
+X: Al bloquear la señal del BCR, las células salen de los ganglios y la médula hacia la sangre: la linfocitosis inicial no es un fracaso del tratamiento y suele resolverse en meses. La lisis tumoral es el riesgo típico del venetoclax, no de los inhibidores de BTK.
+q: A 74-year-old man with chronic lymphocytic leukaemia started a covalent BTK inhibitor four weeks ago; his lymph nodes have shrunk but his blood lymphocyte count has risen sharply. How should this be interpreted?
+= It is an initial lymphocytosis due to redistribution of cells; it is not treatment failure
+- It indicates resistance from a C481S mutation and requires switching to pirtobrutinib
+- It suggests transformation to aggressive lymphoma and requires an urgent biopsy
+- It is early tumour lysis syndrome requiring the drug to be stopped
+x: By blocking BCR signalling, the cells leave the nodes and marrow and enter the blood: initial lymphocytosis is not treatment failure and usually resolves within months. Tumour lysis is the typical risk of venetoclax, not of BTK inhibitors.
+
+@pruebas-tratamientos-farmacos|est|farmacos/inhibidores-de-btk-y-bcl-2/|sigue funcionando cuando el tumor ha desarrollado la mutación
+Q: ¿Por qué el pirtobrutinib puede ser útil tras la resistencia a un inhibidor covalente de BTK en la leucemia linfocítica crónica?
+= Porque se une a BTK de forma reversible sin necesitar la cisteína 481 y sigue siendo activo con la mutación C481S
+- Porque bloquea BCL-2 además de BTK y provoca apoptosis en horas
+- Porque se une de forma irreversible a la cisteína 481 con más afinidad que el ibrutinib
+- Porque actúa sobre PLCG2, la causa más frecuente de resistencia a los inhibidores covalentes
+X: Los inhibidores covalentes se unen a la cisteína 481; la mutación C481S es la causa más frecuente de resistencia. El pirtobrutinib, no covalente y reversible, no necesita ese aminoácido; en cambio, las mutaciones de PLCG2 le restan eficacia.
+q: Why can pirtobrutinib be useful after resistance to a covalent BTK inhibitor in chronic lymphocytic leukaemia?
+= Because it binds BTK reversibly without needing cysteine 481 and remains active with the C481S mutation
+- Because it blocks BCL-2 as well as BTK and triggers apoptosis within hours
+- Because it binds cysteine 481 irreversibly with greater affinity than ibrutinib
+- Because it acts on PLCG2, the commonest cause of resistance to covalent inhibitors
+x: Covalent inhibitors bind cysteine 481; the C481S mutation is the commonest cause of resistance. Pirtobrutinib, non-covalent and reversible, does not need that amino acid; PLCG2 mutations, by contrast, reduce its efficacy.
+
+@pruebas-tratamientos-farmacos|est|farmacos/inhibidores-de-btk-y-bcl-2/|escalada progresiva de dosis durante cinco semanas
+Q: ¿Cómo se previene el síndrome de lisis tumoral al iniciar venetoclax en la leucemia linfocítica crónica?
+= Con una escalada progresiva de dosis durante cinco semanas, hidratación, hipouricemiantes y análisis seriados
+- Empezando a dosis plena para reducir rápido la carga tumoral en los primeros días
+- Administrando el venetoclax antes que el anti-CD20 para que actúe sobre un tumor intacto
+- Con anticoagulación profiláctica, porque la lisis tumoral se debe a microtrombos renales
+X: El venetoclax mata las células tumorales en horas, por lo que se inicia con una escalada progresiva durante cinco semanas, hidratación abundante, hipouricemiantes y análisis seriados tras cada aumento. Cuando se combina con un anti-CD20 o un inhibidor de BTK, estos se dan primero para reducir el tumor.
+q: How is tumour lysis syndrome prevented when starting venetoclax in chronic lymphocytic leukaemia?
+= With a stepwise dose ramp-up over five weeks, hydration, uric acid-lowering drugs and serial blood tests
+- By starting at full dose to reduce tumour burden quickly in the first days
+- By giving venetoclax before the anti-CD20 so it acts on an intact tumour
+- With prophylactic anticoagulation, because tumour lysis is caused by renal microthrombi
+x: Venetoclax kills tumour cells within hours, so it is started with a stepwise ramp-up over five weeks, generous hydration, uric acid-lowering drugs and serial blood tests after each increase. When combined with an anti-CD20 or a BTK inhibitor, these are given first to debulk the tumour.
+
+@guias-historia|est|novedades/terapia-genica-en-hemofilia-donde-estamos/|el gen se diluye
+Q: ¿Por qué la terapia génica con vectores AAV autorizada en la hemofilia no se usa en niños y solo puede administrarse una vez?
+= Porque el gen no se integra y se diluye al crecer el hígado, y tras la infusión aparecen anticuerpos contra el virus que impiden repetirla
+- Porque el gen se integra en el ADN del hepatocito y en niños causa mutaciones con mucha frecuencia
+- Porque el vector solo infecta hepatocitos adultos y no llega al hígado infantil
+- Porque la dosis de corticoides necesaria detiene el crecimiento y no puede repetirse
+X: El gen queda en forma episómica, sin integrarse; cuando el hígado crece o sus células se renuevan, el gen se diluye. Además, la infusión genera anticuerpos frente al virus que impiden una segunda dosis. Que no se integre reduce, de hecho, el riesgo de mutaciones.
+q: Why is the approved AAV-vector gene therapy for haemophilia not used in children, and why can it only be given once?
+= Because the gene does not integrate and is diluted as the liver grows, and after infusion antibodies to the virus prevent re-dosing
+- Because the gene integrates into hepatocyte DNA and frequently causes mutations in children
+- Because the vector only infects adult hepatocytes and does not reach the child's liver
+- Because the corticosteroid dose required stops growth and cannot be repeated
+x: The gene remains episomal, without integrating; as the liver grows or its cells turn over, the gene is diluted. In addition, the infusion generates antibodies to the virus that prevent a second dose. Not integrating actually reduces the risk of mutations.
+
+@guias-historia|est|novedades/terapia-genica-en-hemofilia-donde-estamos/|hay que medir el nivel de factor
+Q: Hombre de 38 años con hemofilia B que recibió etranacogén dezaparvovec hace dos años, sin sangrados desde entonces, va a someterse a una cirugía programada de cadera. ¿Qué es correcto?
+= Hay que medir el nivel de factor IX antes de la cirugía, porque puede ser insuficiente
+- No precisa ninguna medida, porque la terapia génica ha curado la hemofilia
+- Debe repetirse la infusión del vector antes de la intervención para asegurar niveles altos
+- Basta con suspender la profilaxis con emicizumab, que es el tratamiento habitual en la hemofilia B
+X: Tras la terapia génica la persona sigue teniendo hemofilia en sus genes; ante un traumatismo importante o una cirugía hay que medir el nivel de factor porque puede ser insuficiente. La infusión no puede repetirse y el emicizumab se usa en la hemofilia A.
+q: A 38-year-old man with haemophilia B who received etranacogene dezaparvovec two years ago, with no bleeds since, is due to have elective hip surgery. What is correct?
+= The factor IX level must be measured before surgery, as it may be insufficient
+- No measures are needed, because gene therapy has cured the haemophilia
+- The vector infusion should be repeated before surgery to ensure high levels
+- It is enough to stop emicizumab prophylaxis, the usual treatment in haemophilia B
+x: After gene therapy the person still carries haemophilia in their genes; for major trauma or surgery the factor level must be measured because it may be insufficient. The infusion cannot be repeated, and emicizumab is used in haemophilia A.
+
+@guias-historia|est|historia/historia-del-trasplante-de-medula-osea/|Primer trasplante de sangre de cordón umbilical
+Q: ¿Qué hito del trasplante protagonizó Eliane Gluckman en París en 1988?
+= El primer trasplante de sangre de cordón umbilical, en un niño con anemia de Fanconi
+- El primer trasplante haploidéntico con ciclofosfamida después del trasplante
+- La primera infusión de linfocitos del donante para tratar una recaída leucémica
+- El primer trasplante de donante no emparentado en una inmunodeficiencia combinada grave
+X: En octubre de 1988 Gluckman trasplantó a un niño con anemia de Fanconi la sangre de cordón de su hermana recién nacida, recogida por Hal Broxmeyer. La infusión de linfocitos del donante fue obra de Kolb en 1990, y la ciclofosfamida postrasplante, del grupo de Baltimore.
+q: Which transplant milestone did Eliane Gluckman achieve in Paris in 1988?
+= The first umbilical cord blood transplant, in a child with Fanconi anaemia
+- The first haploidentical transplant with post-transplant cyclophosphamide
+- The first donor lymphocyte infusion to treat leukaemic relapse
+- The first unrelated-donor transplant for severe combined immunodeficiency
+x: In October 1988 Gluckman transplanted a child with Fanconi anaemia using cord blood from his newborn sister, collected by Hal Broxmeyer. Donor lymphocyte infusion was Kolb's work in 1990, and post-transplant cyclophosphamide came from the Baltimore group.
+
+@guias-historia|est|historia/historia-del-trasplante-de-medula-osea/|inmunoterapia adoptiva
+Q: En 1963 Georges Mathé acuñó la expresión «inmunoterapia adoptiva». ¿A qué idea se refería?
+= A que las células del donante combaten la leucemia, el efecto injerto contra leucemia
+- A que la irradiación corporal total basta por sí sola para erradicar la leucemia
+- A que el metotrexato previene la enfermedad injerto contra receptor
+- A que la compatibilidad HLA es innecesaria si el donante es voluntario
+X: Mathé describió que las células del donante combaten la leucemia, el efecto injerto contra leucemia, que explica buena parte de la curación tras un trasplante alogénico y que Kolb aprovechó en 1990 con la infusión de linfocitos del donante. El metotrexato frente a la EICR procede del modelo canino de Thomas y Storb.
+q: In 1963 Georges Mathé coined the term "adoptive immunotherapy". What idea did it refer to?
+= That donor cells fight the leukaemia, the graft-versus-leukaemia effect
+- That total body irradiation alone is enough to eradicate leukaemia
+- That methotrexate prevents graft-versus-host disease
+- That HLA matching is unnecessary if the donor is a volunteer
+x: Mathé described donor cells fighting the leukaemia, the graft-versus-leukaemia effect, which explains much of the cure after allogeneic transplantation and which Kolb exploited in 1990 with donor lymphocyte infusion. Methotrexate against GVHD came from Thomas and Storb's canine model.

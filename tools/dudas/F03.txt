@@ -1,0 +1,45 @@
+Lote F03 — datos no verificados del todo (revisar antes de publicar)
+
+09 Sales de hierro y hierro intravenoso
+- Contenido de hierro elemental por presentación (50-105 mg sulfato; ~100 mg ferroglicina; 30 mg maltol férrico; % de fumarato y gluconato): de memoria, orientativo.
+- Dosis máximas por infusión (hierro sacarosa ~200 mg; carboximaltosa 1.000 mg; derisomaltosa 20 mg/kg): de memoria, según fichas técnicas; comprobar en CIMA.
+- Respuesta esperada (Hb +10-20 g/L en 3-4 semanas; reticulocitos a 7-10 días; mantener 3 meses): BSG 2021, de memoria.
+- AFFIRM-AHF razón de tasas ≈0,74 para hospitalización por IC; IRONMAN HR 0,82 (0,66-1,02): de memoria.
+- PHOSPHARE-IDA: solo se dice «más de la mitad» con carboximaltosa frente a «una minoría» con derisomaltosa (cifras exactas no puestas).
+- IVON (Lancet Glob Health 2024): referencia no incluida en Fuentes; solo citado en el texto de forma genérica.
+- Páginas de las referencias (Snook Gut 2021; Gardner Lancet Haematol 2023; Pavord BJH 2020; McDonagh EHJ 2023; Li JAMA Netw Open 2020): de memoria.
+- Ferumoxitol retirado del mercado europeo: de memoria. Hierro dextrano poco usado en España: no comprobado si está comercializado.
+- Situación de financiación y «uso hospitalario» de cada preparado IV en España: formulado de forma genérica.
+
+10 Agonistas del receptor de trombopoyetina
+- No se ha encontrado (búsqueda web) actualización del consenso internacional de PTI posterior a 2019; se cita Provan 2019 y ASH 2019.
+- Recomendaciones del GEPTI (SEHH): citadas sin año ni referencia bibliográfica exacta.
+- Kuter 2008: proporciones de respuesta duradera («4 y 6 de cada 10») aproximadas. RAISE 79 % vs 28 %: de memoria.
+- RACE: respuesta completa a 3 meses ~10 % vs ~22 %: de memoria.
+- Remisión mantenida tras retirar AR-TPO (10-30 %): rango orientativo de series diversas.
+- BSH aplastic anaemia 2024 (Kulasekararaj, BJH 2024;204:784-804): volumen/páginas de memoria.
+- Rilzabrutinib: se menciona solo como «en desarrollo/disponibilidad variable»; su aprobación por la FDA (2025) no se afirma.
+- Dispensación por farmacia hospitalaria en España de los AR-TPO: formulado como «suelen», no comprobado para cada fármaco.
+- Indicaciones pediátricas (≥1 año) de romiplostim y eltrombopag en la UE: de memoria.
+
+11 Inhibidores del complemento
+- Crovalimab: autorización CE agosto 2024 confirmada por búsqueda web. Iptacopán y danicopán: «autorización europea en 2024» de memoria, no comprobada.
+- Biosimilares de eculizumab autorizados en la UE (2023): de memoria, no se nombran.
+- COMMODORE 2 (Röth, Blood 2024): citado sin volumen ni páginas.
+- APPLY-PNH/APPOINT (NEJM 2024;390:994-1008): páginas de memoria. ALPHA (Lancet Haematol 2023;10:e955-65): páginas de memoria.
+- Riesgo meningocócico multiplicado por «cientos o miles» (CDC): formulación aproximada.
+- Pauta de danicopán (tres veces al día) y de sutimlimab: de memoria.
+- Aumento de colesterol con iptacopán: de memoria (ficha técnica).
+- Organización del servicio nacional de HPN en el Reino Unido (Leeds y Londres): de memoria (solo versión inglesa).
+
+12 Hidroxiurea
+- Thomson, Lancet Haematol 2023 (~7,7 millones con drepanocitosis en 2021): cifra y páginas de memoria.
+- MSH (crisis 4,5 vs 2,5/año), Steinberg 2003 (~40 % menos mortalidad), Cortelazzo 1995 (≈4 % vs ≈24 %): de memoria.
+- Proporción de resistencia/intolerancia a hidroxiurea en PV («alrededor de una cuarta parte»): aproximada.
+- Revocación de la autorización europea de crizanlizumab (2023) y retirada mundial de voxelotor (2024): de memoria.
+- Guía SEHOP de drepanocitosis: citada sin año ni edición.
+- Formulaciones en España (indicación para drepanocitosis desde los 2 años; solución oral pediátrica) y tipo de dispensación: de memoria.
+- Cifra del Reino Unido (≈15.000 o más personas con drepanocitosis): aproximada (solo versión inglesa).
+- Interferencia con medidores continuos de glucosa: de memoria (avisos de fabricantes/FDA).
+
+[Revisión 12-12-2026] Sin comprobar: el buscador web agotó su cupo en la primera búsqueda del revisor (límite compartido de búsquedas por turno alcanzado). No se ha corregido nada; todos los puntos anteriores siguen pendientes.

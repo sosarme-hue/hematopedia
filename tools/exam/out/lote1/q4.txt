@@ -1,0 +1,699 @@
+@sangre-sintomas-urgencias|lab|la-sangre/los-globulos-blancos-y-la-defensa-del-organismo/|cifra absoluta
+Q: Al revisar un hemograma, el técnico ve un 80 % de neutrófilos con leucocitos totales bajos. ¿Qué dato debe valorarse para saber si hay una neutropenia o una neutrofilia?
+= La cifra absoluta de neutrófilos, no solo el porcentaje
+- El porcentaje de neutrófilos, que es el dato más fiable
+- El cociente entre neutrófilos y linfocitos de la fórmula
+- El número de cayados por cada cien leucocitos del frotis
+X: La ficha insiste en valorar siempre la cifra absoluta de cada tipo de leucocito: un 80 % de neutrófilos puede ser normal si el total es bajo. El porcentaje aislado engaña cuando el total de leucocitos está alterado.
+q: When reviewing a full blood count, the technician sees 80% neutrophils with a low total white cell count. Which figure should be assessed to decide whether there is neutropenia or neutrophilia?
+= The absolute neutrophil count, not just the percentage
+- The neutrophil percentage, which is the most reliable figure
+- The neutrophil-to-lymphocyte ratio from the differential
+- The number of band forms per hundred leucocytes on the film
+x: The article stresses always assessing the absolute count of each leucocyte type: 80% neutrophils may be normal if the total is low. The percentage alone is misleading when the total white cell count is abnormal.
+
+@sangre-sintomas-urgencias|est|la-sangre/los-globulos-blancos-y-la-defensa-del-organismo/|genotipo Duffy nulo
+Q: Mujer de 32 años de ascendencia africana, sana y sin infecciones de repetición, con neutrófilos de 1,2 × 10⁹/L estables en varios análisis y exploración normal. ¿Cuál es la interpretación más probable?
+= Recuento de neutrófilos asociado al genotipo Duffy nulo
+- Agranulocitosis por fármacos en fase inicial
+- Aplasia medular con afectación aislada de la serie blanca
+- Neutropenia por déficit de vitamina B12 o folato
+X: En personas de ascendencia africana sin antígeno Duffy los neutrófilos suelen estar entre 1,0 y 1,5 × 10⁹/L sin más infecciones; reconocerlo evita estudios innecesarios. Una agranulocitosis supone neutrófilos muy bajos y, habitualmente, un fármaco desencadenante.
+q: A 32-year-old woman of African ancestry, healthy and without recurrent infections, has a neutrophil count of 1.2 × 10⁹/L that is stable across several tests, with a normal examination. What is the most likely interpretation?
+= Duffy-null associated neutrophil count
+- Drug-induced agranulocytosis at an early stage
+- Aplastic anaemia affecting only the white cell line
+- Neutropenia due to vitamin B12 or folate deficiency
+x: In people of African ancestry lacking the Duffy antigen, neutrophils are often between 1.0 and 1.5 × 10⁹/L without extra infections; recognising this avoids unnecessary investigations. Agranulocytosis implies very low neutrophils and usually a triggering drug.
+
+@sangre-sintomas-urgencias|est|sintomas/sangrado-tras-una-extraccion-o-una-cirugia/|se detiene y reaparece
+Q: Tras una extracción dental, el sangrado cede y vuelve a aparecer al día siguiente. ¿Qué tipo de trastorno orienta este patrón?
+= Un déficit de factores de la coagulación, como la hemofilia
+- Un defecto de la hemostasia primaria por plaquetas bajas
+- Una enfermedad de Von Willebrand con déficit de multímeros
+- Un efecto aislado de la aspirina tomada para el dolor
+X: Un sangrado que se detiene y reaparece horas o días después es típico de los déficits de factores (hemofilia, déficit de factor XIII). El sangrado inmediato orienta, en cambio, a plaquetas o Von Willebrand.
+q: After a dental extraction, bleeding stops and then recurs the following day. What type of disorder does this pattern suggest?
+= A coagulation factor deficiency, such as haemophilia
+- A primary haemostasis defect due to low platelets
+- Von Willebrand disease with loss of multimers
+- An isolated effect of aspirin taken for the pain
+x: Bleeding that stops and recurs hours or days later is typical of factor deficiencies (haemophilia, factor XIII deficiency). Immediate bleeding instead points to platelets or Von Willebrand factor.
+
+@sangre-sintomas-urgencias|est|sintomas/sangrado-tras-una-extraccion-o-una-cirugia/|hemofilia adquirida
+Q: Varón de 74 años sin antecedentes hemorrágicos que presenta grandes hematomas tras una cirugía, con un TTPa alargado de nueva aparición que no se corrige al mezclar con plasma normal. ¿Qué diagnóstico debe sospecharse?
+= Hemofilia adquirida, una urgencia hematológica
+- Hemofilia A leve no diagnosticada en la infancia
+- Déficit de factor XIII con estudio básico alterado
+- Enfermedad de Von Willebrand tipo 1 desenmascarada
+X: La hemofilia adquirida aparece en personas sin antecedentes, típicamente mayores de 65 años o en el posparto, con un TTPa alargado que no corrige con la mezcla (inhibidor). Una hemofilia congénita leve sí corregiría al mezclar con plasma normal.
+q: A 74-year-old man with no history of bleeding develops large haematomas after surgery, with a new prolonged APTT that does not correct on mixing with normal plasma. Which diagnosis should be suspected?
+= Acquired haemophilia, a haematological emergency
+- Mild haemophilia A undiagnosed since childhood
+- Factor XIII deficiency with abnormal basic tests
+- Type 1 Von Willebrand disease unmasked by surgery
+x: Acquired haemophilia arises in people with no previous history, typically over 65 or postpartum, with a prolonged APTT that does not correct on mixing (an inhibitor). Mild congenital haemophilia would correct on mixing with normal plasma.
+
+@sangre-sintomas-urgencias|lab|sintomas/sangrado-tras-una-extraccion-o-una-cirugia/|muerde con firmeza
+Q: Una enfermera explica a un paciente qué hacer si le sangra el alveolo tras una extracción dental. ¿Qué indicación es la correcta?
+= Morder una gasa estéril doblada con firmeza durante 20-30 minutos sin mirar
+- Enjuagarse con fuerza con un antiséptico cada pocos minutos
+- Aplicar hielo directamente dentro de la boca durante una hora
+- Tomar ibuprofeno y tumbarse del todo con la cabeza baja
+X: Se recomienda colocar una gasa estéril doblada sobre el alveolo y morder con firmeza 20-30 minutos, con la cabeza algo elevada. Los enjuagues enérgicos desprenden el coágulo y el ibuprofeno aumenta el riesgo de sangrado.
+q: A nurse explains to a patient what to do if the tooth socket bleeds after a dental extraction. Which advice is correct?
+= Bite firmly on a folded sterile gauze for 20-30 minutes without checking
+- Rinse vigorously with an antiseptic every few minutes
+- Apply ice directly inside the mouth for an hour
+- Take ibuprofen and lie completely flat with the head down
+x: The advice is to place a folded sterile gauze over the socket and bite firmly for 20-30 minutes, with the head slightly raised. Vigorous rinsing dislodges the clot and ibuprofen increases bleeding risk.
+
+@anemias|est|enfermedades/anemia-vision-general/|Embarazo, segundo trimestre
+Q: Según los puntos de corte de la OMS de 2024, ¿por debajo de qué hemoglobina se define la anemia en el segundo trimestre del embarazo?
+= 10,5 g/dL
+- 11,0 g/dL
+- 12,0 g/dL
+- 11,5 g/dL
+X: La OMS fija en 10,5 g/dL el umbral del segundo trimestre, más bajo que el del primer y tercer trimestre (11,0 g/dL) por la hemodilución. El valor de 12,0 g/dL corresponde a la mujer no embarazada.
+q: According to the 2024 WHO cut-offs, below which haemoglobin level is anaemia defined in the second trimester of pregnancy?
+= 10.5 g/dL
+- 11.0 g/dL
+- 12.0 g/dL
+- 11.5 g/dL
+x: The WHO sets the second-trimester threshold at 10.5 g/dL, lower than in the first and third trimesters (11.0 g/dL) because of haemodilution. The 12.0 g/dL value applies to non-pregnant women.
+
+@anemias|est|enfermedades/anemia-vision-general/|Vía rápida digestiva
+Q: Varón de 66 años con anemia microcítica, ferritina de 9 µg/L y sin sangrado aparente. ¿Cuál es la actitud más adecuada desde atención primaria?
+= Derivar por vía rápida digestiva para endoscopias
+- Iniciar hierro oral y no hacer más pruebas si responde
+- Pedir HPLC de hemoglobina para descartar rasgo talasémico
+- Transfundir hematíes para corregir la cifra cuanto antes
+X: La anemia ferropénica en un varón o en una mujer posmenopáusica obliga a una vía rápida digestiva, porque puede ocultar un cáncer de colon. Dar hierro sin buscar la causa puede corregir la cifra y retrasar el diagnóstico.
+q: A 66-year-old man has microcytic anaemia, a ferritin of 9 µg/L and no obvious bleeding. What is the most appropriate approach from primary care?
+= Refer via the fast-track gastrointestinal pathway for endoscopy
+- Start oral iron and do no further tests if he responds
+- Request haemoglobin HPLC to exclude thalassaemia trait
+- Transfuse red cells to correct the level as soon as possible
+x: Iron deficiency anaemia in a man or a postmenopausal woman requires fast-track gastrointestinal referral, as it may hide colon cancer. Giving iron without looking for the cause can correct the figure and delay diagnosis.
+
+@anemias|est|enfermedades/anemia-vision-general/|transfundir con hemoglobina
+Q: ¿Qué umbral transfusional recomienda la guía de la AABB de 2023 para la mayoría de los adultos hospitalizados estables?
+= Transfundir con hemoglobina inferior a 7 g/dL
+- Transfundir con hemoglobina inferior a 10 g/dL
+- Transfundir con hemoglobina inferior a 9 g/dL
+- Transfundir solo con hemoglobina inferior a 5 g/dL
+X: La AABB 2023 recomienda una estrategia restrictiva, con umbral de 7 g/dL (8 g/dL en cirugía cardiaca u ortopédica o enfermedad cardiovascular previa). Umbrales más altos corresponden a estrategias liberales que no se recomiendan de forma general.
+q: Which transfusion threshold does the 2023 AABB guideline recommend for most stable hospitalised adults?
+= Transfuse when haemoglobin is below 7 g/dL
+- Transfuse when haemoglobin is below 10 g/dL
+- Transfuse when haemoglobin is below 9 g/dL
+- Transfuse only when haemoglobin is below 5 g/dL
+x: The 2023 AABB guideline recommends a restrictive strategy with a 7 g/dL threshold (8 g/dL in cardiac or orthopaedic surgery or pre-existing cardiovascular disease). Higher thresholds correspond to liberal strategies that are not generally recommended.
+
+@anemias|est|enfermedades/rasgo-talasemico-y-portadores-de-hemoglobinopatias/|confirma la beta talasemia menor
+Q: Mujer de 24 años con VCM de 64 fL, hematíes de 5,9 × 10¹²/L, ADE normal y ferritina normal. ¿Qué resultado de la HPLC confirma una beta talasemia menor?
+= HbA2 superior al 3,5 %
+- HbF superior al 20 % con HbA2 normal
+- HbS en torno al 35-40 %
+- HbA2 normal o baja con HbF normal
+X: Una HbA2 > 3,5 % confirma la beta talasemia menor. La HbA2 normal o baja con microcitosis sin ferropenia sugiere rasgo alfa, que requiere estudio genético; la HbF muy alta con HbA2 normal orienta a delta-beta o HPFH.
+q: A 24-year-old woman has an MCV of 64 fL, red cell count of 5.9 × 10¹²/L, normal RDW and normal ferritin. Which HPLC result confirms beta thalassaemia minor?
+= HbA2 above 3.5%
+- HbF above 20% with normal HbA2
+- HbS around 35-40%
+- Normal or low HbA2 with normal HbF
+x: An HbA2 above 3.5% confirms beta thalassaemia minor. Normal or low HbA2 with microcytosis and no iron deficiency suggests alpha trait, which needs genetic testing; very high HbF with normal HbA2 points to delta-beta or HPFH.
+
+@anemias|est|enfermedades/rasgo-talasemico-y-portadores-de-hemoglobinopatias/|reduce la HbA2
+Q: En una gestante con microcitosis y ferritina baja, la HPLC muestra una HbA2 normal. ¿Por qué no se puede descartar todavía un rasgo beta talasémico?
+= Porque la ferropenia reduce la HbA2 y puede ocultar el rasgo
+- Porque la HPLC no mide la HbA2 durante el embarazo
+- Porque el rasgo beta solo eleva la HbF, no la HbA2
+- Porque el embarazo eleva siempre la HbA2 por encima de lo normal
+X: La falta de hierro reduce la HbA2 y puede enmascarar un rasgo beta; se repite tras reponer hierro o se hace estudio genético si urge, como en el embarazo. El rasgo beta se caracteriza precisamente por la HbA2 elevada.
+q: In a pregnant woman with microcytosis and low ferritin, HPLC shows a normal HbA2. Why can beta thalassaemia trait not yet be ruled out?
+= Because iron deficiency lowers HbA2 and can mask the trait
+- Because HPLC does not measure HbA2 during pregnancy
+- Because beta trait only raises HbF, not HbA2
+- Because pregnancy always raises HbA2 above normal
+x: Iron deficiency lowers HbA2 and can mask a beta trait; testing is repeated after iron replacement, or genetic testing is done if urgent, as in pregnancy. Beta trait is characterised precisely by a raised HbA2.
+
+@anemias|lab|enfermedades/rasgo-talasemico-y-portadores-de-hemoglobinopatias/|sugiere talasemia
+Q: Al interpretar un hemograma con microcitosis, el laboratorio calcula el índice de Mentzer (VCM/hematíes). ¿Qué indica un valor inferior a 13?
+= Sugiere talasemia, aunque es solo orientativo
+- Confirma una ferropenia sin necesidad de ferritina
+- Descarta cualquier hemoglobinopatía en el adulto
+- Sugiere una anemia de la inflamación evolucionada
+X: Un índice de Mentzer < 13 sugiere talasemia y > 13 ferropenia, pero es orientativo y falla en niños, embarazadas y si coexisten ambas. No sustituye a la ferritina ni a la HPLC.
+q: When interpreting a full blood count with microcytosis, the laboratory calculates the Mentzer index (MCV/red cell count). What does a value below 13 indicate?
+= It suggests thalassaemia, although it is only a guide
+- It confirms iron deficiency without needing ferritin
+- It rules out any haemoglobinopathy in adults
+- It suggests advanced anaemia of inflammation
+x: A Mentzer index below 13 suggests thalassaemia and above 13 iron deficiency, but it is only a guide and fails in children, pregnant women and when both coexist. It does not replace ferritin or HPLC.
+
+@citopenias|est|enfermedades/linfohistiocitosis-hemofagocitica/|fibrinógeno bajo
+Q: Hombre de 58 años en tratamiento por un linfoma T con fiebre de 39 °C durante una semana pese a antibióticos, esplenomegalia, hemoglobina de 8 g/dL, plaquetas de 40 × 10⁹/L, ferritina de 15.000 µg/L, triglicéridos altos y fibrinógeno bajo. ¿Qué diagnóstico debe sospecharse?
+= Linfohistiocitosis hemofagocítica asociada a neoplasia
+- Sepsis con fallo multiorgánico por bacilos gramnegativos
+- Púrpura trombótica trombocitopénica adquirida
+- Enfermedad de Still del adulto sin activación macrofágica
+X: Fiebre persistente, esplenomegalia, citopenias, ferritina altísima, hipertrigliceridemia y fibrinógeno bajo en una persona con linfoma son típicos de la HLH. En la sepsis el fibrinógeno suele estar normal o alto porque es un reactante de fase aguda.
+q: A 58-year-old man being treated for T-cell lymphoma has had a fever of 39 °C for a week despite antibiotics, splenomegaly, haemoglobin 8 g/dL, platelets 40 × 10⁹/L, ferritin 15,000 µg/L, raised triglycerides and low fibrinogen. Which diagnosis should be suspected?
+= Malignancy-associated haemophagocytic lymphohistiocytosis
+- Sepsis with multi-organ failure due to Gram-negative bacilli
+- Acquired thrombotic thrombocytopenic purpura
+- Adult-onset Still's disease without macrophage activation
+x: Persistent fever, splenomegaly, cytopenias, extremely high ferritin, hypertriglyceridaemia and low fibrinogen in a person with lymphoma are typical of HLH. In sepsis fibrinogen is usually normal or high because it is an acute-phase reactant.
+
+@citopenias|est|enfermedades/linfohistiocitosis-hemofagocitica/|al menos 5 de estos 8 criterios
+Q: Según los criterios HLH-2004 de la Histiocyte Society, en ausencia de un diagnóstico molecular compatible, ¿qué se necesita para establecer el diagnóstico de HLH?
+= Cumplir al menos 5 de los 8 criterios clínicos y analíticos
+- Demostrar hemofagocitosis en la médula ósea en todos los casos
+- Cumplir al menos 3 de los 8 criterios, incluida la ferritina
+- Obtener un HScore superior a 250 con fiebre persistente
+X: Los criterios HLH-2004 exigen un diagnóstico molecular compatible o al menos 5 de 8 criterios. La hemofagocitosis es solo uno de ellos: puede faltar al principio y no es imprescindible ni específica.
+q: According to the Histiocyte Society HLH-2004 criteria, in the absence of a compatible molecular diagnosis, what is required to establish a diagnosis of HLH?
+= Meeting at least 5 of the 8 clinical and laboratory criteria
+- Demonstrating haemophagocytosis in the bone marrow in every case
+- Meeting at least 3 of the 8 criteria, including ferritin
+- Obtaining an HScore above 250 with persistent fever
+x: The HLH-2004 criteria require a compatible molecular diagnosis or at least 5 of 8 criteria. Haemophagocytosis is only one of them: it may be absent early on and is neither essential nor specific.
+
+@citopenias|est|enfermedades/linfohistiocitosis-hemofagocitica/|leishmaniasis visceral
+Q: Mujer de 45 años residente en España con fiebre prolongada, esplenomegalia, pancitopenia y ferritina muy alta, en estudio por posible HLH. ¿Qué desencadenante infeccioso es clásico en la cuenca mediterránea y debe buscarse porque tiene tratamiento curativo?
+= Leishmaniasis visceral
+- Paludismo por Plasmodium falciparum
+- Infección por rickettsias transmitidas por piojos
+- Tuberculosis miliar multirresistente
+X: En la cuenca mediterránea, incluida España, la leishmaniasis visceral es una causa clásica de HLH que se cura con tratamiento antiparasitario (anfotericina liposomal). El virus de Epstein-Barr es el desencadenante más frecuente en el mundo, pero la leishmania es la que no hay que olvidar aquí.
+q: A 45-year-old woman living in Spain has prolonged fever, splenomegaly, pancytopenia and very high ferritin, and is being investigated for possible HLH. Which infectious trigger is classic in the Mediterranean basin and must be sought because it is curable?
+= Visceral leishmaniasis
+- Plasmodium falciparum malaria
+- Louse-borne rickettsial infection
+- Multidrug-resistant miliary tuberculosis
+x: In the Mediterranean basin, including Spain, visceral leishmaniasis is a classic cause of HLH that is cured with antiparasitic treatment (liposomal amphotericin). Epstein-Barr virus is the commonest trigger worldwide, but leishmania is the one not to miss here.
+
+@hemorragicos|est|hemostasia/portadoras-de-hemofilia-y-mujeres-con-hemofilia/|Mujer con hemofilia leve
+Q: Mujer de 28 años, hija de un varón con hemofilia A, con un factor VIII basal del 25 % medido en dos ocasiones. Según la nomenclatura de la ISTH de 2021, ¿cómo debe clasificarse?
+= Mujer con hemofilia leve
+- Portadora sintomática de hemofilia A
+- Portadora asintomática con nivel limítrofe
+- Mujer con hemofilia moderada
+X: Con un nivel basal superior al 5 % e inferior al 40 %, la ISTH 2021 habla de mujer con hemofilia leve. El término portadora sintomática se reserva para niveles iguales o superiores al 40 % con sangrado.
+q: A 28-year-old woman, daughter of a man with haemophilia A, has a baseline factor VIII level of 25% measured on two occasions. According to the 2021 ISTH nomenclature, how should she be classified?
+= Woman with mild haemophilia
+- Symptomatic carrier of haemophilia A
+- Asymptomatic carrier with a borderline level
+- Woman with moderate haemophilia
+x: With a baseline level above 5% and below 40%, the 2021 ISTH nomenclature uses the term woman with mild haemophilia. Symptomatic carrier is reserved for levels of 40% or more with bleeding.
+
+@hemorragicos|est|hemostasia/portadoras-de-hemofilia-y-mujeres-con-hemofilia/|factor IX apenas cambia
+Q: Gestante portadora de hemofilia B con factor IX basal bajo. ¿Qué afirmación sobre la evolución de su nivel de factor durante el embarazo es correcta?
+= El factor IX apenas cambia, por lo que el riesgo persiste en el parto
+- El factor IX se normaliza siempre al final del embarazo
+- El factor IX sube tanto como el factor VIII en la gestación
+- El factor IX solo puede medirse después del parto
+X: Durante el embarazo el factor VIII sube de forma notable y a menudo se normaliza, pero el factor IX apenas cambia. Por eso la portadora de hemofilia B necesita igualmente un plan de parto con medición del nivel en el tercer trimestre.
+q: A pregnant carrier of haemophilia B has a low baseline factor IX. Which statement about her factor level during pregnancy is correct?
+= Factor IX barely changes, so the risk persists at delivery
+- Factor IX always normalises by the end of pregnancy
+- Factor IX rises as much as factor VIII in pregnancy
+- Factor IX can only be measured after delivery
+x: During pregnancy factor VIII rises markedly and often normalises, but factor IX barely changes. A haemophilia B carrier therefore still needs a delivery plan with her level measured in the third trimester.
+
+@hemorragicos|lab|hemostasia/portadoras-de-hemofilia-y-mujeres-con-hemofilia/|sangre de cordón
+Q: En la sala de partos nace un varón hijo de una portadora de hemofilia A. ¿Qué cuidado de enfermería es el adecuado hasta conocer su nivel de factor?
+= Medir el factor en sangre de cordón y evitar inyecciones intramusculares
+- Administrar la vitamina K intramuscular de forma inmediata
+- Extraer sangre por punción del talón cada hora durante el primer día
+- Pautar concentrado de factor VIII profiláctico a todo varón
+X: Se mide el factor en sangre de cordón y se evitan las inyecciones intramusculares hasta conocer el resultado; la vitamina K puede darse por vía oral o subcutánea según protocolo. Una inyección intramuscular podría causar un hematoma en un recién nacido con hemofilia.
+q: In the delivery room, a boy is born to a haemophilia A carrier. Which nursing care is appropriate until his factor level is known?
+= Measure the factor in cord blood and avoid intramuscular injections
+- Give vitamin K intramuscularly straight away
+- Take heel-prick samples every hour during the first day
+- Give prophylactic factor VIII concentrate to every boy
+x: The factor level is measured in cord blood and intramuscular injections are avoided until the result is known; vitamin K can be given orally or subcutaneously according to protocol. An intramuscular injection could cause a haematoma in a newborn with haemophilia.
+
+@trombosis|est|hemostasia/trombosis-venosa-esplacnica/|JAK2 V617F
+Q: Mujer de 38 años sin cirrosis ni cáncer conocido, diagnosticada de trombosis portal aguda en un TC, con hemograma normal. ¿Qué prueba etiológica es prioritaria?
+= Estudio de la mutación JAK2 V617F en sangre periférica
+- Ninguna, porque un hemograma normal descarta una causa medular
+- Proteínas C, S y antitrombina en plena fase aguda
+- Biopsia hepática para descartar una enfermedad portosinusoidal
+X: En toda TVE sin cirrosis ni cáncer evidentes se estudia JAK2 V617F, porque puede detectar una neoplasia mieloproliferativa incluso con hemograma normal (el bazo y la hemodilución esconden el exceso de células). Las proteínas C, S y antitrombina no deben pedirse en fase aguda sin interpretación experta.
+q: A 38-year-old woman with no known cirrhosis or cancer is diagnosed with acute portal vein thrombosis on CT, with a normal full blood count. Which aetiological test is a priority?
+= JAK2 V617F mutation testing in peripheral blood
+- None, because a normal blood count rules out a marrow cause
+- Protein C, protein S and antithrombin during the acute phase
+- Liver biopsy to rule out porto-sinusoidal vascular disease
+x: In any splanchnic vein thrombosis without obvious cirrhosis or cancer, JAK2 V617F is tested because it can reveal a myeloproliferative neoplasm even with a normal blood count (the spleen and haemodilution hide the excess cells). Protein C, S and antithrombin should not be requested in the acute phase without expert interpretation.
+
+@trombosis|est|hemostasia/trombosis-venosa-esplacnica/|Causa clásica de Budd-Chiari
+Q: Hombre de 34 años con ascitis de rápida aparición y hepatomegalia dolorosa por un síndrome de Budd-Chiari, con LDH alta y anemia. ¿Qué estudio específico está especialmente indicado?
+= Citometría de flujo para hemoglobinuria paroxística nocturna
+- Electroforesis de hemoglobina para descartar drepanocitosis
+- Prueba de antiglobulina directa como única prueba de hemólisis
+- Determinación del factor VIII para descartar una hemofilia
+X: La hemoglobinuria paroxística nocturna es una causa clásica de Budd-Chiari y se estudia con citometría de flujo, sobre todo si hay hemólisis o citopenias. Su diagnóstico cambia el tratamiento, pues se emplean inhibidores del complemento.
+q: A 34-year-old man has rapidly developing ascites and tender hepatomegaly due to Budd-Chiari syndrome, with raised LDH and anaemia. Which specific test is particularly indicated?
+= Flow cytometry for paroxysmal nocturnal haemoglobinuria
+- Haemoglobin electrophoresis to rule out sickle cell disease
+- Direct antiglobulin test as the only haemolysis test
+- Factor VIII assay to rule out haemophilia
+x: Paroxysmal nocturnal haemoglobinuria is a classic cause of Budd-Chiari syndrome and is investigated with flow cytometry, particularly if there is haemolysis or cytopenias. The diagnosis changes treatment, as complement inhibitors are used.
+
+@trombosis|est|hemostasia/trombosis-venosa-esplacnica/|buscar varices
+Q: En una persona con trombosis portal recién diagnosticada que va a iniciar anticoagulación, ¿qué exploración debe realizarse para prevenir una complicación hemorrágica?
+= Endoscopia digestiva alta para buscar varices esofágicas y gástricas
+- Colonoscopia completa para descartar pólipos sangrantes
+- Arteriografía mesentérica antes de cualquier anticoagulante
+- Biopsia de médula ósea para valorar el riesgo de sangrado
+X: En toda trombosis portal o esplénica se hace endoscopia alta para buscar varices; si son grandes se tratan con betabloqueantes no cardioselectivos o ligadura, sin retrasar la anticoagulación más de lo imprescindible. La arteriografía no forma parte del estudio habitual.
+q: In a person with newly diagnosed portal vein thrombosis who is about to start anticoagulation, which investigation should be performed to prevent a bleeding complication?
+= Upper GI endoscopy to look for oesophageal and gastric varices
+- Full colonoscopy to rule out bleeding polyps
+- Mesenteric angiography before any anticoagulant
+- Bone marrow biopsy to assess bleeding risk
+x: In any portal or splenic vein thrombosis, upper endoscopy is performed to look for varices; large varices are treated with non-selective beta-blockers or banding, without delaying anticoagulation longer than necessary. Angiography is not part of routine assessment.
+
+@trombosis|lab|hemostasia/control-del-sintrom-y-la-warfarina-el-inr/|se confirma en sangre venosa
+Q: En la consulta de enfermería, el coagulómetro portátil da un INR capilar de 6,8 a un paciente con acenocumarol que se encuentra bien. ¿Qué debe tenerse en cuenta sobre este resultado?
+= Los coagulómetros capilares pierden exactitud con INR altos y se confirma en sangre venosa
+- El INR capilar es más exacto que el venoso cuando supera 5
+- Debe repetirse en el mismo dedo hasta obtener un valor en rango
+- El coagulómetro solo falla con INR bajos, así que el valor es fiable
+X: Los coagulómetros capilares pierden exactitud con INR por encima de 4-5 y en presencia de anticoagulante lúpico; ante cifras muy altas o discordantes, se confirma en sangre venosa. Repetir hasta obtener un valor en rango no tiene fundamento.
+q: In the nurse-led clinic, the point-of-care coagulometer gives a capillary INR of 6.8 in a patient on acenocoumarol who feels well. What should be borne in mind about this result?
+= Capillary coagulometers lose accuracy at high INR, so it is confirmed on a venous sample
+- Capillary INR is more accurate than venous INR when above 5
+- It should be repeated on the same finger until a value in range is obtained
+- The coagulometer only fails at low INR, so the value is reliable
+x: Capillary coagulometers lose accuracy at INR values above 4-5 and in the presence of lupus anticoagulant; very high or discordant results are confirmed on a venous sample. Repeating until an in-range value is obtained has no basis.
+
+@trombosis|lab|hemostasia/control-del-sintrom-y-la-warfarina-el-inr/|no doblar
+Q: Una paciente que toma Sintrom pregunta a la enfermera qué hacer si olvida una dosis y no se acuerda hasta el día siguiente. ¿Qué consejo es el correcto?
+= No doblar la dosis al día siguiente y anotar el olvido para el control
+- Tomar el doble de dosis al día siguiente para compensar
+- Suspender el tratamiento hasta el próximo control del INR
+- Tomar una dosis extra de vitamina K para equilibrar el INR
+X: Si se recuerda el mismo día, se toma; si no, no se dobla al día siguiente y se anota para comentarlo en el control. Duplicar la dosis provoca oscilaciones del INR y aumenta el riesgo de sangrado.
+q: A patient taking acenocoumarol asks the nurse what to do if she misses a dose and does not remember until the next day. Which advice is correct?
+= Do not double the dose the next day and note the missed dose for the check
+- Take a double dose the next day to make up for it
+- Stop treatment until the next INR check
+- Take an extra dose of vitamin K to balance the INR
+x: If remembered the same day, the dose is taken; if not, it is not doubled the next day and the omission is noted for the INR check. Doubling the dose causes INR fluctuations and increases bleeding risk.
+
+@trombosis|est|hemostasia/control-del-sintrom-y-la-warfarina-el-inr/|Prótesis valvular mecánica
+Q: Hombre de 61 años portador de una prótesis valvular mecánica, bien controlado con acenocumarol, que pide cambiar a un anticoagulante oral directo para evitar los controles. ¿Cuál es la respuesta adecuada?
+= Mantener el antagonista de la vitamina K, que sigue siendo de elección en este caso
+- Cambiar a dabigatrán, que ha demostrado ser superior en válvulas
+- Cambiar a apixabán, que es de elección en las válvulas aórticas On-X
+- Cambiar a cualquier anticoagulante directo si el TRT supera el 70 %
+X: En las prótesis mecánicas los AVK siguen siendo de elección: dabigatrán fue perjudicial en RE-ALIGN y apixabán se detuvo por más eventos en válvulas On-X (PROACT Xa). Un buen TRT no cambia esta indicación.
+q: A 61-year-old man with a mechanical heart valve, well controlled on acenocoumarol, asks to switch to a direct oral anticoagulant to avoid monitoring. What is the appropriate answer?
+= Continue the vitamin K antagonist, which remains the treatment of choice here
+- Switch to dabigatran, which has proved superior in valves
+- Switch to apixaban, the choice for On-X aortic valves
+- Switch to any direct anticoagulant if the TTR is above 70%
+x: In mechanical valves vitamin K antagonists remain the treatment of choice: dabigatran was harmful in RE-ALIGN and apixaban was stopped because of more events in On-X valves (PROACT Xa). A good TTR does not change this indication.
+
+@linfomas-mieloma|est|oncologia/linfoma-b-difuso-de-celulas-grandes/|reactivación de la hepatitis B
+Q: Antes de iniciar R-CHOP en un linfoma B difuso de células grandes, ¿qué estudio es obligatorio por el riesgo asociado al rituximab?
+= Serologías de hepatitis B, C y VIH, por el riesgo de reactivación de la hepatitis B
+- Estudio de trombofilia hereditaria, por el riesgo de trombosis
+- Biopsia de médula ósea, imprescindible en todos los casos
+- Determinación de JAK2 V617F, por el riesgo de mielofibrosis
+X: Las serologías de hepatitis B, C y VIH son obligatorias antes del rituximab por el riesgo de reactivación de la hepatitis B, y si procede se da profilaxis antiviral. La biopsia de médula se evita en muchos casos gracias a la PET-TC.
+q: Before starting R-CHOP for diffuse large B-cell lymphoma, which test is mandatory because of the risk associated with rituximab?
+= Hepatitis B, C and HIV serology, because of the risk of hepatitis B reactivation
+- Inherited thrombophilia screen, because of the risk of thrombosis
+- Bone marrow biopsy, essential in every case
+- JAK2 V617F testing, because of the risk of myelofibrosis
+x: Hepatitis B, C and HIV serology is mandatory before rituximab because of the risk of hepatitis B reactivation, with antiviral prophylaxis if needed. Bone marrow biopsy is avoided in many cases thanks to PET-CT.
+
+@linfomas-mieloma|est|oncologia/linfoma-b-difuso-de-celulas-grandes/|CAR-T de segunda línea
+Q: Hombre de 63 años, apto, con linfoma B difuso de células grandes que recae a los seis meses de terminar R-CHOP. ¿Qué opción ha demostrado mejorar la supervivencia libre de eventos frente al rescate con trasplante autólogo?
+= Terapia CAR-T de segunda línea
+- Repetir seis ciclos de R-CHOP
+- Radioterapia aislada de la masa residual
+- Rituximab de mantenimiento durante dos años
+X: En la recaída precoz (primeros 12 meses) o la enfermedad refractaria, la CAR-T de segunda línea (ZUMA-7, TRANSFORM) mejoró la supervivencia libre de eventos frente al rescate y autotrasplante. El autotrasplante tras rescate se reserva para recaídas tardías en pacientes aptos.
+q: A fit 63-year-old man with diffuse large B-cell lymphoma relapses six months after completing R-CHOP. Which option has been shown to improve event-free survival compared with salvage and autologous transplant?
+= Second-line CAR-T cell therapy
+- Repeating six cycles of R-CHOP
+- Radiotherapy alone to the residual mass
+- Maintenance rituximab for two years
+x: In early relapse (within 12 months) or refractory disease, second-line CAR-T (ZUMA-7, TRANSFORM) improved event-free survival compared with salvage and autologous transplant. Autologous transplant after salvage is reserved for late relapses in fit patients.
+
+@linfomas-mieloma|est|oncologia/linfoma-b-difuso-de-celulas-grandes/|No debe iniciar corticoides
+Q: Mujer de 70 años con una adenopatía cervical que ha crecido en tres semanas, sudores nocturnos y LDH alta, clínicamente estable. Su médico de familia la deriva por vía rápida. ¿Qué debe evitar mientras tanto?
+= Iniciar corticoides antes de la biopsia, salvo urgencia vital
+- Pedir hemograma y bioquímica con LDH y ácido úrico
+- Explorar todas las cadenas ganglionares y el abdomen
+- Solicitar serologías y radiografía de tórax
+X: El médico de familia no debe iniciar corticoides antes de la biopsia salvo urgencia vital, porque pueden reducir el linfoma y dificultar el diagnóstico. Las demás actuaciones forman parte de la valoración inicial recomendada.
+q: A 70-year-old woman has a cervical lymph node that has grown over three weeks, night sweats and a raised LDH, and is clinically stable. Her GP refers her via the fast-track pathway. What should be avoided in the meantime?
+= Starting corticosteroids before the biopsy, unless life-threatening
+- Requesting a full blood count and biochemistry with LDH and uric acid
+- Examining all lymph node regions and the abdomen
+- Requesting serology and a chest X-ray
+x: The GP should not start corticosteroids before the biopsy unless there is a life-threatening emergency, because they can shrink the lymphoma and hamper diagnosis. The other actions are part of the recommended initial assessment.
+
+@leucemias|est|oncologia/neoplasias-mieloproliferativas-vision-general/|Objetivo hematocrito
+Q: Hombre de 57 años con hematocrito persistentemente alto, picor intenso tras la ducha y mutación JAK2 V617F, diagnosticado de policitemia vera. ¿Qué objetivo de hematocrito se persigue con las sangrías?
+= Hematocrito inferior al 45 %
+- Hematocrito inferior al 55 %
+- Hematocrito inferior al 35 %
+- Hematocrito inferior al 50 %
+X: En la policitemia vera las sangrías buscan un hematocrito < 45 %, objetivo respaldado por el ensayo CYTO-PV (2013). Mantenerlo por encima de ese valor se asocia a más trombosis.
+q: A 57-year-old man with a persistently high haematocrit, intense itching after showering and a JAK2 V617F mutation is diagnosed with polycythaemia vera. What haematocrit target is pursued with venesection?
+= Haematocrit below 45%
+- Haematocrit below 55%
+- Haematocrit below 35%
+- Haematocrit below 50%
+x: In polycythaemia vera, venesection aims for a haematocrit below 45%, a target supported by the CYTO-PV trial (2013). Keeping it above that value is associated with more thrombosis.
+
+@leucemias|est|oncologia/neoplasias-mieloproliferativas-vision-general/|von Willebrand adquirido
+Q: Mujer de 46 años con trombocitemia esencial y plaquetas de 1.600 × 10⁹/L que refiere epistaxis y hematomas. ¿Qué debe hacerse antes de plantear aspirina a dosis bajas?
+= Descartar un síndrome de von Willebrand adquirido
+- Iniciar aspirina de inmediato para prevenir la trombosis
+- Realizar sangrías hasta normalizar las plaquetas
+- Pautar hierro oral por posible ferropenia asociada
+X: Con plaquetas muy altas (> 1.000-1.500 × 10⁹/L) puede aparecer un síndrome de von Willebrand adquirido que causa hemorragias; no debe darse aspirina sin descartarlo. Las sangrías son propias de la policitemia vera y no bajan las plaquetas.
+q: A 46-year-old woman with essential thrombocythaemia and a platelet count of 1,600 × 10⁹/L reports nosebleeds and bruising. What should be done before considering low-dose aspirin?
+= Rule out acquired von Willebrand syndrome
+- Start aspirin immediately to prevent thrombosis
+- Perform venesection until platelets normalise
+- Prescribe oral iron for possible associated iron deficiency
+x: With very high platelets (above 1,000-1,500 × 10⁹/L), acquired von Willebrand syndrome may develop and cause bleeding; aspirin should not be given without ruling it out. Venesection is used in polycythaemia vera and does not lower platelets.
+
+@leucemias|est|oncologia/neoplasias-mieloproliferativas-vision-general/|Descartar la leucemia mieloide crónica
+Q: En el estudio de una trombocitosis persistente sin causa reactiva y sin mutaciones de JAK2, CALR ni MPL, ¿qué prueba no debe omitirse?
+= Estudio de BCR::ABL1 para descartar una leucemia mieloide crónica
+- Estudio de los familiares sanos de primer grado
+- Determinación del haplotipo 46/1 de JAK2
+- Electroforesis de hemoglobina para descartar talasemia
+X: Ante cualquier trombocitosis o leucocitosis sin mutación conductora clara hay que descartar la leucemia mieloide crónica con el estudio de BCR::ABL1. No se recomienda estudiar a los familiares sanos.
+q: When investigating persistent thrombocytosis with no reactive cause and no JAK2, CALR or MPL mutations, which test must not be omitted?
+= BCR::ABL1 testing to rule out chronic myeloid leukaemia
+- Testing healthy first-degree relatives
+- Determining the JAK2 46/1 haplotype
+- Haemoglobin electrophoresis to rule out thalassaemia
+x: In any thrombocytosis or leucocytosis without a clear driver mutation, chronic myeloid leukaemia must be ruled out with BCR::ABL1 testing. Testing healthy relatives is not recommended.
+
+@transfusion-trasplante|lab|transfusion-y-trasplante/enfermedad-hemolitica-fetal-y-neonatal/|K negativos
+Q: En el banco de sangre se recibe una solicitud de hematíes para una mujer de 24 años, RhD negativa, con hemorragia digestiva. Para prevenir una futura enfermedad hemolítica fetal, ¿qué hematíes deben seleccionarse?
+= Hematíes RhD negativos y K negativos
+- Hematíes de cualquier RhD, pero irradiados
+- Hematíes RhD positivos si no tiene anticuerpos
+- Hematíes lavados, sin importar el antígeno K
+X: Las niñas y mujeres en edad fértil deben recibir hematíes RhD negativos (si son RhD negativas) y K negativos, porque las transfusiones pueden aloinmunizarlas. El anti-K, a menudo de origen transfusional, puede causar una enfermedad fetal grave.
+q: The blood bank receives a red cell request for a 24-year-old RhD-negative woman with gastrointestinal bleeding. To prevent future haemolytic disease of the fetus, which red cells should be selected?
+= RhD-negative and K-negative red cells
+- Red cells of any RhD type, but irradiated
+- RhD-positive red cells if she has no antibodies
+- Washed red cells, regardless of the K antigen
+x: Girls and women of childbearing age should receive RhD-negative (if RhD-negative) and K-negative red cells, because transfusion can alloimmunise them. Anti-K, often transfusion-induced, can cause severe fetal disease.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/enfermedad-hemolitica-fetal-y-neonatal/|72 horas
+Q: Embarazada de 20 semanas, RhD negativa y sin anticuerpos anti-D, que consulta tras un golpe en el abdomen en un accidente de tráfico leve. ¿Qué debe hacerse para prevenir la aloinmunización?
+= Valorar y administrar inmunoglobulina anti-D en las siguientes 72 horas
+- Esperar a la dosis sistemática de la semana 28
+- Administrar anti-D solo si el feto presenta anemia en el Doppler
+- No hacer nada, porque solo el parto es un suceso sensibilizante
+X: El traumatismo abdominal es un suceso sensibilizante y la mujer RhD negativa no sensibilizada debe valorarse para recibir anti-D en menos de 72 horas. La anti-D es preventiva y no sirve una vez que la madre ya está sensibilizada.
+q: A woman at 20 weeks of pregnancy, RhD-negative and without anti-D antibodies, attends after an abdominal blow in a minor road traffic accident. What should be done to prevent alloimmunisation?
+= Assess her and give anti-D immunoglobulin within the next 72 hours
+- Wait for the routine dose at 28 weeks
+- Give anti-D only if the fetus shows anaemia on Doppler
+- Do nothing, because only delivery is a sensitising event
+x: Abdominal trauma is a sensitising event, and a non-sensitised RhD-negative woman should be assessed for anti-D within 72 hours. Anti-D is preventive and is of no use once the mother is already sensitised.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/enfermedad-hemolitica-fetal-y-neonatal/|Suprime la eritropoyesis
+Q: ¿Qué característica distingue a la enfermedad hemolítica fetal causada por anticuerpos anti-Kell?
+= Frena la producción de hematíes y causa anemia grave con poca ictericia
+- Es siempre leve y solo requiere fototerapia tras el parto
+- Se previene con la inmunoglobulina anti-D en la semana 28
+- La producen anticuerpos IgM que no atraviesan la placenta
+X: El anti-K actúa también sobre los precursores eritroides de la médula fetal y suprime la eritropoyesis: causa anemia grave con menos bilirrubina de la esperada, y se deriva a medicina fetal con cualquier nivel. La anti-D solo previene la sensibilización frente al antígeno D.
+q: Which feature distinguishes haemolytic disease of the fetus caused by anti-Kell antibodies?
+= It suppresses red cell production, causing severe anaemia with little jaundice
+- It is always mild and only needs phototherapy after birth
+- It is prevented with anti-D immunoglobulin at 28 weeks
+- It is caused by IgM antibodies that do not cross the placenta
+x: Anti-K also acts on red cell precursors in the fetal marrow and suppresses erythropoiesis: it causes severe anaemia with less bilirubin than expected, and is referred to fetal medicine at any level. Anti-D only prevents sensitisation to the D antigen.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/ensayos-clinicos-en-hematologia/|Base de la autorización
+Q: ¿Cuál es el objetivo principal de un ensayo clínico de fase III en hematología?
+= Comparar el tratamiento nuevo con el estándar en resultados relevantes
+- Establecer la dosis segura y la farmacocinética inicial
+- Vigilar la seguridad a largo plazo tras la comercialización
+- Obtener una primera señal de eficacia en un solo grupo
+X: La fase III compara con el tratamiento estándar en resultados relevantes (supervivencia, hemorragias, calidad de vida), con centenares o miles de participantes, y es la base de la autorización. La dosis y la farmacocinética son propias de la fase I y la poscomercialización de la fase IV.
+q: What is the main objective of a phase III clinical trial in haematology?
+= To compare the new treatment with the standard in relevant outcomes
+- To establish the safe dose and initial pharmacokinetics
+- To monitor long-term safety after marketing
+- To obtain a first efficacy signal in a single arm
+x: Phase III compares with standard treatment in relevant outcomes (survival, bleeding, quality of life), with hundreds or thousands of participants, and is the basis for marketing authorisation. Dose and pharmacokinetics belong to phase I, and post-marketing surveillance to phase IV.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/ensayos-clinicos-en-hematologia/|Contactar con el equipo del ensayo antes de pautar
+Q: Varón de 69 años incluido en un ensayo clínico de mieloma acude a su médico de familia por una molestia leve nueva para la que se plantea un fármaco. ¿Cuál es la actuación correcta?
+= Contactar con el equipo del ensayo antes de pautar el fármaco
+- Pautar el fármaco y comunicarlo en la siguiente visita del ensayo
+- Suspender el medicamento en investigación hasta que mejore
+- Indicarle que abandone el ensayo para poder tratarle
+X: En atención primaria se debe contactar con el equipo del ensayo antes de pautar un fármaco nuevo, porque algunos protocolos prohíben o condicionan ciertos medicamentos y vacunas. El médico de familia no debe cambiar el tratamiento del ensayo sin consultarlo.
+q: A 69-year-old man enrolled in a myeloma clinical trial sees his GP about a new mild complaint for which a medicine is being considered. What is the correct course of action?
+= Contact the trial team before prescribing the medicine
+- Prescribe the medicine and report it at the next trial visit
+- Stop the investigational medicine until he improves
+- Advise him to leave the trial so that he can be treated
+x: In primary care the trial team should be contacted before prescribing a new medicine, because some protocols prohibit or restrict certain drugs and vaccines. The GP should not change trial treatment without consulting the team.
+
+@pruebas-tratamientos-farmacos|lab|pruebas/velocidad-de-sedimentacion-y-viscosidad/|llenado del tubo debe ser correcto
+Q: Para medir la VSG por la técnica habitual con citrato sódico, ¿qué requisito preanalítico es esencial?
+= El llenado del tubo debe ser correcto, por la proporción 1:4 de citrato y sangre
+- La muestra debe refrigerarse de inmediato y procesarse a las 48 horas
+- El paciente debe acudir en ayunas de al menos 12 horas
+- El tubo debe agitarse y mantenerse inclinado durante la lectura
+X: El tubo de citrato lleva una parte de citrato por cuatro de sangre, por lo que debe llenarse correctamente; también hay que procesarlo en pocas horas y mantenerlo vertical, ya que el tubo inclinado acelera la sedimentación. El ayuno no es necesario para la VSG.
+q: To measure the ESR by the usual sodium citrate method, which pre-analytical requirement is essential?
+= The tube must be filled correctly, because of the 1:4 citrate-to-blood ratio
+- The sample must be refrigerated immediately and processed at 48 hours
+- The patient must have fasted for at least 12 hours
+- The tube must be shaken and kept tilted during reading
+x: The citrate tube contains one part citrate to four parts blood, so it must be filled correctly; it should also be processed within a few hours and kept upright, as a tilted tube speeds sedimentation. Fasting is not required for the ESR.
+
+@pruebas-tratamientos-farmacos|est|pruebas/velocidad-de-sedimentacion-y-viscosidad/|no debe retrasarse
+Q: Hombre de 72 años con macroglobulinemia de Waldenström que acude con cefalea, visión borrosa y sangrado de encías; el fondo de ojo muestra venas retinianas dilatadas y tortuosas. ¿Cuál es la actitud correcta?
+= Tratar como hiperviscosidad urgente sin esperar a la medición de la viscosidad
+- Pedir la viscosidad sérica y decidir el tratamiento según la cifra
+- Solicitar una VSG, que confirmará el diagnóstico si es mayor de 100 mm/h
+- Derivar de forma preferente a hematología en las próximas semanas
+X: El diagnóstico de hiperviscosidad es clínico, apoyado por el fondo de ojo, y el recambio plasmático urgente no debe retrasarse por esperar la medición. La viscosidad se correlaciona mal con los síntomas entre personas distintas, y la VSG puede incluso ser paradójicamente baja.
+q: A 72-year-old man with Waldenström macroglobulinaemia presents with headache, blurred vision and bleeding gums; fundoscopy shows dilated, tortuous retinal veins. What is the correct approach?
+= Treat as urgent hyperviscosity without waiting for the viscosity measurement
+- Request serum viscosity and decide on treatment according to the value
+- Request an ESR, which will confirm the diagnosis if above 100 mm/h
+- Refer routinely to haematology within the next few weeks
+x: Hyperviscosity is a clinical diagnosis supported by fundoscopy, and urgent plasma exchange should not be delayed while waiting for the measurement. Viscosity correlates poorly with symptoms between individuals, and the ESR may even be paradoxically low.
+
+@pruebas-tratamientos-farmacos|lab|pruebas/citogenetica-y-fish/|tubo con heparina
+Q: Durante un aspirado de médula ósea, la enfermera prepara la muestra destinada al cariotipo. ¿Cómo debe recogerse y enviarse?
+= En tubo con heparina, a temperatura ambiente y en menos de 24 horas
+- En tubo con EDTA, refrigerado a 4 °C hasta el día siguiente
+- En tubo con citrato, congelado para conservar las metafases
+- En tubo seco sin anticoagulante, protegido de la luz
+X: La muestra para cariotipo se recoge en tubo con heparina (el EDTA perjudica el cultivo) y debe llegar a temperatura ambiente, idealmente en menos de 24 horas. Una muestra en EDTA, coagulada o retrasada puede no dar metafases.
+q: During a bone marrow aspirate, the nurse prepares the sample intended for karyotyping. How should it be collected and sent?
+= In a heparin tube, at room temperature and within 24 hours
+- In an EDTA tube, refrigerated at 4 °C until the next day
+- In a citrate tube, frozen to preserve the metaphases
+- In a plain tube without anticoagulant, protected from light
+x: The karyotype sample is collected in a heparin tube (EDTA impairs culture) and should arrive at room temperature, ideally within 24 hours. A sample in EDTA, clotted or delayed may fail to yield metaphases.
+
+@pruebas-tratamientos-farmacos|est|pruebas/citogenetica-y-fish/|PML::RARA
+Q: Hombre de 35 años con pancitopenia, coagulopatía y promielocitos anómalos en el frotis, con sospecha de leucemia promielocítica aguda. ¿Qué estudio genético debe obtenerse con carácter urgente?
+= FISH o PCR para la fusión PML::RARA en horas
+- Cariotipo convencional con resultado en dos o tres semanas
+- FISH para la deleción 17p en células plasmáticas purificadas
+- Estudio de fragilidad cromosómica con diepoxibutano
+X: En la leucemia promielocítica, la t(15;17) con fusión PML::RARA se confirma de forma urgente por FISH o PCR en horas, porque cambia el tratamiento desde el primer día. El cariotipo tarda entre 7 y 21 días y no permite esperar.
+q: A 35-year-old man has pancytopenia, coagulopathy and abnormal promyelocytes on the blood film, with suspected acute promyelocytic leukaemia. Which genetic test must be obtained urgently?
+= FISH or PCR for the PML::RARA fusion within hours
+- Conventional karyotype with a result in two to three weeks
+- FISH for 17p deletion in purified plasma cells
+- Chromosome fragility testing with diepoxybutane
+x: In promyelocytic leukaemia, t(15;17) with the PML::RARA fusion is confirmed urgently by FISH or PCR within hours, because it changes treatment from day one. A karyotype takes 7 to 21 days, which is too long to wait.
+
+@pruebas-tratamientos-farmacos|lab|tratamientos/concentrados-de-factores-de-la-coagulacion/|nunca intramuscular
+Q: Una enfermera de atención primaria va a vacunar frente a la hepatitis B a un joven con hemofilia A grave antes de iniciar concentrados de factor. ¿Qué vía de administración debe emplear?
+= La vía subcutánea, nunca la intramuscular
+- La vía intramuscular profunda en el deltoides
+- La vía intramuscular en el glúteo con aguja larga
+- La vía intravenosa junto con la infusión de factor
+X: En las personas con hemofilia la vacunación frente a hepatitis A y B se hace por vía subcutánea, nunca intramuscular, por el riesgo de hematoma muscular. Las inyecciones intramusculares figuran entre los errores frecuentes que deben evitarse.
+q: A primary care nurse is going to vaccinate a young man with severe haemophilia A against hepatitis B before he starts factor concentrates. Which route should she use?
+= The subcutaneous route, never intramuscular
+- Deep intramuscular injection into the deltoid
+- Intramuscular injection into the buttock with a long needle
+- The intravenous route together with the factor infusion
+x: In people with haemophilia, hepatitis A and B vaccination is given subcutaneously, never intramuscularly, because of the risk of muscle haematoma. Intramuscular injections are among the common errors to be avoided.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/concentrados-de-factores-de-la-coagulacion/|primeros 50 días de exposición
+Q: Niño de 2 años con hemofilia A grave que empezó concentrado de factor VIII hace unos meses y ahora tiene sangrados que no responden a las dosis habituales. ¿Qué complicación debe descartarse en primer lugar?
+= La aparición de un inhibidor frente al factor VIII
+- Una transmisión de hepatitis C por el concentrado
+- Una trombosis del reservorio venoso central
+- Una enfermedad de von Willebrand tipo 3 asociada
+X: Los inhibidores aparecen en un 25-35 % de los niños con hemofilia A grave no tratados previamente, casi siempre en los primeros 50 días de exposición, y se sospechan cuando los sangrados no responden a las dosis habituales. No se han documentado transmisiones de hepatitis C por concentrados autorizados actuales.
+q: A 2-year-old boy with severe haemophilia A started factor VIII concentrate a few months ago and now has bleeds that do not respond to usual doses. Which complication should be ruled out first?
+= Development of an inhibitor against factor VIII
+- Hepatitis C transmission from the concentrate
+- Thrombosis of the central venous port
+- Associated type 3 von Willebrand disease
+x: Inhibitors develop in 25-35% of previously untreated children with severe haemophilia A, almost always within the first 50 exposure days, and are suspected when bleeds do not respond to usual doses. No hepatitis C transmission has been documented with current licensed concentrates.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/concentrados-de-factores-de-la-coagulacion/|reciba el factor sin demora
+Q: Hombre de 30 años con hemofilia B grave acude al centro de salud tras golpearse la cabeza; está consciente y sin síntomas. ¿Cuál es la prioridad?
+= Que se infunda o reciba el factor sin demora y se contacte con su unidad
+- Observarle en casa 24 horas y administrar factor solo si aparecen síntomas
+- Pedir primero un TTPa para comprobar si necesita factor
+- Pautar ibuprofeno y hielo local y revisarle al día siguiente
+X: Ante un golpe en la cabeza, la prioridad es que la persona reciba el factor sin demora y contacte con su unidad, sin esperar a pruebas, y después acuda a urgencias hospitalarias el mismo día. El ibuprofeno debe evitarse; el analgésico de elección es el paracetamol.
+q: A 30-year-old man with severe haemophilia B attends the health centre after a blow to the head; he is conscious and asymptomatic. What is the priority?
+= That he infuses or receives factor without delay and his centre is contacted
+- Observe him at home for 24 hours and give factor only if symptoms appear
+- Request an APTT first to check whether he needs factor
+- Prescribe ibuprofen and local ice and review him the next day
+x: After a head injury, the priority is for the person to receive factor without delay and contact their haemophilia centre, without waiting for tests, and then attend hospital emergency services the same day. Ibuprofen should be avoided; paracetamol is the analgesic of choice.
+
+@pruebas-tratamientos-farmacos|est|farmacos/fondaparinux-argatroban-y-bivalirudina/|suspender toda heparina
+Q: Mujer de 67 años con heparina de bajo peso molecular tras una prótesis de rodilla, cuyas plaquetas caen un 60 % al séptimo día; la escala 4T indica probabilidad alta de trombocitopenia inducida por heparina y no hay trombosis visible. ¿Qué debe hacerse?
+= Suspender toda heparina e iniciar un anticoagulante alternativo a dosis terapéuticas
+- Mantener la heparina hasta disponer del resultado de los anticuerpos
+- Cambiar a un anticoagulante alternativo a dosis profilácticas
+- Suspender la heparina e iniciar acenocumarol de inmediato
+X: Ante una probabilidad intermedia o alta de TIH hay que suspender toda heparina y empezar un anticoagulante alternativo a dosis terapéuticas, incluso sin trombosis, por el alto riesgo trombótico. Iniciar un antivitamina K antes de que se recuperen las plaquetas puede causar gangrena venosa.
+q: A 67-year-old woman on low-molecular-weight heparin after knee replacement has a 60% fall in platelets on day seven; the 4Ts score indicates a high probability of heparin-induced thrombocytopenia and there is no visible thrombosis. What should be done?
+= Stop all heparin and start an alternative anticoagulant at therapeutic doses
+- Continue heparin until the antibody result is available
+- Switch to an alternative anticoagulant at prophylactic doses
+- Stop heparin and start acenocoumarol immediately
+x: With an intermediate or high probability of HIT, all heparin must be stopped and an alternative anticoagulant started at therapeutic doses, even without thrombosis, because of the high thrombotic risk. Starting a vitamin K antagonist before platelets recover can cause venous gangrene.
+
+@pruebas-tratamientos-farmacos|est|farmacos/fondaparinux-argatroban-y-bivalirudina/|se elimina por el hígado
+Q: Hombre de 72 años ingresado en la UCI, inestable y con insuficiencia renal grave, al que se diagnostica una trombocitopenia inducida por heparina. ¿Qué anticoagulante alternativo es el más adecuado?
+= Argatrobán intravenoso, que se elimina por el hígado
+- Fondaparinux subcutáneo una vez al día
+- Heparina no fraccionada a dosis bajas
+- Dabigatrán oral a dosis plenas
+X: El argatrobán es el inhibidor directo de la trombina más usado en la TIH del enfermo crítico con insuficiencia renal, porque se elimina por el hígado y tiene una vida media corta. El fondaparinux se elimina por vía renal y se acumula en la insuficiencia renal.
+q: A 72-year-old man in the ICU, unstable and with severe renal failure, is diagnosed with heparin-induced thrombocytopenia. Which alternative anticoagulant is most appropriate?
+= Intravenous argatroban, which is cleared by the liver
+- Once-daily subcutaneous fondaparinux
+- Low-dose unfractionated heparin
+- Full-dose oral dabigatran
+x: Argatroban is the most widely used direct thrombin inhibitor for HIT in critically ill patients with renal failure, because it is cleared by the liver and has a short half-life. Fondaparinux is renally excreted and accumulates in renal failure.
+
+@pruebas-tratamientos-farmacos|est|farmacos/fondaparinux-argatroban-y-bivalirudina/|CALISTO
+Q: Mujer de 54 años con una trombosis venosa superficial de 8 cm en la vena safena interna, lejos del cayado, sin trombosis venosa profunda. ¿Qué tratamiento cuenta con la mejor evidencia?
+= Fondaparinux a dosis profiláctica durante 45 días
+- Bivalirudina en perfusión intravenosa durante 5 días
+- Argatrobán ajustado por TTPa hasta la resolución
+- Solo antiinflamatorios tópicos sin anticoagulación
+X: En la trombosis venosa superficial de al menos 5 cm, el ensayo CALISTO mostró que 45 días de fondaparinux profiláctico reducían la trombosis profunda, la embolia, la extensión y la recurrencia sin más hemorragias mayores. Argatrobán y bivalirudina son de uso intravenoso hospitalario y no están indicados aquí.
+q: A 54-year-old woman has an 8 cm superficial vein thrombosis in the great saphenous vein, away from the junction, with no deep vein thrombosis. Which treatment has the best evidence?
+= Prophylactic-dose fondaparinux for 45 days
+- Intravenous bivalirudin infusion for 5 days
+- APTT-adjusted argatroban until resolution
+- Topical anti-inflammatories alone without anticoagulation
+x: In superficial vein thrombosis of at least 5 cm, the CALISTO trial showed that 45 days of prophylactic fondaparinux reduced deep vein thrombosis, embolism, extension and recurrence without more major bleeding. Argatroban and bivalirudin are intravenous hospital drugs and are not indicated here.
+
+@guias-historia|est|guias/guias-de-la-ash/|decisión compartida
+Q: En una guía de la ASH elaborada con el método GRADE, una recomendación redactada como «el panel sugiere…» es condicional. ¿Qué implica en la práctica?
+= Muchas personas la elegirían, pero no todas, y conviene una decisión compartida
+- Casi todas las personas bien informadas la elegirían y se aplica de forma general
+- Que la evidencia es de certeza alta y no admite excepciones
+- Que la recomendación no tiene validez fuera de Estados Unidos
+X: Las recomendaciones condicionales («sugiere») indican que muchas personas, pero no todas, elegirían esa opción, por lo que se aconseja una decisión compartida según preferencias y circunstancias. La fórmula «recomienda» corresponde a las recomendaciones fuertes, de aplicación general.
+q: In an ASH guideline developed with the GRADE method, a recommendation worded as "the panel suggests..." is conditional. What does this mean in practice?
+= Many people would choose it, but not all, so shared decision-making is advisable
+- Almost all well-informed people would choose it and it applies generally
+- The evidence is of high certainty and admits no exceptions
+- The recommendation is not valid outside the United States
+x: Conditional recommendations ("suggests") mean that many people, but not all, would choose that option, so shared decision-making according to preferences and circumstances is advised. The wording "recommends" corresponds to strong recommendations, which apply generally.
+
+@guias-historia|est|guias/guias-de-la-ash/|no más de 6 semanas
+Q: Mujer de 41 años con trombocitopenia inmune recién diagnosticada y plaquetas de 18 × 10⁹/L, con petequias leves. ¿Qué sugiere la guía de la ASH de 2019?
+= Tratar con corticoides durante no más de 6 semanas en lugar de observar
+- Observar sin tratamiento mientras no haya sangrado grave
+- Realizar una esplenectomía precoz en los primeros tres meses
+- Mantener corticoides de forma indefinida hasta normalizar las plaquetas
+X: En el adulto recién diagnosticado con plaquetas < 30 × 10⁹/L, la ASH 2019 sugiere tratar con corticoides durante no más de 6 semanas en lugar de observar, y retrasar la esplenectomía al menos 12 meses. La observación se reserva para niños sin sangrado o con sangrado leve.
+q: A 41-year-old woman with newly diagnosed immune thrombocytopenia has a platelet count of 18 × 10⁹/L and mild petechiae. What does the 2019 ASH guideline suggest?
+= Treat with corticosteroids for no more than 6 weeks rather than observe
+- Observe without treatment as long as there is no severe bleeding
+- Perform early splenectomy within the first three months
+- Continue corticosteroids indefinitely until platelets normalise
+x: In newly diagnosed adults with platelets below 30 × 10⁹/L, the 2019 ASH guideline suggests corticosteroids for no more than 6 weeks rather than observation, and delaying splenectomy for at least 12 months. Observation is reserved for children with no or mild bleeding.
+
+@guias-historia|est|novedades/enfermedad-residual-medible-para-decidir-tratamientos/|blinatumomab
+Q: Hombre de 45 años con leucemia linfoblástica aguda B en remisión completa morfológica, pero con enfermedad residual medible ≥ 10⁻³. ¿Qué tratamiento, basado en el ensayo BLAST, se aprobó para esta situación?
+= Blinatumomab, un anticuerpo biespecífico CD19×CD3
+- Imatinib, un inhibidor de tirosina cinasa
+- Daratumumab añadido a la consolidación
+- Suspender el tratamiento y repetir la ERM en un año
+X: En el ensayo BLAST, un ciclo de blinatumomab negativizó la ERM en el 78 % de los adultos con LLA B y ERM positiva, y fue la base de la primera aprobación de un fármaco por ERM. El daratumumab se ha estudiado en el mieloma (PERSEUS), no en esta indicación.
+q: A 45-year-old man with B-cell acute lymphoblastic leukaemia in complete morphological remission has measurable residual disease of at least 10⁻³. Which treatment, based on the BLAST trial, was approved for this situation?
+= Blinatumomab, a CD19×CD3 bispecific antibody
+- Imatinib, a tyrosine kinase inhibitor
+- Daratumumab added to consolidation
+- Stop treatment and repeat MRD in one year
+x: In the BLAST trial, one cycle of blinatumomab cleared MRD in 78% of adults with MRD-positive B-ALL, and it was the basis of the first drug approval based on MRD. Daratumumab has been studied in myeloma (PERSEUS), not in this indication.
+
+@guias-historia|est|novedades/enfermedad-residual-medible-para-decidir-tratamientos/|por debajo de lo que la técnica detecta
+Q: Un informe de mieloma indica «ERM negativa (< 10⁻⁵)». ¿Cómo debe interpretarse este resultado?
+= No quedan células detectables por debajo del umbral de la técnica, no cero células
+- Se ha confirmado la curación y puede suspenderse el seguimiento
+- Quedan exactamente 10⁻⁵ células malignas en todo el organismo
+- El resultado es válido aunque la muestra esté muy hemodiluida
+X: Una ERM negativa siempre lleva un umbral y significa que la enfermedad está por debajo de lo que la técnica detecta, no que haya cero células. Su valor depende de la calidad de la muestra: una muestra hemodiluida puede dar falsos negativos.
+q: A myeloma report states "MRD negative (< 10⁻⁵)". How should this result be interpreted?
+= Disease is below the detection threshold of the technique, not zero cells
+- Cure has been confirmed and follow-up can be stopped
+- Exactly 10⁻⁵ malignant cells remain in the whole body
+- The result is valid even if the sample is heavily haemodiluted
+x: A negative MRD result always carries a threshold and means that disease is below what the technique detects, not that there are zero cells. Its value depends on sample quality: a haemodiluted sample may give false negatives.
+
+@guias-historia|est|personajes/rudolf-virchow/|procedían de trombos de las venas
+Q: ¿Qué demostró Rudolf Virchow sobre los coágulos hallados en la arteria pulmonar?
+= Que procedían de trombos de las venas de las piernas que se desprendían
+- Que se formaban allí mismo por una inflamación de la arteria
+- Que eran consecuencia de una supuración de la sangre
+- Que se debían a un exceso de plaquetas producido por el bazo
+X: Con autopsias y experimentos en perros, Virchow demostró que los coágulos de la arteria pulmonar procedían de trombos venosos de las piernas, y acuñó los términos trombosis y embolia. Hasta entonces se pensaba que se formaban en la propia arteria.
+q: What did Rudolf Virchow demonstrate about the clots found in the pulmonary artery?
+= That they came from leg vein thrombi that had broken off
+- That they formed there because of inflammation of the artery
+- That they resulted from suppuration of the blood
+- That they were due to an excess of platelets produced by the spleen
+x: Using autopsies and experiments in dogs, Virchow showed that clots in the pulmonary artery came from venous thrombi in the legs, and he coined the terms thrombosis and embolism. Until then they were thought to form in the artery itself.
+
+@guias-historia|est|personajes/rudolf-virchow/|aumento desproporcionado de glóbulos blancos
+Q: En 1845 Virchow describió el caso de una cocinera con el bazo enorme y la sangre pálida, que tituló «sangre blanca». ¿Cómo interpretó el hallazgo, a diferencia de Bennett?
+= Como un aumento desproporcionado de glóbulos blancos por una enfermedad de los órganos que los producen
+- Como una supuración de la sangre causada por una infección
+- Como una leucocitosis reactiva a una infección crónica del bazo
+- Como una anemia grave por destrucción de glóbulos rojos en el bazo
+X: Virchow sostuvo que no era pus ni una infección, sino un aumento desproporcionado de glóbulos blancos propio de los órganos que los producen, y en 1847 lo bautizó leucemia. Bennett, en Edimburgo, lo había interpretado como una supuración de la sangre.
+q: In 1845 Virchow described the case of a cook with a huge spleen and pale blood, which he called "white blood". How did he interpret the finding, unlike Bennett?
+= As a disproportionate increase in white cells due to disease of the organs that produce them
+- As suppuration of the blood caused by an infection
+- As a reactive leucocytosis due to chronic infection of the spleen
+- As severe anaemia due to red cell destruction in the spleen
+x: Virchow argued that it was neither pus nor infection but a disproportionate increase in white cells arising from the organs that produce them, and in 1847 he named it leukaemia. Bennett, in Edinburgh, had interpreted it as suppuration of the blood.

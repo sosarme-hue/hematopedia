@@ -1,0 +1,699 @@
+@sangre-sintomas-urgencias|est|la-sangre/la-medula-osea-y-la-hematopoyesis/|100 menos la edad
+Q: Según la regla orientativa que usan los patólogos, ¿qué celularidad aproximada cabe esperar en la médula ósea de una persona de 70 años?
+= Alrededor del 30 %
+- Alrededor del 70 %
+- Alrededor del 50 %
+- Alrededor del 90 %
+X: La celularidad normal de la médula es aproximadamente 100 menos la edad (en porcentaje): un 70 % a los 30 años y un 30 % a los 70. El 70 % correspondería a una persona de 30 años, porque la grasa va sustituyendo a la médula roja con la edad.
+q: According to the rule of thumb used by pathologists, what approximate bone marrow cellularity would be expected in a 70-year-old?
+= About 30%
+- About 70%
+- About 50%
+- About 90%
+x: Normal marrow cellularity is roughly 100 minus age (as a percentage): about 70% at 30 years and 30% at 70. The 70% figure belongs to a 30-year-old, because fat progressively replaces red marrow with age.
+
+@sangre-sintomas-urgencias|est|la-sangre/la-medula-osea-y-la-hematopoyesis/|no se recomienda buscarla
+Q: Hombre de 74 años, sano y con hemograma normal, ha leído sobre la hematopoyesis clonal y pide un estudio genético para saber si la tiene. ¿Qué es lo adecuado?
+= Explicarle que hoy no se recomienda buscarla en población sana
+- Solicitar secuenciación de DNMT3A, TET2 y ASXL1 en sangre
+- Derivarlo a hematología para aspirado de médula ósea
+- Repetir el hemograma cada tres meses de forma indefinida
+X: La hematopoyesis clonal es frecuente con la edad (más del 10 % de los mayores de 70), tiene un riesgo bajo de evolucionar a neoplasia y no equivale a cáncer; hoy no se recomienda buscarla en personas sanas. Secuenciar esos genes sin indicación no cambia la conducta.
+q: A healthy 74-year-old man with a normal full blood count has read about clonal haematopoiesis and asks for a genetic test to find out whether he has it. What is the appropriate response?
+= Explain that screening for it in healthy people is not currently recommended
+- Request sequencing of DNMT3A, TET2 and ASXL1 in blood
+- Refer him to haematology for a bone marrow aspirate
+- Repeat the full blood count every three months indefinitely
+x: Clonal haematopoiesis is common with age (over 10% of people over 70), carries a low risk of progressing to a neoplasm and is not cancer; screening healthy people is not currently recommended. Sequencing those genes without an indication would not change management.
+
+@sangre-sintomas-urgencias|est|la-sangre/la-medula-osea-y-la-hematopoyesis/|Urgente (el mismo día)
+Q: Mujer de 58 años con fiebre de 38,5 °C y un hemograma que muestra pancitopenia no conocida previamente. ¿Con qué prioridad debe valorarse?
+= Urgente, el mismo día
+- Preferente o vía rápida en unas semanas
+- Consulta normal de hematología
+- Seguimiento en primaria con hemograma en un mes
+X: La pancitopenia con fiebre o sangrado, igual que los blastos en sangre periférica, requiere valoración urgente el mismo día. La vía preferente se reserva para la pancitopenia no explicada sin gravedad inmediata.
+q: A 58-year-old woman has a temperature of 38.5 °C and a full blood count showing previously unknown pancytopenia. How urgently should she be assessed?
+= Urgently, the same day
+- Soon or via a fast-track pathway within weeks
+- Routine haematology appointment
+- Follow-up in primary care with a blood count in one month
+x: Pancytopenia with fever or bleeding, like blasts in peripheral blood, requires urgent same-day assessment. The soon/fast-track route is for unexplained pancytopenia without immediate severity.
+
+@sangre-sintomas-urgencias|est|sintomas/puntos-rojos-en-la-piel/|exantema que no se blanquea
+Q: Niño de 3 años con fiebre de 39 °C y unas pocas manchas rojas en las piernas que persisten al presionarlas con un vaso de cristal. ¿Cuál es la actitud correcta?
+= Considerarlo en riesgo de enfermedad meningocócica y valorarlo de inmediato
+- Pautar antitérmicos y revisar en 48 horas si persisten
+- Atribuirlo a un exantema vírico y tranquilizar a la familia
+- Pedir un hemograma programado para la semana siguiente
+X: Un niño con fiebre y un exantema que no se blanquea debe considerarse en riesgo de enfermedad meningocócica hasta que se demuestre lo contrario (NICE NG240), aunque las lesiones sean escasas. Esperar a ver si mejora está expresamente desaconsejado.
+q: A 3-year-old boy has a temperature of 39 °C and a few red spots on his legs that persist when pressed with a glass. What is the correct approach?
+= Regard him as at risk of meningococcal disease and assess him immediately
+- Give antipyretics and review in 48 hours if they persist
+- Attribute it to a viral rash and reassure the family
+- Arrange a routine blood count for the following week
+x: A child with fever and a non-blanching rash should be considered at risk of meningococcal disease until proven otherwise (NICE NG240), even if the lesions are few. Waiting to see if it improves is explicitly discouraged.
+
+@sangre-sintomas-urgencias|est|sintomas/puntos-rojos-en-la-piel/|territorio de la vena cava superior
+Q: Niña de 6 años, afebril y con buen estado general, presenta petequias solo en la cara, el cuello y por encima de los pezones tras un episodio de vómitos intensos. ¿Cuál es la explicación más probable?
+= Aumento de presión capilar por el esfuerzo, habitualmente banal
+- Trombocitopenia inmune primaria con plaquetas muy bajas
+- Vasculitis por IgA con afectación cutánea
+- Leucemia aguda con infiltración medular
+X: Las petequias limitadas al territorio de la vena cava superior tras tos, vómitos o llanto, en un niño con buen estado, se deben al aumento de presión y son banales. La PTI daría petequias más generalizadas y la vasculitis por IgA, púrpura palpable en piernas y nalgas.
+q: A 6-year-old girl, afebrile and otherwise well, has petechiae only on her face, neck and above the nipples after an episode of forceful vomiting. What is the most likely explanation?
+= Raised capillary pressure from straining, usually harmless
+- Primary immune thrombocytopenia with very low platelets
+- IgA vasculitis with skin involvement
+- Acute leukaemia with marrow infiltration
+x: Petechiae confined to the superior vena cava territory after coughing, vomiting or crying in a well child are due to raised pressure and are harmless. ITP would cause more widespread petechiae, and IgA vasculitis palpable purpura on the legs and buttocks.
+
+@sangre-sintomas-urgencias|lab|sintomas/puntos-rojos-en-la-piel/|repetirse en tubo de citrato
+Q: En un adulto asintomático el analizador da 60 × 10⁹/L plaquetas y marca posibles agregados plaquetarios. ¿Qué debe hacer el laboratorio antes de dar por buena la cifra?
+= Revisar el frotis y repetir el recuento en tubo de citrato
+- Repetir el recuento en el mismo tubo de EDTA tras agitarlo
+- Informar la cifra y recomendar transfusión de plaquetas
+- Solicitar directamente un aspirado de médula ósea
+X: Una cifra baja sin síntomas puede ser una pseudotrombocitopenia por agregados inducidos por EDTA; el frotis la descarta y el recuento debe repetirse en tubo de citrato. Repetir en el mismo tubo de EDTA mantendría el artefacto.
+q: In an asymptomatic adult the analyser reports a platelet count of 60 × 10⁹/L and flags possible platelet clumps. What should the laboratory do before accepting the result?
+= Review the blood film and repeat the count in a citrate tube
+- Repeat the count in the same EDTA tube after mixing it
+- Report the count and recommend a platelet transfusion
+- Request a bone marrow aspirate straight away
+x: A low count without symptoms may be EDTA-induced pseudothrombocytopenia; the blood film excludes it and the count should be repeated in a citrate tube. Repeating it in the same EDTA tube would reproduce the artefact.
+
+@sangre-sintomas-urgencias|lab|sintomas/vcm-alto-o-bajo/|crioaglutininas
+Q: Una muestra que ha permanecido en frío muestra un VCM falsamente alto, una CHCM muy alta y un recuento de hematíes bajo. ¿Qué artefacto es el más probable?
+= Crioaglutininas que agrupan los hematíes en el tubo
+- Fragmentación de hematíes por hemólisis intensa
+- Hiperglucemia leve en un paciente diabético
+- Contaminación de la muestra con suero salino
+X: Las crioaglutininas agrupan los hematíes en el tubo frío y producen un VCM falsamente alto con CHCM muy alta y recuento de hematíes bajo. Los fragmentos de hematíes o la hemólisis intensa tienden a dar, al contrario, un VCM falsamente bajo.
+q: A sample that has been kept cold shows a falsely high MCV, a very high MCHC and a low red cell count. Which artefact is most likely?
+= Cold agglutinins clumping the red cells in the tube
+- Red cell fragmentation due to severe haemolysis
+- Mild hyperglycaemia in a diabetic patient
+- Contamination of the sample with saline
+x: Cold agglutinins clump red cells in a cold tube, producing a falsely high MCV with a very high MCHC and a low red cell count. Red cell fragments or severe haemolysis tend, by contrast, to give a falsely low MCV.
+
+@sangre-sintomas-urgencias|est|sintomas/vcm-alto-o-bajo/|Índice de Mentzer
+Q: Mujer de 28 años de origen mediterráneo con hemoglobina casi normal, VCM de 64 fL, hematíes de 6,0 × 10¹²/L, ADE normal y ferritina normal. ¿Qué diagnóstico es más probable?
+= Rasgo talasémico
+- Anemia ferropénica
+- Anemia de la inflamación
+- Anemia sideroblástica congénita
+X: Un VCM muy bajo con hemoglobina casi normal, recuento de hematíes alto, ADE normal y ferritina normal orienta a rasgo talasémico; el índice de Mentzer (VCM/hematíes) es menor de 13. En la ferropenia la ferritina estaría baja, el ADE alto y los hematíes bajos.
+q: A 28-year-old woman of Mediterranean origin has a near-normal haemoglobin, an MCV of 64 fL, a red cell count of 6.0 × 10¹²/L, a normal RDW and a normal ferritin. What is the most likely diagnosis?
+= Thalassaemia trait
+- Iron deficiency anaemia
+- Anaemia of inflammation
+- Congenital sideroblastic anaemia
+x: A very low MCV with near-normal haemoglobin, a high red cell count, normal RDW and normal ferritin points to thalassaemia trait; the Mentzer index (MCV/red cell count) is below 13. In iron deficiency ferritin would be low, RDW high and the red cell count low.
+
+@sangre-sintomas-urgencias|est|sintomas/vcm-alto-o-bajo/|ácido fólico solo sin haber descartado
+Q: Ante una anemia macrocítica todavía no estudiada, ¿por qué no debe darse ácido fólico solo?
+= Porque puede mejorar la anemia mientras avanza el daño neurológico de un déficit de B12
+- Porque empeora la absorción intestinal del hierro de la dieta
+- Porque provoca hemólisis en los pacientes con déficit de G6PD
+- Porque eleva el VCM y dificulta el seguimiento analítico
+X: El folato puede corregir la anemia de un déficit de B12 mientras el daño neurológico sigue progresando; por eso hay que descartar antes el déficit de B12. Las otras opciones no son efectos descritos del ácido fólico.
+q: In macrocytic anaemia that has not yet been investigated, why should folic acid not be given on its own?
+= Because it may improve the anaemia while neurological damage from B12 deficiency progresses
+- Because it impairs intestinal absorption of dietary iron
+- Because it causes haemolysis in patients with G6PD deficiency
+- Because it raises the MCV and complicates laboratory monitoring
+x: Folate can correct the anaemia of B12 deficiency while neurological damage continues to progress, so B12 deficiency must be excluded first. The other options are not recognised effects of folic acid.
+
+@anemias|est|enfermedades/alfa-talasemia/|inútiles para el transporte de oxígeno
+Q: En la alfa talasemia, las cadenas que sobran forman hemoglobina Bart en el feto y hemoglobina H después de los primeros meses. ¿Qué característica comparten ambas?
+= Su afinidad por el oxígeno es tan alta que casi no lo ceden a los tejidos
+- Transportan oxígeno con más eficacia que la hemoglobina adulta
+- Solo aparecen cuando existe además una ferropenia asociada
+- Están formadas por dos cadenas alfa y dos cadenas gamma
+X: La Hb Bart (γ4) y la HbH (β4) son inútiles para el transporte de oxígeno porque tienen una afinidad tan alta que casi no lo ceden. Ninguna contiene cadenas alfa: precisamente se forman porque faltan.
+q: In alpha thalassaemia, the excess chains form haemoglobin Bart's in the fetus and haemoglobin H after the first months of life. What do the two have in common?
+= Their oxygen affinity is so high that they release almost none to the tissues
+- They carry oxygen more efficiently than adult haemoglobin
+- They only appear when iron deficiency is also present
+- They are made up of two alpha chains and two gamma chains
+x: Hb Bart's (γ4) and HbH (β4) are useless for oxygen transport because their affinity is so high that they barely release it. Neither contains alpha chains: they form precisely because alpha chains are lacking.
+
+@anemias|est|enfermedades/alfa-talasemia/|lo más probable es un rasgo alfa
+Q: Hombre de 30 años con microcitosis persistente, ferritina normal y HPLC de hemoglobinas con HbA2 normal. No tiene deseo reproductivo. ¿Qué es lo más adecuado en atención primaria?
+= Considerar un rasgo alfa probable, registrarlo y no dar hierro
+- Pautar hierro oral tres meses y repetir el estudio
+- Derivar de forma urgente a hematología
+- Solicitar un aspirado de médula ósea
+X: Con microcitosis persistente, ferritina normal y HbA2 normal, lo más probable es un rasgo alfa; se anota en la historia para evitar estudios y tratamientos con hierro repetidos. Dar hierro «por si acaso» con ferritina normal es inútil y está desaconsejado.
+q: A 30-year-old man has persistent microcytosis, a normal ferritin and haemoglobin HPLC with a normal HbA2. He has no immediate plans to have children. What is most appropriate in primary care?
+= Regard it as probable alpha thalassaemia trait, record it and avoid iron
+- Prescribe oral iron for three months and repeat the tests
+- Refer urgently to haematology
+- Request a bone marrow aspirate
+x: With persistent microcytosis, normal ferritin and normal HbA2, alpha trait is most likely; it is recorded in the notes to avoid repeated iron studies and treatment. Giving iron "just in case" with a normal ferritin is pointless and discouraged.
+
+@anemias|est|enfermedades/alfa-talasemia/|no el mismo riesgo reproductivo
+Q: Los genotipos −−/αα y −α/−α producen el mismo hemograma de rasgo alfa talasémico. ¿En qué se diferencian?
+= Solo el portador −−/αα puede, con otra pareja −−, tener un feto sin genes alfa funcionales
+- El genotipo −α/−α causa siempre enfermedad de la hemoglobina H
+- El genotipo −−/αα muestra una HbA2 superior al 3,5 %
+- Solo el genotipo −α/−α necesita tratamiento con ácido fólico
+X: Ambos dan el mismo análisis pero no el mismo riesgo reproductivo: solo el portador de la deleción en cis (−−) puede, con otra pareja −−, tener un feto −−/−− con hidropesía por Hb Bart. La HbA2 elevada es propia del rasgo beta, no del alfa.
+q: The genotypes −−/αα and −α/−α produce the same blood count picture of alpha thalassaemia trait. How do they differ?
+= Only the −−/αα carrier can, with a −− partner, have a fetus with no functional alpha genes
+- The −α/−α genotype always causes haemoglobin H disease
+- The −−/αα genotype shows an HbA2 above 3.5%
+- Only the −α/−α genotype requires folic acid treatment
+x: Both give the same results but not the same reproductive risk: only the carrier of the cis deletion (−−) can, with a −− partner, have a −−/−− fetus with Hb Bart's hydrops. A raised HbA2 is a feature of beta trait, not alpha trait.
+
+@citopenias|est|enfermedades/esplenomegalia-e-hiperesplenismo/|médula ósea normal o hipercelular
+Q: ¿Cuál de estos rasgos forma parte de la definición clásica de hiperesplenismo?
+= Médula ósea normal o hipercelular
+- Médula ósea hipocelular con fibrosis
+- Citopenias que persisten tras la esplenectomía
+- Bazo de tamaño normal en la ecografía
+X: El hiperesplenismo se define por esplenomegalia, citopenias, médula ósea normal o hipercelular (que intenta compensar) y corrección de las citopenias tras quitar el bazo. Una médula hipocelular apuntaría a un fallo medular, no a secuestro esplénico.
+q: Which of these features is part of the classic definition of hypersplenism?
+= Normal or hypercellular bone marrow
+- Hypocellular bone marrow with fibrosis
+- Cytopenias that persist after splenectomy
+- Normal spleen size on ultrasound
+x: Hypersplenism is defined by splenomegaly, cytopenias, a normal or hypercellular marrow (trying to compensate) and correction of the cytopenias after splenectomy. A hypocellular marrow would suggest marrow failure, not splenic sequestration.
+
+@citopenias|est|enfermedades/esplenomegalia-e-hiperesplenismo/|deportes de contacto ni esfuerzos intensos
+Q: Chico de 17 años con mononucleosis infecciosa y esplenomegalia leve pregunta cuándo puede volver a jugar al rugby. ¿Qué se le recomienda?
+= Evitar deportes de contacto hasta que se resuelva la esplenomegalia, como mínimo 3-4 semanas
+- Puede jugar en cuanto desaparezca la fiebre
+- Puede jugar sin restricciones si usa protección abdominal
+- Debe evitar cualquier actividad física durante seis meses
+X: No deben permitirse deportes de contacto ni esfuerzos intensos durante una mononucleosis hasta que se resuelva la esplenomegalia (como mínimo 3-4 semanas desde el inicio), por el riesgo de rotura del bazo. La desaparición de la fiebre no indica que el bazo haya vuelto a su tamaño.
+q: A 17-year-old boy with infectious mononucleosis and mild splenomegaly asks when he can return to rugby. What should he be advised?
+= Avoid contact sports until the splenomegaly resolves, at least 3-4 weeks
+- He can play as soon as the fever settles
+- He can play without restriction if he wears abdominal protection
+- He must avoid all physical activity for six months
+x: Contact sports and strenuous exertion should not be allowed during mononucleosis until the splenomegaly resolves (at least 3-4 weeks from onset), because of the risk of splenic rupture. Resolution of fever does not mean the spleen has returned to normal size.
+
+@hemorragicos|est|hemostasia/hemofilia-a/|TTPa alargado con TP normal
+Q: Niño de 14 meses con hinchazón dolorosa de la rodilla al empezar a caminar; un tío materno sangraba mucho. ¿Qué patrón analítico es el esperable?
+= TTPa alargado con TP normal y factor VIII bajo
+- TP alargado con TTPa normal y factor VII bajo
+- TP y TTPa normales con plaquetas bajas
+- TTPa y TP alargados con fibrinógeno bajo
+X: La hemofilia A, de herencia ligada al X por línea materna, muestra un TTPa alargado con TP normal y un factor VIII bajo; el primer sangrado de la forma grave suele aparecer al empezar a gatear o caminar. Un TP alargado aislado orienta a la vía extrínseca (factor VII), no a la hemofilia.
+q: A 14-month-old boy develops a painful swollen knee as he starts walking; a maternal uncle bled heavily. Which laboratory pattern is expected?
+= Prolonged APTT with normal PT and low factor VIII
+- Prolonged PT with normal APTT and low factor VII
+- Normal PT and APTT with low platelets
+- Prolonged APTT and PT with low fibrinogen
+x: Haemophilia A, X-linked and inherited through the maternal line, shows a prolonged APTT with normal PT and low factor VIII; the first bleed in severe disease usually appears when the child starts crawling or walking. An isolated prolonged PT points to the extrinsic pathway (factor VII), not haemophilia.
+
+@hemorragicos|est|hemostasia/hemofilia-a/|imitando al FVIIIa
+Q: ¿Cómo actúa el emicizumab en la hemofilia A?
+= Es un anticuerpo biespecífico que une FIXa y FX, imitando al FVIII activado
+- Es un factor VIII recombinante de vida media prolongada
+- Es un ARN de interferencia que reduce la antitrombina
+- Libera el factor VIII y el factor von Willebrand endógenos
+X: El emicizumab une FIXa y FX imitando al FVIIIa; se administra por vía subcutánea y sirve con y sin inhibidores. La liberación de FVIII y VWF endógenos corresponde a la desmopresina, y el ARN de interferencia contra la antitrombina es el fitusirán.
+q: How does emicizumab work in haemophilia A?
+= It is a bispecific antibody that binds FIXa and FX, mimicking activated FVIII
+- It is an extended half-life recombinant factor VIII
+- It is an interfering RNA that lowers antithrombin
+- It releases endogenous factor VIII and von Willebrand factor
+x: Emicizumab bridges FIXa and FX, mimicking FVIIIa; it is given subcutaneously and works with or without inhibitors. Release of endogenous FVIII and VWF is the action of desmopressin, and the interfering RNA against antithrombin is fitusiran.
+
+@hemorragicos|lab|hemostasia/hemofilia-a/|aguja fina y presión prolongada
+Q: La enfermera de atención primaria va a vacunar a un niño con hemofilia A grave. ¿Cuál es la técnica recomendada?
+= Vía subcutánea con aguja fina y presión prolongada en el punto de inyección
+- Vía intramuscular habitual con masaje posterior de la zona
+- Vía intramuscular tras administrar ácido acetilsalicílico
+- Aplazar todas las vacunas hasta la edad adulta
+X: En la hemofilia se vacuna por vía subcutánea con aguja fina y presión prolongada, y se evitan las inyecciones intramusculares, la aspirina y los AINE. Aplazar las vacunas no está indicado.
+q: The practice nurse is about to vaccinate a child with severe haemophilia A. What is the recommended technique?
+= Subcutaneous route with a fine needle and prolonged pressure on the injection site
+- Usual intramuscular route followed by massaging the area
+- Intramuscular route after giving aspirin
+- Postpone all vaccines until adulthood
+x: In haemophilia vaccines are given subcutaneously with a fine needle and prolonged pressure, avoiding intramuscular injections, aspirin and NSAIDs. Postponing vaccination is not indicated.
+
+@trombosis|est|hemostasia/trombosis-venosa-superficial/|dosis profiláctica unas 6 semanas
+Q: Mujer de 62 años con varices y un cordón doloroso en el muslo; la ecografía muestra una trombosis de la safena mayor de 7 cm, a 10 cm de la unión safenofemoral, sin TVP. ¿Qué tratamiento se recomienda?
+= Anticoagulación a dosis profiláctica unas 6 semanas, de elección con fondaparinux
+- Solo antibiótico oral durante una semana
+- Anticoagulación a dosis terapéutica durante al menos 3 meses
+- Ligadura urgente de la unión safenofemoral
+X: Una TVS de 5 cm o más y a más de 3 cm de la unión se trata con anticoagulación a dosis profiláctica unas 6 semanas (45 días), con fondaparinux de elección según el ensayo CALISTO. La dosis terapéutica se reserva para las situadas a 3 cm o menos de la unión.
+q: A 62-year-old woman with varicose veins has a tender cord in her thigh; ultrasound shows a 7 cm great saphenous vein thrombosis, 10 cm from the saphenofemoral junction, with no DVT. Which treatment is recommended?
+= Prophylactic-dose anticoagulation for about 6 weeks, preferably fondaparinux
+- Oral antibiotics alone for one week
+- Therapeutic-dose anticoagulation for at least 3 months
+- Urgent ligation of the saphenofemoral junction
+x: An SVT of 5 cm or more and more than 3 cm from the junction is treated with prophylactic-dose anticoagulation for about 6 weeks (45 days), fondaparinux being preferred on the basis of the CALISTO trial. Therapeutic doses are reserved for thromboses 3 cm or less from the junction.
+
+@trombosis|est|hemostasia/trombosis-venosa-superficial/|Tratar como una TVP
+Q: En un hombre de 55 años, la ecografía muestra una trombosis venosa superficial de la safena mayor cuyo extremo está a 2 cm de la unión safenofemoral. ¿Cómo se trata?
+= Como una TVP, con anticoagulación a dosis terapéutica al menos 3 meses
+- Con medidas locales y ecografía de control en 7-10 días
+- Con fondaparinux a dosis profiláctica durante 45 días
+- Con AINE orales y medias de compresión exclusivamente
+X: Una TVS a 3 cm o menos de la unión safenofemoral o safenopoplítea se trata como una TVP, con anticoagulación terapéutica al menos 3 meses. El fondaparinux profiláctico 45 días es para las de 5 cm o más alejadas de la unión.
+q: In a 55-year-old man, ultrasound shows a superficial vein thrombosis of the great saphenous vein whose tip is 2 cm from the saphenofemoral junction. How is it treated?
+= As a DVT, with therapeutic-dose anticoagulation for at least 3 months
+- With local measures and repeat ultrasound in 7-10 days
+- With prophylactic-dose fondaparinux for 45 days
+- With oral NSAIDs and compression stockings alone
+x: An SVT 3 cm or less from the saphenofemoral or saphenopopliteal junction is treated as a DVT, with therapeutic anticoagulation for at least 3 months. Prophylactic fondaparinux for 45 days is for thromboses of 5 cm or more that are further from the junction.
+
+@trombosis|lab|hemostasia/trombosis-venosa-superficial/|marca con rotulador el borde superior
+Q: Ante una trombosis venosa superficial de la pierna pendiente de ecografía, ¿qué medida práctica en la consulta ayuda a vigilar su progresión?
+= Marcar con rotulador el borde superior del cordón
+- Aplicar calor local intenso varias veces al día
+- Mantener reposo absoluto con la pierna en alto
+- Medir el dímero D cada 24 horas
+X: En atención primaria se marca con rotulador el borde superior del cordón para vigilar si progresa hacia la ingle. El reposo no está indicado (caminar es recomendable) y el dímero D tiene poco valor en la TVS.
+q: In the clinic, while awaiting ultrasound for a superficial vein thrombosis of the leg, which practical measure helps to monitor its progression?
+= Marking the upper end of the cord with a skin marker
+- Applying intense local heat several times a day
+- Strict bed rest with the leg elevated
+- Measuring D-dimer every 24 hours
+x: In primary care the upper end of the cord is marked with a pen to monitor extension towards the groin. Bed rest is not indicated (walking is recommended) and D-dimer is of little value in SVT.
+
+@trombosis|est|hemostasia/coagulacion-y-covid-19/|Profilaxis a dosis estándar
+Q: Hombre de 66 años ingresado en la UCI por COVID-19 grave con ventilación mecánica, sin trombosis confirmada ni otra indicación de anticoagulación. ¿Qué pauta antitrombótica recomiendan las guías?
+= Tromboprofilaxis con heparina a dosis estándar
+- Heparina a dosis terapéutica por el dímero D elevado
+- Heparina a dosis intermedia durante todo el ingreso
+- Ningún tratamiento antitrombótico mientras esté en UCI
+X: En UCI se recomienda profilaxis a dosis estándar; la dosis terapéutica no aportó beneficio en los pacientes críticos (plataforma ATTACC/ACTIV-4a/REMAP-CAP) y la intermedia tampoco (INSPIRATION). La dosis terapéutica solo se valora en ingresados no críticos con bajo riesgo de sangrado.
+q: A 66-year-old man is in the ICU with severe COVID-19 on mechanical ventilation, with no confirmed thrombosis or other indication for anticoagulation. Which antithrombotic regimen do guidelines recommend?
+= Standard-dose heparin thromboprophylaxis
+- Therapeutic-dose heparin because of the raised D-dimer
+- Intermediate-dose heparin throughout the admission
+- No antithrombotic treatment while in the ICU
+x: In the ICU, standard-dose prophylaxis is recommended; therapeutic doses gave no benefit in critically ill patients (ATTACC/ACTIV-4a/REMAP-CAP platform) and nor did intermediate doses (INSPIRATION). Therapeutic doses are considered only in non-critical inpatients at low bleeding risk.
+
+@trombosis|est|hemostasia/coagulacion-y-covid-19/|tiempo de protrombina se alarga poco
+Q: ¿Qué perfil analítico distingue la coagulopatía típica de la COVID-19 de la coagulación intravascular diseminada de la sepsis bacteriana?
+= Fibrinógeno alto con plaquetas normales o algo bajas y TP poco alargado
+- Fibrinógeno muy bajo con plaquetas muy bajas y TP muy alargado
+- Dímero D normal con TTPa muy alargado y sangrado difuso
+- Plaquetas altas con fibrinógeno bajo y esquistocitos abundantes
+X: En la COVID-19 típica el fibrinógeno está alto, las plaquetas son normales o algo bajas y el TP se alarga poco: es un estado más trombótico que hemorrágico. El consumo de fibrinógeno y plaquetas con TP alargado es propio de la CID franca, que aparece sobre todo en fases terminales.
+q: Which laboratory profile distinguishes the typical COVID-19 coagulopathy from the disseminated intravascular coagulation of bacterial sepsis?
+= High fibrinogen with normal or slightly low platelets and a minimally prolonged PT
+- Very low fibrinogen with very low platelets and a markedly prolonged PT
+- Normal D-dimer with a markedly prolonged APTT and diffuse bleeding
+- High platelets with low fibrinogen and abundant schistocytes
+x: In typical COVID-19 fibrinogen is high, platelets are normal or slightly low and the PT is barely prolonged: it is a more thrombotic than haemorrhagic state. Consumption of fibrinogen and platelets with a prolonged PT is a feature of overt DIC, which appears mainly in terminal stages.
+
+@trombosis|est|hemostasia/coagulacion-y-covid-19/|Interacciona de forma relevante
+Q: Mujer de 78 años anticoagulada con apixabán por fibrilación auricular tiene COVID-19 y factores de riesgo de evolución grave. ¿Qué debe tenerse en cuenta antes de prescribirle nirmatrelvir/ritonavir?
+= Que interacciona de forma relevante con el apixabán y aumenta sus niveles
+- Que obliga a suspender el apixabán durante toda la infección
+- Que reduce los niveles de apixabán y aumenta el riesgo de ictus
+- Que no tiene interacciones con los anticoagulantes orales directos
+X: El nirmatrelvir/ritonavir inhibe potentemente el CYP3A4 y la glucoproteína P e interacciona de forma relevante con rivaroxabán y apixabán, cuyos niveles aumenta; hay que revisar la medicación y a veces elegir otro antiviral. El anticoagulante no se suspende por la infección salvo indicación médica.
+q: A 78-year-old woman on apixaban for atrial fibrillation has COVID-19 and risk factors for severe disease. What must be considered before prescribing nirmatrelvir/ritonavir?
+= That it interacts significantly with apixaban and increases its levels
+- That apixaban must be stopped for the entire infection
+- That it lowers apixaban levels and increases stroke risk
+- That it has no interactions with direct oral anticoagulants
+x: Nirmatrelvir/ritonavir is a potent inhibitor of CYP3A4 and P-glycoprotein and interacts significantly with rivaroxaban and apixaban, raising their levels; medication must be reviewed and another antiviral is sometimes chosen. The anticoagulant is not stopped because of the infection unless medically advised.
+
+@linfomas-mieloma|est|oncologia/linfomas-vision-general/|exige una biopsia
+Q: Hombre de 34 años con una adenopatía cervical indolora de 3 cm que persiste desde hace 7 semanas y sudores nocturnos. Ante la sospecha de linfoma, ¿qué prueba se prefiere para el diagnóstico?
+= Biopsia escisional del ganglio entero o biopsia con aguja gruesa
+- Punción con aguja fina (PAAF) del ganglio
+- PET-TC con FDG sin estudio histológico
+- Determinación de LDH y β2-microglobulina
+X: El diagnóstico de linfoma exige una biopsia estudiada por un hematopatólogo; se prefiere la escisional de un ganglio entero o la de aguja gruesa, porque la PAAF no basta para diagnosticar ni clasificar un linfoma. La PET-TC sirve para la estadificación, no para el diagnóstico.
+q: A 34-year-old man has a painless 3 cm cervical lymph node that has persisted for 7 weeks, with night sweats. If lymphoma is suspected, which test is preferred for diagnosis?
+= Excision biopsy of the whole node or core needle biopsy
+- Fine-needle aspiration (FNA) of the node
+- FDG PET-CT without histology
+- LDH and β2-microglobulin measurement
+x: A lymphoma diagnosis requires a biopsy reviewed by a haematopathologist; excision of a whole node or a core biopsy is preferred, because FNA is not enough to diagnose or classify lymphoma. PET-CT is used for staging, not diagnosis.
+
+@linfomas-mieloma|est|oncologia/linfomas-vision-general/|serología de hepatitis B antes del rituximab
+Q: Antes de iniciar un tratamiento con rituximab en una persona con linfoma B, ¿qué prueba no debe olvidarse?
+= Serología de hepatitis B, por el riesgo de reactivación
+- Estudio de trombofilia hereditaria
+- Determinación de vitamina B12 y folato
+- Electrocardiograma de esfuerzo
+X: Los anticuerpos anti-CD20 pueden reactivar una hepatitis B, por lo que no hay que olvidar la serología de hepatitis B antes del rituximab. La valoración cardiaca previa se hace con ecocardiograma antes de las antraciclinas, no por el rituximab.
+q: Before starting rituximab in a person with B-cell lymphoma, which test must not be forgotten?
+= Hepatitis B serology, because of the risk of reactivation
+- Inherited thrombophilia screen
+- Vitamin B12 and folate levels
+- Exercise electrocardiogram
+x: Anti-CD20 antibodies can reactivate hepatitis B, so hepatitis B serology must not be omitted before rituximab. Pre-treatment cardiac assessment is done with echocardiography before anthracyclines, not because of rituximab.
+
+@linfomas-mieloma|est|oncologia/linfomas-vision-general/|Remisión en la mayoría de los casos sin otra terapia
+Q: Mujer de 60 años con un linfoma MALT gástrico localizado y gastritis por Helicobacter pylori. ¿Cuál es el tratamiento inicial indicado?
+= Erradicación de Helicobacter pylori
+- Quimioterapia R-CHOP de entrada
+- Terapia CAR-T como primera línea
+- Gastrectomía total
+X: En el linfoma MALT gástrico localizado con H. pylori, la erradicación logra la remisión en la mayoría de los casos sin otra terapia. R-CHOP o CAR-T son tratamientos de linfomas agresivos o en recaída, no de primera elección aquí.
+q: A 60-year-old woman has localised gastric MALT lymphoma and Helicobacter pylori gastritis. What is the indicated initial treatment?
+= Helicobacter pylori eradication
+- Upfront R-CHOP chemotherapy
+- First-line CAR-T therapy
+- Total gastrectomy
+x: In localised gastric MALT lymphoma with H. pylori, eradication achieves remission in most cases without any other therapy. R-CHOP and CAR-T are treatments for aggressive or relapsed lymphomas, not first choice here.
+
+@linfomas-mieloma|est|oncologia/crioglobulinemia/|típico de la crioglobulinemia mixta
+Q: Una mujer de 58 años con hepatitis C antigua no tratada consulta por púrpura palpable en las piernas, dolor articular y cansancio. ¿Qué hallazgo analítico apoya una crioglobulinemia mixta?
+= C4 muy bajo con factor reumatoide positivo
+- C3 y C4 elevados con factor reumatoide negativo
+- Plaquetas muy bajas con púrpura plana
+- ANCA anti-MPO positivos con C4 normal
+X: La tríada de púrpura, artralgias y cansancio con un C4 muy bajo (C3 normal o algo bajo) y factor reumatoide positivo es típico de la crioglobulinemia mixta. Los ANCA positivos sin crioglobulinas orientan a otra vasculitis.
+q: A 58-year-old woman with long-standing untreated hepatitis C presents with palpable purpura on her legs, joint pain and fatigue. Which laboratory finding supports mixed cryoglobulinaemia?
+= Very low C4 with positive rheumatoid factor
+- Raised C3 and C4 with negative rheumatoid factor
+- Very low platelets with flat purpura
+- Positive anti-MPO ANCA with normal C4
+x: The triad of purpura, arthralgia and fatigue with a very low C4 (C3 normal or slightly low) and positive rheumatoid factor is typical of mixed cryoglobulinaemia. Positive ANCA without cryoglobulins points to a different vasculitis.
+
+@linfomas-mieloma|lab|oncologia/crioglobulinemia/|falsamente negativo
+Q: ¿Cómo debe manejarse la muestra para determinar crioglobulinas y evitar un falso negativo?
+= Extraer en tubos precalentados y mantenerla a 37 °C hasta separar el suero
+- Extraer en tubo con EDTA y enviarla refrigerada en hielo
+- Dejarla coagular a temperatura ambiente y centrifugarla al día siguiente
+- Congelar el suero inmediatamente a −20 °C
+X: La sangre se extrae en tubos precalentados, se transporta, coagula y centrifuga a 37 °C; si se enfría antes de separar el suero, las crioglobulinas quedan atrapadas en el coágulo y el resultado sale falsamente negativo. Enviarla en hielo es justo el error que hay que evitar.
+q: How should the sample for cryoglobulin testing be handled to avoid a false negative?
+= Collect it in pre-warmed tubes and keep it at 37 °C until the serum is separated
+- Collect it in an EDTA tube and send it chilled on ice
+- Let it clot at room temperature and centrifuge it the next day
+- Freeze the serum immediately at −20 °C
+x: Blood is collected in pre-warmed tubes and transported, clotted and centrifuged at 37 °C; if it cools before the serum is separated, cryoglobulins are trapped in the clot and the result is falsely negative. Sending it on ice is precisely the error to avoid.
+
+@transfusion-trasplante|lab|transfusion-y-trasplante/reacciones-transfusionales/|mantener la vía con suero salino
+Q: A los 20 minutos de iniciar una transfusión de hematíes, un paciente presenta escalofríos y una temperatura de 38,4 °C. ¿Qué debe hacer primero la enfermera?
+= Detener la transfusión y mantener la vía con suero salino
+- Administrar paracetamol y continuar a menor ritmo
+- Retirar la vía y desechar la bolsa y el equipo
+- Completar la unidad y avisar al acabar
+X: Ante cualquier síntoma nuevo se detiene de inmediato la transfusión manteniendo la vía con salino, porque la fiebre puede ser el primer signo de una hemólisis aguda o de una sepsis por bolsa contaminada. La bolsa y el equipo no se tiran: se envían para estudio.
+q: Twenty minutes into a red cell transfusion, a patient develops rigors and a temperature of 38.4 °C. What should the nurse do first?
+= Stop the transfusion and keep the line open with saline
+- Give paracetamol and continue at a slower rate
+- Remove the cannula and discard the bag and giving set
+- Finish the unit and report it afterwards
+x: Any new symptom means stopping the transfusion immediately while keeping the line open with saline, because fever may be the first sign of acute haemolysis or sepsis from a contaminated unit. The bag and giving set are not discarded: they are sent for investigation.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/reacciones-transfusionales/|Edema pulmonar por exceso de volumen
+Q: Mujer de 84 años con insuficiencia cardiaca recibe dos unidades de hematíes. A las 3 horas presenta disnea, ortopnea, tensión arterial alta, ingurgitación yugular y péptido natriurético elevado. ¿Cuál es el diagnóstico más probable?
+= Sobrecarga circulatoria asociada a transfusión (TACO)
+- Lesión pulmonar aguda relacionada con la transfusión (TRALI)
+- Anafilaxia por déficit de IgA
+- Reacción febril no hemolítica
+X: La TACO es un edema pulmonar por exceso de volumen, con hipertensión, ingurgitación yugular, péptido natriurético elevado y mejoría con diuréticos, más frecuente en mayores con insuficiencia cardiaca. El TRALI cursa con tensión normal o baja, sin sobrecarga y sin respuesta a diuréticos.
+q: An 84-year-old woman with heart failure receives two units of red cells. Three hours later she develops breathlessness, orthopnoea, high blood pressure, raised jugular venous pressure and a raised natriuretic peptide. What is the most likely diagnosis?
+= Transfusion-associated circulatory overload (TACO)
+- Transfusion-related acute lung injury (TRALI)
+- Anaphylaxis due to IgA deficiency
+- Febrile non-haemolytic reaction
+x: TACO is pulmonary oedema from volume excess, with hypertension, raised JVP, a raised natriuretic peptide and improvement with diuretics, and is more common in older people with heart failure. TRALI presents with normal or low blood pressure, no overload and no response to diuretics.
+
+@transfusion-trasplante|lab|transfusion-y-trasplante/reacciones-transfusionales/|error de identificación
+Q: ¿Cuál es la causa casi universal de las reacciones hemolíticas agudas por incompatibilidad ABO?
+= Un error de identificación de la muestra, la bolsa o el paciente
+- Una contaminación bacteriana de la unidad
+- Unos anticuerpos anti-HLA del donante
+- Un aloanticuerpo anti-Kidd previamente indetectable
+X: La hemólisis aguda ABO se debe casi siempre a un error de identificación (sangre equivocada en el tubo, bolsa o paciente en la cabecera), de ahí la identificación positiva con pulsera y código de barras. El aloanticuerpo indetectable que se reactiva explica la reacción hemolítica tardía, no la aguda ABO.
+q: What is the almost universal cause of acute haemolytic reactions due to ABO incompatibility?
+= An identification error involving the sample, the unit or the patient
+- Bacterial contamination of the unit
+- Donor anti-HLA antibodies
+- A previously undetectable anti-Kidd alloantibody
+x: Acute ABO haemolysis is almost always due to an identification error (wrong blood in tube, wrong unit or wrong patient at the bedside), hence positive identification with wristbands and barcodes. A reactivated undetectable alloantibody explains delayed haemolytic reactions, not acute ABO reactions.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/cuidados-paliativos-en-hematologia/|síntomas y objetivos
+Q: Hombre de 82 años con una neoplasia mielodisplásica avanzada y dependencia transfusional, atendido por cuidados paliativos. ¿Con qué criterio se recomienda decidir las transfusiones?
+= Según los síntomas que alivian y los objetivos de la persona, revisándolo periódicamente
+- Siempre que la hemoglobina baje de una cifra fija, sea cual sea la situación
+- Suspenderlas todas en cuanto se inician los cuidados paliativos
+- Mantenerlas sin cambios hasta el fallecimiento para evitar conflictos
+X: Las guías recomiendan decidir las transfusiones por síntomas y objetivos, no por una cifra, valorando cuánto duró el beneficio y si compensan los desplazamientos. Retirarlas de forma automática tampoco es correcto: los cuidados paliativos no excluyen transfusiones que alivian.
+q: An 82-year-old man with advanced myelodysplastic neoplasm and transfusion dependence is under palliative care. On what basis should transfusions be decided?
+= According to the symptoms they relieve and the person's goals, reviewed regularly
+- Whenever haemoglobin falls below a fixed threshold, whatever the situation
+- Stopping all of them as soon as palliative care begins
+- Continuing them unchanged until death to avoid conflict
+x: Guidelines recommend deciding transfusions on symptoms and goals, not on a number, considering how long the benefit lasted and whether the travel is worthwhile. Withdrawing them automatically is also wrong: palliative care does not exclude transfusions that relieve symptoms.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/cuidados-paliativos-en-hematologia/|no acorta la vida
+Q: Respecto a la sedación paliativa en los últimos días de una persona con leucemia refractaria, ¿qué afirmación es correcta?
+= Busca aliviar síntomas refractarios, es buena práctica bien indicada y no acorta la vida según los estudios
+- Es una forma de eutanasia que requiere el procedimiento de la ley de ayuda para morir
+- Puede indicarse sin consentimiento de la persona ni de su representante
+- Se emplea ante cualquier síntoma antes de intentar otros tratamientos
+X: La sedación paliativa reduce deliberadamente la conciencia, con consentimiento, para aliviar síntomas refractarios; bien indicada es buena práctica médica, no acorta la vida y es distinta de la eutanasia. Exige que los síntomas no se controlen con otros tratamientos.
+q: Regarding palliative sedation in the last days of a person with refractory leukaemia, which statement is correct?
+= It aims to relieve refractory symptoms, is good practice when properly indicated and does not shorten life according to studies
+- It is a form of euthanasia that requires the assisted dying law procedure
+- It can be started without the consent of the person or their representative
+- It is used for any symptom before other treatments are tried
+x: Palliative sedation deliberately lowers consciousness, with consent, to relieve refractory symptoms; when correctly indicated it is good medical practice, does not shorten life and is distinct from euthanasia. It requires that symptoms cannot be controlled by other treatments.
+
+@pruebas-tratamientos-farmacos|est|pruebas/reticulocitos/|crisis aplásica
+Q: Niño de 8 años con esferocitosis hereditaria acude con fiebre y palidez intensa; la hemoglobina ha caído en picado y los reticulocitos casi han desaparecido. ¿Qué sospecha principal debe plantearse?
+= Crisis aplásica por parvovirus B19, que es una urgencia
+- Crisis hemolítica leve que se controla en domicilio
+- Ferropenia por aumento de las necesidades
+- Hiperesplenismo con médula hiperregenerativa
+X: En las hemólisis crónicas, una caída brusca de los reticulocitos alerta de una crisis aplásica, a menudo por parvovirus B19; como los hematíes viven poco, la hemoglobina cae en picado y es una urgencia. Una crisis hemolítica o el hiperesplenismo cursarían con reticulocitos altos.
+q: An 8-year-old boy with hereditary spherocytosis presents with fever and marked pallor; his haemoglobin has plummeted and reticulocytes have almost disappeared. What is the main suspicion?
+= Aplastic crisis due to parvovirus B19, which is an emergency
+- Mild haemolytic crisis that can be managed at home
+- Iron deficiency due to increased requirements
+- Hypersplenism with a hyper-regenerative marrow
+x: In chronic haemolysis, a sudden fall in reticulocytes signals an aplastic crisis, often due to parvovirus B19; because red cells survive only briefly, haemoglobin plummets and it is an emergency. A haemolytic crisis or hypersplenism would show raised reticulocytes.
+
+@pruebas-tratamientos-farmacos|lab|pruebas/reticulocitos/|primeras 24 horas a temperatura ambiente
+Q: ¿Qué muestra se utiliza para el recuento automático de reticulocitos y cómo debe procesarse?
+= Tubo de EDTA (tapón morado), analizado preferiblemente en las primeras 24 horas
+- Tubo de citrato (tapón azul), centrifugado de inmediato
+- Tubo de suero (tapón rojo), tras al menos 8 horas de ayuno
+- Tubo de heparina de litio, conservado congelado hasta el análisis
+X: Los reticulocitos se cuentan en el mismo tubo de EDTA del hemograma, sin ayuno, y conviene analizarlos en las primeras 24 horas a temperatura ambiente, porque las muestras viejas dan cifras erróneas. El citrato se usa para la coagulación, no para este recuento.
+q: Which sample is used for the automated reticulocyte count and how should it be handled?
+= EDTA tube (purple top), ideally analysed within the first 24 hours
+- Citrate tube (blue top), centrifuged immediately
+- Serum tube (red top), after fasting for at least 8 hours
+- Lithium heparin tube, stored frozen until analysis
+x: Reticulocytes are counted in the same EDTA tube as the full blood count, with no fasting, and the sample should ideally be analysed within 24 hours at room temperature because old samples give erroneous results. Citrate is used for coagulation, not for this count.
+
+@pruebas-tratamientos-farmacos|est|pruebas/aspirado-y-biopsia-de-medula-osea/|aspirado seco
+Q: Durante un estudio de médula ósea no se consigue extraer líquido con la aguja de aspirado. ¿Qué sugiere este hallazgo y qué se hace?
+= Médula muy fibrosa o densamente ocupada; la biopsia se vuelve imprescindible
+- Error técnico sin significado; se repite otro día solo el aspirado
+- Médula normal en una persona mayor; no se requieren más muestras
+- Hemodilución de la muestra; se informa como celularidad baja
+X: El aspirado seco sugiere una médula muy fibrosa (como en la mielofibrosis primaria) o tan llena de células que no fluye; entonces la biopsia es imprescindible y pueden hacerse improntas del cilindro. La hemodilución es otro problema: el aspirado sale mezclado con sangre.
+q: During a bone marrow examination no fluid can be withdrawn with the aspiration needle. What does this suggest and what is done?
+= A very fibrotic or densely packed marrow; the trephine biopsy becomes essential
+- A meaningless technical error; only the aspirate is repeated another day
+- Normal marrow in an older person; no further samples are needed
+- Haemodilution of the sample; it is reported as low cellularity
+x: A dry tap suggests a very fibrotic marrow (as in primary myelofibrosis) or one so packed with cells that it does not flow; the trephine biopsy is then essential and touch preparations of the core can be made. Haemodilution is a different problem: the aspirate is mixed with blood.
+
+@pruebas-tratamientos-farmacos|lab|pruebas/aspirado-y-biopsia-de-medula-osea/|no mojar el apósito en 24 horas
+Q: Tras un aspirado y biopsia de médula ósea en la cresta ilíaca, ¿qué indicación de cuidados debe dar enfermería al paciente?
+= No mojar el apósito en 24 horas y consultar el mismo día si el sangrado lo empapa
+- Retirar el apósito a la hora y aplicar calor local
+- Tomar ácido acetilsalicílico para el dolor de los días siguientes
+- Hacer ejercicio intenso ese mismo día para favorecer la circulación
+X: Tras la prueba se presiona la zona, se deja un apósito compresivo, se aconseja no mojarlo en 24 horas, evitar esfuerzos intensos ese día y usar paracetamol para el dolor; un sangrado que empapa el apósito obliga a consultar en el día. La aspirina aumentaría el riesgo de hemorragia, la complicación más frecuente.
+q: After a bone marrow aspirate and trephine biopsy from the iliac crest, what aftercare advice should nursing staff give the patient?
+= Keep the dressing dry for 24 hours and seek same-day advice if bleeding soaks it
+- Remove the dressing after one hour and apply local heat
+- Take aspirin for the pain over the following days
+- Do strenuous exercise the same day to improve circulation
+x: After the procedure pressure is applied and a pressure dressing left in place; the patient should keep it dry for 24 hours, avoid strenuous exertion that day and use paracetamol for pain; bleeding that soaks the dressing needs same-day review. Aspirin would increase the risk of haemorrhage, the commonest complication.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/anticoagulacion-como-se-elige-el-tratamiento/|ACOD contraindicados
+Q: Hombre de 58 años portador de una prótesis valvular mitral mecánica, en tratamiento con acenocumarol, pregunta si puede cambiar a un anticoagulante oral directo para evitar los controles. ¿Qué se le responde?
+= No: en las prótesis mecánicas los ACOD están contraindicados y se mantiene el AVK
+- Sí: cualquier ACOD es igual de eficaz y más seguro
+- Sí, pero solo con dabigatrán, que tiene antídoto específico
+- Sí, siempre que se asocie aspirina al ACOD
+X: En las prótesis valvulares mecánicas se usa siempre un AVK y los ACOD están contraindicados: RE-ALIGN mostró más trombosis y sangrado con dabigatrán y PROACT Xa más eventos con apixabán. Que el dabigatrán tenga antídoto no cambia esa contraindicación.
+q: A 58-year-old man with a mechanical mitral valve, taking acenocoumarol, asks whether he can switch to a direct oral anticoagulant to avoid monitoring. What is the answer?
+= No: DOACs are contraindicated with mechanical valves and the VKA is continued
+- Yes: any DOAC is equally effective and safer
+- Yes, but only dabigatran, because it has a specific antidote
+- Yes, provided aspirin is added to the DOAC
+x: Mechanical heart valves always require a VKA and DOACs are contraindicated: RE-ALIGN showed more thrombosis and bleeding with dabigatran and PROACT Xa more events with apixaban. The availability of an antidote for dabigatran does not change this contraindication.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/anticoagulacion-como-se-elige-el-tratamiento/|no es motivo para no anticoagular
+Q: Mujer de 80 años con fibrilación auricular no valvular, hipertensión mal controlada y una puntuación CHA₂DS₂-VA de 3; su HAS-BLED es alto. ¿Cuál es la actitud correcta?
+= Anticoagular y corregir los factores de sangrado modificables, como la hipertensión
+- No anticoagular porque el HAS-BLED alto lo contraindica
+- Pautar aspirina como alternativa más segura a la anticoagulación
+- Anticoagular con una dosis reducida de ACOD «por si acaso»
+X: Con CHA₂DS₂-VA ≥ 2 se recomienda anticoagular; un HAS-BLED alto no es motivo para no anticoagular, sino para corregir factores modificables. La aspirina no es una alternativa (protege poco y sangra casi lo mismo) e infradosificar un ACOD sin criterios aumenta el riesgo de ictus.
+q: An 80-year-old woman has non-valvular atrial fibrillation, poorly controlled hypertension and a CHA₂DS₂-VA score of 3; her HAS-BLED score is high. What is the correct approach?
+= Anticoagulate and correct modifiable bleeding risk factors such as hypertension
+- Do not anticoagulate because the high HAS-BLED score contraindicates it
+- Prescribe aspirin as a safer alternative to anticoagulation
+- Anticoagulate with a reduced DOAC dose "just in case"
+x: With CHA₂DS₂-VA ≥ 2 anticoagulation is recommended; a high HAS-BLED score is not a reason to withhold it but to correct modifiable factors. Aspirin is not an alternative (it protects little and bleeds almost as much), and under-dosing a DOAC without meeting the criteria increases stroke risk.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/anticoagulacion-como-se-elige-el-tratamiento/|más eventos con rivaroxabán
+Q: En una persona con síndrome antifosfolípido triple positivo y antecedente de trombosis, ¿qué anticoagulante se prefiere?
+= Un antagonista de la vitamina K
+- Rivaroxabán a dosis plena
+- Apixabán a dosis reducida
+- Aspirina en monoterapia
+X: En el síndrome antifosfolípido triple positivo o con trombosis arterial se prefiere un AVK y se evitan los ACOD: el ensayo TRAPS (2018) mostró más eventos con rivaroxabán. La aspirina sola no sustituye a la anticoagulación en este contexto.
+q: In a person with triple-positive antiphospholipid syndrome and previous thrombosis, which anticoagulant is preferred?
+= A vitamin K antagonist
+- Full-dose rivaroxaban
+- Reduced-dose apixaban
+- Aspirin monotherapy
+x: In triple-positive antiphospholipid syndrome or with arterial thrombosis a VKA is preferred and DOACs are avoided: the TRAPS trial (2018) showed more events with rivaroxaban. Aspirin alone does not replace anticoagulation in this setting.
+
+@pruebas-tratamientos-farmacos|lab|farmacos/antagonistas-de-la-vitamina-k-acenocumarol-y-warfarina/|adelantará el siguiente control
+Q: Mujer de 70 años con acenocumarol y un INR estable acude a la consulta de enfermería: le acaban de recetar cotrimoxazol por una infección urinaria. ¿Qué debe hacerse?
+= Registrar el antibiótico y adelantar el siguiente control del INR
+- Mantener el control habitual a las 4-6 semanas sin cambios
+- Suspender el acenocumarol mientras dure el antibiótico
+- Duplicar la dosis de acenocumarol para compensar
+X: El cotrimoxazol sube el INR; cualquier antibiótico o cambio de tratamiento debe comunicarse a quien controla el INR, que adelantará el siguiente control. Suspender o modificar la dosis por iniciativa propia expone a trombosis o hemorragia.
+q: A 70-year-old woman on acenocoumarol with a stable INR attends the anticoagulation nurse clinic: she has just been prescribed co-trimoxazole for a urinary tract infection. What should be done?
+= Record the antibiotic and bring forward the next INR check
+- Keep the usual check at 4-6 weeks with no changes
+- Stop acenocoumarol for the duration of the antibiotic
+- Double the acenocoumarol dose to compensate
+x: Co-trimoxazole raises the INR; any antibiotic or change in treatment should be reported to whoever monitors the INR, who will bring the next check forward. Stopping or altering the dose on one's own initiative exposes the patient to thrombosis or bleeding.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antagonistas-de-la-vitamina-k-acenocumarol-y-warfarina/|se solapan al menos 5 días
+Q: Hombre de 60 años con una trombosis venosa profunda inicia heparina de bajo peso molecular y acenocumarol. Al tercer día el INR es de 2,4. ¿Qué se hace con la heparina?
+= Mantenerla: se solapan al menos 5 días y hasta tener el INR en rango durante 24 horas
+- Retirarla ya, porque el INR está en rango terapéutico
+- Retirarla y reducir la dosis de acenocumarol a la mitad
+- Sustituirla por aspirina hasta el siguiente control
+X: El INR sube pronto por la caída del factor VII, pero la protrombina tarda más y la proteína C cae deprisa, con un estado procoagulante inicial; por eso la heparina se solapa al menos 5 días y hasta tener INR ≥ 2 durante 24 horas. Retirarla por un INR alto precoz es un error frecuente.
+q: A 60-year-old man with deep vein thrombosis starts low molecular weight heparin and acenocoumarol. On day 3 his INR is 2.4. What should be done with the heparin?
+= Continue it: they overlap for at least 5 days and until the INR has been in range for 24 hours
+- Stop it now because the INR is in the therapeutic range
+- Stop it and halve the acenocoumarol dose
+- Replace it with aspirin until the next check
+x: The INR rises early because factor VII falls quickly, but prothrombin takes longer and protein C falls fast, creating an initial procoagulant state; hence heparin overlaps for at least 5 days and until INR ≥ 2 for 24 hours. Stopping it because of an early high INR is a common error.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antagonistas-de-la-vitamina-k-acenocumarol-y-warfarina/|embriopatía warfarínica
+Q: Mujer de 31 años en tratamiento con warfarina por una trombosis venosa previa desea quedarse embarazada. ¿Qué se le recomienda?
+= Cambiar a heparina antes o en cuanto se confirme el embarazo, por el riesgo de embriopatía
+- Mantener la warfarina, porque no atraviesa la placenta
+- Cambiar a un anticoagulante oral directo durante la gestación
+- Suspender la warfarina solo en el tercer trimestre
+X: Los AVK son teratógenos: la embriopatía warfarínica aparece sobre todo con exposición entre las semanas 6 y 12, por lo que se cambian a heparina antes o en cuanto se confirma el embarazo. Los ACOD también se evitan en el embarazo; los AVK sí son compatibles con la lactancia.
+q: A 31-year-old woman on warfarin for previous venous thrombosis wishes to become pregnant. What is recommended?
+= Switch to heparin before or as soon as pregnancy is confirmed, because of the risk of embryopathy
+- Continue warfarin because it does not cross the placenta
+- Switch to a direct oral anticoagulant during pregnancy
+- Stop warfarin only in the third trimester
+x: VKAs are teratogenic: warfarin embryopathy occurs mainly with exposure between weeks 6 and 12, so they are switched to heparin before or as soon as pregnancy is confirmed. DOACs are also avoided in pregnancy; VKAs are, however, compatible with breastfeeding.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antiemeticos-profilaxis-antiinfecciosa-y-soporte/|NK1 + 5-HT3 + dexametasona + olanzapina
+Q: Una paciente de 25 años con linfoma de Hodgkin va a recibir el esquema ABVD, que incluye dacarbazina. Según MASCC/ESMO, ¿qué profilaxis antiemética corresponde a este riesgo emetógeno?
+= Antagonista NK1, antagonista 5-HT3, dexametasona y olanzapina
+- Una sola dosis de metoclopramida antes de la sesión
+- Lorazepam como base, solo si aparecen náuseas
+- Ninguna profilaxis sistemática
+X: La dacarbazina del ABVD es de riesgo emetógeno alto (más del 90 % vomitarían sin profilaxis), para el que se recomienda NK1 + 5-HT3 + dexametasona + olanzapina. La dosis única de un fármaco corresponde al riesgo bajo, y el lorazepam se reserva para los vómitos anticipatorios, no como base.
+q: A 25-year-old woman with Hodgkin lymphoma is about to receive ABVD, which includes dacarbazine. According to MASCC/ESMO, which antiemetic prophylaxis matches this emetogenic risk?
+= An NK1 antagonist, a 5-HT3 antagonist, dexamethasone and olanzapine
+- A single dose of metoclopramide before the session
+- Lorazepam as the mainstay, only if nausea appears
+- No routine prophylaxis
+x: The dacarbazine in ABVD carries high emetogenic risk (over 90% would vomit without prophylaxis), for which NK1 + 5-HT3 + dexamethasone + olanzapine is recommended. A single agent corresponds to low risk, and lorazepam is for anticipatory vomiting, not as the mainstay.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antiemeticos-profilaxis-antiinfecciosa-y-soporte/|sin esperar analítica
+Q: Hombre de 67 años con un linfoma en tratamiento con quimioterapia llama a su médico de familia porque tiene 38,3 °C desde hace una hora. ¿Qué se le indica?
+= Acudir de inmediato a urgencias hospitalarias, sin esperar a una analítica
+- Tomar paracetamol y volver a llamar si la fiebre dura 48 horas
+- Pedir un hemograma en el centro de salud para el día siguiente
+- Iniciar amoxicilina oral en casa y revisar en una semana
+X: La fiebre ≥ 38 °C en una persona en tratamiento activo o con neutropenia exige derivación urgente a urgencias hospitalarias sin esperar analítica, porque la neutropenia febril es una urgencia. Retrasar la consulta tomando antitérmicos en casa es un error frecuente.
+q: A 67-year-old man receiving chemotherapy for lymphoma phones his GP because he has had a temperature of 38.3 °C for an hour. What should he be told?
+= Go to hospital A&E immediately, without waiting for blood tests
+- Take paracetamol and call back if the fever lasts 48 hours
+- Have a blood count at the health centre the next day
+- Start oral amoxicillin at home and be reviewed in a week
+x: Fever ≥ 38 °C in someone on active treatment or with neutropenia requires urgent referral to hospital without waiting for blood tests, because neutropenic fever is an emergency. Delaying by taking antipyretics at home is a common error.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antiemeticos-profilaxis-antiinfecciosa-y-soporte/|herpes zóster recombinante
+Q: Un hombre de 70 años con mieloma múltiple va a iniciar un tratamiento con bortezomib. ¿Qué vacuna frente al herpes zóster es la adecuada?
+= La vacuna recombinante (inactivada), idealmente antes de iniciar el tratamiento
+- La vacuna atenuada, porque genera mejor respuesta inmunitaria
+- Ninguna, porque las vacunas están contraindicadas en el mieloma
+- La vacuna atenuada, pero solo durante los ciclos de tratamiento
+X: Las vacunas inactivadas son seguras y se recomiendan, idealmente antes de empezar, incluida la de herpes zóster recombinante (no la atenuada); las atenuadas están contraindicadas durante la inmunosupresión. El bortezomib aumenta claramente el riesgo de zóster.
+q: A 70-year-old man with multiple myeloma is about to start bortezomib. Which herpes zoster vaccine is appropriate?
+= The recombinant (non-live) vaccine, ideally before starting treatment
+- The live attenuated vaccine, because it produces a better immune response
+- None, because vaccines are contraindicated in myeloma
+- The live attenuated vaccine, but only during treatment cycles
+x: Non-live vaccines are safe and recommended, ideally before treatment starts, including the recombinant zoster vaccine (not the live one); live vaccines are contraindicated during immunosuppression. Bortezomib clearly increases the risk of shingles.
+
+@guias-historia|est|novedades/car-t-en-primeras-lineas-y-en-enfermedades-autoinmunes/|primer ensayo en décadas
+Q: Hombre de 55 años con un linfoma B difuso de células grandes que recae a los 6 meses de terminar R-CHOP. ¿Qué opción de segunda línea ha mostrado mejor supervivencia global que el estándar con trasplante autólogo?
+= Terapia CAR-T con axicabtagén ciloleucel (ensayo ZUMA-7)
+- Quimioterapia de rescate seguida de trasplante autólogo
+- Tisagenlecleucel según el ensayo BELINDA
+- Vigilancia activa hasta la aparición de síntomas
+X: ZUMA-7 fue el primer ensayo en décadas que mejoró la supervivencia global frente al estándar (quimioterapia de rescate y trasplante autólogo) en el linfoma agresivo refractario o en recaída en 12 meses o menos. BELINDA, con tisa-cel, no mostró beneficio.
+q: A 55-year-old man with diffuse large B-cell lymphoma relapses 6 months after completing R-CHOP. Which second-line option has shown better overall survival than standard care with autologous transplant?
+= CAR-T therapy with axicabtagene ciloleucel (ZUMA-7 trial)
+- Salvage chemotherapy followed by autologous transplant
+- Tisagenlecleucel according to the BELINDA trial
+- Active surveillance until symptoms appear
+x: ZUMA-7 was the first trial in decades to improve overall survival over standard care (salvage chemotherapy and autologous transplant) in aggressive lymphoma that was refractory or relapsed within 12 months. BELINDA, with tisa-cel, showed no benefit.
+
+@guias-historia|est|novedades/car-t-en-primeras-lineas-y-en-enfermedades-autoinmunes/|no es un tratamiento aprobado
+Q: Mujer de 30 años con lupus eritematoso sistémico grave y refractario ha leído que la CAR-T anti-CD19 logra remisiones sin fármacos. ¿Qué es correcto decirle?
+= Que en las enfermedades autoinmunes no está aprobada y solo se usa en ensayos clínicos
+- Que es un tratamiento aprobado de primera línea en el lupus
+- Que puede administrarse en cualquier hospital sin experiencia en terapia celular
+- Que en el lupus su toxicidad es mayor que en el cáncer
+X: En las enfermedades autoinmunes la CAR-T no es un tratamiento aprobado: se usa en ensayos con enfermedad grave y refractaria, en centros con experiencia. En estas series la toxicidad fue mucho menor que en el cáncer, probablemente por la menor carga de células diana.
+q: A 30-year-old woman with severe refractory systemic lupus erythematosus has read that anti-CD19 CAR-T achieves drug-free remissions. What is correct to tell her?
+= That in autoimmune diseases it is not approved and is used only in clinical trials
+- That it is an approved first-line treatment for lupus
+- That it can be given in any hospital without cell therapy experience
+- That its toxicity in lupus is greater than in cancer
+x: In autoimmune diseases CAR-T is not an approved treatment: it is used in trials for severe refractory disease, in experienced centres. In these series toxicity was much lower than in cancer, probably because of the smaller target cell burden.
+
+@guias-historia|est|personajes/antonie-van-leeuwenhoek/|primera descripción detallada y publicada
+Q: ¿Por qué aportación se recuerda a Antonie van Leeuwenhoek en la historia de la hematología?
+= Por la primera descripción detallada y publicada de los glóbulos rojos, en 1674
+- Por demostrar en 1628 que la sangre circula por el cuerpo
+- Por desarrollar los colorantes que distinguen los glóbulos blancos
+- Por inventar el microscopio compuesto de varias lentes
+X: En una carta de 1674 a la Royal Society describió la sangre como multitud de glóbulos rojizos en un líquido claro, la primera descripción detallada y publicada de los hematíes. La circulación la demostró William Harvey y los colorantes los desarrolló Paul Ehrlich.
+q: For which contribution is Antonie van Leeuwenhoek remembered in the history of haematology?
+= The first detailed published description of red blood cells, in 1674
+- Demonstrating in 1628 that blood circulates around the body
+- Developing the stains that distinguish white blood cells
+- Inventing the compound microscope with several lenses
+x: In a 1674 letter to the Royal Society he described blood as a multitude of reddish globules in a clear fluid, the first detailed published description of red cells. Circulation was demonstrated by William Harvey and the stains were developed by Paul Ehrlich.
+
+@guias-historia|est|personajes/antonie-van-leeuwenhoek/|una única lente diminuta
+Q: ¿Qué tipo de instrumento utilizó Leeuwenhoek para sus observaciones de la sangre?
+= Microscopios simples de una sola lente diminuta, de unos 270 aumentos
+- Microscopios compuestos como los descritos en la Micrographia de Hooke
+- Lupas de pañero de pocos aumentos sin tornillo de enfoque
+- Microscopios electrónicos primitivos de su propia invención
+X: Leeuwenhoek no inventó el microscopio: eligió una única lente diminuta, casi esférica, montada entre placas metálicas, y alcanzó unos 270 aumentos. Los microscopios compuestos de su época daban imágenes borrosas por las aberraciones de las lentes.
+q: What kind of instrument did Leeuwenhoek use for his observations of blood?
+= Simple microscopes with a single tiny lens, magnifying about 270 times
+- Compound microscopes like those described in Hooke's Micrographia
+- Low-power draper's magnifiers without a focusing screw
+- Primitive electron microscopes of his own invention
+x: Leeuwenhoek did not invent the microscope: he chose a single tiny, almost spherical lens mounted between metal plates and reached about 270× magnification. Compound microscopes of his time gave blurred images because of lens aberrations.

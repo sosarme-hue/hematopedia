@@ -1,0 +1,22 @@
+F06 - Datos no verificados con búsqueda web (redactados de memoria; conviene comprobar)
+
+21 Azacitidina, decitabina y venetoclax en la LMA (ES/EN)
+- ELN 2024 (terapias menos intensivas): supervivencias medianas orientativas por grupo (favorable ~2 años o más, intermedio ~1 año, adverso pocos meses) y composición exacta de los grupos (DDX41, FLT3-ITD/NRAS/KRAS). Cita: Döhner H et al. Blood 2024;144:2169-73 (páginas no comprobadas).
+- VIALE-A: neutropenia febril "en torno al 30 % frente al 10 %"; negatividad de ERM "aproximadamente una cuarta parte".
+- Pratz KW et al. Am J Hematol 2024;99:615-24 (seguimiento largo de VIALE-A): volumen y páginas no comprobados.
+- VERONA (venetoclax + azacitidina en SMD de alto riesgo, 2024): sin beneficio en supervivencia (conocido por comunicado, sin publicación revisada).
+- Años de autorización UE: azacitidina 2008 (LMA >30 % blastos 2015), decitabina 2012, azacitidina oral 2021, decitabina-cedazuridina 2023 (en LMA), venetoclax en LMA 2021.
+- Existencia de IPT de la AEMPS para venetoclax + hipometilante en LMA y financiación en el SNS.
+- NICE TA765 (2022): número y año.
+- Umbral de leucocitos < 25 x 10^9/L antes de iniciar venetoclax (habitual en ficha técnica/ensayos).
+- DACO-016: "significación límite" (análisis primario p≈0,11; no se dan p).
+
+22 Antieméticos, profilaxis antiinfecciosa y soporte (ES/EN)
+- Herrstedt J et al. ESMO Open 2024;9:102195 (MASCC/ESMO 2023): número de artículo no comprobado.
+- Clasificación emetógena concreta de algunos fármacos (azacitidina y bendamustina moderados; bortezomib, carfilzomib y brentuximab bajos; imatinib y ciclofosfamida oral moderados; daratumumab mínimo).
+- Beneficio absoluto de los antagonistas NK1 "10-20 puntos" (estimación aproximada de la literatura).
+- Letermovir: 37,5 % frente a 60,6 % de infección por CMV clínicamente significativa a las 24 semanas (Marty 2017).
+- Russo D et al. Lancet Haematol 2024;11:e127-35 (letermovir hasta el día 200): paginación no comprobada.
+- Maertens JA et al. J Antimicrob Chemother 2018;73:3221-30 (ECIL profilaxis antifúngica) y Maertens J et al. 2016;71:2397-404 (ECIL PCP): paginación no comprobada.
+- Umbral de corticoides para profilaxis de Pneumocystis (≥ 20 mg de prednisona ≥ 4 semanas) varía entre guías.
+- EMA 2013: restricción de metoclopramida a tratamientos cortos (dato conocido; no revisado el documento).

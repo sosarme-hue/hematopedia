@@ -1,0 +1,80 @@
+blood smear
+peripheral blood film
+blood film Wright stain
+bone marrow aspirate
+bone marrow biopsy
+acute myeloid leukemia
+acute lymphoblastic leukemia
+chronic lymphocytic leukemia OR chronic myeloid leukemia
+hairy cell leukemia OR large granular lymphocyte OR promyelocytic
+lymphoma histopathology
+Hodgkin lymphoma OR Reed-Sternberg
+follicular lymphoma OR mantle cell lymphoma OR Burkitt lymphoma OR MALT lymphoma
+diffuse large B-cell lymphoma OR T-cell lymphoma OR mycosis fungoides
+multiple myeloma
+plasma cell OR plasmacytoma OR amyloidosis Congo red
+myelodysplastic OR myelofibrosis OR polycythemia vera OR thrombocythemia
+mastocytosis OR histiocytosis OR hemophagocytosis
+red blood cells scanning electron micrograph
+erythrocytes
+platelets
+neutrophil
+lymphocyte
+eosinophil OR basophil OR monocyte
+sickle cell
+thalassemia OR target cells OR spherocytes OR schistocytes
+anemia
+iron deficiency OR koilonychia OR ferritin
+megaloblastic OR hypersegmented OR pernicious anemia
+Howell-Jolly OR Heinz bodies OR sideroblasts OR reticulocytes
+hemophilia
+von Willebrand
+thrombus OR thrombosis
+deep vein thrombosis OR pulmonary embolism
+fibrin OR blood clot
+coagulation factor protein structure
+blood transfusion
+blood bag
+blood donation
+blood donor
+apheresis OR plasmapheresis
+bone marrow transplant OR stem cell transplantation
+umbilical cord blood
+CAR T cell OR T cell killing
+hematology analyzer
+blood collection tubes
+coagulation analyzer OR coagulometer
+flow cytometer
+karyotype OR FISH chromosome OR Philadelphia chromosome
+DNA sequencing OR PCR machine
+electrophoresis
+petechiae OR purpura
+bruise OR hematoma OR ecchymosis
+jaundice OR scleral icterus
+splenomegaly OR spleen
+lymphadenopathy OR lymph node
+warfarin OR acenocoumarol OR rivaroxaban OR apixaban OR dabigatran
+heparin OR enoxaparin
+aspirin OR clopidogrel
+iron supplement OR ferrous sulfate
+vitamin B12 OR cyanocobalamin OR folic acid
+hydroxyurea OR imatinib OR thalidomide OR lenalidomide OR bortezomib OR rituximab
+ball-and-stick model drug anticoagulant
+monoclonal antibody structure OR immunoglobulin structure
+chemotherapy infusion
+central venous catheter OR port-a-cath OR PICC
+compression stockings
+dialysis
+ultrasound vein Doppler
+operating room surgery
+Leeuwenhoek OR Harvey OR Virchow OR Ehrlich OR Landsteiner
+Thomas Hodgkin OR George Minot OR George Whipple OR William Murphy OR Linus Pauling OR Max Perutz
+Duran i Jorda OR Norman Bethune OR Charles Drew OR Erik von Willebrand OR Paul Morawitz
+Karl Paul Link OR Jay McLean OR Rosemary Biggs OR Judith Pool OR Donnall Thomas
+Brian Druker OR Janet Rowley OR Carl June OR Ciril Rozman OR Alexis Carrel
+Tsarevich Alexei OR Queen Victoria OR Romanov
+history blood transfusion engraving OR bloodletting
+HIV virion OR hepatitis C virus
+sweet clover OR Melilotus
+Thomas Addison OR John Hughes Bennett OR James Herrick
+microscope antique

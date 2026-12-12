@@ -1,0 +1,23 @@
+Dudas O12 (redactor O12, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada.
+
+45 Síndrome de lisis tumoral e hiperleucocitosis / Tumour lysis syndrome and hyperleukocytosis
+- Montesinos P et al. Haematologica 2008;93:67-74: 17 % SLT (12 % analítico, 5 % clínico) en 772 pacientes; cifras recordadas, no releídas.
+- Frecuencia de hiperleucocitosis al diagnóstico (5-20 % en LMA; 10-15 % en LLA infantil) y mortalidad precoz "una de cada cinco o seis" en LMA con hiperleucocitosis: rangos orientativos de revisiones, sin fuente primaria concreta.
+- Umbrales Cairo-Bishop/Howard (calcio iónico "0,3 mmol/L por debajo de lo normal" es una simplificación): revisar redacción frente al artículo original.
+- Estratificación de venetoclax (ganglios ≥5/≥10 cm, RAL ≥25×10^9/L) y controles "6-24 h" tras dosis: de ficha técnica de memoria.
+- ASFA 2023 (Connelly-Smith, J Clin Apher 2023;38:77-278): no comprobada la categoría exacta de la leucoaféresis; se formula como "evidencia limitada".
+- Alerta NHS England NatPSA/2025/005 (sept. 2025): verificada en web. Se menciona en ella una guía BSH de SLT actualizada, cuya referencia exacta (autores, año) no se pudo comprobar; por eso se cita la guía BSH 2015 (Jones GL et al.).
+- Paginaciones de Spina 2015 (FLORENCE), Stahl 2020 y Cairo 2010: de memoria.
+- El enlace a rasburicasa apunta a farmacos/antiemeticos-profilaxis-antiinfecciosa-y-soporte (no hay ficha propia); se retiró para respetar el máximo de enlaces.
+
+46 Vivir con un cáncer de la sangre / Living with blood cancer
+- REDECAN 2024: ~28.600 casos (cifra tomada de la ficha 01 de la web; no re-verificada). Blood Cancer UK ~41.000/año (ídem).
+- Supervivencias SEER a 5 años (Hodgkin ~90 %, LNH 70-75 %, leucemias ~2/3, mieloma ~60 %): aproximadas de memoria.
+- Real Decreto-ley 5/2023 (derecho al olvido oncológico, 5 años sin recaída tras fin del tratamiento; seguros y créditos): no re-verificado en el BOE.
+- Prestación CUME y umbral del 33 % de discapacidad: conocimiento general, sin fuente citada.
+- Vaz-Luis I et al. Ann Oncol 2022;33:1119-33; Lyon AR et al. Eur Heart J 2022;43:4229-361; Ligibel JA et al. JCO 2022;40:2491-507; Andersen BL et al. JCO 2023;41:3426-53; Fabi A et al. Ann Oncol 2020;31:713-23; Cordonnier C et al. Lancet Infect Dis 2019;19:e200-12; Oktay K et al. JCO 2018;36:1994-2001: paginación de memoria.
+- EBMT Handbook 2024 como "8.ª ed.": comprobar número de edición.
+- Reino Unido: Equality Act 2010 (cáncer como discapacidad desde el diagnóstico) y certificado de exención de recetas en Inglaterra: conocimiento general.
+- Afirmación de que las dietas neutropénicas estrictas no reducen infecciones: basada en revisiones/ensayos sin cita concreta.
+
+REVISIÓN 12-12-2026: NO REVISADO. El cupo de búsquedas web de la sesión se agotó (límite compartido alcanzado) antes de empezar este lote, y PubMed/PMC no son accesibles con WebFetch en esta sesión. Todo lo anterior sigue sin comprobar; no se ha corregido nada.

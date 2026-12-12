@@ -1,0 +1,32 @@
+Revisión 12-12-2026 (verificador): REVISIÓN PARCIAL. El cupo del buscador web se agotó tras 2 búsquedas (PubMed/PMC no accesibles desde la sesión); el resto queda pendiente.
+Corregido: ref. Merz JAMA 2023 completada (título, 2023;329:2088-9; intervalo 1,21-5,39 × 10⁹/L confirmado) en 29 ES/EN; terapia génica de FANCA en 30 ES/EN: la solicitud a la EMA de mozafancogén autotemcel (Fanskya) se retiró en agosto de 2025 por motivos comerciales (no autorizada).
+Pendiente (sin comprobar):
+
+Lote E08 — datos no verificados del todo (12-12-2026)
+Búsquedas web hechas: 2 (Merz 2023 / JAMA 2023, intervalo de neutrófilos en Duffy nulo; consenso de Diamond-Blackfan de Lancet Haematol 2024).
+
+29 Neutropenia étnica benigna (Duffy nulo)
+- Frecuencia del Duffy nulo en la península arábiga y Oriente Medio: la dejo como «variable» sin cifra.
+- Umbrales de clozapina: no cito los números del Reino Unido ni de EE. UU. ni la situación del REMS de la FDA (creo que se suprimió en 2025, sin comprobar). En España: «según la ficha técnica», sin detalles.
+- Duchene et al., Nat Immunol 2017, y Howes et al., Nat Commun 2011: las referencias son de memoria (volumen y páginas sin cotejar).
+- El estudio de quimioterapia retrasada en personas Duffy nulo con cáncer está formulado de forma genérica, sin cita.
+
+30 Anemia de Fanconi
+- Incidencia de 1/100.000-250.000 e IFAR (Kutler 2003: fallo medular ~90 %, neoplasia hematológica ~33 % y tumores sólidos ~28 % a los 40 años): cifras de memoria.
+- Callén 2005: no doy la cifra de portadores en la población gitana española (creo que 1/64-1/70, sin comprobar).
+- Supervivencia > 85-90 % del trasplante con hermano compatible: es aproximada.
+- Alter BP, Best Pract Res Clin Haematol 2014, y Sebert 2023 (Cell Stem Cell 30:153-70): volumen y páginas de memoria.
+- Respuesta a los andrógenos «alrededor de la mitad»: es aproximada.
+
+31 Trastornos de la biología telomérica
+- Guía de Team Telomere: creo que la 1.ª edición es de 2022, sin comprobar.
+- Borie R et al., ERS statement on familial pulmonary fibrosis, Eur Respir J 2023;61:2201383: la cita es de memoria.
+- Savage SA, Hematology ASH Educ Program 2022: páginas 637-48 de memoria.
+- Un 5-10 % de las aplasias del adulto joven y ~1 de cada 10 fibrosis pulmonares familiares con variantes teloméricas: cifras aproximadas.
+- Danazol (Townsley 2016): resultados formulados de forma cualitativa.
+
+32 Anemia de Diamond-Blackfan
+- Wlodarski et al., Lancet Haematol 2024;11:e368-82: verificado. No verifiqué el resto de los autores, así que la cito como «et al.».
+- Strahm B et al., Blood Adv 2020;4:1760-9 (trasplante, EBMT): el título y las páginas son de memoria.
+- Reparto 40 % / 40 % / 20 % (corticoides / transfusiones / remisión), ~80 % de respuesta inicial a corticoides y eADA alta en el 80-85 %: cifras clásicas del DBAR, sin cotejar con el consenso de 2024.
+- Riesgo de cáncer unas cinco veces el esperado (Vlachos 2012): sin cotejar. La edad exacta a la que el consenso de 2024 recomienda empezar las colonoscopias no está verificada; la dejo como «desde la edad adulta joven».

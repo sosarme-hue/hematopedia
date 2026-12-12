@@ -1,0 +1,39 @@
+Lote H07 — datos no verificados del todo (12-12-2026)
+
+25 Déficit de factor XIII
+- Prevalencia «1 por 1-3 millones» y frecuencias clínicas (sangrado umbilical ≥80 %, HIC 25-35 %): cifras habituales en revisiones, no comprobadas en la fuente primaria.
+- Número de casos registrados en la Encuesta Global WFH 2023 («unos pocos miles»): no comprobado; URL de la encuesta citada de forma genérica.
+- Estimación de casos graves en España («unas pocas decenas»): inferida, sin fuente publicada.
+- Niveles valle objetivo (10-20 %) y objetivos en embarazo (20-30 % o más): opinión de expertos, varían entre fuentes.
+- Karimi M et al., Int J Lab Hematol 2018: título, autores y paginación (40:3-11) no comprobados.
+- Inbal A et al., Blood 2012;119:5111-7 (ensayo mentor 1): paginación no comprobada.
+- Ichinose A et al., Thromb Haemost 2016;116:772-4: paginación según resultado de búsqueda; no se ha leído el texto.
+- No encontré fuentes específicas de FXIII de 2022-2026 aparte del informe WFH; no localicé ninguna actualización del algoritmo ISTH-SSC de 2011.
+
+26 Trastornos del fibrinógeno
+- Casini et al., Semin Thromb Hemost 2022: volumen y páginas no comprobados (citado sin ellos).
+- Santoro y Casini, Bleeding Thromb Vasc Biol 2023: volumen y páginas no comprobados.
+- Mohsenian et al., Blood Adv 2024 (PRO-RBDD): título exacto no comprobado (citado de forma descriptiva).
+- CRYOSTAT-2, JAMA 2023;330:1882-91 y FIBRES, JAMA 2019;322:1966-76: paginación de memoria.
+- Casini et al., J Thromb Haemost 2018;16:1887-90: paginación de memoria.
+- Proporciones en la disfibrinogenemia (≈50 % asintomáticos, 25 % sangrado, 20-25 % trombosis): de las series de Casini; no comprobadas en la fuente.
+- Objetivos de fibrinógeno en cirugía y embarazo (>1-1,5 g/L; >1,5-2 g/L en el parto): opinión de expertos.
+- Ensayos FORMA-02 y FORMA-04: citados sin cifras ni referencia completa.
+
+27 Déficit de vitamina K y EHRN
+- Hand I, Noble L, Abrams SA, Pediatrics 2022;149(3):e2021056036: referencia de memoria; conviene comprobarla.
+- Marcewicz et al. 2017 (rechazo >10 % en centros de parto extrahospitalarios): la cifra procede de una revisión vista en la búsqueda; no está claro que sea de este artículo.
+- Referencia de la AEP (An Pediatr 2009;71:349-61): no comprobada.
+- Shearer, Blood Rev 2009;23:49-59, y Roman et al., Br J Cancer 2002;86:63-9: paginación de memoria.
+- Hemorragia intracraneal en el 30-60 % de la forma tardía: intervalo habitual en revisiones.
+- No pude comprobar la pauta oral vigente concreta de la AEP ni de NICE (en el texto se describe de forma genérica).
+
+28 Telangiectasia hemorrágica hereditaria
+- Paginación de PATH-HHT (NEJM 2024;391:1015-27), InHIBIT-Bleeding (Haematologica 2021;106:2161-9), NOSE (JAMA 2016;316:943-51), ATERO (JTH 2014;12:1494-502) y Hoag (Laryngoscope 2010;120:838-43): de memoria.
+- Situación reguladora de la pomalidomida para la THH (FDA/EMA) a diciembre de 2026: no comprobada; el texto dice «no autorizada específicamente en el momento de esta revisión».
+- Registro español RiHHTa: no comprobado que siga activo con ese nombre.
+- Estimación de 6.000-9.000 personas en España: cálculo propio a partir de la prevalencia.
+- Recomendación sobre la analgesia epidural en el embarazo (guía de 2020): de memoria; formulada de forma prudente.
+- Fuentes de 2022-2026: solo PATH-HHT (2024); no localicé otra fuente de este periodo con seguridad.
+
+--- Revisión 12-12-2026: cupo de búsqueda web agotado (límite compartido) al empezar; PubMed no accesible desde la sesión. Sin correcciones; todo lo anterior sigue pendiente de comprobar.

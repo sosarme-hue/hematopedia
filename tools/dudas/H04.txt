@@ -1,0 +1,33 @@
+REVISIÓN 12-12-2026: NO revisado; el cupo del buscador se agotó antes de empezar este lote (PubMed tampoco accesible). Corregido: nada. Todo lo de abajo sigue pendiente.
+
+Lote H04 - datos no verificados del todo (12-12-2026)
+
+13 Púrpuras vasculares y fragilidad capilar
+- Incidencia de vasculitis por IgA en niños «3-27 por 100.000/año» y en adultos «~1 por 100.000/año»: cifras de revisiones de memoria, sin fuente concreta consultada.
+- Prevalencia de Ehlers-Danlos vascular «1/50.000-1/200.000»: estimación habitual (GeneReviews), no comprobada.
+- KDIGO 2025 IgAN/IgAV (Kidney Int 2025): citada sin volumen ni páginas; confirmar referencia exacta.
+- Robson JC et al. ACR/EULAR 2022 GPA, Ann Rheum Dis 2022;81:315-20: páginas de memoria.
+- SHARE 2019 (vigilar orina >= 6 meses): confirmar duración exacta recomendada.
+- No se dan cifras españolas (no encontré registro nacional).
+
+14 Cómo se estudia a una persona que sangra
+- «Hasta una de cada cuatro personas sanas refiere algún síntoma hemorrágico» y «VWD sintomática 1/1.000-1/10.000»: órdenes de magnitud de la literatura clásica, sin fuente concreta.
+- «Sangrado menstrual abundante en 1 de cada 4-5 mujeres»: cifra aproximada.
+- Baker RI et al. JTH 2024;22:2059-70 (BDUC, ISTH SSC): confirmado por búsqueda; el primer autor (Baker) no se comprobó en el texto completo.
+- PBAC > 100: umbral clásico de Higham 1990 (no citado en fuentes).
+
+15 Hemofilia A
+- FEDHEMO: «alrededor de 3.000 personas con hemofilia en España»: cifra difundida por FEDHEMO, no verificada con su web actual.
+- Reino Unido: «varios miles con hemofilia A» (UKHCDO) sin cifra exacta.
+- Proporciones por gravedad (40 % grave, 15-25 % moderada, 35-50 % leve) aproximadas.
+- «Desde 2025 uso comercial limitado de la terapia génica y retirada de productos por baja demanda»: confirmado para fidanacogén (Pfizer, febrero de 2025); situación actual de valoctocogén (Roctavian) en Europa no verificada.
+- Rezende SM et al. ISTH guideline 2024, JTH 2024;22:2629-52: páginas de memoria.
+- Fechas de aprobación de concizumab, marstacimab y fitusirán no se dan a propósito (no verificadas con detalle).
+
+16 Hemofilia B
+- «Una de cada seis personas con hemofilia en España tiene hemofilia B»: estimación por proporción mundial, no dato de FEDHEMO.
+- HOPE-B: actividad media de FIX «35-40 %» y reducción de la tasa anual de sangrados «~64 %»: de memoria; «niveles estables durante varios años» según seguimientos a 3-4 años, no comprobado.
+- Cuker A et al. BENEGENE-2, NEJM 2024: citado sin volumen ni páginas.
+- Inhibidores 3-5 % en formas graves; anafilaxia en «hasta la mitad» de quienes tienen inhibidor: cifras clásicas aproximadas.
+- Vidas medias del FIX de vida media prolongada «3-5 veces»: aproximado.
+- Financiación de etranacogén dezaparvovec en España: no se menciona (no verificada).

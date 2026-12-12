@@ -1,0 +1,30 @@
+Lote P04 — datos no verificados (12-12-2026). Una sola búsqueda web (sobre von Willebrand); el resto, de memoria contrastada.
+
+13 Fibrinógeno y dímero D
+- Paginación exacta de Stals MAM et al., Ann Intern Med 2022;175(2):244-255 (de memoria).
+- Cifras de ADJUST-PE (29,7 % frente a 6,4 % en ≥ 75 años; 0,3 % de fallos) y de YEARS (48 % de angio-TC evitadas) y Artemis (39 %): de memoria.
+- Intervalo de fibrinógeno en el tercer trimestre (3,5-6,5 g/L) y especificidad del dímero D (~40 %): valores orientativos de la literatura general.
+- Que NICE NG158 se actualizara en 2023 (actualización parcial): no comprobado de nuevo.
+- Equivalencia FEU ≈ 2 × DDU: aproximada.
+
+14 Factores e inhibidores
+- Bowyer AE, Gosselin RC. Semin Thromb Hemost 2023: existencia y año de memoria; citado sin volumen ni páginas.
+- Pauta WFH 2020 de cribado de inhibidores (cada 5 días de exposición hasta 20, cada 10 hasta 50): de memoria, presentada como orientativa.
+- Discrepancia entre métodos en hemofilia A leve: formulada sin cifra («proporción relevante»).
+- Intervalos orientativos de factores (50-150; XI 60-150; XIII 70-140 %): genéricos, dependen del laboratorio.
+- Cifras de SIPPET (26,8 % y 44,5 %) y prevalencias de Iorio 2019 (17,1 y 3,8 por 100.000 varones, redondeadas): de memoria.
+- Título exacto y edición del manual de laboratorio de la WFH: citado de forma genérica, sin edición.
+
+15 Estudio de von Willebrand
+- Seidizadeh O et al. «von Willebrand disease», Nat Rev Dis Primers 2024: la búsqueda no lo confirmó; citado sin volumen ni páginas.
+- Favaloro EJ et al., Semin Thromb Hemost 2022 (perspectivas geográficas) y Favaloro EJ, Pasalic L, Res Pract Thromb Haemost 2023: aparecen en PubMed/PMC, pero la revista del segundo y la lista de autores no están confirmadas.
+- Prevalencia de EvW sintomática (1/1.000-1/10.000) y tipo 3 (~1 por millón): rangos de la literatura general.
+- Shankar 2004 (13 % de EvW en menorragia): de memoria.
+- Detalle de las recomendaciones ASH-ISTH-NHF-WFH 2021 (no usar intervalos por grupo ABO; no retirar el diagnóstico si se normaliza con la edad; prueba de desmopresina a 1 y 4 h): de memoria.
+
+16 Función plaquetaria
+- Plazos de suspensión de fármacos (aspirina 7-10 días, AINE ≥ 3 días, clopidogrel/prasugrel 7, ticagrelor 5) y recomendaciones sobre tabaco, café y ayuno: prácticas habituales, no comprobadas frente a la guía ISTH de 2013.
+- Grado de recomendación de la ESC 2023 para la desescalada guiada por pruebas de función plaquetaria o genotipo (IIb): formulado sin el grado.
+- Paginación de ANTARCTIC (Lancet 2016;388:2015-2022) y de ESC CCS 2024 (Eur Heart J 2024;45:3415-3537): de memoria.
+
+REVISIÓN 12-12-2026: NO REVISADO. Se agotó el cupo de búsquedas web (límite compartido de la sesión) antes de empezar este lote; todos los puntos anteriores siguen sin comprobar.

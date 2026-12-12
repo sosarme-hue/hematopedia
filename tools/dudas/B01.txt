@@ -1,0 +1,27 @@
+Dudas B01 (redactor B01, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada.
+
+01 Qué es la sangre / What blood is
+- GBD 2021 (Lancet Haematol 2023;10:e713-34): 1.920 millones con anemia en 2021; comprobar cifra exacta y paginación.
+- Merz LE et al. Blood Adv 2023;7:317-20 (ANC por estado Duffy): comprobar volumen/páginas.
+- Producción diaria (~2×10^11 hematíes, ~1×10^11 neutrófilos y plaquetas) y volemias por kg: cifras de manual, orientativas.
+- Sender, Fuchs, Milo 2016 (PLoS Biol): ~25 billones de hematíes, ~84 % de las células humanas; dato recordado, no releído.
+
+02 La médula ósea / Bone marrow
+- Frecuencia de células madre (1 por 10.000-100.000 células de médula) y tiempos de maduración por línea: orientativos de manual.
+- Riesgo de progresión de CHIP "0,5-1 % anual": estimación habitual en revisiones; no verificada en fuente primaria.
+- Weeks LD et al. NEJM Evid 2023;2(5) (CHRS): sin número de artículo ni DOI.
+- Pinho & Frenette 2019 y Laurenti & Göttgens 2018: paginación de memoria.
+
+03 Glóbulos rojos / Red blood cells
+- Umbrales OMS 2024: confirmado 105 g/L para 6-23 meses; el umbral de 105 g/L en el 2.º trimestre del embarazo no se pudo confirmar en la búsqueda (fuentes secundarias discrepan). Revisar en la guía original.
+- Carson JL et al. JAMA 2023;330:1892-902 (AABB 2023): paginación de memoria.
+- Snook J et al. Gut 2021;70:2030-51 (BSG): paginación de memoria.
+- Modell & Darlison 2008: ">300.000 nacimientos/año con formas graves" (el artículo da ~330.000).
+
+04 Glóbulos blancos / White blood cells
+- Recuento Duffy nulo "a menudo entre 1,0 y 1,5 × 10^9/L": formulación aproximada.
+- NICE CG151 (neutropenic sepsis): comprobar si sigue vigente o ha sido sustituida.
+- Klastersky ESMO 2016 y Taplitz ASCO/IDSA 2018: paginación de memoria. Abbas 10.ª ed.: año (2021/2022).
+- Intervalos de la fórmula leucocitaria: orientativos de manual.
+
+Revisión 12-12-2026: el buscador agotó el cupo (límite compartido de búsquedas) tras 1 búsqueda; PubMed/Crossref no accesibles desde la sesión. Sin correcciones. Comprobado solo: Merz LE et al., "Absolute neutrophil count by Duffy status among healthy Black and African American adults", Blood Adv 2023 (título y año correctos; páginas sin confirmar). Todo lo anterior sigue pendiente.

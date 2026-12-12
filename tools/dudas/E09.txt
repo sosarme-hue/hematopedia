@@ -1,0 +1,33 @@
+Lote E09 — datos no verificados con la fuente original (revisar)
+
+33 Pancitopenia / Pancytopenia
+- Incidencia de SMD (~4/100.000/año, mediana 70-75 años) y de anemia aplásica (~2/millón/año en Europa, 2-3 veces más en Asia oriental): cifras de memoria (Young NEJM 2018).
+- Ensayo RACE: respuesta completa a 3 meses 22 % frente a 10 %: de memoria.
+- Guía BSH de anemia aplásica 2024 (Kulasekararaj et al., Br J Haematol 2024;204:784-804): autores y páginas sin comprobar.
+- Jain y Naniwadekar 2013: «más de 250 casos», tamaño de la serie de memoria.
+- Weinzierl y Arber 2013: predominio de neoplasias en las series occidentales con biopsia, de memoria (sin porcentaje a propósito).
+
+34 Leucocitosis y reacción leucemoide / Leukocytosis and leukaemoid reaction
+- Potasman y Grupper 2013 (173 adultos): orden de causas y «mortalidad elevada» sin cifra; centro (Israel) omitido.
+- Szuber N et al., Am J Hematol 2024;99:1360-87 (actualización LNC y LMCa): volumen y páginas tomados de una búsqueda; primer autor sin comprobar en el texto completo.
+- Bain BJ, Blood Cells, 6.ª ed. 2022: edición y año sin comprobar.
+- Intervalos pediátricos y del embarazo de la tabla: orientativos, de manuales generales.
+- Incidencia LMC 1-2/100.000 (ELN 2020): de memoria.
+
+35 Linfocitosis / Lymphocytosis
+- Prevalencia de linfocitosis B monoclonal 3-5 % en >40 años y progresión 1-2 %/año en la de recuento alto (Rawstron 2008; Strati y Shanafelt 2015): de memoria.
+- Incidencia de LLC 4-5/100.000 y mediana ~70 años: de memoria.
+- Walewska R et al., BSH CLL guideline, Br J Haematol 2022;197:544-57: páginas sin comprobar.
+- Karandikar 2002 (linfocitosis de estrés): referencia de memoria.
+- Intervalos pediátricos de linfocitos: orientativos.
+
+36 Eosinofilia / Eosinophilia
+- Prevalencia ~4 % de eosinofilia >0,5 en la base danesa (Andersen et al., Am J Hematol 2013;88:843-7): cifra y páginas de memoria.
+- Shomali y Gotlib, Am J Hematol 2024: confirmado título y año por búsqueda; volumen 99, páginas no confirmadas (citado sin páginas).
+- Valent P et al., Allergy 2023;78:47-59: páginas sin comprobar.
+- Roufosse 2020 (mepolizumab en SHE): reducción a la mitad de brotes (28 % frente a 56 %), de memoria.
+- MANDARA (Wechsler NEJM 2024;390:911-21): páginas de memoria.
+- Casos autóctonos de estrongiloidosis en La Safor (Valencia): conocimiento general, sin cita.
+- Aprobación de pemigatinib para neoplasias con FGFR1: FDA (2022) confirmada en la búsqueda; situación en la EMA/España no comprobada (el texto no la menciona).
+
+--- Revisión 12-12-2026: cupo de búsqueda web agotado (límite compartido) al empezar; PubMed no accesible desde la sesión. Sin correcciones; todo lo anterior sigue pendiente de comprobar. (E09/36: confirmado solo título y año de Shomali y Gotlib, Am J Hematol 2024; volumen y páginas siguen sin confirmar.)

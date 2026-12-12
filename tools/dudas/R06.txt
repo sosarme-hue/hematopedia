@@ -1,0 +1,30 @@
+REVISIÓN 12-12-2026: el cupo de búsquedas web se agotó (límite compartido) tras una sola búsqueda; PubMed y E-utilities no son accesibles desde esta sesión. Revisión detenida según el encargo: todo lo que sigue queda PENDIENTE de comprobar. Correcciones: ninguna.
+
+R06 - Datos no verificados del todo (ficha por ficha)
+
+21 Quimioterapia en hematología / Chemotherapy in haematology
+- HD21 (Borchmann, Lancet 2024): cifras de SLP a 4 años (94 % frente a 91 %) y paginación 404:341-352 citadas de memoria.
+- Supervivencia de la LLA infantil "> 90 %" y curación con R-CHOP "60-65 %": cifras redondeadas de la literatura general, sin fuente única.
+- Guía antiemética MASCC/ESMO "actualización 2023": cita sin referencia bibliográfica completa (no se comprobó la revista ni el año de publicación).
+
+22 Terapias dirigidas e inhibidores / Targeted therapies and inhibitors
+- ASC4FIRST: volumen y páginas (NEJM 2024;391:885-898) y cifras de RMM a las 48 semanas (67,7 % frente a 49,0 %) citados de memoria.
+- EURO-SKI: "alrededor de la mitad sin recaída molecular a los 2 años" está formulado de forma aproximada.
+- Inhibidores de menina: las fechas de la FDA (revumenib nov 2024 KMT2A, oct 2025 NPM1; ziftomenib nov 2025 NPM1) se comprobaron con búsqueda web; no se comprobó la situación en la EMA ni en España.
+- No se afirma nada sobre enasidenib en la UE (se cree que no está autorizado, pero no se comprobó).
+
+23 Anticuerpos monoclonales, conjugados y biespecíficos / Monoclonal, conjugated and bispecific antibodies
+- Belantamab: autorización europea de julio de 2025 (combinaciones con bortezomib o pomalidomida y dexametasona) comprobada con búsqueda web (nota de prensa de GSK y Myeloma Patients Europe); no se comprobó su financiación en España.
+- Ludwig et al., Lancet Oncol 2023;24:e255-e269 (consenso de la EMN sobre biespecíficos y CAR-T): paginación citada de memoria.
+- STARGLO (Lancet 2024;404:1940-1954), DREAMM-7 (NEJM 2024;391:393-407) y E1910 (NEJM 2024;391:320-333): páginas citadas de memoria.
+- Chapuy et al., Transfusion 2015;55:1545-1554: páginas citadas de memoria.
+
+24 Inmunomoduladores y agentes hipometilantes / Immunomodulatory drugs and hypomethylating agents
+- PERSEUS: SLP a 4 años 84,3 % frente a 67,7 % y páginas (NEJM 2024;390:301-313), de memoria.
+- MDS-003: "alrededor de dos tercios" de independencia transfusional, formulación aproximada.
+- Disponibilidad de genéricos de azacitidina y lenalidomida en España: se da por cierta, no se comprobó en CIMA.
+- Decitabina-cedazuridina oral: se menciona que existe, sin afirmar fecha de autorización en la UE.
+- Imetelstat: se dice que se aprobó en EE. UU. en 2024; no se comprobó su situación en la UE.
+
+INCIDENCIA (para revisión del coordinador)
+- Al quitar el exceso de enlaces internos de mis fichas, un script con un patrón de ruta demasiado amplio reescribió también 12 archivos de otros redactores (src/en/tests/21-24, src/en/transfusion-and-transplant/21-24, src/es/transfusion-y-trasplante/21-24). Solo podía quitar enlaces concretos (dejando su texto). Se detectaron y restauraron dos: el enlace a leucemia-mieloide-aguda en src/en/tests/23-bone-marrow-aspiration-and-biopsy.md (comparado con su pareja española) y el de leucemia-mieloide-aguda en 23-fragilidad... ES/EN. Conviene que el autor de transfusion-y-trasplante/21-hematologia-pediatrica (ES/EN) compruebe si «el de Burkitt» / «Burkitt lymphoma» (línea 67) tenía un enlace a oncologia/linfoma-de-burkitt, y si la frase sobre la leucemia linfoblástica aguda B enlazaba a oncologia/leucemia-linfoblastica-aguda-b. check.py da 0 errores en los 12 archivos.

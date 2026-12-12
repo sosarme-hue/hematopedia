@@ -1,0 +1,36 @@
+H02 - Datos no verificados o verificados solo parcialmente (búsqueda web limitada; PubMed no accesible desde la sesión)
+
+05 Trombocitopenia neonatal aloinmune (ES/EN)
+- Pothof AB et al., Best Pract Res Clin Obstet Gynaecol 2025: localizado solo por resumen de búsqueda; título exacto, volumen y páginas sin verificar (citado sin ellos).
+- FREESIA-3 (NCT06533098): diseño y fecha de inicio (feb 2025) verificados en el registro; sin resultados.
+- Profilaxis anti-HPA-1a hiperinmune: formulado de forma genérica ("varios productos en fases precoces"); no se verificó el estado actual de RLYB212 ni de NAITgam.
+- Umbrales de transfusión neonatal (<30, <50, <100 x10^9/L con HIC) y pautas de IVIG por riesgo (semanas 12-24): orientativos según consenso de Lieberman 2019 y práctica habitual; comprobar con la edición vigente BSH/consenso internacional.
+- "Hasta la mitad de las HIC antes de la semana 28 en algunas series": cifra aproximada de memoria.
+- Páginas de Regan F et al. BJOG 2019 (SIP 61) y del addendum BSH 2020 (New HV 2016) sin verificar.
+- Fracciones HPA-5b (10-15 %) aproximadas.
+
+06 Trombocitopenias hereditarias (ES/EN)
+- Volumen/páginas de Warren & Di Paola, Blood 2022;139:3264-77 de memoria (DOI 10.1182/blood.2020009300 confirmado por búsqueda, no citado).
+- Noris & Pecci, Hematology ASH Educ Program 2017;2017:385-99: año y páginas de memoria.
+- Pecci & Balduini, Blood Rev 2021;48:100784; Downes K et al. Blood 2019;134:2082-91; Bastida JM et al. Haematologica 2018;103:148-62; Zaninetti C et al. Haematologica 2020;105:820-8: de memoria, sin verificar.
+- Resultado del ensayo de eltrombopag (Zaninetti 2020): formulado sin cifras ("una parte importante respondió").
+- "Diagnóstico genético en aproximadamente la mitad de las familias": aproximación.
+- Proyecto Multicéntrico Español de Trastornos Plaquetarios Congénitos (SETH): existencia conocida, sin verificar el número exacto de familias ("centenares").
+- Terapia génica del Wiskott-Aldrich: no se verificó si existe ya aprobación FDA/EMA; formulado como "resultados prometedores; disponibilidad limitada".
+
+07 Trombastenia de Glanzmann (ES/EN)
+- Encuesta EAHAD 2025 (PubMed 40932452): autores, revista y páginas no verificados (PubMed inaccesible); citada sin ellos.
+- HMB-001: solo verificado que hay un ensayo fase 1/2 en reclutamiento; sin NCT ni resultados.
+- Registro GTR: ">200 pacientes de 15 países" aproximado de memoria; referencias Di Minno 2015 y Poon 2015 (Haematologica 100:1031-7 y 1038-44) de memoria.
+- Indicación de NovoSeven en la UE (TG con anticuerpos y refractariedad) confirmada en búsqueda; año de autorización no citado.
+- Botero 2020 Haematologica 105:888-94 y Nurden 2006 Orphanet J Rare Dis 1:10: de memoria.
+- Solo una fuente de 2022-2026 verificada (encuesta EAHAD 2025); no se encontró guía específica reciente.
+
+08 Síndrome de Bernard-Soulier (ES/EN)
+- Kaya Z, Semin Thromb Hemost 2024: volumen y páginas no verificados.
+- Zhang Y et al., Hematology 2024;29:2334642: primer autor inferido del resumen ("Zhang et al."); número de artículo deducido del DOI 10.1080/16078454.2024.2334642.
+- Noris P et al. Haematologica 2012;97:82-8 (variante Bolzano) y Bernard & Soulier, Sem Hop 1948;24:3217-23: de memoria.
+- Recuento habitual 20-100 x10^9/L en la forma bialélica: orientativo.
+- Uso de rFVIIa en SBS: fuera de indicación (la indicación UE de NovoSeven es para Glanzmann); experiencia en series de casos.
+
+REVISIÓN 12-12-2026: no revisado; el cupo del buscador (límite compartido de la sesión) se agotó antes de empezar este lote y PubMed no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.

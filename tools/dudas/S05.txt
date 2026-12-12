@@ -1,0 +1,39 @@
+DUDAS S05 (datos no verificados del todo; revisar antes de publicar)
+
+17 Hemoglobina baja / Low haemoglobin
+- Puntos de corte OMS 2024 por edad (6-23 meses 10,5; 2-4 años 11,0; 5-11 años 11,5; 12-14 años 12,0 g/dL; embarazo 2.º trimestre 10,5): de memoria; comprobar en la guía. Los umbrales de "anemia grave" de la tabla son orientativos (criterios clásicos OMS) y no se comprobaron en la edición 2024.
+- URL de la guía OMS 2024 (who.int/publications/i/item/9789240088542): no verificada.
+- GBD 2021 Anaemia (Lancet Haematol 2023;10:e713-34; 1.920 millones, ~24 %): de memoria; comprobar cifra y paginación.
+- Guralnik, Blood 2004 (10-11 % en ≥ 65 años): de memoria.
+- Ferritina < 15 µg/L y < 70 µg/L con inflamación (OMS 2020): de memoria.
+- AABB 2023 (Carson, JAMA 2023;330:1892-902) y MINT (NEJM 2023;389:2445-55): paginación de memoria.
+- Stoffel, Haematologica 2020;105:1232-9 (hierro en días alternos): paginación de memoria.
+- Subida de Hb 1-2 g/dL en 2-4 semanas con hierro: orientativo.
+
+18 Hemoglobina o hematocrito altos / High haemoglobin or haematocrit
+- Umbral BSH de estudio (Hto > 0,52 hombres, > 0,48 mujeres persistente): de memoria (guía BSH de eritrocitosis); comprobar en McMullin 2019.
+- Límites superiores habituales de Hb/Hto: orientativos.
+- Incidencia de PV ~1/100.000/año (Titmarsh, Am J Hematol 2014;89:581-7, 0,84/100.000): de memoria.
+- Tefferi & Barbui, "Polycythemia vera: 2024 update", Am J Hematol 2023;98:1465-87: paginación no verificada.
+- Gangat N et al., Leukemia 2021;35:2166-81: referencia de memoria; comprobar.
+- Endocrine Society 2018 (suspender testosterona si Hto > 54 %): de memoria.
+- Policitemia neonatal Hto venoso ≥ 65 %, Hb del recién nacido hasta 20-21 g/dL: orientativos.
+- JAK2 V617F ~95 % de PV: dato clásico.
+
+19 Leucocitos altos o bajos / High or low white cell count
+- Intervalos de la fórmula: orientativos (varían por laboratorio).
+- Criterio de LMMC OMS 2022 (monocitos ≥ 0,5 × 10⁹/L y ≥ 10 %, ≥ 3 meses): de memoria.
+- Merz LE et al., Blood Adv 2023;7:317-20 (Duffy nulo): referencia de memoria; comprobar paginación.
+- Andersen CL et al., J Intern Med 2016;279:566-75: de memoria.
+- Nota de seguridad AEMPS 2018 sobre metamizol: contenido resumido de memoria; URL genérica (aemps.gob.es), sin enlace a la nota concreta.
+- Neutrofilia del embarazo > 12-15 × 10⁹/L: orientativo.
+- Neutropenia autoinmune del lactante, resolución en 1-2 años: orientativo.
+
+20 Plaquetas bajas / Low platelets
+- AABB-ICTMG 2025 (Metcalf, JAMA 2025): umbrales < 10 (hipoproliferativa), < 20 (punción lumbar) y no transfundir en dengue sin hemorragia mayor confirmados por búsqueda web; volumen/páginas no verificados, citado sin ellos.
+- Scully M et al., ADAMTS13 recombinante en PTT congénita, NEJM 2024: citado sin volumen ni páginas; comprobar.
+- Provan & Semple, EBioMedicine 2022;76:103820: de memoria; comprobar.
+- Seudotrombocitopenia ~1/1.000; 2,5 % de sanos < 150; incidencia PTI adultos 2-4/100.000/año; trombocitopenia gestacional 5-10 %: cifras orientativas de la literatura.
+- Tabla de riesgo de sangrado por cifra: orientativa (consenso clínico clásico).
+
+Revisión 12-12-2026: no revisado; el cupo del buscador se agotó antes de empezar este lote (PubMed/NCBI tampoco accesibles). Corregido: nada. Sigue todo pendiente.

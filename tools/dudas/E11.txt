@@ -1,0 +1,41 @@
+DUDAS E11 (datos no verificados del todo; revisar antes de publicar)
+
+41 Linfohistiocitosis hemofagocítica
+- Incidencia HLH familiar ~1,2/millón de niños-año (~1/50.000 nacidos vivos): cifra clásica de Henter (Suecia, 1991), de memoria.
+- Ramos-Casals, Lancet 2014 (~2.200 adultos; infecciones y neoplasias ~mitad cada una; autoinmunes ~10 %; mortalidad ~40 %): proporciones de memoria; comprobar cifras exactas y paginación (383:1503-16).
+- SAM en ~10 % de AIJ sistémica (clínico): orientativo.
+- HScore ≥169: sensibilidad 93 %, especificidad 86 % (Fardet 2014): de memoria.
+- Supervivencia HLH-94/HLH-2004 "55-60 %" a 5 años y supervivencia postrasplante ">60-70 %": orientativas.
+- Emapalumab: respuesta "alrededor de dos tercios" (Locatelli NEJM 2020); aprobación FDA junio 2025 para SAM en Still confirmada por búsqueda web; "no autorizado en la UE/Reino Unido": la EMA lo denegó en 2020-2021 (de memoria); comprobar que no haya cambiado en 2025-2026.
+- Hines MR et al. IEC-HS, Transplant Cell Ther 2023;29:438.e1-16 y Hines Crit Care Med 2022;50:860-72: paginación de memoria.
+- Shakoory, Ann Rheum Dis 2023;82:1271-85: paginación de memoria.
+- Canna y Marsh, Blood 2020;135:1332-43: comprobar.
+
+42 Histiocitosis de células de Langerhans y otras
+- Incidencias (4-5/millón niños; 1-2/millón adultos; >90 % fumadores en HCL pulmonar): cifras habituales de revisiones; orientativas.
+- Afectación hipofisaria 15-25 %, hueso ~80 % en niños, reactivaciones ~1/3, ECD con HCL hasta 1/5: rangos orientativos de memoria.
+- Aprobaciones FDA: vemurafenib ECD BRAF V600E (nov. 2017) y cobimetinib neoplasias histiocíticas (oct.-nov. 2022): de memoria, no verificadas en esta sesión.
+- Referencias de memoria (comprobar paginación): Goyal Blood 2022;139:2601-21; Goyal Blood 2020;135:1929-45; Abla Blood 2018;131:2877-90; Gadner Blood 2013;121:5006-14; Haupt Pediatr Blood Cancer 2013;60:175-84; Donadieu JCO 2019;37:2857-65; Diamond Nature 2019;567:521-4; Salotti Arch Dis Child 2009;94:376-80; Rodriguez-Galindo Blood 2020;135:1319-31.
+- Histiocitosis ALK positiva incluida en la OMS 2022: de memoria.
+
+43 Policitemia secundaria y eritrocitosis
+- Incidencia de policitemia vera 1-2/100.000/año y cálculo de 500-1.000 casos/año en España: estimación propia a partir de cifras europeas.
+- Eritrocitosis postrasplante renal 10-15 %: cifra clásica, posiblemente menor en la era actual.
+- Umbrales BSH (Hto >0,52/0,48; >0,60/0,56 eritrocitosis absoluta casi segura): de la guía BSH de 2005/2019, de memoria.
+- Sangrías en cardiopatía cianógena solo con Hto >65 % y síntomas (ESC 2020): de memoria.
+- Hto >55 % como criterio de oxigenoterapia con PaO2 56-59 mmHg: criterio clásico (SEPAR/GOLD), de memoria.
+- Carboxihemoglobina de fumadores "5-10 %": orientativa.
+- No se citó referencia específica para inhibidores de SGLT2 y eritrocitosis (dato general sin cifra precisa).
+- Referencias de memoria: McMullin BJH 2019;184:161-75 y 176-91; Tefferi y Barbui Am J Hematol 2023;98:1465-87; Bento Hum Mutat 2014;35:15-26; Bhasin JCEM 2018;103:1715-44; Lincoff NEJM 2023;389:107-17; Baumgartner Eur Heart J 2021;42:563-645.
+
+44 Porfirias
+- Prevalencia PAI sintomática 5-6/millón (Elder 2013) y portadores 1/1.700 (Chen 2016), penetrancia ~1 %: de memoria.
+- PCT 1/10.000-25.000; PPE 1/75.000-200.000; daño hepático en PPE 2-5 %: rangos orientativos.
+- Givosirán: reducción del 74 % (ENVISION) de memoria; aprobación FDA nov. 2019 y CE marzo 2020 de memoria; Kuter J Hepatol 2023;79:1150-8 (resultados finales a 36 meses): título y paginación de memoria, comprobar.
+- Bitopertina: CRL de la FDA en febrero de 2026 pendiente de APOLLO confirmado por búsqueda web; la situación posterior (reenvío) no verificada.
+- Afamelanotida EMA 2014 / FDA 2019: de memoria. Dersimelagón: situación regulatoria no verificada (se presenta como en investigación).
+- Recomendación de ecografía hepática cada 6 meses desde los 50 años (AGA 2023): de memoria.
+- Singal CGH 2012;10:1402-9; Balwani Hepatology 2017;66:1314-22; Stein BJH 2017;176:527-38; Elder JIMD 2013;36:849-57; Chen Hum Mutat 2016;37:1215-22; Langendonk NEJM 2015;373:48-59: paginación de memoria.
+- No hay cifras españolas propias de prevalencia; la asociación PCT-hepatitis C en España se formula de forma general.
+
+REVISIÓN 12-12-2026: NO REVISADO. Se agotó el cupo de búsquedas web (límite compartido de la sesión) antes de empezar este lote; todos los puntos anteriores siguen sin comprobar.

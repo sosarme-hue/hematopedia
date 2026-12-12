@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Hematopedia (parte 2 de 4). Lee primero /home/user/hematopedia/tools/prompt-exam-hem.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/hematopedia/tools/exam/out/lote1/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/la-sangre/02-la-medula-osea-y-la-hematopoyesis.md  → ref `la-sangre/la-medula-osea-y-la-hematopoyesis/`  → cat `sangre-sintomas-urgencias`  (La médula ósea y la hematopoyesis)
+- src/es/sintomas/03-puntos-rojos-en-la-piel.md  → ref `sintomas/puntos-rojos-en-la-piel/`  → cat `sangre-sintomas-urgencias`  (Puntos rojos en la piel (petequias y púrpura))
+- src/es/sintomas/23-vcm-alto-o-bajo.md  → ref `sintomas/vcm-alto-o-bajo/`  → cat `sangre-sintomas-urgencias`  (VCM alto o bajo)
+- src/es/enfermedades/19-alfa-talasemia.md  → ref `enfermedades/alfa-talasemia/`  → cat `anemias`  (Alfa talasemia)
+- src/es/enfermedades/39-esplenomegalia-e-hiperesplenismo.md  → ref `enfermedades/esplenomegalia-e-hiperesplenismo/`  → cat `citopenias`  (Esplenomegalia e hiperesplenismo)
+- src/es/hemostasia/15-hemofilia-a.md  → ref `hemostasia/hemofilia-a/`  → cat `hemorragicos`  (Hemofilia A)
+- src/es/hemostasia/35-trombosis-venosa-superficial.md  → ref `hemostasia/trombosis-venosa-superficial/`  → cat `trombosis`  (Trombosis venosa superficial)
+- src/es/hemostasia/55-coagulacion-y-covid-19.md  → ref `hemostasia/coagulacion-y-covid-19/`  → cat `trombosis`  (Coagulación y COVID-19)
+- src/es/oncologia/12-linfomas-vision-general.md  → ref `oncologia/linfomas-vision-general/`  → cat `linfomas-mieloma`  (Linfomas: visión general)
+- src/es/oncologia/32-crioglobulinemia.md  → ref `oncologia/crioglobulinemia/`  → cat `linfomas-mieloma`  (Crioglobulinemia)
+- src/es/transfusion-y-trasplante/06-reacciones-transfusionales.md  → ref `transfusion-y-trasplante/reacciones-transfusionales/`  → cat `transfusion-trasplante`  (Reacciones transfusionales)
+- src/es/transfusion-y-trasplante/26-cuidados-paliativos-en-hematologia.md  → ref `transfusion-y-trasplante/cuidados-paliativos-en-hematologia/`  → cat `transfusion-trasplante`  (Cuidados paliativos en hematología)
+- src/es/pruebas/03-reticulocitos.md  → ref `pruebas/reticulocitos/`  → cat `pruebas-tratamientos-farmacos`  (Reticulocitos)
+- src/es/pruebas/23-aspirado-y-biopsia-de-medula-osea.md  → ref `pruebas/aspirado-y-biopsia-de-medula-osea/`  → cat `pruebas-tratamientos-farmacos`  (Aspirado y biopsia de médula ósea)
+- src/es/tratamientos/11-anticoagulacion-como-se-elige-el-tratamiento.md  → ref `tratamientos/anticoagulacion-como-se-elige-el-tratamiento/`  → cat `pruebas-tratamientos-farmacos`  (Anticoagulación: cómo se elige el tratamiento)
+- src/es/farmacos/02-antagonistas-de-la-vitamina-k-acenocumarol-y-warfarina.md  → ref `farmacos/antagonistas-de-la-vitamina-k-acenocumarol-y-warfarina/`  → cat `pruebas-tratamientos-farmacos`  (Antagonistas de la vitamina K: acenocumarol y warfarina)
+- src/es/farmacos/22-antiemeticos-profilaxis-antiinfecciosa-y-soporte.md  → ref `farmacos/antiemeticos-profilaxis-antiinfecciosa-y-soporte/`  → cat `pruebas-tratamientos-farmacos`  (Antieméticos, profilaxis antiinfecciosa y soporte)
+- src/es/novedades/07-car-t-en-primeras-lineas-y-en-enfermedades-autoinmunes.md  → ref `novedades/car-t-en-primeras-lineas-y-en-enfermedades-autoinmunes/`  → cat `guias-historia`  (CAR-T en primeras líneas y en enfermedades autoinmunes)
+- src/es/personajes/01-antonie-van-leeuwenhoek.md  → ref `personajes/antonie-van-leeuwenhoek/`  → cat `guias-historia`  (Antonie van Leeuwenhoek)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de hemostasia, coagulación, trombosis y anticoagulación, que Alex considera el área principal. De las 50, exactamente 10 deben ser de laboratorio y enfermería (nivel `lab`, con la cat indicada para la ficha): preanalítica y tubos, interpretación del hemograma, frotis y coagulación, control del INR, administración de heparina, cuidados de catéteres, seguridad transfusional, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/hematopedia && python3 tools/examenes/parse.py tools/exam/out/lote1 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

@@ -1,0 +1,29 @@
+Revisión 12-12-2026 (verificador): NO REVISADO. El cupo del buscador web se agotó antes de empezar este lote; todo lo de abajo sigue pendiente.
+
+Dudas H06 (datos no verificados del todo; revisar antes de publicar)
+
+21 Hemofilia adquirida
+- Porcentajes de causas en EACH2 (idiopática ~50 %, cáncer ~10-15 %, autoinmune ~10-15 %, embarazo ~8 %) y tasas de remisión por pauta (48 %, 70 %, ~60 %): citados de memoria, formulados como aproximados.
+- Mortalidad global 20-30 % en EACH2/GTH-AH y recaídas 10-20 %: aproximadas.
+- Mediana de ~5 semanas hasta remisión parcial con corticoides (GTH-AH 01/2010): no verificada.
+- Referencias bibliográficas (volumen/páginas) de Shima 2023 (AGEHA, J Thromb Haemost 2023;21:534-45) y Tiede 2023 (Lancet Haematol 2023;10:e913-21): no comprobadas.
+- Estado regulatorio del emicizumab en hemofilia adquirida en la UE/Reino Unido (se dice "fuera de ficha técnica por ahora"): no comprobado a diciembre de 2026.
+
+22 Síndrome de von Willebrand adquirido
+- Distribución de causas del registro ISTH 2000 ("casi la mitad linfoproliferativos/gammapatías"): aproximada.
+- Zetterberg E, et al. Semin Thromb Hemost 2025 ("comprehensive review and a Nordic perspective"): título y año localizados en búsqueda; volumen/páginas y lista de autores no verificados.
+- Tefferi & Barbui, Am J Hematol 2023;98:1465-87 (actualización 2024 de PV/TE): volumen y páginas no verificados.
+- Umbral de trombocitosis (1.000-1.500 × 10^9/L) formulado como orientativo.
+- Duración del efecto de IgIV (~3 semanas): aproximada.
+
+23 Déficit de factor XI
+- Portadores asquenazíes ~8-9 % y prevalencia grave ~1/millón: cifras clásicas, no reverificadas.
+- Salomon 2011 (Thromb Haemost 105:269-73): volumen/páginas no verificados.
+- OCEANIC-AF y AZALEA-TIMI 71 citados en NEJM 2025 sin páginas (posible publicación online en 2024).
+- Disponibilidad del concentrado de factor XI en España: no comprobada (se dice "según el país").
+
+24 Déficit de factor VII y otros déficits raros
+- Prevalencias (VII 1/300.000-500.000; X y V 1/millón; II 1/2 millones) y "3-5 % de los trastornos congénitos": cifras clásicas de revisiones.
+- Mariani 2013 STER (Thromb Haemost 109:238-47) y Kadir 2022 (J Thromb Haemost, sin volumen/páginas): datos bibliográficos no verificados del todo.
+- Vida media del factor X ~30 h y autorización UE del concentrado de factor X en 2016: de memoria.
+- "Más de 250 variantes descritas en F7": aproximado.

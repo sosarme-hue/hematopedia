@@ -1,0 +1,37 @@
+REVISIÓN 12-12-2026: el cupo de búsquedas web se agotó (límite compartido) tras una sola búsqueda; PubMed y E-utilities no son accesibles desde esta sesión. Revisión detenida según el encargo: todo lo que sigue queda PENDIENTE de comprobar. Correcciones: ninguna.
+
+DUDAS Y DATOS NO VERIFICADOS - LOTE H03 (12-12-2026)
+
+== 09 Trastornos de la función plaquetaria adquiridos y por fármacos ==
+- ASPREE: cifras 8,6 vs 6,2 por 1.000 personas-año y HR 1,38 citadas de memoria (no comprobadas en el artículo).
+- Zheng y Roddick (JAMA 2019): HR 1,43 de hemorragia mayor, de memoria.
+- Kietaibl S et al. ESAIC/ESRA 2022 (Eur J Anaesthesiol 2022;39:100-32) y guía ESAIC de sangrado perioperatorio 2022 (Eur J Anaesthesiol 2023;40:226-304): volumen y páginas no verificados.
+- Halvorsen ESC 2022 y Byrne ESC 2023: páginas de memoria. Intervalos de suspensión de P2Y12 (clopidogrel/ticagrelor 3-5 días, prasugrel 7) formulados de forma general; comprobar si la guía vigente da 5 días para clopidogrel.
+- Boccardo 2004 y Shatzel 2017: referencias de memoria (páginas sin comprobar).
+- Bentracimab: no consta autorización en la UE a diciembre de 2026 (no verificado); formulado como «no disponible de forma general en Europa».
+- No hay cifra española de consumo de antiagregantes (se evitó dar número).
+- Extensión: ~3.200 palabras de texto (por encima de 2.500) por las tablas.
+
+== 10 Púrpura trombótica trombocitopénica ==
+- Incidencia en España «2-3 casos por millón y año»: procede de una fuente secundaria (material divulgativo de Sanofi que cita 2,67/millón/año del REPTT); no verificada en el artículo original.
+- Pascual Izquierdo C et al. Blood Adv 2022;6:6219-27 (REPTT, caplacizumab vs estándar, 155 pacientes): autoría, volumen y páginas de memoria; la cifra de 155 (77/78) procede de una búsqueda.
+- Coppo 2021 Blood: 90 pacientes, objetivo compuesto 2,2 % vs 12,2 % verificado por búsqueda; volumen/páginas (137:733-42) de memoria.
+- Scully NEJM 2024;390:1584-96 (rADAMTS13): páginas de memoria. Aprobación UE de rADAMTS13 (Adzynma) «en 2024» sin mes exacto.
+- Incidencia de PTT congénita «~1 por millón» y prevalencia «~10 por millón» aproximadas.
+- Reese 2013 (Oklahoma, ~3 por millón): cifra aproximada de memoria.
+
+== 11 Síndrome hemolítico urémico ==
+- ECDC 2023: 10.901 casos STEC, 522 SHU, 60 % 0-4 años y 19 % 5-14: verificado por búsqueda (informe publicado en 2025; año de publicación en la referencia no comprobado).
+- Brote O104:H4 2011: «unas 3.800 infecciones, ~850 SHU, >50 muertes» (de memoria, Frank NEJM 2011).
+- Incidencia de SHU atípico «1-2 por millón y año»: aproximada.
+- Ensayo francés de eculizumab en SHU-STEC infantil: mencionado sin cita por no recordar la referencia exacta.
+- Fakhouri Blood 2023;141:984-95 y Blood 2021;137:2438-49 (STOPECU, recaída ~25 %): referencias de memoria.
+- Rondeau Kidney Int 2020 y Campistol Nefrología 2015: páginas de memoria. No se comprobó si existe una actualización española del consenso posterior a 2015.
+- Biosimilares de eculizumab autorizados en la UE (2023): sin verificar fecha concreta; formulado sin año.
+
+== 12 VITT ==
+- Incidencias (1/50.000-1/100.000 con ChAdOx1; «pocos casos por millón» con Ad26): aproximadas, de memoria.
+- Retirada de la autorización de Vaxzevria en la UE en 2024: de memoria (creo que mayo de 2024). Estado de Jcovden (Janssen) no verificado; se dice solo que las vacunas de adenovirus ya no se usan en España/Reino Unido.
+- Referencias 12 y 13 (NEJM 2025;392 «VITT-like monoclonal gammopathy of thrombotic significance» y NEJM 2026;394 «Adenoviral inciting antigen and somatic hypermutation in VITT»): títulos, revista y volumen verificados por búsqueda; autores y páginas no, por eso se citan sin autor.
+- Warkentin NEJM 2023;389:574-7, Kanack Blood 2022;140:73-7, Huynh Nature 2021;596:565-9, Schönborn NEJM 2021;385:1815-6: páginas de memoria. Wang Nature 2022: se omitieron las páginas.
+- «La mortalidad de los casos posteriores fue menor»: afirmación general no cuantificada.

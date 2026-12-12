@@ -1,0 +1,40 @@
+SIN REVISAR (12-12-2026): el cupo de búsqueda web se agotó antes de empezar este lote y PubMed/NCBI no es accesible desde la sesión; no se ha hecho ninguna corrección. Siguen pendientes todos los puntos de abajo.
+
+DUDAS T05 (datos no verificados del todo; revisar antes de publicar). No se hizo ninguna búsqueda web: todo es de memoria.
+
+17 Síndrome de liberación de citocinas
+- Cifras de SLC de los ensayos (ZUMA-1 93 %/13 %; ELIANA 77 %/46 % Penn; TRANSCEND 42 %/2 %; KarMMa 84 %/5 %; CARTITUDE-1 95 %/4 %; MajesTEC-1 72 %/<1 %; glofitamab 63 %/4 %) y medianas de inicio (2, 5, 1, 7 días): de memoria; comprobar.
+- ARI-0001 autorizado por la AEMPS por exención hospitalaria en 2021 (creo que febrero de 2021): comprobar fecha.
+- Plan de Abordaje de las Terapias Avanzadas del SNS (noviembre 2018): URL genérica a sanidad.gob.es.
+- Restricciones tras CAR-T (4 semanas cerca del centro, 8 sin conducir en ficha técnica europea; reducción a 2 semanas por la FDA en junio de 2025 junto con la retirada del REMS): de memoria; comprobar si la EMA ha actualizado también las fichas técnicas.
+- Corticoides prolongados/altas dosis y peor supervivencia (Strati et al., Blood 2021) mencionado sin cita; comprobar.
+- Crombie JL et al., Blood 2024;143:1565-75 (consenso biespecíficos CD3xCD20): comprobar paginación. Hines MR et al., TCT 2023;29:438.e1-16: comprobar.
+
+18 ICANS
+- Cifras de neurotoxicidad (ZUMA-1 64/28; ELIANA 40/13; JULIET 21/12; TRANSCEND 30/10; ZUMA-2 63/31; KarMMa 18/3; CARTITUDE-1 21 %, ICANS 17 %, grado ≥3 total ~9-10 %; MajesTEC-1 ICANS 3 %): de memoria; las escalas de los ensayos difieren.
+- Ventana típica día 4-10 y duración < 1-2 semanas: orientativa.
+- Parker KR et al., Cell 2020 (CD19 en pericitos) y Van Oekelen O et al., Nat Med 2021 (BCMA en ganglios basales): comprobar paginación.
+- Cohen AD et al., Blood Cancer J 2022;12:32 y San-Miguel J et al., NEJM 2023;389:335-47 (CARTITUDE-4): comprobar.
+- Gust J et al., Cancer Discov 2017;7:1404-19: comprobar paginación.
+- Posible empeoramiento del ICANS con tocilizumab (aumento de IL-6 libre): dato mecanístico, formulado con prudencia.
+
+19 Infecciones tras el trasplante
+- "Más de 3.000 TPH al año en España" (ONT/GETH-TC) y "algo más de la mitad autólogos": orientativo; comprobar memoria ONT más reciente.
+- Letermovir 37,5 % vs 60,6 % (Marty, NEJM 2017): de memoria.
+- TRANSNET: incidencia de IFI al año ~6-8 % alo y ~1 % auto (Kontoyiannis, CID 2010;50:1091-100): de memoria; comprobar.
+- Russo D et al., Lancet Haematol 2024;11:e127-35 (letermovir hasta día 200): comprobar paginación.
+- SOLSTICE (Avery, CID 2022;75:690-701): "duplicó la eliminación" (55,7 % vs 23,9 %): de memoria.
+- Duraciones de profilaxis (aciclovir ≥1 año, cotrimoxazol ≥6 meses, profilaxis VHB 12-18 meses) y calendario vacunal (ECIL-7; regla 24 meses para vacunas vivas): orientativos, varían según centro.
+- Ministerio de Sanidad, "Vacunación en grupos de riesgo..." 2018: URL genérica.
+- EN: referencia al Green Book (UKHSA), capítulo de inmunosupresión; URL de la colección.
+
+20 Supervivencia y efectos tardíos
+- Wingard JR et al., JCO 2011: cohorte >10.000 supervivientes a 2 años, supervivencia a 10 años ~85 %, mortalidad "varias veces" superior (no se da cifra exacta): comprobar.
+- Sun CL et al., Blood 2010 (BMTSS): riesgo "varias veces mayor" que hermanos; se evitó la cifra exacta.
+- Rizzo JD et al., Blood 2009: riesgo de cáncer sólido ~2 veces el esperado (O/E 2,1): de memoria.
+- Majhail NS et al., BBMT 2013: medio millón de supervivientes en EE. UU. en 2030: de memoria.
+- No se ha confirmado si existe una actualización (2023-2025) de las recomendaciones de cribado de supervivientes de Majhail 2012; se cita la de 2012 más el Manual EBMT 2024.
+- COG Long-Term Follow-Up Guidelines versión 6.0 (2023): comprobar versión vigente.
+- Advertencia FDA 2024 sobre neoplasias T tras CAR-T (Verdun y Marks, NEJM 2024;390:584-6) y revisión de la señal por la EMA (PRAC 2024): comprobar.
+- Seguimiento a largo plazo de hasta 15 años para células modificadas genéticamente: requisito FDA; en la UE se basa en el plan de gestión de riesgos/registros; formulado de forma general.
+- Estrategia en Cáncer del SNS, actualización 2021, con apartado de supervivientes: comprobar.

@@ -1,0 +1,36 @@
+Lote O07 — datos no verificados del todo (12/12/2026)
+
+25 Mieloma quiescente / Smouldering myeloma
+- iStopMM: prevalencia ~0,5 % en >=40 años (cifra 0,53 % recordada; referencia Thorsteinsdóttir, Blood Cancer J 2023, sin volumen/páginas comprobados).
+- AQUILA: SLP 5 años 63,1 % vs 40,8 % y aprobación CE julio 2025 verificadas por búsqueda; "también menos muertes" (HR SG ~0,52) no verificado en la fuente primaria. Referencia NEJM 2025 citada sin volumen/páginas. Estado FDA no incluido (dudoso).
+- E3A06: SLP a 3 años 91 % vs 66 % (de memoria). QuiRedex n=119 (de memoria).
+- Modelo Mayo 20/2/20: porcentajes a 2 años (~5/17/46 %) e IMWG 2020 (~6 % a ~63 %) de memoria.
+- Financiación en España del daratumumab en mieloma quiescente: no verificada (se remite a CIMA).
+- Calendario de seguimiento orientativo (cada 3-4 / 4-6 meses): basado en práctica habitual, no en un documento concreto.
+
+26 Mieloma múltiple / Multiple myeloma
+- España 3.000-3.600 casos/año: rango a partir de estimaciones SEOM-REDECAN 2023-2026 (la cifra 3.602 para 2026 procede de nota de prensa, no del informe original). ~2.000 muertes/año de memoria.
+- Globocan 2022: "cerca de 190.000 casos y unos 120.000 muertes" de memoria (redondeado).
+- Reino Unido ~6.000 casos/año (CRUK) de memoria.
+- Supervivencia relativa a 5 años ~60 % (SEER) de memoria.
+- Frecuencias CRAB al diagnóstico (tabla) aproximadas de memoria (revisiones clásicas).
+- Riesgo genómico IMS-IMWG 2025: definición resumida de memoria; referencia no citada en Fuentes por no recordar datos bibliográficos exactos.
+- CEPHEUS (2025) y DREAMM-7/8 (2024) mencionados sin cifras ni referencia; situación de belantamab y linvoseltamab en UE/España no detallada a propósito.
+- Referencia EHA-EMN 2025 (Nat Rev Clin Oncol) citada sin volumen/páginas. IMROZ páginas 1597-609 y TEAMM 1760-72 de memoria.
+- Mortalidad relacionada con el trasplante autólogo ~1-2 % de memoria.
+
+27 Enfermedad ósea y renal del mieloma
+- Porcentajes (80 % afectación ósea, hasta 60 % fracturas, 20-50 % insuficiencia renal, 2-5 % diálisis, compresión medular 5-10 %, ONM 1-5 %) aproximados de memoria.
+- MYRE: beneficio a 6 y 12 meses en independencia de diálisis (de memoria). EuLITE: sin beneficio (de memoria).
+- Duración del ácido zoledrónico (>=12 meses) según IMWG 2021: resumido de memoria.
+- Hidratación 2-3 L/día: orientativo.
+
+28 Plasmocitoma / Plasmacytoma
+- Riesgos de progresión a 3 años (10 % / 60 % / 20 %) de los criterios IMWG 2014, de memoria; "alrededor de la mitad a 10 años" y "10-30 %" en extramedular, aproximados.
+- Incidencia < 0,5/100.000 y 3-5 % de neoplasias de células plasmáticas, aproximados.
+- Dosis 40-50 Gy (ILROG 2018) y control local > 85-90 %: de memoria.
+- Supervivencia a 10 años > 70 % en extramedular: aproximada.
+- URL genérica de NCCN (categoría) usada en vez de la página exacta del documento.
+
+ESTADO DE LA REVISIÓN (12-12-2026): NO revisado. Se agotó el cupo del buscador web (límite compartido de la sesión) antes de empezar este lote; todos los puntos de arriba siguen pendientes.
+Corregido: nada.

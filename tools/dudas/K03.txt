@@ -1,0 +1,40 @@
+Lote K03 - datos no verificados del todo (12/12/2026)
+
+13 Erik von Willebrand
+- Año de la tesis (1899) y su tema exacto (cambios de la sangre tras hemorragias).
+- Fecha de jubilación en el Hospital de las Diaconisas (mediados de los años treinta).
+- Detalles de la familia de Hjördis (cuántas hermanas murieron, número de familiares estudiados); se formuló de forma genérica.
+- Estudios genéticos de los años noventa en descendientes de la familia de Åland (forma grave/tipo 3): formulado sin cifras ni autores.
+- Lassila R, Lindberg O. Haemophilia 2013;19(5):643-647 y Berntorp E. Thromb Res 2007;120 Suppl 1:S3-S4: referencias de memoria, sin DOI.
+- Lugar de la muerte (Pernå/Pernaja).
+
+14 Paul Morawitz
+- Trayectoria (Heidelberg, Tubinga, Friburgo; cátedras en Greifswald 1913, Würzburg 1921, Leipzig 1926) no contrastada con fuente primaria.
+- Atribución de la descripción de fibrinólisis en sangre de cadáver (1906) y del concepto de antitrombina: formulado con prudencia.
+- Colaboración con Rudolf Jürgens en Leipzig.
+- Paginación del trabajo de Quick 1935 (Am J Med Sci 190:501-511).
+
+15 Karl Paul Link
+- Padre pastor luterano; estancias postdoctorales en Escocia, Austria y Suiza.
+- Año de los primeros cristales (1939, Campbell) frente a 1940 en algunas fuentes.
+- Tratamiento de Eisenhower con warfarina en 1955 y el caso del recluta de 1951: muy citados, se presentan como relatos de la época.
+- Fecha de la primera resistencia de ratas (1958, Escocia).
+
+16 Jay McLean y la heparina
+- Detalles biográficos (terremoto de 1906, pérdida temprana del padre, estudios en California) y lugares de ejercicio antes de Savannah.
+- Origen exacto del tejido en la purificación de Charles y Scott (tejidos bovinos, formulado genéricamente).
+- Número de muertes en la crisis de la heparina contaminada 2007-2008 (formulado como «decenas»).
+
+17 Rosemary Biggs
+- Verificado por búsqueda (RCP Inspiring Physicians, Wellcome): botánica en Londres, doctorado en micología en Toronto, Radcliffe 1944, directora 1967-1977, muerte 29/06/2001.
+- Muerte de Stephen Christmas en 1993 a los 46 años por sida: no verificado con fuente primaria.
+- Papel de Biggs en la defensa de la autosuficiencia del NHS en los setenta y su relación con la Infected Blood Inquiry: formulado en términos generales.
+- Paginación de BENEGENE-2 (NEJM 2024;391(12):1108-1118).
+
+18 Judith Pool
+- Referencia Graham J, Gerard RW, J Cell Comp Physiol 1946;28(1):99-117 (paginación de memoria).
+- Kasper CK. Haemophilia 2012;18(6):833-835: referencia de memoria, sin verificar.
+- Premios concretos (p. ej., premio Murray Thelin de la NHF en 1968): no se citó el nombre por no poder confirmarlo.
+- Año de incorporación a Stanford (formulado como «comienzos de los años cincuenta»).
+
+REVISIÓN 12-12-2026: NO REVISADO. El cupo de búsquedas web de la sesión se agotó (límite compartido alcanzado) antes de empezar este lote, y PubMed/PMC no son accesibles con WebFetch en esta sesión. Todo lo anterior sigue sin comprobar; no se ha corregido nada.

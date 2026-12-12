@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 3 de Hematopedia (parte 3 de 4). Lee primero /home/user/hematopedia/tools/prompt-exam-hem.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/hematopedia/tools/exam/out/lote3/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/la-sangre/11-el-bazo-y-el-sistema-linfatico.md  → ref `la-sangre/el-bazo-y-el-sistema-linfatico/`  → cat `sangre-sintomas-urgencias`  (El bazo y el sistema linfático)
+- src/es/sintomas/12-dolor-de-huesos.md  → ref `sintomas/dolor-de-huesos/`  → cat `sangre-sintomas-urgencias`  (Dolor de huesos)
+- src/es/enfermedades/08-anemia-en-la-enfermedad-renal-cronica.md  → ref `enfermedades/anemia-en-la-enfermedad-renal-cronica/`  → cat `anemias`  (Anemia en la enfermedad renal crónica)
+- src/es/enfermedades/28-neutropenia-congenita-y-neutropenia-ciclica.md  → ref `enfermedades/neutropenia-congenita-y-neutropenia-ciclica/`  → cat `citopenias`  (Neutropenia congénita y neutropenia cíclica)
+- src/es/hemostasia/04-trombocitopenia-gestacional-y-plaquetas-en-el-embarazo.md  → ref `hemostasia/trombocitopenia-gestacional-y-plaquetas-en-el-embarazo/`  → cat `plaquetas`  (Trombocitopenia gestacional y plaquetas en el embarazo)
+- src/es/hemostasia/24-deficit-de-factor-vii-y-otros-deficits-raros.md  → ref `hemostasia/deficit-de-factor-vii-y-otros-deficits-raros/`  → cat `hemorragicos`  (Déficit de factor VII y otros déficits raros)
+- src/es/hemostasia/44-trombosis-arterial-y-hematologia.md  → ref `hemostasia/trombosis-arterial-y-hematologia/`  → cat `trombosis`  (Trombosis arterial y hematología)
+- src/es/oncologia/01-cancer-de-la-sangre-vision-general.md  → ref `oncologia/cancer-de-la-sangre-vision-general/`  → cat `leucemias`  (Cáncer de la sangre: visión general)
+- src/es/oncologia/21-linfomas-cutaneos-micosis-fungoide-y-sindrome-de-sezary.md  → ref `oncologia/linfomas-cutaneos-micosis-fungoide-y-sindrome-de-sezary/`  → cat `linfomas-mieloma`  (Linfomas cutáneos: micosis fungoide y síndrome de Sézary)
+- src/es/oncologia/41-hematopoyesis-clonal.md  → ref `oncologia/hematopoyesis-clonal/`  → cat `leucemias`  (Hematopoyesis clonal (CHIP))
+- src/es/transfusion-y-trasplante/15-terapia-car-t.md  → ref `transfusion-y-trasplante/terapia-car-t/`  → cat `transfusion-trasplante`  (Terapia CAR-T)
+- src/es/urgencias/06-purpura-trombotica-trombocitopenica-urgencia.md  → ref `urgencias/purpura-trombotica-trombocitopenica-urgencia/`  → cat `sangre-sintomas-urgencias`  (Púrpura trombótica trombocitopénica: urgencia)
+- src/es/pruebas/12-tiempo-de-protrombina-inr-y-ttpa.md  → ref `pruebas/tiempo-de-protrombina-inr-y-ttpa/`  → cat `pruebas-tratamientos-farmacos`  (Tiempo de protrombina, INR y TTPa)
+- src/es/pruebas/32-tipaje-hla.md  → ref `pruebas/tipaje-hla/`  → cat `pruebas-tratamientos-farmacos`  (Tipaje HLA)
+- src/es/tratamientos/20-medias-de-compresion.md  → ref `tratamientos/medias-de-compresion/`  → cat `pruebas-tratamientos-farmacos`  (Medias de compresión)
+- src/es/farmacos/11-inhibidores-del-complemento.md  → ref `farmacos/inhibidores-del-complemento/`  → cat `pruebas-tratamientos-farmacos`  (Inhibidores del complemento)
+- src/es/guias/09-guias-de-linfomas-esmo-nccn-y-lugano.md  → ref `guias/guias-de-linfomas-esmo-nccn-y-lugano/`  → cat `guias-historia`  (Guías de linfomas: ESMO, NCCN y Lugano)
+- src/es/historia/03-historia-de-la-coagulacion-de-la-teoria-clasica-a-la-cascada.md  → ref `historia/historia-de-la-coagulacion-de-la-teoria-clasica-a-la-cascada/`  → cat `guias-historia`  (Historia de la coagulación: de la teoría clásica a la cascada)
+- src/es/personajes/10-frederic-duran-i-jorda.md  → ref `personajes/frederic-duran-i-jorda/`  → cat `guias-historia`  (Frederic Durán i Jordà)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de hemostasia, coagulación, trombosis y anticoagulación, que Alex considera el área principal. De las 50, exactamente 10 deben ser de laboratorio y enfermería (nivel `lab`, con la cat indicada para la ficha): preanalítica y tubos, interpretación del hemograma, frotis y coagulación, control del INR, administración de heparina, cuidados de catéteres, seguridad transfusional, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/hematopedia && python3 tools/examenes/parse.py tools/exam/out/lote3 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

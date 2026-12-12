@@ -1,0 +1,19 @@
+Dudas B04 (revisión científica, 12-12-2026). Cupo de búsqueda web agotado tras 2 búsquedas; PubMed/NCBI no accesible desde la sesión (WebFetch bloqueado). Lo no listado se considera comprobado o coherente con fuentes de referencia conocidas.
+
+Corregido: 13) Jaiswal 2014 (≈10 % en 70-79 años, casi 20 % en >90, en lugar de ">10 % de >70"); incidencia de TEV en >80 («varios por 1.000/año», no «1/100»); mediana de edad de LMA/mieloma/LLC «≈70 años». 16) Heit 2002 (casi la mitad ligada a ingreso médico o quirúrgico; ~60 % con residencias); Kuipers 1/4.650 vuelos; recomendación ASH 2018 para viajeros (medias o HBPM; aspirina solo si no son posibles; nada sin riesgo añadido) y textos asociados (consejo y mito de la aspirina). ES y EN.
+
+Comprobado: umbrales OMS 2024 (6-23 meses <10,5 g/dL; 2.º trimestre <10,5 g/dL, se mantiene el umbral previo).
+
+Queda sin comprobar con fuente primaria:
+13 La sangre a lo largo de la vida
+- Tabla de valores por edad (orientativa, de manual); regla «VCM mínimo = 70 + edad»; cronología de la hematopoyesis fetal.
+- Paginación de Andrew 1987/1988, Monagle 2006, Stauder 2018, Righini 2014 (coherente con lo recordado, no cotejada).
+14 Alimentación y salud de la sangre
+- Valores EFSA y números de EFSA Journal, RNI británicas (8,7/14,8 mg) y NICE NG239 (2024): coinciden con lo recordado, no cotejados en la fuente.
+- Fuente OMS eLENA sin año; afirmación sobre la «dieta neutropénica» sin metaanálisis citado.
+15 Prevenir la anemia por falta de hierro
+- Estimaciones OMS 2019 (40/37/30 %); límites del RD 1088/2005 (4/3 donaciones/año, 2 meses); intervalos NHSBT (12/16 semanas); paginación de Mast 2016 (STRIDE).
+- Protocolo español de embarazo sin documento SEGO citado.
+16 Prevenir la trombosis
+- Redacción exacta de la recomendación ASH 2018 sobre viajeros (corregida de memoria; cotejar en Blood Adv 2018;2:3198-225).
+- Riesgos absolutos de anticonceptivos (EMA 2014); duraciones de profilaxis quirúrgica; riesgo de TEV en cáncer «4-7 veces»; Clarke Cochrane 2021 (número); PRETEMED sin referencia completa.

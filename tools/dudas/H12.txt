@@ -1,0 +1,29 @@
+Dudas H12 (datos no verificados con certeza; revisar antes de publicar)
+
+45 Trombosis en la infancia / Thrombosis in children
+- Fecha exacta de autorización pediátrica de rivaroxabán por la EMA (se indica «desde 2021») y alcance de la indicación de dabigatrán «desde el nacimiento» (ver fichas técnicas vigentes).
+- Cita de ENNOBLE-ATE (Portman MA, J Am Coll Cardiol 2022): volumen y páginas no comprobados; se cita sin ellos.
+- Cifras aproximadas no verificadas con la fuente primaria: LLA con trombosis «alrededor del 5 %», recurrencia «3-8 %», mortalidad atribuible «en torno al 2 %», registro alemán «unas 5 por 100.000 nacimientos» (Nowak-Göttl 1997).
+- Incidencia «del orden de 1 por 100.000 niños al año» en el resumen es una conversión redondeada de 0,07/10.000 (Andrew 1994).
+
+46 Coagulación intravascular diseminada / DIC
+- Proporción de CID manifiesta en sepsis grave («25-35 %») formulada de forma aproximada; no hay cifra española.
+- Referencias Iba 2023 (J Intensive Care 11:24) e Iba 2024 (J Thromb Haemost 22:7-22): datos bibliográficos citados de memoria; comprobar volumen/páginas.
+- Umbral de plaquetas en la leucemia promielocítica (30-50 × 10⁹/L) tomado de la práctica habitual y ELN 2019; comprobar redacción.
+
+47 Hemorragia mayor y coagulopatía del trauma
+- DGT 2023: «algo más de 1.800 fallecidos a 30 días» (cifra aproximada, no verificada en el informe).
+- PATCH-Trauma: mortalidad a 28 días menor con ácido tranexámico (17,3 % frente a 21,8 %, objetivo secundario) según resúmenes secundarios; no se dan las cifras en el texto.
+- Volumen/páginas de CRYOSTAT-2, PROCOAG, ANNEXA-I y BSH 2022 citados de memoria.
+- HEMOMAS 2015: comprobar si existe actualización posterior (HEMOMAS II) antes de publicar.
+- Mención a TARN en la versión inglesa: comprobar denominación actual del registro británico de trauma.
+
+48 Hemorragia obstétrica
+- Nueva definición OMS/FIGO/ICM de octubre de 2025 (≥ 300 mL con signos vitales alterados): confirmada solo en notas de prensa, no en el texto de la guía; también la cifra de «cerca de 45.000 muertes al año».
+- Incidencia de HPP «5-10 %» y grave «1-3 %»: rangos aproximados.
+- WOMAN-2 (Lancet 2024): volumen y páginas no comprobados; se cita sin ellos.
+- RCOG Green-top 52: se cita la edición de 2016 (BJOG 2017); comprobar si el RCOG ha publicado ya una actualización.
+- Mortalidad materna en España «pocos casos por 100.000 nacidos vivos» (INE): no se da cifra exacta.
+- Recomendación ASH-ISTH-NHF-WFH 2021 de buscar FVW 1,5 UI/mL para anestesia neuroaxial: formulada de memoria.
+
+[Revisión 12-12-2026] Sin comprobar: el buscador web agotó su cupo en la primera búsqueda del revisor (límite compartido de búsquedas por turno alcanzado). No se ha corregido nada; todos los puntos anteriores siguen pendientes.

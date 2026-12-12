@@ -1,0 +1,34 @@
+Lote O09 - Datos no verificados o verificados solo parcialmente (12-12-2026)
+
+33 Neoplasias mielodisplásicas
+- Incidencia en España (~2.000 casos/año): extrapolación propia de tasas europeas (4-5/100.000), no cifra publicada de REDECAN.
+- Paginación exacta de algunas referencias (Zeidan Blood 2023 IWG; Platzbecker Lancet 2023 COMMANDS y 2024 IMerge; Nakamura JCO 2021; Angelucci Ann Intern Med 2020): citadas de memoria.
+- COMMANDS 58,5 % vs 31,2 % (análisis intermedio): cifra de memoria.
+- Respuesta a AEE "40-60 %" y lenalidomida del(5q) "alrededor de la mitad o más": rangos aproximados.
+- VERONA: resultados de SOHO 2025 confirmados por búsqueda (mediana SG ~22 meses ambos brazos, HR 0,91); no se comprobó la publicación definitiva.
+- Imetelstat (Rytelo): autorizado en la UE según la EMA; no se comprobó la fecha exacta de la decisión de la Comisión ni la financiación en España.
+- Ivosidenib aprobado por la FDA en SMD con IDH1 en recaída (2023): de memoria.
+- Guías del GESMD: se cita sin año (edición vigente no verificada).
+
+34 Neoplasias mieloproliferativas: visión general
+- Frecuencias de mutaciones conductoras y triple negativas: rangos habituales de la literatura, de memoria.
+- Supervivencias medianas (Tefferi Blood 2014: ~20, ~14, ~6 años) y riesgo de transformación (10-20 % a mielofibrosis, <10 % a LMA): aproximados.
+- Incidencia en España (~1.000/año): extrapolación propia de Titmarsh 2014.
+- Referencias Tefferi y Barbui "2024 update" (Am J Hematol) citadas sin volumen ni páginas.
+- Guía GEMFIN-SEHH: edición vigente y año no verificados.
+
+35 Policitemia vera
+- "Una de cada cinco" con trombosis antes o al diagnóstico: aproximación.
+- Prurito acuagénico "casi la mitad", esplenomegalia "un tercio": aproximados.
+- Rusfertida: VERIFY (77 % vs 33 %) publicado en J Clin Oncol (octubre 2026) y aprobación FDA (agosto 2026, Mimrylo) según búsqueda de noticias; situación EMA/España no comprobada.
+- Ropeginterferón autorizado en la UE en 2019: de memoria.
+- Exclusión como donante de sangre de personas con neoplasias hematológicas en España/Reino Unido: criterio general, no comprobado específicamente para PV.
+- Umbrales de la biopsia no imprescindible (Hb >18,5/16,5; Hto >55,5/49,5) mantenidos en OMS 2022: de memoria.
+
+36 Trombocitemia esencial
+- Ropeginterferón para TE: aprobación FDA a finales de agosto de 2026 basada en SURPASS-ET (búsqueda); las fuentes discrepaban en las cifras de respuesta (37,4 % vs 3,6 % o 42,9 % vs 6,0 %), por eso no se dan cifras. Situación en la UE para TE no verificada (se indica que la indicación UE es PV).
+- Referencia IPSET-thrombosis revisado (Blood Cancer J 2015;5:e369) y Alvarez-Larrán Haematologica 2016;101:926-31: de memoria.
+- Evolución a mielofibrosis (~10 % a 15-20 años) y a LMA (<5 %): aproximados.
+- Existencia y denominación del "Registro Español de Trombocitemia Esencial" del GEMFIN: de memoria.
+
+REVISIÓN 12-12-2026: no revisado; el cupo del buscador (límite compartido de la sesión) se agotó antes de empezar este lote y PubMed no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.

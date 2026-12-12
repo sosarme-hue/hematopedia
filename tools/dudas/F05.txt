@@ -1,0 +1,37 @@
+REVISIÓN 12-12-2026: NO REVISADO. El cupo de búsqueda web se agotó antes de empezar este lote; sin correcciones. Todo lo siguiente sigue PENDIENTE.
+
+Lote F05 — datos no verificados del todo (revisar antes de publicar)
+
+Búsquedas hechas (3): BRUIN CLL-321 (confirmado: Sharman, J Clin Oncol 2025;43:2538-49); existencia de una actualización ELN de NMP posterior a 2018 (no encontrada; se cita Barbui, Leukemia 2018); guía EHA-EMN de mieloma 2025 (confirmada: Dimopoulos, Nat Rev Clin Oncol 2025;22:680-700).
+
+17 Inhibidores de BTK y BCL-2
+- Volumen y páginas de los ensayos (RESONATE-2, E1912, ELEVATE-TN, ELEVATE-RR, SEQUOIA, ALPINE, CLL14, MURANO): de memoria. FLAIR (NEJM 2024) y AMPLIFY (NEJM 2025) se citan sin páginas.
+- Cifras de fibrilación auricular en ELEVATE-RR (~9 % frente a ~16 %): de memoria, redondeadas.
+- Guía ESMO de LLC: se cita la de 2021 (Ann Oncol 2021;32:23-33); puede haber una actualización posterior (2024-2025) no comprobada.
+- Indicaciones EMA: no comprobado si acalabrutinib tiene ya en la UE la indicación en linfoma del manto de primera línea (ECHO) ni si zanubrutinib tiene la de linfoma del manto en la UE (se omitió). Pirtobrutinib: autorización UE en LLC asumida, no comprobada.
+- Lisocabtagén maraleucel en LLC: autorización FDA 2024 de memoria.
+- Financiación en España de cada fármaco/indicación: formulada de forma genérica.
+
+18 Lenalidomida, pomalidomida y talidomida
+- Cifra de >10.000 niños afectados por la talidomida: cifra clásica, aproximada.
+- Fechas de venta en el Reino Unido (1958-1961) y en España (hasta comienzos de los sesenta): de memoria.
+- Genéricos de lenalidomida en Europa desde 2022: de memoria.
+- AUGMENT: medianas de SLP ~39 frente a ~14 meses, de memoria. MDS-004: «más de la mitad» con la dosis mayor (dato del 56 % de memoria).
+- PERSEUS NEJM 2024;390:301-13 y Key ASCO JCO 2023;41:3063-71: páginas de memoria. PATH-HHT (NEJM 2024) sin páginas.
+- Detalles del programa de prevención de embarazo (4 semanas antes/después, recetas de 4 semanas, preservativo y no donar sangre 7 días): según el PPP de la EMA tal como lo recuerdo; conviene contrastar con la ficha técnica vigente.
+- Myeloma XI apoyando mantenimiento con lenalidomida (solo versión inglesa): de memoria.
+
+19 Inhibidores del proteasoma y anti-CD38
+- Neuropatía grado ≥2 con bortezomib SC ~24 % frente a ~41 % IV (Moreau 2011) y reacciones a la infusión en COLUMBA (~13 % frente a ~34 %): de memoria.
+- AQUILA (NEJM 2025): se afirma beneficio en supervivencia global además de en progresión; comprobar. Sin páginas. IMROZ (NEJM 2024) y CEPHEUS (Nat Med 2025) sin páginas.
+- Duración de la interferencia anti-CD38 en el escrutinio (hasta 6 meses): orientativa.
+- Isatuximab subcutáneo (IRAKLIA): se dice solo que está en desarrollo; estado regulatorio no comprobado.
+- Interferencia del té verde/vitamina C con bortezomib: datos preclínicos, formulado con prudencia.
+
+20 Inhibidores de JAK
+- No se encontró actualización ELN de NMP posterior a 2018; puede existir una guía BSH reciente de mielofibrosis no citada.
+- Cifras de COMFORT-I (41,9 % frente a 0,7 %) y COMFORT-II (28 % frente a 0 %): de memoria (muy conocidas).
+- MAJIC-PV (J Clin Oncol 2023) y FREEDOM2 (Lancet Haematol 2024): sin páginas.
+- Pacritinib: se afirma que no está autorizado en la UE a diciembre de 2026; no comprobado.
+- Momelotinib autorizado por la EMA (enero de 2024) y fedratinib (2021): de memoria. Financiación en España de fedratinib y momelotinib no comprobada (formulado de forma genérica).
+- Fecha de las restricciones EMA/PRAC de los JAKi en enfermedades inflamatorias (2022-2023): de memoria.

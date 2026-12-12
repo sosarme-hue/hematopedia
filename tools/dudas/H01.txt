@@ -1,0 +1,37 @@
+DUDAS H01 (datos no verificados del todo; revisar antes de publicar)
+
+01 Trombocitopenia: cómo se estudia
+- Porcentaje de trombocitopenia en UCI (20-45 %): de memoria (Greinacher y Selleng, Blood 2016); comprobar cifras exactas.
+- Seudotrombocitopenia por EDTA ~1/1.000: cifra orientativa de la literatura (0,1-0,2 %).
+- AABB-ICTMG 2025 (Metcalf, JAMA 2025): confirmado umbral < 10 en hipoproliferativa y < 20 para punción lumbar (búsqueda web); volumen/páginas no verificados, se cita sin ellos. Umbral para catéter venoso central no comprobado: se dejó como "umbrales bajos; protocolo local".
+- Umbrales de procedimientos (endoscopia/extracción 20-50, neurocirugía ≥100): consensos clásicos (BSH 2017), orientativos.
+- Lozano ML et al., GEPTI, Med Clin (Barc) 2021;157(4):191-8: referencia de memoria; comprobar título exacto y páginas.
+- Arnold DM et al., Transfus Med Rev 2013;27(3):137-45: comprobar paginación.
+
+02 PTI
+- Incidencia 2,9/100.000 (Moulis, Blood 2014) y HIC 1,4 % adultos / 0,4 % niños (Neunert, JTH 2015): de memoria; comprobar.
+- Rilzabrutinib: aprobación FDA agosto 2025 y LUNA 3 (respuesta duradera 23 % vs 0 %) confirmados por búsqueda web; NO verificada la autorización EMA/AEMPS ni la publicación definitiva de LUNA 3 (no se cita).
+- Efgartigimod ADVANCE IV (Broome, Lancet 2023;402:1648-59): referencia de memoria; se omitieron cifras.
+- Fostamatinib FIT: respuesta estable 18 % vs 2 % y global ~43 %: de memoria.
+- Rituximab respuesta a 5 años ~25 %, esplenectomía ~2/3 a largo plazo (Kojouri 2004): orientativo.
+- Agonistas TPO "60-90 %" de respuesta: rango orientativo de los ensayos.
+- FLIGHT (Bradbury, NEJM 2021;385:885-95): comprobar paginación.
+- En el texto inglés se menciona el UK Adult ITP Registry "con varios miles de pacientes": orientativo.
+
+03 TIH
+- Duración en TIH aislada ("unas 4 semanas"): práctica habitual y BSH; la ASH 2018 no fija una cifra única. Revisar redacción.
+- BSH 3.ª ed. (Arachchillage, Br J Haematol 2024;204(2):459-75): confirmada por búsqueda web.
+- Mortalidad 5-10 % y trombosis en hasta la mitad de TIH aislada sin tratamiento (Warkentin y Kelton 1996): orientativo.
+- Seroconversión tras cirugía cardiaca "una cuarta parte o más": orientativo.
+- No se encontraron fuentes clínicas de 2022-2026 adicionales verificadas salvo BSH 2024; no se añadieron otras para no inventar.
+- Disponibilidad de danaparoide en España: no verificada (se dice "limitada o nula en muchos países").
+
+04 Trombocitopenia gestacional
+- Reese, NEJM 2018: >4.500 embarazos, ~10 % < 150 al parto, ~1 % < 100: de memoria; comprobar.
+- Proporciones de causas (70-80 % gestacional, 15-20 % hipertensivas, 1-4 % PTI): orientativas (ACOG 2019, Fogerty y Kuter 2024; esta última confirmada por búsqueda: Blood 2024;143(9):747-56).
+- PTI materna: recién nacidos < 50 en ~10 % y HIC ≤ 1 %: orientativo.
+- Scully M et al., guía BSH de PTT/MAT, Br J Haematol 2023;203(4):546-63: referencia de memoria; comprobar.
+- ADAMTS13 recombinante para PTT congénita: se menciona "donde esté disponible", sin fechas de aprobación.
+- Hemogramas del control prenatal en España "uno por trimestre" y en Reino Unido "en la primera visita y a las 28 semanas": práctica habitual, no comprobada en documento oficial.
+
+Revisión 12-12-2026: no se pudo revisar este lote; el cupo del buscador de la sesión estaba agotado. Todo lo anterior sigue SIN COMPROBAR.

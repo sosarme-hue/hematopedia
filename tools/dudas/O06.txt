@@ -1,0 +1,42 @@
+REVISIÓN 12-12-2026: cupo del buscador agotado (límite global de WebSearch alcanzado) al empezar la revisión; no se pudo comprobar nada de este lote y no se ha corregido nada. Todo lo que sigue queda PENDIENTE.
+Corregido: nada.
+
+Dudas O06 (redactor O06, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada.
+
+21 Linfomas cutáneos: micosis fungoide y síndrome de Sézary
+- Incidencias (MF 0,4-0,6/100.000; LCCT 0,6-1/100.000; MF 50-60 % de linfomas cutáneos; SS <5 %; razón H/M 1,6-2): cifras de revisiones, de memoria.
+- Sin registro poblacional español: "unos cientos de casos al año" es una estimación por extrapolación.
+- Supervivencias a 5 años por estadio de Agar et al. JCO 2010 (94/84/78/47/47-40/37/18/18 %): recordadas, no releídas.
+- Umbral B2 (≥1.000/µL) de la actualización ISCL/USCLC/EORTC 2022 (Olsen, Blood 2022;140:419-37): formulado de forma aproximada; comprobar paginación.
+- Latzka et al. Eur J Cancer 2023;195:113343: número de artículo de memoria.
+- Respuesta a clormetina gel ~59 % (Lessin 2013) y bexaroteno ~50 %: aproximadas.
+- Kaye FJ et al. NEJM 1989;321:1784-90: paginación de memoria.
+- Denileucina diftitox reformulada (FDA 2024): mes no indicado a propósito.
+- Progresión de MF IA (~10 %) e IB-IIA (~20-25 %): orientativa.
+
+22 Trastornos linfoproliferativos postrasplante
+- Incidencias por órgano (renal 1-2 %, hepático 1-5 %, cardiaco 2-8 %, pulmonar 3-10 %, intestinal 10-20 %; TPH 1-3 %): rangos de revisiones.
+- España: ">5.000 trasplantes de órganos y >3.000 TPH al año" (ONT/REDMO): redondeado a la baja, no comprobado con la memoria más reciente. Reino Unido "4.000-5.000 trasplantes al año" (NHSBT): aproximado.
+- Engels JAMA 2011: SIR de LNH ~7,5 recordado.
+- PTLD-1 (respuestas ~90 %, mediana de supervivencia >6 años): aproximado.
+- Shah N et al. BJH 2021;193:727-40 (guía BSH): título y paginación de memoria.
+- Tabelecleucel: autorización CE dic-2022 (recordada); estado FDA (sin aprobación; nueva solicitud con fecha objetivo marzo de 2027) obtenido de prensa especializada (búsqueda web), no de la FDA. ALLELE: respuesta ~50 %, Lancet Oncol 2024;25:376-87 (paginación de memoria).
+- Supervivencia a 5 años 50-60 % en series recientes de SOT: aproximada.
+- EBMT Handbook 2024: se cita sin número de edición.
+
+23 GMSI
+- iStopMM: prevalencia de GMSI "en torno al 5 %" en ≥40 años (no confirmada en publicación primaria; solo se cita Thorsteinsdottir Nat Med 2023 para el mieloma quiescente 0,5 %). Nº de cribados ">75.000" aproximado.
+- Riesgo de progresión IgM 1,5-2 %/año y de cadenas ligeras 0,3 %/año: recordados (Kyle 2018; Dispenzieri 2010).
+- Intervalos de cadenas libres (kappa 3,3-19,4; lambda 5,7-26,3; cociente 0,26-1,65; ERC 0,37-3,1): valores clásicos del método Freelite, dependen del laboratorio.
+- Proporción de bajo riesgo (~40 %) en el modelo Mayo: aproximada.
+- Criterio de progresión (aumento ≥25 % y ≥5 g/L): formulado de forma aproximada.
+- Bird J et al. BJH 2009;147:22-42 (UKMF/NMSG): de memoria.
+- No se ha citado el ensayo aleatorizado de cribado de iStopMM por no poder verificarlo.
+
+24 Gammapatías de significado clínico
+- Incidencia de amiloidosis AL 10-12 por millón/año: orientativa.
+- Proporción de anti-MAG (~50 % de las neuropatías IgM): orientativa.
+- Frecuencia de lesiones renales atribuibles en biopsias de personas con GMSI: formulada sin cifra por no poder verificarla.
+- Wang JJ et al. NEJM 2025;392:995-1005 (GMST): confirmado por búsqueda web; lista de autores abreviada.
+- ANDROMEDA (RHC 53 % frente a 18 %): recordado.
+- Sethi, Rajkumar, D'Agati JASN 2018;29:1810-23 y guía EFNS/PNS 2010 (JPNS 15:185-95): paginación de memoria.

@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 3 de Hematopedia (parte 2 de 4). Lee primero /home/user/hematopedia/tools/prompt-exam-hem.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/hematopedia/tools/exam/out/lote3/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/la-sangre/10-vitamina-b12-folato-y-formacion-de-la-sangre.md  → ref `la-sangre/vitamina-b12-folato-y-formacion-de-la-sangre/`  → cat `sangre-sintomas-urgencias`  (Vitamina B12, folato y formación de la sangre)
+- src/es/sintomas/11-picor-generalizado.md  → ref `sintomas/picor-generalizado/`  → cat `sangre-sintomas-urgencias`  (Picor generalizado)
+- src/es/enfermedades/07-anemia-perniciosa.md  → ref `enfermedades/anemia-perniciosa/`  → cat `anemias`  (Anemia perniciosa)
+- src/es/enfermedades/27-agranulocitosis-por-farmacos.md  → ref `enfermedades/agranulocitosis-por-farmacos/`  → cat `citopenias`  (Agranulocitosis por fármacos)
+- src/es/hemostasia/03-trombocitopenia-inducida-por-heparina.md  → ref `hemostasia/trombocitopenia-inducida-por-heparina/`  → cat `plaquetas`  (Trombocitopenia inducida por heparina)
+- src/es/hemostasia/23-deficit-de-factor-xi.md  → ref `hemostasia/deficit-de-factor-xi/`  → cat `hemorragicos`  (Déficit de factor XI)
+- src/es/hemostasia/43-trombosis-y-hormonas-anticonceptivos-y-terapia-hormonal.md  → ref `hemostasia/trombosis-y-hormonas-anticonceptivos-y-terapia-hormonal/`  → cat `trombosis`  (Trombosis y hormonas: anticonceptivos y terapia hormonal)
+- src/es/hemostasia/63-antiagregantes-y-anticoagulantes-juntos.md  → ref `hemostasia/antiagregantes-y-anticoagulantes-juntos/`  → cat `trombosis`  (Antiagregantes y anticoagulantes juntos)
+- src/es/oncologia/20-linfomas-t-perifericos.md  → ref `oncologia/linfomas-t-perifericos/`  → cat `linfomas-mieloma`  (Linfomas T periféricos)
+- src/es/oncologia/40-mastocitosis-sistemica.md  → ref `oncologia/mastocitosis-sistemica/`  → cat `leucemias`  (Mastocitosis sistémica)
+- src/es/transfusion-y-trasplante/14-sangre-de-cordon-umbilical.md  → ref `transfusion-y-trasplante/sangre-de-cordon-umbilical/`  → cat `transfusion-trasplante`  (Sangre de cordón umbilical)
+- src/es/urgencias/05-plaquetas-muy-bajas-con-sangrado.md  → ref `urgencias/plaquetas-muy-bajas-con-sangrado/`  → cat `sangre-sintomas-urgencias`  (Plaquetas muy bajas con sangrado)
+- src/es/pruebas/11-citometria-de-flujo-para-hpn.md  → ref `pruebas/citometria-de-flujo-para-hpn/`  → cat `pruebas-tratamientos-farmacos`  (Citometría de flujo para HPN)
+- src/es/pruebas/31-pruebas-pretransfusionales-y-compatibilidad.md  → ref `pruebas/pruebas-pretransfusionales-y-compatibilidad/`  → cat `pruebas-tratamientos-farmacos`  (Pruebas pretransfusionales y compatibilidad)
+- src/es/tratamientos/19-fibrinolisis-trombectomia-y-filtros-de-vena-cava.md  → ref `tratamientos/fibrinolisis-trombectomia-y-filtros-de-vena-cava/`  → cat `pruebas-tratamientos-farmacos`  (Fibrinólisis, trombectomía y filtros de vena cava)
+- src/es/farmacos/10-agonistas-del-receptor-de-trombopoyetina.md  → ref `farmacos/agonistas-del-receptor-de-trombopoyetina/`  → cat `pruebas-tratamientos-farmacos`  (Agonistas del receptor de trombopoyetina)
+- src/es/guias/08-guias-de-mieloma-imwg-eha-esmo-y-nccn.md  → ref `guias/guias-de-mieloma-imwg-eha-esmo-y-nccn/`  → cat `guias-historia`  (Guías de mieloma: IMWG, EHA-ESMO y NCCN)
+- src/es/historia/02-historia-de-la-transfusion-de-sangre.md  → ref `historia/historia-de-la-transfusion-de-sangre/`  → cat `guias-historia`  (Historia de la transfusión de sangre)
+- src/es/personajes/09-max-perutz.md  → ref `personajes/max-perutz/`  → cat `guias-historia`  (Max Perutz)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de hemostasia, coagulación, trombosis y anticoagulación, que Alex considera el área principal. De las 50, exactamente 10 deben ser de laboratorio y enfermería (nivel `lab`, con la cat indicada para la ficha): preanalítica y tubos, interpretación del hemograma, frotis y coagulación, control del INR, administración de heparina, cuidados de catéteres, seguridad transfusional, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/hematopedia && python3 tools/examenes/parse.py tools/exam/out/lote3 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

@@ -1,0 +1,42 @@
+DUDAS O01 (datos no verificados del todo; revisar antes de publicar)
+
+01 Cáncer de la sangre: visión general
+- REDECAN/SEHH 2024: 28.657 casos, 55,9/100.000, 19.900 linfoides y 8.611 mieloides: confirmado por búsqueda web (prensa que cita a REDECAN); no localicé el documento original ni su URL exacta (se cita redecan.org genérico).
+- Globocan 2022 (leucemia ~487.000, LNH ~553.000, mieloma ~188.000, Hodgkin ~83.000; >700.000 muertes en conjunto): de memoria; comprobar en GCO.
+- Blood Cancer UK ~41.000 diagnósticos/año en el Reino Unido: de memoria.
+- Supervivencia global a 5 años del conjunto "60-70 %" (EUROCARE-5/SEER): orientativa.
+- Riesgos de progresión de CHIP (0,5-1 %/año) y LBM de recuento alto (1-2 %/año): orientativos.
+- NICE NG12: criterios citados de memoria (hemograma en 48 h; valoración inmediata en niños con petequias/hepatoesplenomegalia); comprobar redacción de la actualización vigente.
+- SEOM "Las cifras del cáncer en España 2025": existencia de la edición 2025 no comprobada.
+
+02 Leucemia mieloide aguda
+- ~2.000 LMA/año en España: deducido del 23 % de 8.611 neoplasias mieloides (REDECAN 2024, vía prensa).
+- Reino Unido ~3.000 casos/año (CRUK): de memoria (solo en la versión inglesa).
+- SEER supervivencia a 5 años 30-32 %: de memoria.
+- QuANTUM-First mediana 31,9 vs 15,1 meses; QUAZAR 24,7 vs 14,8 meses; ADMIRAL 9,3 vs 5,6 meses; VIALE-A 66 % vs 28 % y 14,7 vs 9,6 meses: de memoria (cifras muy citadas).
+- Revumenib: aprobación FDA nov 2024 (KMT2A) y 24 oct 2025 (NPM1, AUGMENT-101) confirmada por búsqueda web. No verificada la situación EMA/AEMPS (no se menciona). Ziftomenib no se cita por no haberlo podido verificar.
+- ELN 2024 menos intensivo: Döhner, Blood 2024;144:2169-73 — paginación de memoria.
+- Supervivencia a largo plazo por riesgo ELN (>60 % favorable, <20-25 % adverso): orientativa.
+- Lancet JE, JCO 2018;36:2684-92 y Heuser ESMO Ann Oncol 2020;31:697-712: paginación de memoria.
+
+03 Leucemia promielocítica aguda
+- Proporción 5-15 % de LMA y 600-800 casos/año en EE. UU.: orientativas.
+- Muerte precoz 5-10 % en ensayos y 15-30 % en registros (Lehmann 2011, Park 2011): orientativas; referencias de memoria.
+- APL0406 análisis final (Platzbecker JCO 2017): SLE a 50 meses 97 % vs 80 %, SG 99 % vs 93 %: de memoria; comprobar.
+- Síndrome de diferenciación "hasta una cuarta parte": orientativo.
+- Recaída <5 % tras ATRA+ATO; curación en alto riesgo 85-90 %: orientativas.
+- Umbrales de soporte (plaquetas >30-50, fibrinógeno >1-1,5 g/L): según ELN 2019, de memoria.
+- Sanz 2000 (Blood 96:1247-53) y Montesinos & Sanz 2011 (Mediterr J Hematol Infect Dis): referencias de memoria.
+- Reino Unido "1 de cada 10-20 LMA" (solo versión inglesa): orientativo.
+
+04 Leucemia linfoblástica aguda B
+- Frecuencias de subtipos genéticos en niños y adultos (tabla): rangos orientativos de la literatura.
+- "Las leucemias son alrededor de un tercio de los cánceres infantiles en España (RETI-SEHOP)": de memoria; no se dio cifra absoluta.
+- Reino Unido ~800 casos/año de LLA, la mitad niños (solo versión inglesa): de memoria.
+- E1910 (SG 3 años 85 % vs 68 %) y AALL1731 (SLE 3 años 96,0 % vs 87,9 %; Gupta NEJM 2025;392:875-91): de memoria; comprobar paginación.
+- TOWER 7,7 vs 4,0 meses; INO-VATE 80,7 % vs 29,4 %; ELIANA 81 %; ZUMA-3 71 %; FELIX 77 %: de memoria.
+- ARI-0001: autorización en España por exención hospitalaria (AEMPS, 2021) para adultos con LLA en recaída: de memoria; comprobar indicación exacta y edad. Referencia Ortiz-Maldonado, Mol Ther 2021;29:636-44 de memoria.
+- Supervivencia en adultos (60-70 % jóvenes; 20-40 % >60 años): orientativa.
+- Inaba & Mullighan, Haematologica 2020;105:2524-39 y Stock, Blood 2019;133:1548-59: paginación de memoria.
+
+Revisión 12-12-2026: no realizada; el buscador agotó el cupo (límite compartido de búsquedas) antes de empezar este lote. Sin correcciones; todo lo anterior sigue pendiente.

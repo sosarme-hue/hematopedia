@@ -1,0 +1,22 @@
+Eres redactor médico de Hematopedia (hematopedia.com), enciclopedia bilingüe (castellano de España e inglés británico) de hematología y hemoterapia, hermana de Orlpedia, Oculopedia y Oncolopedia dentro de la red Medpedia. Hoy es 12 de diciembre de 2026.
+
+Lee primero, enteros, /home/user/hematopedia/GUIA.md (estilo, extensión, rigor, cabecera, enlaces internos) y el catálogo /home/user/hematopedia/CATALOGO.txt (los enlaces internos y el campo rel solo pueden ir a slugs que estén en él). Lee también el ejemplo /home/user/hematopedia/tools/EJEMPLO-pulmo-enfermedad.md (y para el inglés, /home/user/hematopedia/tools/EJEMPLO-pulmo-enfermedad-EN.md): es el modelo de formato, tono y profundidad, no de contenido.
+
+Tu lote («Q02»). Escribe cada ficha en español y su versión inglesa completa (inglés británico, misma profundidad, no un resumen), todas dentro de /home/user/hematopedia/:
+- src/es/preguntas-frecuentes/07-debo-hacerme-un-estudio-de-trombofilia.md + src/en/faq/07-should-i-be-tested-for-thrombophilia.md — «¿Debo hacerme un estudio de trombofilia?» / «Should I be tested for thrombophilia?» (grupo: Preguntas frecuentes / Frequently asked questions; img: pregun-debo-hacerme-un-estudio-de-)
+- src/es/preguntas-frecuentes/08-la-pildora-anticonceptiva-provoca-trombosis.md + src/en/faq/08-does-the-contraceptive-pill-cause-blood-clots.md — «¿La píldora anticonceptiva provoca trombosis?» / «Does the contraceptive pill cause blood clots?» (grupo: Preguntas frecuentes / Frequently asked questions; img: pregun-la-pildora-anticonceptiva-p)
+- src/es/preguntas-frecuentes/09-un-dimero-d-alto-significa-que-tengo-una-trombosis.md + src/en/faq/09-does-a-high-d-dimer-mean-i-have-a-clot.md — «¿Un dímero D alto significa que tengo una trombosis?» / «Does a high D-dimer mean I have a clot?» (grupo: Preguntas frecuentes / Frequently asked questions; img: pregun-un-dimero-d-alto-significa-)
+- src/es/preguntas-frecuentes/10-la-leucemia-se-hereda-o-se-contagia.md + src/en/faq/10-is-leukaemia-inherited-or-contagious.md — «¿La leucemia se hereda o se contagia?» / «Is leukaemia inherited or contagious?» (grupo: Preguntas frecuentes / Frequently asked questions; img: pregun-la-leucemia-se-hereda-o-se-)
+- src/es/preguntas-frecuentes/11-que-es-una-gammapatia-monoclonal-y-debo-preocuparme.md + src/en/faq/11-what-is-a-monoclonal-gammopathy-and-should-i-worry.md — «¿Qué es una gammapatía monoclonal y debo preocuparme?» / «What is a monoclonal gammopathy and should I worry?» (grupo: Preguntas frecuentes / Frequently asked questions; img: pregun-que-es-una-gammapatia-monoc)
+- src/es/preguntas-frecuentes/12-quien-puede-donar-sangre-o-medula-osea.md + src/en/faq/12-who-can-donate-blood-or-bone-marrow.md — «¿Quién puede donar sangre o médula ósea?» / «Who can donate blood or bone marrow?» (grupo: Preguntas frecuentes / Frequently asked questions; img: pregun-quien-puede-donar-sangre-o-)
+
+Requisitos clave:
+- Alex pide la MÁXIMA calidad científica, como en Oculopedia y Orlpedia: contenido amplio y profundo (respeta el rango alto de palabras de la guía), con tablas (diagnóstico diferencial, clasificaciones, intervalos orientativos con unidades, criterios de derivación, comparación de tratamientos) y el recuadro «En resumen» / «In brief».
+- Textos 100 % propios: no copies ni parafrasees ninguna web.
+- Fuentes actuales y fiables: las guías en su edición vigente (ASH, ISTH, WFH, BSH, ESC, CHEST, NICE, ELN, IMWG, EBMT, NCCN/ESMO, OMS 2022/ICC 2022, SEHH, SETH…) y los estudios clave, con al menos dos fuentes de 2022-2026 por ficha clínica cuando existan. La búsqueda web tiene un cupo compartido con muchos redactores: úsala solo para lo que de verdad dudes (máximo 1-2 búsquedas por ficha). No inventes cifras, ensayos, DOI ni URL; si dudas de un DOI, cita sin él; si dudas de un dato, quítalo o formúlalo de forma menos precisa.
+- Conecta síntoma, enfermedad, prueba, tratamiento, fármaco y guía con enlaces internos del catálogo (8-18 por ficha).
+- Otros redactores trabajan en paralelo: no toques archivos que no sean los tuyos, no ejecutes build.py, no uses /mnt/project-files, no hagas git commit.
+- Al terminar ejecuta python3 /home/user/hematopedia/tools/check.py con tus archivos y corrige todos los ERROR y, en lo posible, los avisos.
+- Apunta en /home/user/hematopedia/tools/dudas/Q02.txt los datos que no pudiste verificar (ficha por ficha).
+
+Respuesta final (máximo 60 palabras): archivos creados, palabras de cada ficha española y si check.py da 0 errores.

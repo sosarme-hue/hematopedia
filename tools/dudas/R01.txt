@@ -1,0 +1,39 @@
+REVISIÓN 12-12-2026: no realizada; el cupo del buscador se agotó antes de empezar este lote. Todo lo siguiente sigue pendiente.
+
+Lote R01 - datos no verificados del todo (una sola búsqueda web: estado de la guía KDIGO de anemia en ERC)
+
+01 Hierro oral e intravenoso
+- Páginas/volúmenes de las referencias (Snook Gut 2021; Fletcher BJH 2022; Pavord BJH 2020; Stoffel 2017 y 2020; McDonagh EHJ 2023; AFFIRM-AHF, IRONMAN, HEART-FID, PHOSPHARE-IDA, PIVOTAL, PREVENTT, REVAMP, ECCO 2015): de memoria.
+- Cifras de PHOSPHARE-IDA (hipofosfatemia ~3/4 con carboximaltosa frente a <1/10 con derisomaltosa): de memoria (publicado ~74-75 % vs ~8 %).
+- Dosis máxima por sesión de hierro sacarosa (200 mg; hasta 500 mg en algunas fichas) y de derisomaltosa (20 mg/kg): orientativas, sin revisar la ficha técnica vigente.
+- "En España los hierros IV son de uso hospitalario": de memoria (calificación H en CIMA), no comprobado preparado por preparado.
+- Advertencia EMA 2020 de osteomalacia hipofosfatémica en la ficha de carboximaltosa: año de memoria.
+- Hierro dextrano de bajo peso molecular "disponibilidad limitada": no comprobado en España.
+- Seguimiento cada 3 meses durante un año (BSG 2021): de memoria.
+
+02 Reposición de vitamina B12 y folato
+- NICE NG239 (marzo de 2024): contenido de las recomendaciones sobre vía oral frente a IM resumido de memoria.
+- "La semFYC y numerosos servicios de salud han promovido la B12 oral de dosis alta": genérico, sin documento concreto citado.
+- Fortificación obligatoria de harina en el Reino Unido (aprobada en 2024, aplicación a finales de 2026): fecha de memoria.
+- USPSTF 2023, JAMA 2023;330:454-459: volumen y páginas de memoria.
+- Esquemas de carga y mantenimiento (1 mg varias veces/semana 2 semanas; cada 2-3 meses hidroxocobalamina; cianocobalamina mensual): orientativos según BSH 2014/BNF.
+- Financiación SNS de las presentaciones: formulado de forma genérica ("la mayoría").
+- Falsos positivos de anticuerpos anti-factor intrínseco tras inyección reciente de B12: dato clásico, sin referencia concreta.
+
+03 Agentes estimulantes de la eritropoyesis
+- KDIGO 2026 Anemia in CKD (Kidney Int, enero 2026): confirmada la publicación, pero NO leí su contenido; los objetivos de Hb que se citan proceden de KDIGO 2012 y NICE NG203. Revisar si KDIGO 2026 cambia umbrales (Hb de inicio, techo de 11,5/13 g/dL) o la posición de los HIF-PHI.
+- Autorización EMA de daprodustat y vadadustat en 2023 y roxadustat en 2021: de memoria.
+- Señales de seguridad de roxadustat/vadadustat (trombosis de acceso, convulsiones): formuladas de forma genérica.
+- Respuesta eritroide 40-60 % en SMD de bajo riesgo con EPO baja; indicación UE de epoetina alfa en SMD en 2017 (EPOANE 3021): de memoria.
+- Advertencia EMA 2017 sobre reacciones cutáneas graves con epoetinas: año de memoria.
+- Biosimilares de epoetina en la UE desde 2007: de memoria.
+- Reducción de transfusiones "alrededor de un tercio" en anemia por quimioterapia (Cochrane, Tonia 2012, RR ~0,65): de memoria, no citado en Fuentes.
+
+04 Factores de crecimiento granulocitario
+- Riesgo de SMD/LMA en neutropenia congénita grave "uno de cada cinco a los 10-15 años" (Rosenberg, Blood 2006: ~21 % a 10 años): de memoria.
+- Mortalidad de la neutropenia febril hospitalizada 5-10 %: cifra aproximada (Kuderer, Cancer 2006), no citada en Fuentes.
+- Lyman JCO 2010: RR de mortalidad ~0,90 y aumento de LMA/SMD: de memoria.
+- Biosimilares de filgrastim desde 2008 y de pegfilgrastim desde 2018 en la UE: de memoria.
+- Dolor óseo "en una cuarta parte o más"; efecto de la loratadina: datos de evidencia débil.
+- No hay una guía ESMO/ASCO de G-CSF posterior a 2016/2015 que haya podido confirmar; la NCCN se cita como "versión vigente" sin número.
+- Aprobación FDA de filgrastim para síndrome agudo por radiación (2015): de memoria.

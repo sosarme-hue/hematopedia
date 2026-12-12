@@ -1,0 +1,44 @@
+REVISIÓN 12-12-2026: cupo del buscador agotado (límite global de WebSearch alcanzado) al empezar la revisión; no se pudo comprobar nada de este lote y no se ha corregido nada. Todo lo que sigue queda PENDIENTE.
+Corregido: nada.
+
+Dudas T07 (redactor T07, 12-12-2026). Datos no verificados con la fuente primaria (sin búsquedas web) o formulados de forma aproximada.
+
+25 Nutrición y soporte / Nutrition and supportive care
+- PREDyCES (Álvarez-Hernández, Nutr Hosp 2012;27:1049-59): 23,7 % de riesgo de desnutrición; cifra y paginación de memoria.
+- "Alrededor de la mitad con alteraciones nutritivas en la primera visita oncológica" (estudio PreMiO, Muscaritoli 2017): formulado de forma general, sin cita.
+- ESPEN 2021: energía 25-30 kcal/kg/día y proteínas >1 g/kg (hasta 1,5): de memoria; comprobar en Muscaritoli 2021.
+- Umbrales GLIM de IMC (<20 / <22 kg/m²) y de pérdida de peso: de memoria (Cederholm 2019).
+- Herrstedt J et al. ESMO Open 2024;9:102195 (MASCC/ESMO 2023): volumen y número de artículo sin verificar.
+- Berger MM et al. ESPEN micronutrient guideline, Clin Nutr 2022;41:1357-424: paginación de memoria.
+- Sonbol MB et al. BMJ Support Palliat Care 2019;9:425-33: paginación de memoria.
+- EBMT Handbook 8.ª ed. 2024: editores citados de memoria.
+- Interacción té verde (EGCG)-bortezomib: basada en estudios preclínicos; recomendación práctica habitual, no de ficha técnica.
+- EN: NICE CG32 citada como guía de soporte nutricional vigente (actualización 2017); comprobar que sigue vigente.
+
+26 Cuidados paliativos / Palliative care
+- Sanders JJ et al. J Clin Oncol 2024;42:2336-57 (ASCO): paginación sin verificar.
+- Crawford GB et al. ESMO Open 2021;6:100225: número de artículo de memoria.
+- Howell DA et al. Palliat Med 2011;25:630-41 y Odejide OO et al. JAMA Oncol 2016;2:1338-40: volumen/páginas de memoria.
+- Muerte en hospital/UCI o con quimioterapia en los últimos 14-30 días: formulado de forma cualitativa, sin cifra.
+- Guía de sedación paliativa OMC-SECPAL: citada sin año (creo que la última edición es de 2021).
+- Estrategia en Cuidados Paliativos del SNS "actualización 2010-2014": comprobar si existe actualización posterior.
+- EN: situación legislativa británica sobre muerte asistida formulada de forma genérica ("debated in Parliament").
+
+27 Consejo genético / Genetic counselling
+- Speight B et al. Br J Haematol 2023;201:25-34 (consenso UKCGG): referencia de memoria; comprobar autores y páginas.
+- EASL haemochromatosis 2022, J Hepatol 2022;77:479-502: paginación de memoria.
+- Frecuencia de homocigosis C282Y "1 de cada 200" en poblaciones norte-europeas: cifra clásica aproximada.
+- "Alrededor de un tercio de las hemofilias sin antecedentes familiares": dato clásico aproximado.
+- Orden SSI/2065/2014 (inclusión del cribado neonatal de anemia falciforme en la cartera común): título abreviado; comprobar.
+- Momento de determinación del sexo fetal por ADN libre (9-10 semanas): orientativo.
+- Hoffbrand's Postgraduate Haematology 8.ª ed.: citada sin año.
+
+28 Ensayos clínicos / Clinical trials
+- Declaración de Helsinki revisión de octubre de 2024 publicada en JAMA 2025;333:71-4: paginación de memoria.
+- ICH E6(R3) "adoptada en enero de 2025": fecha de memoria.
+- Reglamento UE 536/2014: aplicación 31-1-2022 y fin de transición 31-1-2025 (de memoria, bastante seguro).
+- Reforma de la normativa británica de ensayos (aprobada en 2025, en vigor previsiblemente en 2026): formulada sin fecha concreta.
+- Unger JM et al. JNCI 2019 (~8 % de participación): cifra de memoria.
+- "España, uno de los países europeos con más ensayos autorizados": afirmación general sin cifra.
+- Burd A et al. Nat Med 2020;26:1852-8 (Beat AML): paginación de memoria.
+- TOPPS: la diferencia menor en autólogo se formula de forma prudente.

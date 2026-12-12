@@ -1,0 +1,38 @@
+Dudas E03 (redactor E03, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada.
+
+09 Anemia sideroblástica / Sideroblastic anaemia
+- Proporciones genéticas de las congénitas (ALAS2 ~40 %, SLC25A38 ~15-20 %): recordadas de Ducamp y Fleming, Blood 2019; no releídas.
+- Respuesta a piridoxina "alrededor de dos tercios" en XLSA: cifra de revisión, no verificada.
+- Incidencia de SMD (4-5/100.000/año; >20-30/100.000 en >70-80 años) y SF3B1 en 20-25 % de SMD y >80 % de SMD con sideroblastos en anillo: cifras habituales de revisión.
+- Respuestas a AEE "40-60 %" en SMD de bajo riesgo: rango orientativo.
+- MEDALIST 38 % vs 13 %; IMerge 40 % vs 15 %: de memoria. Paginación de COMMANDS (Lancet 2023;402:373-85) COMPROBADA el 12-12-2026 (Platzbecker, Lancet 2023;402(10399):373-385, doi:10.1016/S0140-6736(23)00874-7; correcta en la ficha). Paginación de IMerge (Lancet 2024;403:249-60), TELESTO (Ann Intern Med 2020;172:513-22) y Malcovati Blood 2020;136:157-70 de memoria.
+- Imetelstat: autorización UE "en 2025" (búsqueda confirma que está autorizado en la UE; no se obtuvo la fecha exacta de la decisión de la Comisión).
+- Guía GESMD: no se comprobó la edición vigente ni el año; citada sin año.
+- Supervivencia mediana SMD-SF3B1 "6-8 años": orientativa.
+
+10 Anemia en la persona mayor / Anaemia in older people
+- Prevalencias en residencias y hospitalizados (40-50 %): orientativas, tomadas de revisiones (Stauder 2018).
+- Afirmación de que en España no hay gran estudio poblacional reciente con hemograma en mayores: no verificada exhaustivamente.
+- Población ≥65 años >20 % (INE): aproximada.
+- Umbral de ferritina <45 µg/L (AGA 2020/BSG 2021): BSG usa también otros umbrales; revisar.
+- MINT: NEJM 2023;389:2446-56 (paginación de memoria); IRONMAN Lancet 2022;400:2199-209 de memoria; Izaks 1999 JAMA 281:1714-7 de memoria.
+- Guía OMS 2024 de puntos de corte: se afirma que mantiene 130/120 g/L para adultos; no releída.
+
+11 Sobrecarga de hierro y hemocromatosis / Iron overload and haemochromatosis
+- Frecuencia de homocigosis C282Y en España ~1/1.000: la búsqueda remite al estudio de 5.370 donantes (Altès et al.), con 8 homocigotos (0,15 %) y una cifra de 1/1.004 en las conclusiones (discrepancia interna); revista y año exactos (J Hepatol 2004?) sin confirmar.
+- H63D "frecuente en España": sin cifra; no se dio porcentaje.
+- Umbral de alcohol (>60 g/día) para cirrosis en homocigotos: de memoria (Fletcher et al.).
+- Inicio de quelación con ferritina >1.000 µg/L o ~20 concentrados: criterio habitual, no comprobado en guía concreta.
+- Donación de sangre por personas con hemocromatosis en España: no verificado; se remite al centro de transfusión. En Reino Unido (NHSBT) se acepta (de memoria).
+- Sandnes et al. J Clin Med 2021;10:2008 y Taher & Cappellini Blood 2018;132:1781-91: referencias de memoria.
+- Guía TIF de talasemia dependiente de transfusión: citada como "edición vigente" sin número de edición ni año.
+
+12 Anemias hemolíticas: visión general / Haemolytic anaemias: overview
+- Incidencia de AHAI 1-3/100.000/año, HPN 1-2/millón/año, esferocitosis 1/2.000-5.000, G6PD 400-500 millones: cifras habituales de revisión.
+- Cribado neonatal de drepanocitosis en la cartera común del SNS (creo que Orden SSI/2065/2014): no verificado; formulado sin año.
+- Reino Unido: 15.000-17.000 personas con drepanocitosis (solo en la versión inglesa): cifra habitual de NHS/Sickle Cell Society, no verificada.
+- Sutimlimab autorizado en la UE en 2022; exa-cel UE 2024 (MHRA 2023): de memoria.
+- ACTIVATE 40 % vs 0 %: de memoria. Paginaciones de APPLY-PNH (NEJM 2024;390:994-1008), CARDINAL (NEJM 2021;384:1323-34), Frangoul (NEJM 2024;390:1649-62), Luzzatto (Blood 2020;136:1225-40) de memoria.
+- Intervalos orientativos de LDH, bilirrubina y haptoglobina: genéricos, dependen del laboratorio.
+
+Revisión 12-12-2026: se agotó el cupo del buscador (límite de la sesión) tras la primera búsqueda; solo se comprobó la cita de COMMANDS (sin cambios). PubMed no es accesible desde esta sesión. Lo demás de este lote y los lotes H01, I04, O08, R04 y U01 sigue SIN COMPROBAR.

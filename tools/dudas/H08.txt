@@ -1,0 +1,32 @@
+DUDAS H08 (datos no verificados del todo; se han formulado de forma prudente)
+
+29 Trastornos hemorrágicos de causa no aclarada / Bleeding disorders of unknown cause
+- Proporción de BDUC en consultas de sangrado leve-moderado ("50-70 %"): cifra aproximada de memoria (VIBB y cohortes irlandesa/neerlandesa); no se comprobó el porcentaje exacto de cada serie.
+- Referencia Gebhart J et al. (VIBB), revista Haemophilia 2020: año, revista y páginas no verificados (se citan sin páginas).
+- Baker RI, O'Donnell JS. How I treat BDUC. Blood 2021;138(19):1795-804: volumen/páginas de memoria.
+- Downes K et al. Blood 2019 (NIHR BioResource): "minoría pequeña" con variantes explicativas; no se da la cifra exacta.
+- El consenso ISTH 2024 (Baker et al., JTH 2024;22:2059-70, doi 10.1016/j.jtha.2024.03.005) sí se verificó por búsqueda (resumen); no se leyó el texto completo (umbrales concretos de FVW no comprobados, por eso se habla de 30-50 UI/dL como "FVW bajo").
+
+30 Enfermedad tromboembólica venosa: visión general / VTE overview
+- Cohen AT et al. Thromb Haemost 2007: >750.000 episodios y ~370.000 muertes en seis países de la UE; cifras de memoria.
+- España (CMBD): aumento de altas por EP y descenso de la mortalidad intrahospitalaria 2002-2011 (Guijarro et al.); no se dan cifras porque no se verificaron.
+- RIETE ">100.000 pacientes": de memoria (probablemente correcto, pero no comprobado a fecha de 2026).
+- "10 millones de casos al año" (ISTH, Día Mundial de la Trombosis): cifra divulgativa habitual, no comprobada en fuente primaria.
+- Incidencia por edad (<1/10.000 en la infancia; ~1/100 a partir de los 80 años): orden de magnitud de memoria.
+- Guía AHA/ACC 2026 de EP: verificada por búsqueda (Circulation 2026;153(12):e977-e1051; JACC 2026;87(13):1626-1710).
+
+31 Trombosis venosa profunda / Deep vein thrombosis
+- RENOVE (Couturaud F et al., Lancet 2025): resultado (dosis reducida no inferior, menos sangrado) y referencia de memoria; citado sin volumen ni páginas.
+- RIDTS (Ageno W et al., BMJ 2022;379:e072623): número de artículo de memoria.
+- CACTUS (Lancet Haematol 2016;3:e556-62): páginas de memoria.
+- "1 de cada 6-10 TVP distales se extiende sin tratamiento" y "TVP superficial coexiste con TVP hasta en un cuarto de los casos": órdenes de magnitud de memoria.
+- Incidencia ~1/200 en mayores de 80 años para TVP: aproximada.
+
+32 Embolia pulmonar / Pulmonary embolism
+- Categorías clínicas A-E de la guía AHA/ACC 2026: se confirmó que existen cinco categorías, pero no sus criterios exactos; por eso no se detallan.
+- Artemis (YEARS adaptado al embarazo): "TC evitada en ~40 %" de memoria (más en el primer trimestre).
+- HOT-PE (Eur Heart J 2020;41:509-18) y Le Gal et al. Ann Intern Med 2022;175:29-35: páginas de memoria.
+- HPTEC 2-4 % tras EP sintomática y "hasta la mitad" con síndrome post-EP: rangos aproximados de la literatura.
+- No se citan resultados concretos de PEERLESS, HI-PEITHO ni PEITHO-3 por no poder verificar su estado de publicación a diciembre de 2026.
+
+REVISIÓN 12-12-2026: no realizada; el cupo del buscador se agotó antes de empezar este lote. Todo lo anterior sigue pendiente. Corregido: nada.

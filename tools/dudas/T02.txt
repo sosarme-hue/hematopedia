@@ -1,0 +1,48 @@
+DUDAS T02 (datos no verificados del todo; revisar antes de publicar)
+
+05 Plasma, crioprecipitado y hemoderivados
+- Conservación del PFC hasta 36 meses por debajo de −25 °C (Guía del Consejo de Europa): de memoria; comprobar en la edición vigente de la guía EDQM.
+- Volumen de unidad de PFC de sangre total (200-300 mL) y tiempo de descongelación (20-30 min): orientativos.
+- "Plasma cuarentenado como opción más usada en España": de memoria; comprobar con datos del Ministerio / SETS.
+- INR del plasma cercano a 1 y escasa corrección con INR < 1,7-1,8: basado en estudios clásicos (Holland y Brooks 2006); no se cita el estudio.
+- Crioprecipitado de uso limitado en España frente al concentrado de fibrinógeno: impresión general, no cifra verificada.
+- Umbrales de fibrinógeno (1,5 g/L; ~2 g/L en obstetricia): guías europeas de trauma 2023 y ESAIC 2022 y consensos de hemorragia posparto; comprobar redacción exacta.
+- Paginación de PROCOAG (JAMA 2023;329:1367-75), CRYOSTAT-2 (JAMA 2023;330:1882-91), FIBRES (JAMA 2019;322:1966-76), Kietaibl (EJA 2023;40:226-304), ATTIRE (NEJM 2021;384:808-17): de memoria; comprobar.
+- Plasma de donantes varones en Reino Unido desde 2003: de memoria.
+- EN: autorización de plasma británico para fabricar inmunoglobulinas en 2021 (MHRA) y política de plasma importado para nacidos después de 1996 (se dejó redactado de forma prudente: "under review").
+- Europa depende "en buena parte" del plasma de EE. UU.: sin cifra a propósito.
+
+06 Reacciones transfusionales
+- SHOT 2024 (publicado julio 2025): 59 muertes, 31 asociadas a TACO, ~25 % de TACO con transfusión innecesaria o excesiva, errores 83,1 % de notificaciones: verificado por búsqueda web (resumen AABB y capítulos SHOT). Informe 2025 (publicado 2026): solo verificado que la TACO tuvo el mayor número de casos y 24 muertes; no se citan cifras globales.
+- Tabla de frecuencias (febril 1/100-1.000; alérgica 1-3 %; anafilaxia 1/20.000-50.000; TACO hasta 1 %; aloinmunización 1-3 %): rangos orientativos de la literatura (Delaney, Lancet 2016), no verificados uno a uno.
+- Cribado bacteriano de plaquetas en Reino Unido desde 2011 (texto EN): de memoria.
+- NatPSA sobre TACO en Inglaterra (texto EN): confirmada su existencia por la búsqueda, no el año; se citó sin año.
+- Paginación de Semple (Blood 2019;133:1840-53), Tinegate (BJH 2012;159:143-53), Carson (JAMA 2023;330:1892-902): de memoria.
+- Hierro por unidad de hematíes 200-250 mg: cifra habitual de la literatura.
+
+07 Seguridad transfusional y hemovigilancia
+- Pruebas obligatorias en España (NAT para VIH, VHC y VHB en todas las donaciones): práctica general; comprobar el texto normativo vigente (RD 1088/2005 y órdenes posteriores).
+- Riesgo residual de VIH/VHC < 1 por millón en Europa: estimación general sin estudio citado.
+- Cribado de hepatitis E en Reino Unido desde 2017: de memoria.
+- Leucodepleción universal en Reino Unido en 1999 y en España "poco después": fecha española no verificada.
+- Sistema Estatal de Hemovigilancia: año de inicio no citado a propósito. Comités de transfusión obligatorios en España (RD 1088/2005): de memoria.
+- Francia, primer sistema nacional de hemovigilancia en 1994; SHOT desde 1996: de memoria.
+- Reglamento (UE) 2024/1938 (SoHO), aplicable desde 2027: de memoria (agosto de 2027); comprobar.
+- Metcalf RA et al., guía AABB-ICTMG de plaquetas, JAMA 2025: volumen y páginas no verificados (se cita sin ellos).
+- EN: enfoque FAIR de evaluación individual del riesgo en Reino Unido desde 2021; recomendación de consentimiento de SaBTO: de memoria.
+
+08 Enfermedad hemolítica fetal y neonatal
+- RhD negativo ~15 % en europeos y algo más en el País Vasco: orientativo.
+- Sensibilización sin profilaxis ~1/6, con profilaxis posparto ~1-2 % y con prenatal < 0,5 %: cifras clásicas aproximadas.
+- Bhutani 2013: ~370.000 casos de enfermedad Rh en 2010 (373.300 de memoria); comprobar.
+- ~40 % de embarazadas RhD negativas con feto RhD negativo: orientativo (38-40 % en población europea).
+- Umbrales de la BSH 2016 (anti-D > 4 UI/mL derivar, > 15 UI/mL riesgo alto; anti-K cualquier nivel) y título crítico 16-32: de memoria; comprobar.
+- UNITY (Moise KJ et al., NEJM 2024): no verificado por búsqueda (solo se confirmó que AZALEA, fase 3, NCT05912517, está en marcha). Resultado "algo más de la mitad llegó a ≥ 32 semanas sin transfusión intrauterina" de memoria (54 %); volumen y páginas sin citar.
+- PETIT (Zwiers, Am J Obstet Gynecol 2018;219:291.e1-9) y LOTUS (Lindenburg, AJOG 2012;206:141.e1-8): paginación de memoria.
+- Supervivencia > 90 % con transfusión intrauterina en centros de referencia: orientativo.
+- NICE NG140 (2019): no ofrecer anti-D en el aborto farmacológico hasta 10+0 semanas: de memoria; ACOG 2024 sobre < 12 semanas no se citó por no estar verificado.
+- NICE CG98 "actualizada en 2023": de memoria.
+- Protocolo SEGO de isoinmunización: no se pudo comprobar título ni año exactos (se cita como "edición vigente").
+- EN: genotipado RHD fetal "ofrecido en la mayor parte del NHS de Inglaterra" y "en algunas regiones españolas": orientativo.
+
+Revisión 12-12-2026: no realizada; el buscador agotó el cupo (límite compartido de búsquedas) antes de empezar este lote. Sin correcciones; todo lo anterior sigue pendiente.

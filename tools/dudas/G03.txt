@@ -1,0 +1,31 @@
+REVISIÓN 12-12-2026: cupo del buscador agotado (límite global de WebSearch alcanzado) al empezar la revisión; no se pudo comprobar nada de este lote y no se ha corregido nada. Todo lo que sigue queda PENDIENTE.
+Corregido: nada.
+
+G03 - Datos no verificados del todo (revisar)
+
+09 Guías de linfomas
+- Guía ESMO «Lymphomas» 2025 (Ann Oncol 36(11):1263-84) y guía EHA de LBCL (HemaSphere, sept. 2025): confirmadas por búsqueda; no se leyó su contenido detallado (recomendaciones de la tabla atribuidas de forma general).
+- Paginación de HD21 (Lancet 2024;404:341-52), S1826 (NEJM 2024;391:1379-89) y TRIANGLE (Lancet 2024;403:2293-306): de memoria.
+- Fechas de las guías ESMO específicas previas (Hodgkin 2018, folicular 2021, zona marginal 2020) y que sigan vigentes junto a la de 2025.
+- Umbral de masa voluminosa en LBCL (6-10 cm) según Lugano.
+
+10 EBMT
+- Que el EBMT Handbook 2024 sea la 8.ª edición.
+- Edición vigente de los estándares FACT-JACIE (no se cita número).
+- Paginación de ICAHT (Blood 2023;142:865-77) y de BMT CTN 1703 (NEJM 2023;388:2338-48); Hines (IEC-HS) citado sin páginas.
+- Ejemplos de categorías EBMT 2022 (CO en linfoma tras CAR-T; D en autoinmunes; GNR en LPA en RC1 molecular): orientativos.
+- Seguimiento de 15 años de productos génicos: requisito FDA; equivalencia EMA no comprobada en detalle.
+
+11 Transfusión y PBM
+- Guía AABB-ICTMG 2025 de plaquetas (JAMA 2025): confirmada por búsqueda; solo se citan las recomendaciones comprobadas (< 10 × 10^9/L en quimioterapia/alo-TPH; no transfundir en dengue sin hemorragia mayor). Sin volumen ni páginas.
+- TRAIN y HEMOTION citados sin páginas. Resultado PACER resumido de memoria.
+- Reglamento (UE) 2024/1938: aplicable desde 2027 (agosto, de memoria).
+- Documento Sevilla: revisión de 2013 (de memoria). Guía SETS 5.ª ed. 2015.
+- Umbral de fibrinógeno < 2 g/L en hemorragia obstétrica: práctica habitual (BSH/RCOG), no verificado en una guía concreta.
+
+12 Anemia ferropénica y hierro
+- Umbrales OMS 2024 (embarazo 2.º trimestre < 105 g/L) y OMS 2020 (ferritina < 70 µg/L con inflamación en adultos): de memoria.
+- KDIGO: posible actualización de anemia en ERC publicada en 2025-2026; no comprobada (se cita 2012 «con actualización en preparación»).
+- Cifra GBD 2021 (≈ 1.900 millones, 24 %): de memoria.
+- Hipofosfatemia en PHOSPHARE (≈ 75 % frente a < 10 %): aproximada.
+- NICE NG12: anemia ferropénica en ≥ 60 años para vía rápida colorrectal (redacción actual de NG12 no comprobada, pues se ha modificado con el FIT).

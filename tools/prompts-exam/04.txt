@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Hematopedia (parte 4 de 4). Lee primero /home/user/hematopedia/tools/prompt-exam-hem.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/hematopedia/tools/exam/out/lote1/q4.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/la-sangre/04-los-globulos-blancos-y-la-defensa-del-organismo.md  → ref `la-sangre/los-globulos-blancos-y-la-defensa-del-organismo/`  → cat `sangre-sintomas-urgencias`  (Los glóbulos blancos y la defensa del organismo)
+- src/es/sintomas/05-sangrado-tras-una-extraccion-o-una-cirugia.md  → ref `sintomas/sangrado-tras-una-extraccion-o-una-cirugia/`  → cat `sangre-sintomas-urgencias`  (Sangrado tras una extracción o una cirugía)
+- src/es/enfermedades/01-anemia-vision-general.md  → ref `enfermedades/anemia-vision-general/`  → cat `anemias`  (Anemia: visión general)
+- src/es/enfermedades/21-rasgo-talasemico-y-portadores-de-hemoglobinopatias.md  → ref `enfermedades/rasgo-talasemico-y-portadores-de-hemoglobinopatias/`  → cat `anemias`  (Rasgo talasémico y portadores de hemoglobinopatías)
+- src/es/enfermedades/41-linfohistiocitosis-hemofagocitica.md  → ref `enfermedades/linfohistiocitosis-hemofagocitica/`  → cat `citopenias`  (Linfohistiocitosis hemofagocítica)
+- src/es/hemostasia/17-portadoras-de-hemofilia-y-mujeres-con-hemofilia.md  → ref `hemostasia/portadoras-de-hemofilia-y-mujeres-con-hemofilia/`  → cat `hemorragicos`  (Portadoras de hemofilia y mujeres con hemofilia)
+- src/es/hemostasia/37-trombosis-venosa-esplacnica.md  → ref `hemostasia/trombosis-venosa-esplacnica/`  → cat `trombosis`  (Trombosis venosa esplácnica)
+- src/es/hemostasia/57-control-del-sintrom-y-la-warfarina-el-inr.md  → ref `hemostasia/control-del-sintrom-y-la-warfarina-el-inr/`  → cat `trombosis`  (Control del Sintrom y la warfarina: el INR)
+- src/es/oncologia/14-linfoma-b-difuso-de-celulas-grandes.md  → ref `oncologia/linfoma-b-difuso-de-celulas-grandes/`  → cat `linfomas-mieloma`  (Linfoma B difuso de células grandes)
+- src/es/oncologia/34-neoplasias-mieloproliferativas-vision-general.md  → ref `oncologia/neoplasias-mieloproliferativas-vision-general/`  → cat `leucemias`  (Neoplasias mieloproliferativas: visión general)
+- src/es/transfusion-y-trasplante/08-enfermedad-hemolitica-fetal-y-neonatal.md  → ref `transfusion-y-trasplante/enfermedad-hemolitica-fetal-y-neonatal/`  → cat `transfusion-trasplante`  (Enfermedad hemolítica fetal y neonatal)
+- src/es/transfusion-y-trasplante/28-ensayos-clinicos-en-hematologia.md  → ref `transfusion-y-trasplante/ensayos-clinicos-en-hematologia/`  → cat `transfusion-trasplante`  (Ensayos clínicos en hematología)
+- src/es/pruebas/05-velocidad-de-sedimentacion-y-viscosidad.md  → ref `pruebas/velocidad-de-sedimentacion-y-viscosidad/`  → cat `pruebas-tratamientos-farmacos`  (Velocidad de sedimentación y viscosidad)
+- src/es/pruebas/25-citogenetica-y-fish.md  → ref `pruebas/citogenetica-y-fish/`  → cat `pruebas-tratamientos-farmacos`  (Citogenética y FISH)
+- src/es/tratamientos/13-concentrados-de-factores-de-la-coagulacion.md  → ref `tratamientos/concentrados-de-factores-de-la-coagulacion/`  → cat `pruebas-tratamientos-farmacos`  (Concentrados de factores de la coagulación)
+- src/es/farmacos/04-fondaparinux-argatroban-y-bivalirudina.md  → ref `farmacos/fondaparinux-argatroban-y-bivalirudina/`  → cat `pruebas-tratamientos-farmacos`  (Fondaparinux, argatrobán y bivalirudina)
+- src/es/guias/02-guias-de-la-ash.md  → ref `guias/guias-de-la-ash/`  → cat `guias-historia`  (Guías de la ASH (American Society of Hematology))
+- src/es/novedades/09-enfermedad-residual-medible-para-decidir-tratamientos.md  → ref `novedades/enfermedad-residual-medible-para-decidir-tratamientos/`  → cat `guias-historia`  (Enfermedad residual medible para decidir tratamientos)
+- src/es/personajes/03-rudolf-virchow.md  → ref `personajes/rudolf-virchow/`  → cat `guias-historia`  (Rudolf Virchow)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de hemostasia, coagulación, trombosis y anticoagulación, que Alex considera el área principal. De las 50, exactamente 10 deben ser de laboratorio y enfermería (nivel `lab`, con la cat indicada para la ficha): preanalítica y tubos, interpretación del hemograma, frotis y coagulación, control del INR, administración de heparina, cuidados de catéteres, seguridad transfusional, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/hematopedia && python3 tools/examenes/parse.py tools/exam/out/lote1 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

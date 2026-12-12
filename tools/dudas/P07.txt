@@ -1,0 +1,36 @@
+Dudas P07 (redactor P07, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada.
+
+25 Citogenética y FISH / Cytogenetics and FISH
+- Avet-Loiseau H et al. Consenso IMS-IMWG de alto riesgo en mieloma, J Clin Oncol 2025: citado sin volumen/páginas; resumen de criterios (del(17p) >20 %, TP53, t(4;14)/t(14;16)/t(14;20) con 1q+ o del(1p32), del(1p32) bialélica) de memoria; revisar texto original.
+- ISCN: citada la edición 2020; comprobar si debe citarse ISCN 2024.
+- Plazos (FISH 24-72 h, cariotipo 7-21 días), resolución del cariotipo (5-10 Mb), sensibilidad de FISH (1-5 %) y "40-50 % de LMA del adulto con cariotipo normal": cifras orientativas de manual.
+- Apperley JF et al. ELN 2025 LMC, Leukemia 2025;39(8):1797-1813: verificado por búsqueda.
+- Ross FM et al. Haematologica 2012;97:1272-7 y Döhner NEJM 2000: paginación de memoria.
+
+26 Diagnóstico molecular y NGS / Molecular diagnostics and NGS
+- "El Ministerio de Sanidad actualizó en 2024 la cartera común de servicios de genética del SNS" (creo que Orden SND/606/2024): no verificado.
+- Duncavage EJ et al. Blood 2022;140:2228-47: paginación de memoria.
+- Porcentajes: JAK2 V617F >95 % en PV, MYD88 L265P >90 % en Waldenström, KIT D816V >90 % en mastocitosis sistémica del adulto, inversión del intrón 22 en ~la mitad de la hemofilia A grave (la literatura da 40-50 %): cifras de manual.
+- Sensibilidades de técnicas (Sanger 15-20 %, NGS 2-5 % VAF) y plazos: orientativos.
+
+27 Enfermedad residual medible / MRD
+- Ivey 2016 (NCRI AML17): se evitó dar cifras exactas de recaída (recuerdo 82 % vs 30 % a 3 años); no verificado.
+- Berry 2017: "reduce a aproximadamente una cuarta parte el riesgo de eventos" (HR ~0,23-0,28) de memoria.
+- BLAST: 78 % de respuesta ERM completa tras un ciclo, de memoria.
+- Litzow NEJM 2024;391:320-33 (E1910): paginación de memoria.
+- Munshi Blood Adv 2020: se formuló sin HR concretos.
+- EURO-SKI: "alrededor de la mitad sin recaída molecular a los 2 años" (≈50 %) de memoria.
+- ODAC FDA 12-04-2024 (votación unánime a favor de ERM como objetivo de aprobación acelerada en mieloma): de memoria.
+- ELN 2025 LMC: monitorización tras la suspensión (mensual el primer semestre) asumida como en ELN 2020; comprobar el detalle en el documento 2025.
+- Autorización FDA de la plataforma NGS de ERM (clonoSEQ) en mieloma, LLA-B y LLC: de memoria (2018-2020).
+
+28 Electroforesis e inmunofijación / Protein electrophoresis and immunofixation
+- Intervalos de las fracciones (g/L): orientativos, varían por técnica.
+- Sensibilidad del proteinograma (0,5-1 g/L) frente a inmunofijación: orientativa.
+- Stern S et al. BSH Good Practice Paper sobre GMSI, Br J Haematol 2023: citado sin volumen/páginas; confirmar.
+- Dimopoulos MA et al. EHA-EMN guidelines mieloma, Nat Rev Clin Oncol 2025: citado sin volumen/páginas; confirmar.
+- NICE NG12: recomendaciones de mieloma citadas de memoria (60 años, 48 h); comprobar la versión vigente tras la actualización.
+- Murray D et al. Blood Cancer J 2021;11:24 (espectrometría de masas IMWG) y Katzmann Clin Chem 2009: paginación de memoria.
+- Criterios de vigilancia en primaria de la GMSI de bajo riesgo (control a 6 meses y luego anual): práctica habitual, depende del protocolo local.
+
+[Revisión 12-12-2026] Sin comprobar: el buscador web agotó su cupo en la primera búsqueda del revisor (límite compartido de búsquedas por turno alcanzado). No se ha corregido nada; todos los puntos anteriores siguen pendientes.

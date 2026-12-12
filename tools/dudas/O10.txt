@@ -1,0 +1,46 @@
+REVISIÓN 12-12-2026: se comprobó con búsqueda web la referencia DACOTA (Itzykson et al., J Clin Oncol 2023;41:1888-97; 170 pacientes; SLE 12,1 vs 10,3 meses, HR 0,83, p = 0,27): correcta en ES y EN, sin cambios. Después el cupo de búsquedas web se agotó (límite compartido); PubMed y E-utilities no son accesibles desde esta sesión. Revisión detenida según el encargo: el resto queda PENDIENTE. Correcciones: ninguna.
+
+DUDAS O10 (datos no verificados del todo; revisar antes de publicar)
+Búsquedas web realizadas: 2 (luspatercept INDEPENDENCE en mielofibrosis; estado regulatorio del bezuclastinib).
+
+37 Mielofibrosis primaria
+- Incidencia 0,5-1,5/100.000/año, mediana 65-70 años, 10-20 % < 55 años: de memoria (series europeas/SEER).
+- Frecuencias JAK2 50-60 %, CALR 25-30 %, MPL 5-10 %, triple negativa 8-10 %: de memoria (Tefferi 2023).
+- Transformación blástica 10-20 % a 10 años; mortalidad del trasplante 15-25 %: orientativas.
+- Respuesta esplénica COMFORT-I/II "30-40 %": aproximada (COMFORT-I 41,9 %, COMFORT-II 28 %); citas de páginas de COMFORT y JAKARTA de memoria.
+- Momelotinib: autorización de la Comisión Europea en enero de 2024 (Omjjara): de memoria. Pacritinib: FDA 2022, no autorizado en UE: de memoria.
+- Luspatercept INDEPENDENCE: no alcanzó el objetivo principal (BMS, enero 2025): confirmado por búsqueda web (prensa).
+- Pelabresib, navitoclax, navtemadlin, imetelstat, selinexor: tratados como "en investigación"; no se confirmó estado regulatorio a dic. 2026.
+- McLornan DP et al., guía BSH de mielofibrosis 2024: autoría/año de memoria; volumen y páginas no citados.
+- Kröger N et al., Lancet Haematol 2024;11:e62-e74 (EBMT/ELN): páginas de memoria.
+- Tefferi Am J Hematol 2023;98:801-21: páginas de memoria.
+- Registro GEMFIN de mielofibrosis: existencia conocida, sin cifras concretas.
+- Criterios menores OMS/ICC (leucoeritroblastosis en la forma fibrótica, no en la prefibrótica): de memoria.
+
+38 Leucemia mielomonocítica crónica
+- Incidencia 0,3-0,6/100.000/año, mediana 71-75 años, razón H:M 2:1, mediana de supervivencia 2-3 años, transformación 15-30 %: orientativas.
+- Criterio OMS 2022 de clonalidad y displasia obligatorias con monocitos 0,5-1 × 10⁹/L, y requisitos de clonalidad de la ICC: de memoria; redactado de forma resumida.
+- Umbral MO1 > 94 % (Selimoglu-Buet, Blood 2015;125:3618-26): de memoria.
+- Indicación UE de azacitidina en LMMC con 10-29 % de blastos sin enfermedad mieloproliferativa: de memoria.
+- Supervivencia a largo plazo tras trasplante 30-40 % (EBMT): orientativa.
+- Patnaik y Tefferi "CMML: 2024 update", Am J Hematol: año aproximado, sin volumen/páginas.
+- Registro RESMD del GESMD con pacientes con LMMC y CPSS desarrollada con datos españoles (Such 2013): de memoria.
+
+39 Neoplasias mielodisplásicas/mieloproliferativas
+- Nomenclatura OMS 2022 vs ICC 2022 (incluida MD/MP con i(17q) en la ICC y ubicación de la LMMJ): de memoria.
+- LMMJ: 1-2 casos por millón de niños y año; supervivencia con trasplante 50-60 %: orientativas.
+- Pronóstico de la LMC atípica (mediana 1-2 años, transformación 30-40 %): orientativo.
+- Luspatercept: indicación FDA en MDS/MPN-RS-T (de memoria); indicación UE redactada de forma prudente.
+- Patnaik y Tefferi, Am J Hematol 2023;98:681-9 (aCML y MDS/MPN-NOS) y 2021;96:379-94 (MDS-RS y MDS/MPN-RS-T): páginas de memoria.
+- Dao KH et al., J Clin Oncol 2020;38:1006-18 (ruxolitinib en LNC/LMCa): de memoria.
+- Niemeyer y Flotho Blood 2019; Locatelli y Niemeyer Blood 2015: páginas de memoria.
+
+40 Mastocitosis sistémica
+- Prevalencia 10-13/100.000 (estudios daneses/neerlandeses), 85-90 % formas no avanzadas, progresión 1-5 %: orientativas.
+- Criterios ICC 2022: que el criterio mayor baste por sí solo; redactado con prudencia ("puede bastar"); comprobar.
+- Subtipo "mastocitosis de médula ósea" OMS 2022 con triptasa < 125 ng/mL: de memoria.
+- Avapritinib: Comisión Europea, ISM a finales de 2023 y AdvSM tras ≥ 1 tratamiento sistémico: de memoria.
+- Bezuclastinib: NDA aceptada por la FDA para SM no avanzada (PDUFA 30-12-2026) y avanzada (PDUFA 29-06-2027): confirmado por búsqueda web (prensa especializada); no aprobado a 12-12-2026.
+- Midostaurina: respuesta ~60 % (Gotlib NEJM 2016): de memoria.
+- Referencias PIONEER (NEJM Evid 2023), EXPLORER (Nat Med 2021;27:2183-91), PATHFINDER (Nat Med 2022, sin páginas), REMA (Álvarez-Twose JACI 2010;125:1269-78), Lyons Nat Genet 2016, Pardanani Am J Hematol 2023;98:1097-116, Valent HemaSphere 2021: datos bibliográficos de memoria.
+- Recomendaciones de la BSH sobre mastocitosis: mencionadas sin cita concreta.

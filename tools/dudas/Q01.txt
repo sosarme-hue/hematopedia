@@ -1,0 +1,35 @@
+REVISIÓN 12-12-2026: NO REVISADO. El cupo de búsqueda web se agotó antes de empezar este lote; sin correcciones. Todo lo siguiente sigue PENDIENTE.
+
+Lote Q01 - datos no verificados del todo (12-12-2026)
+
+01 ferritina baja sin anemia
+- Cita Iolascon A, et al. HemaSphere 2024;8:e108 (recomendaciones de ferropenia): de memoria, sin comprobar volumen/página.
+- McDonagh TA, et al. ESC 2023 focused update, Eur Heart J 2023;44:3627-39: paginación de memoria.
+- Vaucher 2012 (CMAJ): no se dan cifras del efecto, solo "moderado". Paginación de memoria.
+- Auerbach 2025 JAMA verificado por búsqueda (333(20):1813-23, doi 10.1001/jama.2025.0452).
+
+02 carne o espinacas
+- Absorción hemo 15-35 % y no hemo 2-20 %: rangos clásicos (Hurrell y Egli 2010), no recomprobados.
+- EFSA 2015: PRI 11 mg (hombres/posmenopáusicas) y 16 mg (mujeres fértiles), de memoria.
+- GBD 2021 Anaemia Collaborators, Lancet Haematol 2023;10:e713-34: paginación de memoria.
+- Sutton 2010 (Internet J Criminol) sobre el mito de la coma decimal: de memoria.
+
+03 moratones
+- Umbrales ISTH-BAT (>=4 hombres, >=6 mujeres, >=3 niños) según Elbatarny 2014; paginación de memoria.
+- Baker RI et al. JTH 2024;22:2059-70 (BDUC, ISTH SSC) verificado por búsqueda.
+
+04 ibuprofeno y anticoagulantes
+- EINSTEIN/Davidson 2014: HR de hemorragia mayor ~1,77 con AINE (redondeado a 1,8), de memoria.
+- Lamberts M, Ann Intern Med 2014;161:690-8: título/población (FA) de memoria; el texto habla genéricamente de registros daneses en infarto o FA.
+- Nota AEMPS sobre metamizol y agranulocitosis: año 2018 de memoria; efecto antiplaquetario del metamizol y subida de INR con tramadol formulados con prudencia.
+
+05 alimentos y Sintrom
+- Contenidos de vitamina K por 100 g: rangos aproximados (USDA FoodData Central) no recomprobados alimento a alimento.
+- EFSA 2017 vitamina K (IA 70 µg/día, EFSA J 2017;15:4780): de memoria.
+- IPT de ACOD (Ministerio/AEMPS): umbral de mal control (TRT < 65 %, Rosendaal) citado sin cifra exacta; solo "65-70 %" como buen control.
+- Sconce 2007 Blood 109:2419-23 y Violi 2016 Medicine 95:e2895: de memoria.
+
+06 avión tras trombosis
+- Plazo de 2 semanas de la BTS 2022 tras TVP/EP: tomado de un resumen secundario (CDC Yellow Book); no se pudo leer el texto completo de Thorax 2022;77:329-50.
+- Riesgo absoluto ~1/4.656 vuelos > 4 h (Kuipers 2007) redondeado a "1 por cada 4.500-5.000".
+- ASH 2018 (Schünemann) sobre viajeros: medias o HBPM en alto riesgo; la parte de aspirina se formuló de forma genérica ("no es la opción preferente").

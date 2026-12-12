@@ -1,0 +1,36 @@
+DUDAS S04 (datos no verificados del todo; revisar antes de publicar)
+
+13 Coloración amarilla (ictericia) y orina oscura
+- Umbral de ictericia visible 2,5-3 mg/dL (40-50 µmol/L): cifra clásica de manuales, de memoria.
+- Prevalencia de Gilbert 3-10 % y bilirrubina "rara vez > 4-5 mg/dL": orientativas.
+- Fargo MV et al., Am Fam Physician 2017;95(3):164-8 y Phillips J, Henderson AC, Am Fam Physician 2018;98(6):354-61: referencias de memoria; comprobar paginación.
+- NICE CG98 "actualizada en 2023": de memoria (comprobar fecha de la última actualización).
+- Kemper AR et al., Pediatrics 2022;150(3):e2022058859 (AAP): de memoria, comprobar número de artículo.
+- Luzzatto L et al., Blood 2020;136:1225-40: comprobar paginación.
+
+14 Bazo grande o molestia en el costado izquierdo
+- Tamaño normal del bazo 11-13 cm y umbral de masiva ~20 cm: orientativos (varían según la fuente).
+- Riesgo de rotura esplénica en mononucleosis "1-2 por 1.000" y evitar deporte de contacto 3-4 semanas: cifras habituales de revisiones (Putukian 2008), no comprobadas en la fuente.
+- NICE NG12: recomendación de evaluación inmediata por hepatoesplenomegalia en niños y hemograma muy urgente en adultos, de memoria; no se cita año de última actualización.
+- McKenzie CV et al., Int J Biochem Cell Biol 2018;94:40-3: comprobar volumen/páginas.
+- Tefferi A, Am J Hematol 2023;98:801-21 (mielofibrosis 2023 update): comprobar paginación.
+- COMFORT-I/II: no se dan porcentajes exactos de respuesta esplénica (≈42 % vs 0,7 % y ≈28 % vs 0 % a 48 semanas, de memoria) para evitar error.
+
+15 Hormigueo, entumecimiento y glositis
+- Umbrales NICE NG239 (B12 total < 180 / 180-350 / > 350 ng/L; holoTC < 25 / 25-70 pmol/L): confirmados por búsqueda web (resúmenes secundarios), no en el texto original de NICE.
+- Allen LH 2009: ~6 % de mayores de 60 con déficit y ~20 % marginal: de memoria.
+- Aumento de mielopatía por óxido nitroso en Europa desde finales de la década de 2010: descrito en múltiples series; sin cifra.
+- ADA Standards of Care 2025 (recomendación de medir B12 periódicamente con metformina): se cita sin sección ni páginas.
+- Homocisteína > 15 µmol/L: umbral orientativo habitual.
+
+16 Cara roja y dolor de cabeza por exceso de sangre
+- Tefferi A, Barbui T, Am J Hematol 2023;98(9):1465-87: confirmado por búsqueda web.
+- Incidencia de PV ~1/100.000/año (Titmarsh 2014, cifra combinada 0,84): de memoria.
+- CYTO-PV 2,7 % vs 9,8 %: de memoria (cifra muy citada).
+- Ropeginterferón autorizado por la EMA en 2019: de memoria.
+- Rusfertida: se menciona solo como "investigación avanzada"; no se afirma aprobación.
+- Umbrales de hematocrito para estudiar (> 0,52 hombres / > 0,48 mujeres, BSH) y > 54 % con testosterona (Endocrine Society 2018): de memoria.
+- Gisslinger H et al. Lancet Haematol 2020;7:e196-208 y Vannucchi AM et al. NEJM 2015;372:426-35: comprobar paginación.
+- Criterio de derivación urgente con hematocrito > 60 %: criterio práctico orientativo, no tomado de una guía concreta.
+
+REVISIÓN 12-12-2026: NO REVISADO. Se agotó el cupo de búsquedas web (límite compartido de la sesión) antes de empezar este lote; todos los puntos anteriores siguen sin comprobar.

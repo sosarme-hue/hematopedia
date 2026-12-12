@@ -1,0 +1,31 @@
+REVISIÓN 12-12-2026: cupo del buscador agotado (límite global de WebSearch alcanzado) al empezar la revisión; no se pudo comprobar nada de este lote y no se ha corregido nada. Todo lo que sigue queda PENDIENTE.
+Nota E01 (única búsqueda hecha): resúmenes de la guía AASM 2024 de piernas inquietas indican hierro oral o IV con ferritina ≤ 75 ng/mL o IST < 20 % e IV con ferritina 75-100 ng/mL; falta confirmar en el texto completo (JCSM).
+Corregido: nada.
+
+Lote E01 - datos no verificados del todo (no se hicieron búsquedas salvo una sobre prevalencia en España)
+
+01 Anemia: visión general
+- Prevalencia de anemia en mujeres españolas de 15-49 años "en torno al 13 %" (2019): procede de las estimaciones de la OMS/Global Health Observatory recogidas por terceros (13,4-13,5 %); no consulté el GHO directamente.
+- "En personas mayores, estudios europeos describen 10-20 % en la comunidad": cifra orientativa de memoria, sin una referencia concreta.
+- "La anemia preoperatoria afecta a una de cada tres personas que van a cirugía mayor": dato habitual en la literatura de PBM, sin cita específica.
+- Páginas de Gardner WM et al., Lancet Haematol 2023;10:e713-34 y de Cappellini & Motta, Semin Hematol 2015;52:261-9: de memoria.
+- EN: la fuente NICE CKS citada sin fecha de revisión.
+
+02 Anemia ferropénica
+- "La deficiencia de hierro dietética explica unos dos tercios de los casos de anemia" (GBD 2021): de memoria (≈66 %).
+- Weyand et al. JAMA 2023: 38,6 % ferropenia y 6,3 % anemia ferropénica en mujeres de 12-21 años (NHANES 2003-2020): de memoria.
+- Recomendación de la ECCO sobre hierro IV (Hb < 10 g/dL, enfermedad activa): basada en el consenso de 2015; no comprobé si hay una actualización posterior vigente.
+- EN: "IDA, one of the commonest reasons for referral to gastroenterology in the UK" (BSG cita 5-13 % de derivaciones): de memoria.
+
+03 Ferropenia sin anemia
+- Mei Z et al. Lancet Haematol 2021;8:e572-82 (umbrales fisiológicos ≈ 25 µg/L en mujeres, ≈ 20 µg/L en niños): de memoria.
+- PREFER (Favrat B, PLoS One 2014;9:e94217): referencia de memoria.
+- Guía AASM de síndrome de piernas inquietas (Winkelman JW, J Clin Sleep Med 2025;21:137-52; publicada en línea en 2024): volumen y páginas sin comprobar; umbrales ferritina ≤ 75 (oral) y ≤ 100 o IST < 20 % (IV) de memoria.
+- "Cerca de la mitad de los pacientes con insuficiencia cardiaca tienen ferropenia (criterios ESC)": cifra aproximada habitual.
+- "Cada donación de sangre total retira unos 200-250 mg de hierro": cifra aproximada habitual.
+
+04 Anemia de la inflamación
+- "Más del 30 % de los pacientes oncológicos tienen anemia al diagnóstico": aproximación (estudio ECAS), sin cita.
+- Guía ESMO de anemia en cáncer citada en su edición de 2018; no comprobé si hay una actualización posterior.
+- Disponibilidad de los inhibidores de HIF-PH por país (roxadustat en la UE; daprodustat y vadadustat según el país): no verificada para España.
+- Umbral de la OMS (2020) de ferritina < 70 µg/L con inflamación en adultos: de memoria.

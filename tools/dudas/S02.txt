@@ -1,0 +1,33 @@
+DUDAS S02 (datos no verificados del todo; revisar antes de publicar)
+
+05 Sangrado tras una extracción o una cirugía
+- Prevalencia de Von Willebrand ~1 % en cribados y ~1/1.000 sintomática: cifras clásicas citadas en las guías ASH-ISTH-NHF-WFH 2021; de memoria.
+- Puntos de corte ISTH-BAT (≥4 hombres, ≥6 mujeres, ≥3 niños; Elbatarny, Haemophilia 2014;20:831-5): de memoria; comprobar paginación.
+- SDCEP «Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs», 2.ª ed. 2022: año de la 2.ª edición de memoria.
+- Vivas D et al., Rev Esp Cardiol 2018;71:553-64: paginación de memoria.
+- Engelen ET et al., Cochrane 2018: citado sin número CD ni DOI (no verificado).
+- Kietaibl S et al., Eur J Anaesthesiol 2023;40:226-304 y Chee YL et al., BJH 2008;140:496-504: paginación de memoria.
+- No se citó el documento ISTH-SSC de 2024 sobre BDUC (Baker RI et al., JTH) por no poder confirmar la referencia exacta.
+- Intervalos de referencia de la tabla: orientativos y genéricos.
+
+06 Pierna hinchada y dolorosa
+- Incidencia de ETV 1-2/1.000/año y proporción de TVP confirmada entre sospechas (10-25 %): orientativas, de memoria.
+- NICE NG158 actualizada en agosto de 2023 (incluye dímero D ajustado a la edad como opción): de memoria.
+- Mazzolai L et al., Eur J Prev Cardiol 2022;29:1248-63: paginación de memoria.
+- ESVS: búsqueda web sin encontrar una edición posterior a 2021 de la guía de trombosis venosa; se cita la de 2021.
+- van Es N et al., Blood 2014;124:1968-75 (metaanálisis ACOD vs AVK): paginación de memoria.
+
+07 Falta de aire y dolor torácico de origen hematológico
+- Guía AHA/ACC 2026 de embolia pulmonar (Circulation 2026;153(12):e977-e1051): confirmada por búsqueda web; primer autor no verificado (se cita por sociedades). Búsqueda sin hallar guía ESC de EP posterior a 2019.
+- Incidencia de EP ~1/1.000/año: orientativa.
+- SHOT Annual Report 2023 (publicado en 2024): TACO entre las primeras causas de muerte/daño grave; formulado de forma general.
+- Lyon AR et al., cardio-oncología ESC 2022 (Eur Heart J 2022;43:4229-361), Humbert M et al. 2022 (43:3618-731), Liem RI 2019 (Blood Adv 3:3867-97), Howard J 2015 (BJH 169:492-505), Kline JA 2008 (JTH 6:772-80): paginación de memoria.
+- Metahemoglobina normal < 1-2 %: orientativo.
+
+08 Ganglios inflamados
+- Fijten y Blijham 1988 (1,1 % global; 0,4 % < 40 años; 4 % ≥ 40 años): cifras de memoria.
+- Cifras de linfoma en España: no se dieron números; se cita SEOM/REDECAN «Las cifras del cáncer en España 2025» sin verificar la edición exacta.
+- NICE NG12 (hemograma muy urgente en 48 h en niños con adenopatías inexplicadas; circuito de sospecha de cáncer en adultos): de memoria; NG12 ha tenido actualizaciones recientes no revisadas.
+- Ahuja y Ying, AJR 2005;184:1691-9 y Eichenauer ESMO 2018 (Ann Oncol 29 Suppl 4:iv19-29): paginación de memoria.
+
+--- Revisión 12-12-2026: cupo de búsqueda web agotado (límite compartido) al empezar; PubMed no accesible desde la sesión. Sin correcciones; todo lo anterior sigue pendiente de comprobar.

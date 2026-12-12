@@ -1,0 +1,34 @@
+R04 - Datos no verificados o verificados solo parcialmente (12-12-2026)
+
+13 Concentrados de factores de la coagulación
+- Vida media de efanesoctocog alfa "unas 40 horas" y TAS media 0,71 en XTEND-1: de memoria (NEJM 2023;388:310-8), no recomprobado.
+- Recuperación orientativa (1 UI/kg FVIII ≈ 2 UI/dL; FIX ≈ 1 UI/dL): dato de manual, varía según producto.
+- Incidencia de inhibidores 25-35 % (HA grave, PUP) y 3-5 % (HB): según WFH 2020, de memoria.
+- SIPPET 26,8 % vs 44,5 %: de memoria.
+- URL del Annual Global Survey de la WFH y de la EPAR de Altuvoct no comprobadas (EPAR Altuvoct 2024).
+- Infected Blood Inquiry (informe final 2024) solo en la versión inglesa.
+
+14 Profilaxis en la hemofilia
+- Cifras de Joint Outcome Study (93 % vs 55 %; 65 niños), SPINART (84 pacientes; TAS 0 vs ~27) y ESPRIT (paginación 9:700-10): de memoria.
+- Recomendación WFH 2020 de valles 3-5 % o superiores: de memoria.
+- Financiación de emicizumab en España (HA con inhibidores y HA grave sin inhibidores): no verificada en BIFIMED; su financiación en HA moderada no consta.
+- Encargo de emicizumab por NHS England (versión inglesa): no verificado.
+
+15 Tratamientos no sustitutivos
+- Verificado por búsqueda: concizumab (Alhemo) autorizado en la UE para HA/HB con inhibidores y HA grave/HB moderada-grave sin inhibidores (≥12 años); fitusirán autorizado por la FDA (marzo de 2025) con advertencia de trombosis y vesícula.
+- NO verificado: situación de fitusirán en la UE/España; Mim8 (denecimig): solicitud a la FDA en 2025 y posible opinión positiva del CHMP en 2026 (fuente secundaria única), por eso se dice solo "en evaluación regulatoria en 2025-2026".
+- Marstacimab (Hympavzi): indicación UE (HA y HB graves sin inhibidores) y resultados de BASIS (>90 % frente a demanda) de memoria; sin cita del artículo del BASIS (no seguro de revista y año).
+- Equivalencia de emicizumab a un FVIII del 10-20 %: estimación orientativa de la literatura, no dato de ficha técnica.
+- Fechas de autorización UE de emicizumab (2018 inhibidores, 2019 grave sin inhibidores, después moderada): de memoria.
+- Paginación de HAVEN 4 (Lancet Haematol 2019;6:e295-305) y HAVEN 6 (Lancet Haematol 2023;10:e168-77): de memoria.
+- Objetivo de antitrombina 15-35 % con fitusirán: de memoria.
+
+16 Terapia génica
+- Verificado por búsqueda: Pfizer abandonó Beqvez/Durveqtix (febrero de 2025); BioMarin intentó vender Roctavian (octubre de 2025) y después anunció su retirada (no confirmado si ya se ha completado).
+- Cifras de HOPE-B (FIX 37-39 %, -64 % TAS, 52/54 sin profilaxis), GENEr8-1 (~42 UI/dL al año; -84 %) y 2 años (~23 UI/dL), BENEGENE-2 (45 participantes, -71 %): de memoria.
+- BENEGENE-2 citado sin volumen ni páginas (no seguro).
+- Cita de Miesbach et al. Haemophilia 2021;27:967-73 (EAHAD/EHC hub-and-spoke): paginación de memoria.
+- Financiación en España de Hemgenix y decisión de NICE en el Reino Unido: no verificadas; se formulan de forma genérica.
+- URL del WFH Gene Therapy Registry no comprobada.
+
+Revisión 12-12-2026: no se pudo revisar este lote; el cupo del buscador de la sesión estaba agotado. Todo lo anterior sigue SIN COMPROBAR.

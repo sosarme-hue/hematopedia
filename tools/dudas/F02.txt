@@ -1,0 +1,49 @@
+Lote F02 — datos no verificados del todo (revisar antes de publicar)
+
+05 Antiagregantes plaquetarios
+- Plazos de retirada preoperatoria (clopidogrel 5 d, prasugrel 7 d, ticagrelor 3-5 d): de memoria (ESC 2023/2024); orientativos.
+- Prevalencia de variantes de pérdida de función de CYP2C19 en europeos ("una de cada cuatro o cinco"): aproximada.
+- Disnea con ticagrelor "una de cada siete" en PLATO: aproximado (≈14 %).
+- ISIS-2 "en torno a una cuarta parte menos de mortalidad vascular" y CURE "unos 20 %": de memoria.
+- Duración de DAPT tras stent electivo de 6 meses según ESC 2024 CCS: de memoria.
+- Triflusal: afirmación de eficacia similar a aspirina con menos hemorragias, formulada de forma genérica (ensayos TACIP/TAPIRSS no citados).
+- Vorapaxar: no se ha comprobado su situación de comercialización en la UE/España (se dice "uso muy restringido").
+- Páginas de las referencias (ESC 2023 ACS 44:3720-826; ESC 2024 CCS 45:3415-537; ESC 2021 prevención 42:3227-337; USPSTF JAMA 2022;327:1577-84; ADAPTABLE 384:1981-90; HOST-EXAM 397:2487-96; PATCH 387:2605-13; ASPRE 377:613-22; ISAR-REACT 5 381:1524-34; POINT 379:215-25): de memoria.
+- Versión inglesa: afirmación de que NICE prefiere clopidogrel en monoterapia tras ictus isquémico (NICE NG128/TA210), de memoria; triflusal no disponible en el Reino Unido, no comprobado.
+
+06 Antídotos
+- Andexanet: retirada de EE. UU. (22 dic 2025) y renovación condicional EMA (2025) confirmadas por búsqueda; no hay información de 2026 sobre la UE. Comprobar estado en EMA/España.
+- NICE TA697 (2021, andexanet solo en hemorragia digestiva con apixabán/rivaroxabán): de memoria. Existencia de declaración de posición de la BSH sobre andexanet: vista en resultados de búsqueda, sin leer el contenido.
+- Afinidad de idarucizumab ~350 veces la de la trombina; mediana de hemostasia ~2,5 h en RE-VERSE AD: de memoria.
+- ANNEXA-4: caída anti-Xa ~90 %, hemostasia buena/excelente ~80 %, trombosis 10 % a 30 días: de memoria; "análisis final en 2023" (Milling, Circulation 2023) no citado como referencia.
+- ANNEXA-I: 67 % vs 53 %; trombosis 10,3 % vs 5,6 %: de memoria (bastante seguro).
+- Sarode 2013: corrección rápida del INR 62 % vs 10 %: de memoria.
+- Riesgo trombótico del CCP 1-2 %: orientativo.
+- Protamina: ~1 mg/100 UI de HNF y neutralización ~60 % del anti-Xa de HBPM: orientativos.
+- Referencia ESO 2019 (Christensen, Eur Stroke J 2019;4:294-306): páginas de memoria. ACC 2020 (JACC 76:594-622) y AHA/ASA 2022 (Stroke 53:e282-e361): páginas de memoria.
+- Versión inglesa: forma de contacto con el National Poisons Information Service (vía profesionales) simplificada.
+
+07 Ácido tranexámico
+- WOMAN-2 (Lancet 2024): volumen y páginas no puestos por no estar seguro.
+- PATCH-Trauma (NEJM 2023;389:127-36): páginas de memoria; resultado de mortalidad a 28 días como secundario, de memoria.
+- POISE-3: 9,1 % vs 11,7 %: de memoria (bastante seguro).
+- HALT-IT: TEV 0,8 % vs 0,4 %: de memoria.
+- Reducción de pérdida menstrual "en torno a un tercio o algo más": aproximada.
+- Biodisponibilidad oral (un tercio-la mitad) y vida media (~2 h): orientativas.
+- Guía WHO PPH 2017 (URL de la publicación 9789241550154): no comprobada.
+- Versión inglesa: venta sin receta en farmacias del Reino Unido para menstruación abundante "bajo condiciones específicas": de memoria. NICE NG39 recomendando TXA en trauma: de memoria.
+
+08 Emicizumab y nuevos fármacos
+- Denecimig (Mim8): no autorizado; revisión FDA ampliada en oct 2026 (búsqueda). Sin datos de la EMA.
+- Fitusirán: aprobación FDA marzo 2025 de memoria; situación en la UE no comprobada (no se afirma).
+- Concizumab: autorización FDA/UE "desde finales de 2024, con indicaciones que varían por país": la indicación exacta en la UE (A y/o B, con o sin inhibidores) no comprobada.
+- Marstacimab: FDA/EMA finales de 2024 para A o B sin inhibidores, de memoria; BASIS "en torno a un 90 %" aproximado; publicación de BASIS no citada.
+- HAVEN 6 (2023) y HAVEN 7 (2024-2025): años aproximados.
+- Actividad equivalente del emicizumab 10-15 % de FVIII: estimación orientativa.
+- Efanesoctocog alfa autorizado en la UE en 2024 (Altuvoct): de memoria.
+- Retirada comercial en 2025 de una terapia génica de hemofilia B (fidanacogene elaparvovec, Pfizer): de memoria; no se nombra.
+- Ref. ISTH 2024 (Rezende, JTH 2024;22:2629-52): páginas de memoria. explorer7 (389:783-94), ATLAS-INH (401:1427-37), ATLAS-A/B (Lancet Haematol 10:e322-32): páginas de memoria.
+- Financiación en España de emicizumab: se dice solo "autorizado y usado en unidades de hemofilia"; no se afirma financiación de los fármacos de reequilibrio. Versión inglesa: "commissioned by NHS England" para emicizumab, de memoria.
+- Cifra de personas con hemofilia en España: no se da (no verificada).
+
+Revisión 12-12-2026: se agotó el cupo del buscador (límite de la sesión) tras 1 búsqueda; revisión NO realizada, todo lo anterior sigue pendiente. Corregido: nada.

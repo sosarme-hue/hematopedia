@@ -1,0 +1,37 @@
+SIN REVISAR (12-12-2026): el cupo de búsqueda web se agotó antes de empezar este lote y PubMed/NCBI no es accesible desde la sesión; no se ha hecho ninguna corrección. Siguen pendientes todos los puntos de abajo.
+
+DUDAS O04 (datos no verificados del todo; revisar antes de publicar)
+
+General (las cuatro fichas)
+- SEOM/REDECAN 2025: 10.383 LNH y 1.732 LH (y 2024: 10.706 LNH, 1.673 LH) confirmados por búsqueda web en nota de prensa; no localicé el PDF del informe 2025 ni su URL exacta (se cita seom.org genérico).
+- Globocan 2022 (LH ~83.000 casos y ~23.000 muertes; LNH ~553.000 y ~250.000 muertes): de memoria.
+- Cifras españolas de LBDCG (3.000-3.500), LF (~2.000) y LCM (500-700): deducidas aplicando proporciones habituales al total de LNH; no son datos de registro.
+- Cifras del Reino Unido (LH ~2.000/año, CRUK; frecuencias relativas HMRN): de memoria y formuladas de forma vaga.
+- Paginación de Alaggio (Leukemia 2022;36:1720-48), Campo (Blood 2022;140:1229-53) y Cheson (JCO 2014;32:3059-68): de memoria (referencias muy citadas).
+
+13 Linfoma de Hodgkin
+- ECHELON-1 SG a 6 años 93,9 % vs 89,4 %; HD21 SLP a 4 años 94,3 % vs 90,9 %; S1826 SLP a 2 años 92 % vs 83 %: de memoria. Paginación de HD21 (Lancet 2024;404:341-52) y S1826 (NEJM 2024;391:1379-89): de memoria.
+- Guía ESMO de LH: Eichenauer, Ann Oncol 2018;29(suppl 4):iv19-29; no comprobé si existe una actualización ESMO posterior.
+- Porcentajes de subtipos, VEB 30-40 %, recaída 10 % / 15-25 %, supervivencia relativa >85 % (>90 % en <45 años): orientativos.
+- Cribado de mama tras radioterapia torácica antes de los 36 años (RM/mamografía desde ~8 años tras RT o 25-30 años): de memoria; comprobar redacción vigente de BSH/NHS y COG.
+- EuroNet-PHL (omisión de RT con PET negativa): mencionado sin cita concreta.
+
+14 Linfoma B difuso de células grandes
+- No encontré una guía ESMO de LBDCG posterior a 2015 (Tilly, Ann Oncol 2015;26 suppl 5:v116-25): comprobar si hay actualización.
+- POLARIX 76,7 % vs 70,2 %; ZUMA-7 SLE a 2 años 41 % vs 16 %; respuestas completas ~39 % con glofitamab y epcoritamab: de memoria.
+- STARGLO (Abramson, Lancet 2024): citado sin volumen ni páginas.
+- Tabla de supervivencia por IPI en la era del rituximab: orientativa.
+- Proporciones de doble expresor (20-30 %) y reordenamiento MYC/BCL2 (5-10 %): orientativas.
+
+15 Linfoma folicular
+- GALLIUM 80,0 % vs 73,3 %; PRIMA a 10 años 51 % vs 35 %; AUGMENT 39,4 vs 14,1 meses; mosunetuzumab RC ~60 %; ZUMA-5 RC ~80 % en LF: de memoria.
+- Paginación de McNamara (BJH 2020;191:363-81), Dreyling ESMO FL (Ann Oncol 2021;32:298-308) y Bachy (JCO 2019;37:2815-24): de memoria.
+- Situación regulatoria de zanubrutinib + obinutuzumab (UE) y tazemetostat (solo EE. UU.): no verificada; formulado de forma genérica.
+- Riesgo de transformación 2-3 %/año y supervivencia mediana >15-20 años: orientativos.
+
+16 Linfoma de células del manto
+- Acalabrutinib + BR (ECHO): aprobación FDA 16-1-2025 y Comisión Europea mayo de 2025, y SLP 66,4 vs 49,6 meses, confirmados por búsqueda web. Guía EHA-EU MCL 2025 (HemaSphere 9(10)) confirmada; autores no comprobados.
+- TRIANGLE (SLF a 3 años 88 % vs 72 %), SHINE (80,6 vs 52,9 meses), ZUMA-2 (93 % / 67 %): de memoria.
+- Estudio nórdico MCL2 con mediana de supervivencia >12 años (Eskelund, BJH 2016;175:410-8): de memoria; comprobar cifra y paginación.
+- LYM-3002 (Robak, NEJM 2015;372:944-53) y Kluin-Nelemans (NEJM 2012;367:520-31): paginación de memoria.
+- Frecuencia de forma leucémica no ganglionar (10-20 %), alteraciones de TP53 (10-20 %), variantes blastoide/pleomórfica (10-15 %): orientativas.

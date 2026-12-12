@@ -1,0 +1,29 @@
+REVISIÓN 12-12-2026: el cupo de búsqueda web se agotó tras 1 búsqueda (solo se comprobó la guía AABB/ICTMG 2025). Corregido: nada en las fichas (la cita y el umbral eran correctos). El resto sigue PENDIENTE.
+
+Lote B02 — datos no verificados con búsqueda (12-12-2026)
+
+05 Las plaquetas / Platelets
+- Frecuencia de pseudotrombocitopenia por EDTA («1-2 por 1.000 análisis»): cifra de memoria, rango publicado variable (0,03-0,3 %).
+- «Más del 80 % de las trombocitosis son reactivas»: cifra habitual en revisiones, no comprobada en fuente concreta.
+- Producción diaria «del orden de 10^11 plaquetas» y VPM 7-12 fL: valores orientativos de libro de texto.
+- Guía AABB/ICTMG 2025 (Metcalf, JAMA, mayo 2025): COMPROBADO en la revisión del 12-12-2026 (AABB/ARUP) que recomienda transfusión profiláctica con < 10 × 10⁹/L en trombocitopenia hipoproliferativa sin sangrado (y 20 × 10⁹/L para punción lumbar). Volumen y páginas siguen sin comprobar (citada sin ellos).
+- Williams Hematology 10.ª ed., año 2021: no comprobado.
+
+06 El plasma y las proteínas de la sangre / Plasma and blood proteins
+- Callum J et al., guía ICTMG de albúmina, Chest 2024: citada sin páginas; no verificada.
+- Rajkumar SV, «Multiple myeloma: 2024 update», Am J Hematol 2024: citada sin páginas; no verificada.
+- Hoffbrand's Postgraduate Haematology 8.ª ed.: año de edición no comprobado (citada sin año).
+- EN: frase sobre NHS Blood and Transplant y el levantamiento de la prohibición de fraccionar plasma británico (vCJD): de memoria (levantada hacia 2021), no verificada.
+- Síntesis hepática de albúmina 10-15 g/día y presión oncótica ~25 mmHg: valores de libro de texto.
+
+07 Cómo se detiene una hemorragia / How bleeding stops
+- Elbatarny et al., Haemophilia 2014 (puntos de corte ISTH-BAT): citado sin páginas.
+- Baker RI, O'Donnell JS, Blood 2021 (BDUC): citado sin páginas.
+- Kietaibl S et al., Eur J Anaesthesiol 2023;40:226-304: páginas de memoria.
+- «Trastorno hemorrágico presente en una proporción no despreciable de mujeres con reglas abundantes»: formulado sin cifra a propósito.
+
+08 La cascada de la coagulación y la fibrinólisis / The coagulation cascade and fibrinolysis
+- Vidas medias de los factores: valores orientativos de libro de texto/WFH; difieren algo entre fuentes.
+- Piccini JP et al. (OCEANIC-AF) y Ruff CT et al. (AZALEA-TIMI 71), NEJM 2025: volumen 392 de memoria, páginas omitidas.
+- «Ninguno de los anti-factor XI está autorizado en España/Reino Unido a fecha de la revisión»: no comprobado en CIMA/MHRA a diciembre de 2026; no se mencionan resultados de OCEANIC-STROKE ni LIBREXIA por no poder verificarlos.
+- Van Gelder IC et al., ESC FA 2024, Eur Heart J 2024;45:3314-414 y Middeldorp S et al., ASH 2023 trombofilia, Blood Adv 2023;7:7101-38: páginas de memoria.

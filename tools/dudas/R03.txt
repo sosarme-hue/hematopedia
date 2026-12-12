@@ -1,0 +1,37 @@
+Dudas R03 (redactor R03, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada.
+
+09 Aféresis terapéutica y recambio plasmático / Therapeutic apheresis and plasma exchange
+- Categorías ASFA 2023 de la tabla: recordadas, no releídas una a una en el número especial (J Clin Apher 2023;38:77-278). En especial: anti-MBG ("I en la mayoría de presentaciones"), hiperleucocitosis ("II-III"), TIH (III), SHU-STEC (III), rechazo humoral renal (I). Revisar contra la edición original.
+- Frecuencia global de efectos adversos: formulada de forma cualitativa ("minoría", "graves poco frecuentes") sin cifra; registros WAA no consultados.
+- Caída del fibrinógeno "a la mitad" tras una sesión con albúmina y recuperación en 48-72 h: cifra de manual.
+- Cochrane Guillain-Barré: Chevret S, Hughes RAC, Annane D, 2017; CD001798 (número de fascículo de memoria).
+- Zheng XL et al. ISTH TTP treatment guideline, JTH 2020;18:2496-502: paginación de memoria.
+- "Grupo Español de Aféresis": nombre y adscripción (SEHH/SETS) no comprobados.
+- NICE/BSH y servicios de NHSBT en la versión inglesa: descritos de forma general.
+
+10 Transfusión de componentes sanguíneos / Blood component transfusion
+- AABB-ICTMG 2025 (Metcalf RA et al., JAMA 2025): umbrales <10, <25 (neonatos), <20 (punción lumbar) y "no transfundir en dengue" confirmados por búsqueda; sin volumen/páginas. Los umbrales de cirugía mayor (<50) y neurocirugía (<100) proceden de BSH 2017, no necesariamente de la guía de 2025.
+- Cochrane Carson 2021: "48 ensayos, >21.000 participantes, reducción ~40 % de transfundidos": de memoria.
+- Caducidades (35-42 días hematíes; 5-7 días plaquetas; 36 meses plasma a ≤ -25 °C) y aumento esperado por unidad: orientativos de manual/normativa europea.
+- Riesgo residual viral "<1 por millón": formulación general, sin cifra española concreta.
+- Leucorreducción universal en España: afirmada sin año de implantación.
+- Real Decreto 1088/2005: correcto según memoria; no releído.
+
+11 Anticoagulación: cómo se elige / Anticoagulation: choosing a treatment
+- Criterios del IPT de la AEMPS (TRT <65 % método directo o <60 % Rosendaal, últimos 6 meses): de memoria; comprobar versión vigente y fecha del IPT.
+- PROACT Xa (apixabán en válvula On-X aórtica, 2023): citado sin referencia bibliográfica (NEJM Evid 2023?).
+- ESC 2024: recomendación para bioprótesis ("ACOD tras los 3 primeros meses") simplificada.
+- FRAIL-AF: Circulation 2024;149:279-89 (paginación de memoria).
+- AZALEA-TIMI 71 y OCEANIC-AF citados sin referencia; programa LIBREXIA (milvexián) sin resultados citados a propósito: comprobar si hay resultados publicados en 2026.
+- NICE NG196 (2021): posible actualización posterior no comprobada.
+
+12 Reversión de la anticoagulación / Reversing anticoagulation
+- Retirada de andexanet en EE. UU. (diciembre de 2025) confirmada por búsqueda; estado en la UE (autorización condicional o plena) no comprobado.
+- NICE TA697 (2021): recomendación solo para hemorragia digestiva y no intracraneal: de memoria.
+- Protamina frente a HBPM "~60 % de la actividad anti-Xa": cifra habitual de manual.
+- Vidas medias orientativas (acenocumarol 8-11 h, warfarina 36-42 h, fondaparinux 17-21 h): de ficha técnica, de memoria.
+- Reinicio de la anticoagulación tras hemorragia digestiva "en 1-2 semanas": formulación general de guías (ACC 2020), sin estudio concreto citado.
+- Ensayos recientes sobre reinicio tras hemorragia intracraneal (PRESTIGE-AF, ENRICH-AF, A3ICH…) mencionados solo de forma genérica, sin nombres ni resultados.
+
+ESTADO DE LA REVISIÓN (12-12-2026): NO revisado. Se agotó el cupo del buscador web (límite compartido de la sesión) antes de empezar este lote; todos los puntos de arriba siguen pendientes.
+Corregido: nada.

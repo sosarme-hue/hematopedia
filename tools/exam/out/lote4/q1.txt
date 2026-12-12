@@ -1,0 +1,699 @@
+@sangre-sintomas-urgencias|est|la-sangre/la-sangre-a-lo-largo-de-la-vida-del-recien-nacido-a-la-vejez/|mínimo hacia las 8-12 semanas
+Q: Lactante de 9 semanas nacido a término, asintomático y con buen desarrollo, tiene una hemoglobina de 10 g/dL en un análisis. ¿Cuál es la interpretación más adecuada?
+= Anemia fisiológica del lactante, que alcanza su mínimo hacia las 8-12 semanas y se corrige sola
+- Anemia ferropénica por agotamiento de los depósitos que exige hierro oral inmediato
+- Anemia hemolítica por incompatibilidad Rh que requiere estudio urgente en el hospital
+- Insuficiencia medular congénita que obliga a un aspirado de médula ósea
+X: Tras el nacimiento la eritropoyetina cae y la hemoglobina baja hasta un mínimo hacia las 8-12 semanas (unos 9-11 g/dL a término), sin síntomas y con corrección espontánea. La ferropenia es típica de los 6-24 meses, no de las 9 semanas.
+q: A 9-week-old infant born at term, asymptomatic and developing well, has a haemoglobin of 10 g/dL on a blood test. What is the most appropriate interpretation?
+= Physiological anaemia of infancy, which reaches its nadir at around 8-12 weeks and resolves on its own
+- Iron deficiency anaemia due to depleted stores, requiring immediate oral iron
+- Haemolytic anaemia due to Rh incompatibility, requiring urgent hospital assessment
+- Congenital bone marrow failure requiring a bone marrow aspirate
+x: After birth erythropoietin falls and haemoglobin drops to a nadir at around 8-12 weeks (about 9-11 g/dL at term), without symptoms and with spontaneous recovery. Iron deficiency is typical of 6-24 months, not of 9 weeks.
+
+@sangre-sintomas-urgencias|est|la-sangre/la-sangre-a-lo-largo-de-la-vida-del-recien-nacido-a-la-vejez/|fórmula invertida
+Q: Niño de 3 años sano, sin fiebre, adenopatías ni visceromegalias, con un hemograma normal salvo 7 × 10⁹/L linfocitos, que superan a los neutrófilos. ¿Qué indica este hallazgo?
+= Es la fórmula «invertida» propia de la infancia y no sugiere leucemia
+- Es una linfocitosis clonal que obliga a una citometría de flujo urgente
+- Indica una neutropenia grave que requiere aislamiento y antibióticos
+- Sugiere una leucemia linfoblástica aguda y exige derivación el mismo día
+X: Desde la primera semana hasta los 4-6 años los linfocitos superan a los neutrófilos, y un lactante o niño pequeño puede tener 6-9 × 10⁹/L linfocitos sin enfermedad. Alarmaría la combinación con citopenias, adenopatías, hepatoesplenomegalia, dolor óseo o blastos.
+q: A healthy 3-year-old boy, with no fever, lymphadenopathy or organomegaly, has a normal full blood count except for 7 × 10⁹/L lymphocytes, which outnumber the neutrophils. What does this finding indicate?
+= It is the "inverted" differential typical of childhood and does not suggest leukaemia
+- It is a clonal lymphocytosis requiring urgent flow cytometry
+- It indicates severe neutropenia requiring isolation and antibiotics
+- It suggests acute lymphoblastic leukaemia and requires same-day referral
+x: From the first week of life until 4-6 years lymphocytes outnumber neutrophils, and an infant or young child may have 6-9 × 10⁹/L lymphocytes without disease. Concern would arise if combined with cytopenias, lymphadenopathy, hepatosplenomegaly, bone pain or blasts.
+
+@sangre-sintomas-urgencias|lab|la-sangre/la-sangre-a-lo-largo-de-la-vida-del-recien-nacido-a-la-vejez/|intervalos pediátricos
+Q: En el laboratorio se recibe la coagulación de un recién nacido sano con un TTPa más largo que el intervalo de referencia del adulto. ¿Cómo debe valorarse?
+= Con intervalos pediátricos, preferiblemente del propio laboratorio y del reactivo que usa
+- Como un déficit de factor VIII que obliga a descartar una hemofilia A grave
+- Como una muestra mal extraída que debe rechazarse siempre y repetirse
+- Con los intervalos del adulto, porque la coagulación es igual desde el nacimiento
+X: Al nacer, los factores dependientes de la vitamina K y los de contacto están en torno al 50 % del adulto, por lo que el TTPa es fisiológicamente más largo y se interpreta con intervalos pediátricos. El factor VIII, en cambio, ya tiene niveles adultos al nacer.
+q: The laboratory receives a coagulation screen from a healthy newborn with an APTT longer than the adult reference range. How should it be assessed?
+= Using paediatric reference ranges, ideally from the laboratory itself and for the reagent it uses
+- As factor VIII deficiency requiring severe haemophilia A to be ruled out
+- As a poorly collected sample that must always be rejected and repeated
+- Using adult reference ranges, because coagulation is the same from birth
+x: At birth the vitamin K-dependent and contact factors are around 50% of adult values, so the APTT is physiologically longer and is interpreted with paediatric ranges. Factor VIII, by contrast, is already at adult levels at birth.
+
+@sangre-sintomas-urgencias|est|sintomas/bazo-grande-o-molestia-en-el-costado-izquierdo/|evitar deportes de contacto y esfuerzos intensos
+Q: Estudiante de 19 años con mononucleosis infecciosa confirmada hace una semana, jugador de rugby, pregunta cuándo puede volver a entrenar. ¿Qué se le aconseja?
+= Evitar deportes de contacto y esfuerzos intensos al menos 3-4 semanas desde el inicio
+- Volver a entrenar en cuanto desaparezca la fiebre, sin otras restricciones
+- Evitar solo el alcohol, ya que el ejercicio no influye en el bazo
+- Pedir una esplenectomía preventiva antes de reanudar el deporte de contacto
+X: En la mononucleosis la rotura espontánea del bazo es rara, pero por eso se aconseja evitar deportes de contacto y esfuerzos intensos al menos 3-4 semanas, y más si el bazo sigue grande. Que ceda la fiebre no significa que el bazo haya vuelto a su tamaño.
+q: A 19-year-old student with infectious mononucleosis confirmed a week ago, who plays rugby, asks when he can return to training. What is he advised?
+= To avoid contact sports and strenuous exertion for at least 3-4 weeks from onset
+- To return to training as soon as the fever settles, with no other restrictions
+- To avoid only alcohol, since exercise has no effect on the spleen
+- To request a preventive splenectomy before resuming contact sport
+x: In mononucleosis spontaneous splenic rupture is rare, which is precisely why contact sports and strenuous exertion are avoided for at least 3-4 weeks, longer if the spleen is still enlarged. Resolution of the fever does not mean the spleen has returned to normal size.
+
+@sangre-sintomas-urgencias|est|sintomas/bazo-grande-o-molestia-en-el-costado-izquierdo/|esplenomegalia masiva en una persona de España
+Q: Ante una esplenomegalia masiva en una persona que vive en España y no ha viajado recientemente, ¿en qué hay que pensar primero?
+= En una neoplasia hematológica o en una leishmaniasis visceral
+- En una mononucleosis infecciosa o en otra infección vírica aguda
+- En una contractura muscular o en un colon irritable del lado izquierdo
+- En un déficit de hierro con bazo reactivo por eritropoyesis aumentada
+X: La esplenomegalia masiva reduce las posibilidades a unas pocas (mielofibrosis, leucemia mieloide crónica, leishmaniasis, talasemia mayor, Gaucher, tricoleucemia, linfomas esplénicos); sin viajes, primero neoplasia hematológica o leishmaniasis. La mononucleosis da un bazo de tamaño leve a moderado.
+q: When faced with massive splenomegaly in a person living in Spain who has not travelled recently, what should be considered first?
+= A haematological neoplasm or visceral leishmaniasis
+- Infectious mononucleosis or another acute viral infection
+- A muscle strain or left-sided irritable bowel
+- Iron deficiency with a reactive spleen due to increased erythropoiesis
+x: Massive splenomegaly narrows the possibilities to a few (myelofibrosis, chronic myeloid leukaemia, leishmaniasis, thalassaemia major, Gaucher disease, hairy cell leukaemia, splenic lymphomas); without travel, a haematological neoplasm or leishmaniasis comes first. Mononucleosis causes mild to moderate splenomegaly.
+
+@anemias|est|enfermedades/anemia-en-la-persona-mayor/|de las anemias del mayor son
+Q: Según la regla derivada del estudio NHANES III, ¿cómo se reparten aproximadamente las causas de la anemia en las personas mayores?
+= Un tercio nutricionales, un tercio por enfermedad renal o inflamación y un tercio sin explicar
+- La mayoría se deben al envejecimiento normal de la médula y no requieren estudio
+- Casi todas son por neoplasias hematológicas, sobre todo mielodisplasias
+- La mitad son hemolíticas y la otra mitad por pérdidas digestivas ocultas
+X: NHANES III dio la regla de los tercios: nutricionales (sobre todo ferropenia), enfermedad renal crónica o inflamación, y sin explicar tras el estudio básico. La anemia no es un efecto normal de la edad y siempre merece buscar su causa.
+q: According to the rule derived from the NHANES III study, how are the causes of anaemia in older people roughly distributed?
+= One third nutritional, one third due to kidney disease or inflammation and one third unexplained
+- Most are due to normal ageing of the marrow and need no investigation
+- Almost all are due to haematological neoplasms, mainly myelodysplasia
+- Half are haemolytic and the other half due to occult gastrointestinal losses
+x: NHANES III gave the rule of thirds: nutritional (mainly iron deficiency), chronic kidney disease or inflammation, and unexplained after basic work-up. Anaemia is not a normal effect of ageing and its cause should always be sought.
+
+@anemias|est|enfermedades/anemia-en-la-persona-mayor/|estudiar el tubo digestivo
+Q: Varón de 74 años con anemia ferropénica confirmada, sin sangrado visible ni síntomas digestivos. ¿Cuál es el paso más adecuado además de reponer el hierro?
+= Estudiar el tubo digestivo con gastroscopia y colonoscopia por la posibilidad de cáncer
+- Atribuir la ferropenia a la dieta propia de la edad y no hacer más pruebas
+- Pedir un aspirado de médula ósea para descartar una mielodisplasia
+- Transfundir hematíes hasta normalizar la hemoglobina antes de cualquier estudio
+X: En un hombre o en una mujer posmenopáusica con ferropenia confirmada, las guías recomiendan estudiar el tubo digestivo porque el cáncer digestivo no se puede pasar por alto. Atribuirla a la dieta sin buscar la pérdida es un error frecuente.
+q: A 74-year-old man has confirmed iron deficiency anaemia, with no visible bleeding or gastrointestinal symptoms. Besides iron replacement, what is the most appropriate step?
+= Investigate the gastrointestinal tract with gastroscopy and colonoscopy because of possible cancer
+- Attribute the iron deficiency to an age-related diet and do no further tests
+- Request a bone marrow aspirate to rule out myelodysplasia
+- Transfuse red cells until haemoglobin normalises before any investigation
+x: In a man or a postmenopausal woman with confirmed iron deficiency, guidelines recommend investigating the gastrointestinal tract because gastrointestinal cancer must not be missed. Blaming the diet without looking for a source of loss is a common error.
+
+@anemias|est|enfermedades/anemia-en-la-persona-mayor/|ya hace muy probable la ferropenia
+Q: Mujer de 78 años con hemoglobina de 11,2 g/dL, VCM de 79 fL, PCR normal y ferritina de 38 µg/L. ¿Cómo debe interpretarse la ferritina?
+= En una persona mayor, una ferritina inferior a 45 µg/L ya hace muy probable la ferropenia
+- Es normal porque supera 30 µg/L, así que la ferropenia queda descartada
+- Indica sobrecarga de hierro y contraindica cualquier suplemento
+- Solo es valorable si se repite tras una transfusión de hematíes
+X: En el mayor, una ferritina por debajo de 45 µg/L ya hace muy probable la ferropenia (AGA 2020, BSG 2021), y con inflamación puede haberla con ferritina de hasta 100 µg/L. Usar solo el corte de 30 µg/L haría pasar por alto el diagnóstico.
+q: A 78-year-old woman has a haemoglobin of 11.2 g/dL, MCV of 79 fL, normal CRP and a ferritin of 38 µg/L. How should the ferritin be interpreted?
+= In an older person, a ferritin below 45 µg/L already makes iron deficiency very likely
+- It is normal because it exceeds 30 µg/L, so iron deficiency is excluded
+- It indicates iron overload and contraindicates any supplement
+- It can only be assessed if repeated after a red cell transfusion
+x: In older people a ferritin below 45 µg/L already makes iron deficiency very likely (AGA 2020, BSG 2021), and with inflammation it may be present with ferritin up to 100 µg/L. Relying only on a 30 µg/L cut-off would miss the diagnosis.
+
+@citopenias|est|enfermedades/anemia-de-fanconi/|Prueba de fragilidad cromosómica
+Q: ¿Cuál es la prueba de referencia para confirmar la sospecha de anemia de Fanconi?
+= La prueba de fragilidad cromosómica con diepoxibutano o mitomicina C
+- La electroforesis de hemoglobinas por HPLC con cuantificación de la HbF
+- La medición de la longitud de los telómeros en linfocitos
+- La adenosina desaminasa eritrocitaria, que aparece muy elevada
+X: Los linfocitos con anemia de Fanconi muestran muchas más roturas y figuras radiales al exponerse a diepoxibutano o mitomicina C, que crean enlaces cruzados en el ADN. La HbF suele estar alta, pero no confirma el diagnóstico; la ADA alta orienta a Diamond-Blackfan.
+q: What is the reference test to confirm suspected Fanconi anaemia?
+= The chromosomal fragility test with diepoxybutane or mitomycin C
+- Haemoglobin electrophoresis by HPLC with quantification of HbF
+- Measurement of telomere length in lymphocytes
+- Erythrocyte adenosine deaminase, which is markedly raised
+x: Lymphocytes from patients with Fanconi anaemia show many more breaks and radial figures when exposed to diepoxybutane or mitomycin C, which create DNA interstrand crosslinks. HbF is usually raised but does not confirm the diagnosis; raised ADA points to Diamond-Blackfan anaemia.
+
+@citopenias|est|enfermedades/anemia-de-fanconi/|manchas café con leche
+Q: Niño de 7 años con talla baja, pulgar derecho hipoplásico, varias manchas café con leche y un riñón en herradura, que presenta plaquetas bajas con VCM alto. ¿Qué diagnóstico debe sospecharse?
+= Anemia de Fanconi
+- Anemia de Diamond-Blackfan
+- Trombocitopenia con ausencia de radio (TAR)
+- Anemia aplásica adquirida
+X: Talla baja, anomalías del pulgar, manchas café con leche y malformaciones renales, con plaquetopenia y macrocitosis hacia los 5-10 años, son típicos de la anemia de Fanconi. La Diamond-Blackfan da solo anemia en el primer año y la TAR, plaquetopenia neonatal con radio ausente y pulgar presente.
+q: A 7-year-old boy with short stature, a hypoplastic right thumb, several café-au-lait spots and a horseshoe kidney presents with low platelets and a raised MCV. Which diagnosis should be suspected?
+= Fanconi anaemia
+- Diamond-Blackfan anaemia
+- Thrombocytopenia with absent radius (TAR)
+- Acquired aplastic anaemia
+x: Short stature, thumb anomalies, café-au-lait spots and renal malformations, with thrombocytopenia and macrocytosis at around 5-10 years, are typical of Fanconi anaemia. Diamond-Blackfan causes only anaemia in the first year and TAR causes neonatal thrombocytopenia with absent radius and present thumb.
+
+@citopenias|est|enfermedades/anemia-de-fanconi/|descartar que también tenga AF
+Q: Niña de 9 años con anemia de Fanconi y fallo medular progresivo; su hermano de 12 años, aparentemente sano, es HLA idéntico. ¿Qué debe hacerse antes de usarlo como donante?
+= Descartar que también tenga la enfermedad con la prueba de fragilidad o el estudio genético
+- Nada más, porque un hermano sano y compatible es siempre el donante ideal
+- Administrarle andrógenos para aumentar la cantidad de progenitores obtenidos
+- Irradiar sus progenitores para reducir el riesgo de enfermedad injerto contra receptor
+X: Una cuarta parte o más de las personas con anemia de Fanconi no tienen malformaciones, así que un hermano aparentemente sano puede estar afectado; antes de recurrir a él hay que descartarlo con la prueba de fragilidad o el estudio genético.
+q: A 9-year-old girl with Fanconi anaemia has progressive marrow failure; her apparently healthy 12-year-old brother is an HLA-identical match. What must be done before using him as a donor?
+= Rule out that he also has the disease with the fragility test or genetic testing
+- Nothing more, because a healthy matched sibling is always the ideal donor
+- Give him androgens to increase the number of progenitor cells collected
+- Irradiate his progenitor cells to reduce the risk of graft-versus-host disease
+x: A quarter or more of people with Fanconi anaemia have no malformations, so an apparently healthy sibling may be affected; before using him as a donor this must be excluded with the fragility test or genetic testing.
+
+@plaquetas|est|hemostasia/trombocitopenias-hereditarias/|Bajos desde siempre
+Q: Mujer de 32 años diagnosticada de PTI hace años, con plaquetas en torno a 60 × 10⁹/L desde la infancia, una madre con cifras similares, plaquetas gigantes en el frotis y ninguna respuesta a corticoides ni inmunoglobulinas. ¿Qué debe plantearse?
+= Una trombocitopenia hereditaria, con frotis revisado, estudio familiar y genético
+- Una PTI refractaria que justifica indicar ya la esplenectomía
+- Una seudotrombocitopenia por EDTA que no requiere más estudios
+- Una trombocitopenia gestacional que se resolverá tras un embarazo
+X: Recuentos bajos desde siempre, familiares afectados, tamaño plaquetario anómalo y falta de respuesta a corticoides o inmunoglobulinas apuntan a una forma hereditaria. La esplenectomía es ineficaz en la mayoría de estas formas y no debe indicarse sin un diagnóstico claro.
+q: A 32-year-old woman diagnosed with ITP years ago has had platelets around 60 × 10⁹/L since childhood, a mother with similar counts, giant platelets on the blood film and no response to corticosteroids or immunoglobulin. What should be considered?
+= An inherited thrombocytopenia, with film review, family studies and genetic testing
+- Refractory ITP that now justifies splenectomy
+- EDTA pseudothrombocytopenia requiring no further investigation
+- Gestational thrombocytopenia that will resolve after a pregnancy
+x: Counts that have always been low, affected relatives, abnormal platelet size and no response to corticosteroids or immunoglobulin point to an inherited form. Splenectomy is ineffective in most of these disorders and should not be offered without a clear diagnosis.
+
+@plaquetas|est|hemostasia/trombocitopenias-hereditarias/|función renal y proteinuria
+Q: Varón de 25 años con una macrotrombocitopenia por variante en MYH9, asintomático. ¿Qué seguimiento periódico requiere además del hemograma?
+= Control de la función renal y la proteinuria, audiometría y revisión oftalmológica
+- Aspirado de médula ósea anual por el alto riesgo de leucemia aguda
+- Ecocardiograma anual por la asociación con cardiopatía congénita
+- Determinación periódica de inmunoglobulinas por inmunodeficiencia grave
+X: Las formas por MYH9 se asocian a nefropatía, sordera neurosensorial y cataratas, por lo que requieren control de función renal y proteinuria, audiometría y revisión ocular. La vigilancia por riesgo de neoplasia corresponde a RUNX1, ANKRD26 y ETV6.
+q: A 25-year-old man has an asymptomatic macrothrombocytopenia due to an MYH9 variant. Besides the full blood count, what periodic follow-up does he need?
+= Monitoring of renal function and proteinuria, audiometry and ophthalmological review
+- Annual bone marrow aspirate because of a high risk of acute leukaemia
+- Annual echocardiogram because of the association with congenital heart disease
+- Periodic immunoglobulin measurement for severe immunodeficiency
+x: MYH9-related disorders are associated with nephropathy, sensorineural deafness and cataracts, so they require monitoring of renal function and proteinuria, audiometry and eye review. Surveillance for malignancy applies to RUNX1, ANKRD26 and ETV6.
+
+@plaquetas|lab|hemostasia/trombocitopenias-hereditarias/|las plaquetas gigantes se cuentan como hematíes
+Q: En una muestra con plaquetas gigantes en el frotis, el analizador automático informa una trombocitopenia intensa sin volumen plaquetario medio. ¿Qué debe tener en cuenta el técnico de laboratorio?
+= Las plaquetas gigantes pueden contarse como hematíes o no contarse; el recuento manual o por CD61 da la cifra real
+- El analizador es fiable con cualquier tamaño de plaqueta y la cifra no necesita revisión
+- Las plaquetas gigantes indican siempre agregación por EDTA y basta con repetir en el mismo tubo
+- El volumen plaquetario ausente indica coagulación de la muestra y debe rechazarse
+X: Los contadores automáticos clasifican mal las plaquetas gigantes, que se cuentan como hematíes o no se cuentan; el recuento manual o inmunológico (CD61) suele dar una cifra más alta y real. La repetición en citrato se reserva para sospechar seudotrombocitopenia por EDTA.
+q: In a sample with giant platelets on the film, the automated analyser reports severe thrombocytopenia with no mean platelet volume. What should the laboratory scientist bear in mind?
+= Giant platelets may be counted as red cells or not counted; a manual or CD61 count gives the true figure
+- The analyser is reliable with any platelet size and the count needs no review
+- Giant platelets always indicate EDTA clumping and simply repeating in the same tube is enough
+- The absent platelet volume indicates a clotted sample, which must be rejected
+x: Automated counters misclassify giant platelets, which are counted as red cells or not counted at all; a manual or immunological (CD61) count usually gives a higher, true figure. Repeating in citrate is reserved for suspected EDTA pseudothrombocytopenia.
+
+@hemorragicos|est|hemostasia/trastornos-del-fibrinogeno/|Cociente Clauss/antígeno
+Q: Mujer de 35 años, sin sangrados previos, con tiempo de trombina alargado en un preoperatorio, fibrinógeno de Clauss de 0,9 g/L y fibrinógeno antigénico de 3 g/L. ¿Cuál es el diagnóstico más probable?
+= Disfibrinogenemia, con cociente Clauss/antígeno inferior a 0,7
+- Afibrinogenemia congénita, con fibrinógeno indetectable por ambos métodos
+- Hipofibrinogenemia leve, con descenso proporcional de ambos valores
+- Déficit de factor XIII, con fibrinógeno y tiempo de trombina normales
+X: En la disfibrinogenemia el fibrinógeno funcional (Clauss) es bajo y el antigénico normal, con un cociente característicamente inferior a 0,7. En la hipofibrinogenemia ambos bajan en proporción (cociente cercano a 1).
+q: A 35-year-old woman with no previous bleeding has a prolonged thrombin time on pre-operative testing, a Clauss fibrinogen of 0.9 g/L and an antigenic fibrinogen of 3 g/L. What is the most likely diagnosis?
+= Dysfibrinogenaemia, with a Clauss/antigen ratio below 0.7
+- Congenital afibrinogenaemia, with undetectable fibrinogen by both methods
+- Mild hypofibrinogenaemia, with a proportional fall in both values
+- Factor XIII deficiency, with normal fibrinogen and thrombin time
+x: In dysfibrinogenaemia the functional (Clauss) fibrinogen is low and the antigenic level normal, with a ratio characteristically below 0.7. In hypofibrinogenaemia both fall proportionally (ratio close to 1).
+
+@hemorragicos|lab|hemostasia/trastornos-del-fibrinogeno/|reptilasa normal
+Q: En el laboratorio de coagulación, una muestra presenta un tiempo de trombina muy alargado con un tiempo de reptilasa normal. ¿Qué sugiere este patrón?
+= La presencia de heparina en la muestra
+- Una afibrinogenemia congénita
+- Una disfibrinogenemia de riesgo trombótico
+- Una hiperfibrinólisis con dímero D muy alto
+X: La heparina alarga mucho el tiempo de trombina pero no el de reptilasa, por lo que una reptilasa normal la delata. En la afibrinogenemia y en la disfibrinogenemia se alargan ambos tiempos.
+q: In the coagulation laboratory, a sample shows a markedly prolonged thrombin time with a normal reptilase time. What does this pattern suggest?
+= The presence of heparin in the sample
+- Congenital afibrinogenaemia
+- A dysfibrinogenaemia with thrombotic risk
+- Hyperfibrinolysis with a very high D-dimer
+x: Heparin markedly prolongs the thrombin time but not the reptilase time, so a normal reptilase time gives it away. In afibrinogenaemia and dysfibrinogenaemia both times are prolonged.
+
+@hemorragicos|est|hemostasia/trastornos-del-fibrinogeno/|Primera elección en congénitos
+Q: Recién nacido con sangrado persistente del cordón umbilical, TP, TTPa y tiempo de trombina incoagulables y fibrinógeno indetectable por Clauss y antígeno. ¿Cuál es el tratamiento de elección del sangrado?
+= Concentrado de fibrinógeno plasmático
+- Plasma fresco congelado en grandes volúmenes
+- Vitamina K intravenosa en dosis repetidas
+- Factor VII activado recombinante
+X: Se trata de una afibrinogenemia, y el concentrado de fibrinógeno es la primera elección en los déficits congénitos (crioprecipitado si no hay concentrado). El plasma no se recomienda para reponer fibrinógeno porque necesita volúmenes muy grandes.
+q: A newborn has persistent bleeding from the umbilical cord, unclottable PT, APTT and thrombin time, and fibrinogen undetectable by both Clauss and antigen assays. What is the treatment of choice for the bleeding?
+= Plasma-derived fibrinogen concentrate
+- Fresh frozen plasma in large volumes
+- Repeated doses of intravenous vitamin K
+- Recombinant activated factor VII
+x: This is afibrinogenaemia, and fibrinogen concentrate is first choice in congenital deficiencies (cryoprecipitate if concentrate is unavailable). Plasma is not recommended to replace fibrinogen because very large volumes are needed.
+
+@hemorragicos|est|hemostasia/coagulacion-intravascular-diseminada/|Puntuación de la ISTH para CID manifiesta
+Q: Varón de 60 años con shock séptico: plaquetas 40 × 10⁹/L, dímero D con elevación intensa, TP alargado 4 segundos sobre el control y fibrinógeno de 1,8 g/L. ¿Qué indica la puntuación de la ISTH?
+= Suma 6 puntos, compatible con CID manifiesta
+- Suma 3 puntos, que descarta la CID y no exige repetir el cálculo
+- No es aplicable porque el fibrinógeno es superior a 1 g/L
+- Suma 4 puntos, diagnóstica de púrpura trombótica trombocitopénica
+X: Plaquetas < 50 (2 puntos), elevación intensa del marcador de fibrina (3), TP prolongado 3-6 s (1) y fibrinógeno > 1 g/L (0) suman 6; con una causa compatible, una puntuación ≥ 5 es compatible con CID manifiesta. El fibrinógeno puede ser normal en la sepsis porque es reactante de fase aguda.
+q: A 60-year-old man in septic shock has platelets of 40 × 10⁹/L, a markedly raised D-dimer, a PT prolonged by 4 seconds over control and a fibrinogen of 1.8 g/L. What does the ISTH score indicate?
+= It totals 6 points, compatible with overt DIC
+- It totals 3 points, which excludes DIC and needs no recalculation
+- It cannot be applied because fibrinogen is above 1 g/L
+- It totals 4 points, diagnostic of thrombotic thrombocytopenic purpura
+x: Platelets < 50 (2 points), a strongly raised fibrin marker (3), PT prolonged by 3-6 s (1) and fibrinogen > 1 g/L (0) add up to 6; with a compatible underlying cause, a score ≥ 5 is compatible with overt DIC. Fibrinogen may be normal in sepsis because it is an acute-phase reactant.
+
+@hemorragicos|est|hemostasia/coagulacion-intravascular-diseminada/|no transfundir para corregir números
+Q: Mujer de 70 años con CID por sepsis urinaria en tratamiento antibiótico, sin sangrado y sin procedimientos previstos, con plaquetas de 35 × 10⁹/L y TP alargado. ¿Cuál es la actitud correcta?
+= Tratar la causa y no transfundir solo para corregir los análisis
+- Transfundir plasma y plaquetas hasta normalizar el TP y el recuento
+- Suspender la tromboprofilaxis y administrar ácido tranexámico
+- Administrar factor VII activado recombinante de forma preventiva
+X: Las guías coinciden en no transfundir para corregir números, sino según el sangrado o la necesidad de un procedimiento invasivo; lo esencial es tratar la causa. El ácido tranexámico está en general contraindicado en la CID de la sepsis, con fibrinólisis suprimida.
+q: A 70-year-old woman with DIC due to urinary sepsis, on antibiotics, has no bleeding and no planned procedures, with platelets of 35 × 10⁹/L and a prolonged PT. What is the correct approach?
+= Treat the cause and do not transfuse merely to correct the test results
+- Transfuse plasma and platelets until the PT and count normalise
+- Stop thromboprophylaxis and give tranexamic acid
+- Give recombinant activated factor VII preventively
+x: Guidelines agree on not transfusing to correct numbers, but according to bleeding or the need for an invasive procedure; the key is treating the cause. Tranexamic acid is generally contraindicated in sepsis-associated DIC, in which fibrinolysis is suppressed.
+
+@hemorragicos|lab|hemostasia/coagulacion-intravascular-diseminada/|no administrar inyecciones intramusculares con plaquetas muy bajas
+Q: Una enfermera de la UCI atiende a un paciente con CID y plaquetas de 25 × 10⁹/L al que se le ha prescrito un fármaco que puede darse por varias vías. ¿Qué precaución debe aplicar?
+= Evitar la vía intramuscular y vigilar los puntos de punción, drenajes y la piel
+- Preferir la vía intramuscular porque sangra menos que la intravenosa
+- Aplicar calor local en los puntos de punción para favorecer la hemostasia
+- Retirar la tromboprofilaxis por su cuenta al ver el dímero D elevado
+X: Con plaquetas muy bajas no deben administrarse inyecciones intramusculares, y la enfermería vigila puntos de punción, drenajes, diuresis y piel. El dímero D elevado no contraindica la tromboprofilaxis.
+q: An ICU nurse is caring for a patient with DIC and platelets of 25 × 10⁹/L who has been prescribed a drug that can be given by several routes. What precaution should she apply?
+= Avoid the intramuscular route and monitor puncture sites, drains and skin
+- Prefer the intramuscular route because it bleeds less than the intravenous route
+- Apply local heat to puncture sites to promote haemostasis
+- Stop thromboprophylaxis on her own initiative because of the raised D-dimer
+x: With very low platelets intramuscular injections should not be given, and nursing staff monitor puncture sites, drains, urine output and skin. A raised D-dimer does not contraindicate thromboprophylaxis.
+
+@leucemias|est|oncologia/leucemia-promielocitica-aguda/|empezar el ATRA de inmediato
+Q: Mujer de 38 años con petequias, sangrado de encías, pancitopenia, fibrinógeno bajo y dímero D muy alto; el frotis muestra promielocitos con abundantes gránulos y haces de bastones de Auer. ¿Cuál es la actitud inmediata?
+= Empezar el ácido transretinoico de inmediato, sin esperar a la confirmación genética
+- Esperar al resultado de la PCR de PML::RARA antes de iniciar cualquier tratamiento
+- Colocar un catéter venoso central y hacer una punción lumbar diagnóstica
+- Iniciar heparina a dosis terapéuticas para frenar la coagulación intravascular
+X: Ante la sospecha clínica y morfológica de leucemia promielocítica hay que empezar el ATRA de inmediato y corregir la coagulopatía con transfusiones. Se evitan los procedimientos invasivos y no se recomienda la heparina de forma sistemática.
+q: A 38-year-old woman has petechiae, gum bleeding, pancytopenia, low fibrinogen and a very high D-dimer; the blood film shows heavily granulated promyelocytes with bundles of Auer rods. What is the immediate management?
+= Start all-trans retinoic acid immediately, without waiting for genetic confirmation
+- Wait for the PML::RARA PCR result before starting any treatment
+- Insert a central venous catheter and perform a diagnostic lumbar puncture
+- Start therapeutic-dose heparin to halt intravascular coagulation
+x: When acute promyelocytic leukaemia is suspected clinically and morphologically, ATRA must be started immediately and the coagulopathy corrected with transfusions. Invasive procedures are avoided and routine heparin is not recommended.
+
+@leucemias|est|oncologia/leucemia-promielocitica-aguda/|al primer signo
+Q: Durante la primera semana de ATRA y trióxido de arsénico, un paciente con leucemia promielocítica presenta fiebre, disnea, aumento de peso, edemas e infiltrados pulmonares. ¿Qué debe hacerse?
+= Tratar un síndrome de diferenciación con dexametasona al primer signo
+- Suspender definitivamente el ATRA y cambiar a quimioterapia intensiva
+- Añadir trióxido de arsénico a doble dosis para acelerar la maduración
+- Atribuirlo a una sobrecarga de volumen y tratar solo con diuréticos
+X: Fiebre, disnea, aumento de peso, edemas e infiltrados en las primeras semanas sugieren síndrome de diferenciación, que se trata con dexametasona al primer signo y, si es grave, suspendiendo temporalmente el ATRA o el arsénico.
+q: During the first week of ATRA and arsenic trioxide, a patient with acute promyelocytic leukaemia develops fever, breathlessness, weight gain, oedema and pulmonary infiltrates. What should be done?
+= Treat differentiation syndrome with dexamethasone at the first sign
+- Stop ATRA permanently and switch to intensive chemotherapy
+- Double the dose of arsenic trioxide to speed up maturation
+- Attribute it to fluid overload and treat with diuretics alone
+x: Fever, breathlessness, weight gain, oedema and infiltrates in the first weeks suggest differentiation syndrome, treated with dexamethasone at the first sign and, if severe, by temporarily stopping ATRA or arsenic.
+
+@leucemias|lab|oncologia/leucemia-promielocitica-aguda/|el peso diario
+Q: ¿Qué vigilancia de enfermería es especialmente importante en una persona que inicia tratamiento por una leucemia promielocítica aguda?
+= Signos de sangrado, peso diario, electrocardiogramas y balance de líquidos
+- Glucemia capilar cada hora por la hiperglucemia típica del ATRA
+- Saturación de oxígeno solo al alta, porque las complicaciones son tardías
+- Control semanal de la tensión arterial, sin otras medidas específicas
+X: La enfermería vigila los signos de sangrado, el peso diario (por el síndrome de diferenciación), los electrocardiogramas (QT largo por el arsénico) y el balance de líquidos, y educa al paciente y a la familia.
+q: Which nursing observations are especially important in a person starting treatment for acute promyelocytic leukaemia?
+= Signs of bleeding, daily weight, electrocardiograms and fluid balance
+- Hourly capillary glucose because of the hyperglycaemia typical of ATRA
+- Oxygen saturation only at discharge, because complications are late
+- Weekly blood pressure checks, with no other specific measures
+x: Nurses monitor for bleeding, daily weight (because of differentiation syndrome), electrocardiograms (QT prolongation from arsenic) and fluid balance, and educate the patient and family.
+
+@linfomas-mieloma|est|oncologia/gammapatia-monoclonal-de-significado-incierto/|Seguimiento en primaria
+Q: Varón de 68 años con un componente M IgG kappa de 8 g/L, cociente de cadenas ligeras libres normal y hemograma, calcio y creatinina normales. ¿Cuál es la actitud más adecuada?
+= GMSI de bajo riesgo: seguimiento en primaria según protocolo, sin biopsia de médula
+- Biopsia de médula ósea y PET-TC urgentes para descartar un mieloma
+- Inicio de tratamiento con bortezomib para evitar la progresión
+- Derivación urgente a hematología el mismo día por riesgo de mieloma
+X: Una GMSI IgG menor de 15 g/L con cociente normal y sin datos CRAB es de bajo riesgo y puede seguirse en atención primaria; no se hace biopsia de médula a todas las GMSI de bajo riesgo. La GMSI no se trata.
+q: A 68-year-old man has an IgG kappa M-protein of 8 g/L, a normal serum free light chain ratio and a normal full blood count, calcium and creatinine. What is the most appropriate management?
+= Low-risk MGUS: follow-up in primary care according to protocol, without bone marrow biopsy
+- Urgent bone marrow biopsy and PET-CT to rule out myeloma
+- Start bortezomib to prevent progression
+- Same-day urgent referral to haematology because of the risk of myeloma
+x: An IgG MGUS below 15 g/L with a normal ratio and no CRAB features is low risk and can be followed up in primary care; bone marrow biopsy is not done in every low-risk MGUS. MGUS is not treated.
+
+@linfomas-mieloma|est|oncologia/gammapatia-monoclonal-de-significado-incierto/|tipo no IgG
+Q: ¿Cuál de los siguientes es un factor de riesgo de progresión de la GMSI en el modelo de la Clínica Mayo?
+= Un componente M de tipo no IgG, es decir, IgA o IgM
+- Un componente M de tipo IgG inferior a 15 g/L
+- Un cociente de cadenas ligeras libres dentro del intervalo normal
+- La ausencia de anemia, hipercalcemia e insuficiencia renal
+X: El modelo de la Clínica Mayo usa tres factores: componente M ≥ 15 g/L, tipo no IgG (IgA o IgM) y cociente de cadenas ligeras libres anómalo. Un componente IgG pequeño con cociente normal define el grupo de bajo riesgo.
+q: Which of the following is a risk factor for MGUS progression in the Mayo Clinic model?
+= A non-IgG M-protein, that is, IgA or IgM
+- An IgG M-protein below 15 g/L
+- A serum free light chain ratio within the normal range
+- The absence of anaemia, hypercalcaemia and renal impairment
+x: The Mayo Clinic model uses three factors: M-protein ≥ 15 g/L, non-IgG type (IgA or IgM) and an abnormal free light chain ratio. A small IgG protein with a normal ratio defines the low-risk group.
+
+@linfomas-mieloma|est|oncologia/gammapatia-monoclonal-de-significado-incierto/|no desaparece con el tiempo
+Q: Una persona con GMSI no IgG estable desde hace 10 años pregunta si su riesgo de evolucionar a mieloma ha desaparecido. ¿Qué se le responde?
+= El riesgo, de alrededor del 1 % al año, se mantiene y no desaparece con el tiempo
+- El riesgo desaparece tras cinco años de estabilidad y puede dejar de consultar
+- El riesgo aumenta cada año hasta superar el 20 % anual a los 10 años
+- El riesgo solo existe si hay antecedentes familiares de mieloma
+X: En la GMSI no IgG el riesgo de progresión ronda el 1 % al año y se mantuvo constante en el seguimiento a casi 40 años de la Clínica Mayo. Por eso hay que consultar si aparecen síntomas, aunque los controles se espacien.
+q: A person with non-IgG MGUS that has been stable for 10 years asks whether the risk of progression to myeloma has gone. What is the answer?
+= The risk, of around 1% per year, persists and does not disappear over time
+- The risk disappears after five years of stability and follow-up can stop
+- The risk rises each year until it exceeds 20% per year at 10 years
+- The risk only exists if there is a family history of myeloma
+x: In non-IgG MGUS the risk of progression is about 1% per year and remained constant during almost 40 years of Mayo Clinic follow-up. That is why new symptoms should prompt review, even if check-ups become less frequent.
+
+@leucemias|est|oncologia/clasificaciones-de-la-oms-y-del-icc-como-se-ordenan-las-neoplasias-hematologicas/|puede diagnosticarse con menos del 20 % de blastos
+Q: En las clasificaciones de 2022, ¿qué implica que una leucemia mieloide aguda tenga una mutación de NPM1 o un reordenamiento de KMT2A?
+= Que puede diagnosticarse como LMA con menos del 20 % de blastos
+- Que se exige siempre un mínimo del 30 % de blastos en médula
+- Que deja de considerarse leucemia y pasa a ser un estado precursor
+- Que se clasifica como síndrome mielodisplásico sea cual sea el recuento
+X: Con más peso de la genética, una LMA con NPM1 o con reordenamiento KMT2A puede diagnosticarse con menos del 20 % de blastos, lo que permite tratarla antes como lo que es. El umbral clásico del 20 % ya no rige para varias LMA definidas por genética.
+q: In the 2022 classifications, what does it mean for acute myeloid leukaemia to have an NPM1 mutation or a KMT2A rearrangement?
+= That it can be diagnosed as AML with fewer than 20% blasts
+- That a minimum of 30% marrow blasts is always required
+- That it is no longer considered leukaemia but a precursor state
+- That it is classified as myelodysplastic syndrome whatever the count
+x: With greater weight given to genetics, AML with NPM1 or a KMT2A rearrangement can be diagnosed with fewer than 20% blasts, allowing it to be treated earlier for what it is. The classic 20% threshold no longer applies to several genetically defined AMLs.
+
+@leucemias|est|oncologia/clasificaciones-de-la-oms-y-del-icc-como-se-ordenan-las-neoplasias-hematologicas/|Elimina la fase acelerada
+Q: ¿En qué difieren la 5.ª edición de la OMS y la ICC de 2022 respecto a la leucemia mieloide crónica?
+= La OMS elimina la fase acelerada y la ICC la mantiene
+- La ICC elimina la fase blástica y la OMS la mantiene
+- La OMS exige un 20 % de blastos para la fase crónica y la ICC un 10 %
+- Ninguna de las dos reconoce ya la leucemia mieloide crónica como entidad
+X: La OMS 2022 elimina la fase acelerada (fase crónica y blástica, con factores de alto riesgo), mientras que la ICC mantiene la fase acelerada. Ambas comparten la mayor parte del contenido y difieren sobre todo en casos frontera.
+q: How do the WHO 5th edition and the 2022 ICC differ with regard to chronic myeloid leukaemia?
+= The WHO drops the accelerated phase and the ICC retains it
+- The ICC drops the blast phase and the WHO retains it
+- The WHO requires 20% blasts for chronic phase and the ICC 10%
+- Neither recognises chronic myeloid leukaemia as an entity any longer
+x: The 2022 WHO classification drops the accelerated phase (chronic and blast phase, with high-risk features), whereas the ICC retains it. Both share most of their content and differ mainly in borderline cases.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/sindrome-de-liberacion-de-citocinas/|No precisa vasopresores
+Q: Tres días después de recibir una terapia CAR-T, un paciente tiene fiebre de 39 °C, una hipotensión que responde a sueros y necesita oxígeno en gafas nasales a 2 L/min. ¿Qué grado de síndrome de liberación de citocinas tiene según la ASTCT?
+= Grado 2
+- Grado 1
+- Grado 3
+- Grado 4
+X: En la escala ASTCT el grado 2 asocia fiebre con hipotensión que no precisa vasopresores o con oxígeno de bajo flujo (≤ 6 L/min). El grado 3 exige un vasopresor u oxígeno de alto flujo.
+q: Three days after receiving CAR-T therapy, a patient has a fever of 39 °C, hypotension that responds to fluids and needs oxygen via nasal cannula at 2 L/min. What ASTCT grade of cytokine release syndrome is this?
+= Grade 2
+- Grade 1
+- Grade 3
+- Grade 4
+x: On the ASTCT scale grade 2 combines fever with hypotension not requiring vasopressors or with low-flow oxygen (≤ 6 L/min). Grade 3 requires a vasopressor or high-flow oxygen.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/sindrome-de-liberacion-de-citocinas/|No tratar la fiebre como un catarro
+Q: Varón de 55 años que recibió una terapia CAR-T hace dos semanas consulta a su médico de familia por fiebre de 38,3 °C y malestar, sin otros síntomas. ¿Qué debe hacerse?
+= Contactar de inmediato con el centro que le trata y trasladarlo a urgencias hospitalarias
+- Pautar paracetamol y revisar en 48 horas si persiste la fiebre
+- Iniciar un antibiótico oral y mantener el seguimiento en el centro de salud
+- Tranquilizarle, porque la fiebre aislada no aparece tras una CAR-T
+X: En las semanas siguientes a una CAR-T la fiebre es una urgencia hasta que se demuestre lo contrario: no hay que tratarla como un catarro, sino contactar con el centro y derivar a urgencias. Dar antitérmicos y esperar en casa es un error.
+q: A 55-year-old man who received CAR-T therapy two weeks ago sees his GP with a fever of 38.3 °C and malaise, with no other symptoms. What should be done?
+= Contact the treating centre immediately and transfer him to the hospital emergency department
+- Prescribe paracetamol and review in 48 hours if the fever persists
+- Start an oral antibiotic and continue follow-up at the health centre
+- Reassure him, because isolated fever does not occur after CAR-T
+x: In the weeks after CAR-T, fever is an emergency until proven otherwise: it must not be treated like a cold, but the centre should be contacted and the patient sent to the emergency department. Giving antipyretics and waiting at home is a mistake.
+
+@sangre-sintomas-urgencias|est|urgencias/anemia-grave-de-instauracion-rapida/|hemoglobina puede ser normal
+Q: Varón de 50 años con melenas desde hace 3 horas, frecuencia cardiaca de 115 lpm, tensión arterial de 95/60 mmHg y hemoglobina de 13,5 g/dL. ¿Cómo debe valorarse la gravedad?
+= Por la clínica, porque en las primeras horas de una hemorragia la hemoglobina puede ser normal
+- Como leve, porque la hemoglobina normal descarta una pérdida importante
+- Esperando a una segunda hemoglobina a las 24 horas antes de actuar
+- Por el VCM, que indica la cantidad de sangre perdida en la primera hora
+X: Al principio se pierde sangre completa y la hemoglobina puede ser normal; desciende al reponerse el volumen. La gravedad se juzga por frecuencia cardiaca, tensión, perfusión y conciencia, y este paciente ya tiene taquicardia e hipotensión.
+q: A 50-year-old man has had melaena for 3 hours, a heart rate of 115 bpm, a blood pressure of 95/60 mmHg and a haemoglobin of 13.5 g/dL. How should severity be assessed?
+= Clinically, because in the first hours of a haemorrhage haemoglobin may be normal
+- As mild, because a normal haemoglobin rules out significant blood loss
+- By waiting for a second haemoglobin at 24 hours before acting
+- By the MCV, which indicates the amount of blood lost in the first hour
+x: Initially whole blood is lost and haemoglobin may be normal; it falls as volume is replaced. Severity is judged by heart rate, blood pressure, perfusion and consciousness, and this patient already has tachycardia and hypotension.
+
+@sangre-sintomas-urgencias|est|urgencias/anemia-grave-de-instauracion-rapida/|no redujo las muertes por sangrado
+Q: ¿Qué mostró el ensayo HALT-IT sobre el ácido tranexámico en la hemorragia digestiva?
+= Que no redujo las muertes por sangrado y aumentó los eventos tromboembólicos venosos
+- Que redujo la mortalidad a la mitad si se daba en las primeras 3 horas
+- Que evitó la necesidad de endoscopia en la mayoría de los pacientes
+- Que fue útil solo en la hemorragia por varices de la cirrosis
+X: En HALT-IT (más de 12.000 pacientes), el ácido tranexámico no redujo las muertes por sangrado digestivo y aumentó los eventos tromboembólicos venosos. El beneficio en las primeras 3 horas se demostró en el traumatismo grave (CRASH-2) y en la hemorragia posparto (WOMAN).
+q: What did the HALT-IT trial show about tranexamic acid in gastrointestinal bleeding?
+= That it did not reduce deaths from bleeding and increased venous thromboembolic events
+- That it halved mortality if given within the first 3 hours
+- That it avoided the need for endoscopy in most patients
+- That it was useful only in variceal bleeding in cirrhosis
+x: In HALT-IT (more than 12,000 patients), tranexamic acid did not reduce deaths from gastrointestinal bleeding and increased venous thromboembolic events. Benefit within the first 3 hours was shown in major trauma (CRASH-2) and postpartum haemorrhage (WOMAN).
+
+@sangre-sintomas-urgencias|lab|urgencias/anemia-grave-de-instauracion-rapida/|extracción de muestras antes de transfundir
+Q: En urgencias, una paciente con anemia grave de causa desconocida va a recibir su primera transfusión. ¿Qué debe garantizar el personal de enfermería y laboratorio?
+= Extraer antes de transfundir las muestras para hierro, B12, folato, reticulocitos y pruebas pretransfusionales
+- Transfundir primero y extraer las muestras diagnósticas al terminar la unidad
+- Administrar hierro intravenoso antes de la extracción para ganar tiempo
+- Extraer las muestras del mismo brazo por el que se están infundiendo sueros
+X: Las muestras para el diagnóstico (hierro, B12, folato, hemólisis) y las pruebas pretransfusionales se extraen antes de transfundir, porque la transfusión o los suplementos falsean los resultados. Extraer del brazo con suero es un error preanalítico que diluye la muestra.
+q: In the emergency department, a patient with severe anaemia of unknown cause is about to receive her first transfusion. What must nursing and laboratory staff ensure?
+= That samples for iron, B12, folate, reticulocytes and pre-transfusion testing are taken before transfusion
+- That the transfusion is given first and diagnostic samples are taken when the unit is finished
+- That intravenous iron is given before sampling to save time
+- That samples are drawn from the same arm through which fluids are being infused
+x: Diagnostic samples (iron, B12, folate, haemolysis) and pre-transfusion tests are taken before transfusing, because transfusion or supplements distort the results. Sampling from the arm with an infusion running is a pre-analytical error that dilutes the sample.
+
+@pruebas-tratamientos-farmacos|lab|pruebas/estudio-de-factores-de-la-coagulacion-e-inhibidores/|hay que reducir el citrato
+Q: Llega al laboratorio de hemostasia una petición de factores de coagulación de un paciente con policitemia y hematocrito del 60 %. ¿Qué ajuste preanalítico es necesario?
+= Reducir el volumen de citrato del tubo, porque si no los tiempos se alargan falsamente
+- Usar un tubo de EDTA en lugar de citrato para evitar la dilución
+- Llenar el tubo de citrato solo hasta la mitad para compensar el hematocrito
+- Enfriar la muestra en hielo antes de centrifugarla para conservar el factor VIII
+X: Con hematocrito superior al 55 % hay poco plasma y sobra citrato, por lo que hay que reducir el citrato para no alargar falsamente los tiempos. El tubo debe ser de citrato al 3,2 % lleno al menos al 90 %, y las muestras para factor VIII no se enfrían en hielo.
+q: The haemostasis laboratory receives a request for clotting factor assays from a patient with polycythaemia and a haematocrit of 60%. What pre-analytical adjustment is needed?
+= Reduce the volume of citrate in the tube, otherwise clotting times are falsely prolonged
+- Use an EDTA tube instead of citrate to avoid dilution
+- Fill the citrate tube only halfway to compensate for the haematocrit
+- Chill the sample on ice before centrifugation to preserve factor VIII
+x: With a haematocrit above 55% there is little plasma and excess citrate, so the citrate must be reduced to avoid falsely prolonged times. The tube must be 3.2% citrate filled to at least 90%, and samples for factor VIII should not be chilled on ice.
+
+@pruebas-tratamientos-farmacos|est|pruebas/estudio-de-factores-de-la-coagulacion-e-inhibidores/|dependiente del tiempo y la temperatura
+Q: Mujer de 72 años con hematomas extensos espontáneos y TTPa alargado, sin anticoagulantes; la prueba de mezclas corrige al principio pero se alarga de nuevo tras 1-2 horas a 37 °C. ¿Qué sugiere?
+= Un inhibidor dependiente del tiempo y la temperatura contra el factor VIII (hemofilia adquirida)
+- Un déficit congénito de factor XII, que no produce sangrado
+- Un anticoagulante lúpico, que no corrige ni siquiera de forma inmediata
+- Un déficit aislado de factor VII por falta de vitamina K
+X: La corrección inicial con alargamiento tras incubación a 37 °C es típica de los anticuerpos contra el factor VIII, como en la hemofilia adquirida, que exige derivación urgente. El anticoagulante lúpico no corrige de inmediato y se asocia a trombosis, no a hemorragia.
+q: A 72-year-old woman has extensive spontaneous bruising and a prolonged APTT, without anticoagulants; the mixing study corrects initially but prolongs again after 1-2 hours at 37 °C. What does this suggest?
+= A time- and temperature-dependent inhibitor against factor VIII (acquired haemophilia)
+- Congenital factor XII deficiency, which does not cause bleeding
+- A lupus anticoagulant, which does not correct even immediately
+- Isolated factor VII deficiency due to lack of vitamin K
+x: Initial correction followed by prolongation after incubation at 37 °C is typical of antibodies against factor VIII, as in acquired haemophilia, which requires urgent referral. A lupus anticoagulant does not correct immediately and is associated with thrombosis, not bleeding.
+
+@pruebas-tratamientos-farmacos|est|pruebas/estudio-de-factores-de-la-coagulacion-e-inhibidores/|factor V es normal
+Q: Ante un TP y un TTPa alargados, ¿qué dato de la dosificación de factores orienta a un déficit de vitamina K y no a una hepatopatía?
+= Que los factores II, VII, IX y X estén bajos con el factor V normal
+- Que el factor VIII esté muy bajo con el factor V normal
+- Que todos los factores, incluido el V, estén bajos por igual
+- Que el factor XII esté bajo con el resto de factores normales
+X: En el déficit de vitamina K bajan II, VII, IX y X, pero el factor V es normal; en la hepatopatía baja también el V, y el VIII suele estar normal o alto. En la CID bajan V y VIII por consumo.
+q: With prolonged PT and APTT, which finding on factor assays points to vitamin K deficiency rather than liver disease?
+= Low factors II, VII, IX and X with a normal factor V
+- A very low factor VIII with a normal factor V
+- All factors, including V, equally reduced
+- A low factor XII with all other factors normal
+x: In vitamin K deficiency factors II, VII, IX and X fall but factor V is normal; in liver disease factor V also falls, while factor VIII is usually normal or high. In DIC, factors V and VIII fall through consumption.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/reposicion-de-vitamina-b12-y-folato/|enmascarar y dejar progresar la lesión neurológica
+Q: Mujer de 70 años con anemia macrocítica grave y hormigueos en los pies; aún no se dispone de los niveles de vitaminas. ¿Qué debe evitarse?
+= Dar ácido fólico solo, porque puede enmascarar y dejar progresar la lesión neurológica
+- Empezar con vitamina B12 antes de tener los resultados
+- Administrar a la vez vitamina B12 y ácido fólico si la situación es grave
+- Medir conjuntamente vitamina B12 y folato en la misma extracción
+X: El ácido fólico solo, en un déficit de B12, corrige parcialmente la anemia mientras el daño neurológico avanza. Por eso se miden ambas vitaminas y, si la situación es grave y no hay resultados, se empieza por la B12 o se dan las dos.
+q: A 70-year-old woman has severe macrocytic anaemia and tingling in her feet; vitamin levels are not yet available. What must be avoided?
+= Giving folic acid alone, because it may mask the neurological damage and allow it to progress
+- Starting vitamin B12 before the results are available
+- Giving vitamin B12 and folic acid together if the situation is severe
+- Measuring vitamin B12 and folate together on the same sample
+x: Folic acid alone, in B12 deficiency, partly corrects the anaemia while neurological damage progresses. That is why both vitamins are measured and, if the situation is severe and results are pending, B12 is started first or both are given.
+
+@pruebas-tratamientos-farmacos|lab|tratamientos/reposicion-de-vitamina-b12-y-folato/|la cifra sérica deja de ser útil
+Q: Un paciente con anemia perniciosa recibe inyecciones de vitamina B12 desde hace dos meses y pide que se le repita la B12 sérica «para ver si sube». ¿Qué debe explicarle la enfermera?
+= Que tras empezar la B12 la cifra sérica deja de ser útil; el control se basa en síntomas y hemograma
+- Que la B12 sérica debe medirse cada semana para ajustar cada inyección
+- Que si la B12 sérica es alta puede suspender el tratamiento definitivamente
+- Que los anticuerpos anti-factor intrínseco son más fiables justo tras la inyección
+X: Una vez iniciada la reposición, la B12 sérica no sirve para el seguimiento, que se basa en los síntomas y el hemograma. En la anemia perniciosa el tratamiento es de por vida, y los anticuerpos anti-factor intrínseco pueden dar falsos positivos tras una inyección.
+q: A patient with pernicious anaemia has been receiving vitamin B12 injections for two months and asks for a repeat serum B12 "to see whether it is going up". What should the nurse explain?
+= That once B12 is started the serum level is no longer useful; monitoring relies on symptoms and the blood count
+- That serum B12 should be measured weekly to adjust each injection
+- That if serum B12 is high the treatment can be stopped permanently
+- That anti-intrinsic factor antibodies are most reliable just after an injection
+x: Once replacement has begun, serum B12 is not useful for follow-up, which relies on symptoms and the blood count. In pernicious anaemia treatment is lifelong, and anti-intrinsic factor antibodies may be falsely positive after an injection.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/reposicion-de-vitamina-b12-y-folato/|difusión pasiva
+Q: ¿Por qué los comprimidos de vitamina B12 a dosis altas pueden ser eficaces incluso en la anemia perniciosa?
+= Porque alrededor del 1 % de una dosis oral grande se absorbe por difusión pasiva, sin factor intrínseco
+- Porque los comprimidos aportan factor intrínseco que sustituye al del estómago
+- Porque la B12 oral se absorbe en el yeyuno junto con el folato
+- Porque la gastritis autoinmune se cura al aportar dosis altas de B12
+X: Alrededor del 1 % de una dosis oral grande atraviesa el intestino por difusión pasiva, sin necesidad de factor intrínseco, por lo que 1.000-2.000 µg pueden bastar. La causa de la anemia perniciosa no desaparece y el tratamiento es de por vida.
+q: Why can high-dose vitamin B12 tablets be effective even in pernicious anaemia?
+= Because about 1% of a large oral dose is absorbed by passive diffusion, without intrinsic factor
+- Because the tablets provide intrinsic factor that replaces the stomach's own
+- Because oral B12 is absorbed in the jejunum together with folate
+- Because autoimmune gastritis is cured by high doses of B12
+x: About 1% of a large oral dose crosses the gut by passive diffusion, without the need for intrinsic factor, so 1,000-2,000 µg can be sufficient. The cause of pernicious anaemia does not go away and treatment is lifelong.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/terapias-dirigidas-e-inhibidores/|posible fibrilación auricular
+Q: Varón de 72 años con leucemia linfocítica crónica en tratamiento con ibrutinib consulta en atención primaria por palpitaciones nuevas. ¿Qué es lo más adecuado?
+= Hacer un ECG el mismo día y contactar con hematología antes de iniciar anticoagulación
+- Iniciar un anticoagulante de inmediato y añadir aspirina para mayor protección
+- Suspender el ibrutinib de forma definitiva sin consultar al hematólogo
+- Atribuirlo a ansiedad y revisar en la próxima visita programada
+X: Los inhibidores de BTK se asocian a fibrilación auricular y a sangrado por efecto antiplaquetario, por lo que ante palpitaciones nuevas se hace un ECG el mismo día y se consulta con hematología antes de anticoagular. Añadir aspirina sin valorar el riesgo hemorrágico es un error frecuente.
+q: A 72-year-old man with chronic lymphocytic leukaemia on ibrutinib sees his GP with new palpitations. What is most appropriate?
+= Perform an ECG the same day and contact haematology before starting anticoagulation
+- Start an anticoagulant immediately and add aspirin for extra protection
+- Stop ibrutinib permanently without consulting the haematologist
+- Attribute it to anxiety and review at the next scheduled visit
+x: BTK inhibitors are associated with atrial fibrillation and with bleeding through an antiplatelet effect, so new palpitations warrant a same-day ECG and discussion with haematology before anticoagulating. Adding aspirin without assessing bleeding risk is a common error.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/terapias-dirigidas-e-inhibidores/|obliga a reducir la dosis
+Q: Paciente con leucemia mieloide aguda en tratamiento con venetoclax que necesita un antifúngico azólico potente como posaconazol. ¿Qué implica esta combinación?
+= El azol eleva las concentraciones del venetoclax por inhibir CYP3A4, lo que obliga a reducir su dosis
+- El azol reduce los niveles del venetoclax, por lo que hay que duplicar su dosis
+- No hay interacción relevante porque el venetoclax no se metaboliza en el hígado
+- Obliga a suspender el venetoclax mientras dure el tratamiento antifúngico
+X: Muchos fármacos dirigidos se metabolizan por CYP3A4, y los azoles como el posaconazol elevan sus concentraciones; el venetoclax obliga a reducir la dosis si se da con un azol potente. La rifampicina o la hierba de San Juan, en cambio, reducen sus niveles.
+q: A patient with acute myeloid leukaemia on venetoclax needs a potent azole antifungal such as posaconazole. What does this combination imply?
+= The azole raises venetoclax levels by inhibiting CYP3A4, so its dose must be reduced
+- The azole lowers venetoclax levels, so its dose must be doubled
+- There is no relevant interaction because venetoclax is not metabolised by the liver
+- Venetoclax must be stopped for the whole course of antifungal treatment
+x: Many targeted drugs are metabolised by CYP3A4, and azoles such as posaconazole raise their levels; venetoclax requires a dose reduction when given with a potent azole. Rifampicin or St John's wort, by contrast, lower their levels.
+
+@pruebas-tratamientos-farmacos|lab|farmacos/quelantes-del-hierro/|fiebre con deferiprona es una urgencia
+Q: Joven de 20 años con beta talasemia mayor en tratamiento con deferiprona llama a la enfermera de su centro por fiebre de 38,5 °C y dolor de garganta. ¿Qué se le indica?
+= Suspender la deferiprona y hacerse un hemograma ese mismo día por riesgo de agranulocitosis
+- Seguir tomando la deferiprona para no interrumpir la quelación
+- Tomar paracetamol y esperar 72 horas antes de consultar
+- Aumentar la dosis de deferiprona porque la fiebre moviliza el hierro
+X: La deferiprona puede causar agranulocitosis, por lo que la fiebre con deferiprona es una urgencia: se suspende y se comprueban los neutrófilos el mismo día. Seguir tomándola con fiebre «para no interrumpir» es un error frecuente.
+q: A 20-year-old with beta thalassaemia major on deferiprone phones the nurse at her clinic with a fever of 38.5 °C and a sore throat. What is she told?
+= To stop deferiprone and have a full blood count that same day because of the risk of agranulocytosis
+- To keep taking deferiprone so as not to interrupt chelation
+- To take paracetamol and wait 72 hours before seeking advice
+- To increase the deferiprone dose because fever mobilises iron
+x: Deferiprone can cause agranulocytosis, so fever on deferiprone is an emergency: the drug is stopped and the neutrophil count checked the same day. Continuing it during fever "so as not to interrupt treatment" is a common error.
+
+@pruebas-tratamientos-farmacos|est|farmacos/quelantes-del-hierro/|no es una indicación
+Q: Varón de 55 años con hígado graso y síndrome metabólico, sin transfusiones previas, con ferritina de 900 µg/L. Su paciente pregunta si debe tomar un quelante del hierro. ¿Qué es lo correcto?
+= No indicar quelantes: la ferritina alta por hígado graso o inflamación no refleja sobrecarga real
+- Iniciar deferasirox porque la ferritina supera 800 µg/L
+- Iniciar deferoxamina subcutánea varias noches por semana
+- Combinar dos quelantes orales para normalizar la ferritina cuanto antes
+X: La ferritina alta por inflamación, hígado graso, alcohol o síndrome metabólico no es una indicación de quelación, porque no refleja sobrecarga real. Tratarla con quelantes sin demostrar sobrecarga es uno de los errores frecuentes.
+q: A 55-year-old man with fatty liver and metabolic syndrome, never transfused, has a ferritin of 900 µg/L and asks whether he should take an iron chelator. What is correct?
+= Do not prescribe chelators: high ferritin due to fatty liver or inflammation does not reflect true overload
+- Start deferasirox because ferritin exceeds 800 µg/L
+- Start subcutaneous deferoxamine on several nights a week
+- Combine two oral chelators to normalise ferritin as quickly as possible
+x: High ferritin due to inflammation, fatty liver, alcohol or metabolic syndrome is not an indication for chelation, because it does not reflect true overload. Treating it with chelators without proven overload is one of the common errors.
+
+@guias-historia|est|guias/guias-de-transfusion-y-gestion-de-la-sangre-del-paciente/|Adulto hospitalizado estable, incluida la UCI
+Q: Mujer de 65 años ingresada por neumonía, hemodinámicamente estable y sin cardiopatía, con hemoglobina de 7,6 g/dL. Según la guía AABB 2023, ¿qué procede?
+= No transfundir, porque el umbral orientativo en el adulto hospitalizado estable es 7 g/dL
+- Transfundir dos unidades para alcanzar una hemoglobina de 10 g/dL
+- Transfundir una unidad, porque el umbral habitual en la UCI es 9 g/dL
+- Transfundir plasma fresco para mejorar la oxigenación de los tejidos
+X: En el adulto hospitalizado estable, incluida la UCI, la AABB 2023 recomienda un umbral de 7 g/dL; las estrategias restrictivas son tan seguras como las liberales en la mayoría de los pacientes. Umbrales más altos se reservan para cirugía cardiaca u ortopédica o enfermedad cardiovascular.
+q: A 65-year-old woman admitted with pneumonia, haemodynamically stable and without heart disease, has a haemoglobin of 7.6 g/dL. According to the 2023 AABB guideline, what is appropriate?
+= Do not transfuse, because the guideline threshold for a stable hospitalised adult is 7 g/dL
+- Transfuse two units to reach a haemoglobin of 10 g/dL
+- Transfuse one unit, because the usual ICU threshold is 9 g/dL
+- Transfuse fresh frozen plasma to improve tissue oxygenation
+x: In stable hospitalised adults, including those in ICU, the 2023 AABB guideline recommends a threshold of 7 g/dL; restrictive strategies are as safe as liberal ones in most patients. Higher thresholds are reserved for cardiac or orthopaedic surgery or cardiovascular disease.
+
+@guias-historia|est|guias/guias-de-transfusion-y-gestion-de-la-sangre-del-paciente/|complejo protrombínico
+Q: Paciente en tratamiento con un antagonista de la vitamina K, sin sangrado, con un INR alargado antes de un procedimiento. ¿Qué recomiendan las guías sobre el plasma?
+= No usar plasma para corregir el INR; para revertir se prefiere complejo protrombínico con vitamina K
+- Transfundir plasma fresco siempre que el INR supere 1,5 antes de cualquier procedimiento
+- Usar crioprecipitado como primera opción para normalizar el INR
+- Transfundir plaquetas, que corrigen el INR alargado por antivitamina K
+X: El plasma no se recomienda para corregir un INR alargado antes de un procedimiento en pacientes que no sangran; para revertir los antagonistas de la vitamina K se prefiere el complejo protrombínico con vitamina K. El crioprecipitado se usa en la hemorragia con fibrinógeno bajo.
+q: A patient on a vitamin K antagonist, with no bleeding, has a prolonged INR before a procedure. What do guidelines recommend regarding plasma?
+= Do not use plasma to correct the INR; for reversal, prothrombin complex concentrate with vitamin K is preferred
+- Always transfuse fresh frozen plasma if the INR exceeds 1.5 before any procedure
+- Use cryoprecipitate as first choice to normalise the INR
+- Transfuse platelets, which correct an INR prolonged by a vitamin K antagonist
+x: Plasma is not recommended to correct a prolonged INR before a procedure in patients who are not bleeding; to reverse vitamin K antagonists, prothrombin complex concentrate with vitamin K is preferred. Cryoprecipitate is used for bleeding with low fibrinogen.
+
+@guias-historia|lab|guias/guias-de-transfusion-y-gestion-de-la-sangre-del-paciente/|una sola unidad
+Q: En un paciente estable con indicación de transfusión de hematíes, ¿cómo recomiendan las guías administrarla y vigilarla?
+= Transfundir una sola unidad, reevaluar clínica y hemoglobina y vigilar fiebre, escalofríos o disnea
+- Transfundir siempre dos unidades seguidas para ahorrar extracciones
+- Transfundir hasta normalizar la hemoglobina sin controles intermedios
+- Comprobar la identidad del paciente solo al terminar la última unidad
+X: En pacientes estables se recomienda transfundir una sola unidad y reevaluar antes de la siguiente, con identificación en la cabecera y vigilancia de reacciones (fiebre, escalofríos, falta de aire, dolor lumbar o picor). La identificación debe hacerse antes de cada unidad, no al final.
+q: In a stable patient with an indication for red cell transfusion, how do guidelines recommend giving and monitoring it?
+= Transfuse a single unit, reassess symptoms and haemoglobin, and watch for fever, rigors or breathlessness
+- Always transfuse two units in a row to save blood samples
+- Transfuse until haemoglobin normalises without interim checks
+- Check the patient's identity only after the last unit has finished
+x: In stable patients a single unit should be transfused and the patient reassessed before the next, with bedside identification and monitoring for reactions (fever, rigors, breathlessness, back pain or itching). Identification must be done before each unit, not at the end.
+
+@guias-historia|est|historia/la-tragedia-de-la-sangre-contaminada-vih-y-hepatitis-c/|tienen indicación de una prueba de hepatitis C
+Q: Varón de 58 años con hemofilia leve que recibió concentrados de factor en 1985 y nunca se ha hecho análisis de virus. ¿Qué debe ofrecerle su médico de familia?
+= Una prueba de hepatitis C (y de VIH), porque una infección antigua puede seguir silenciosa y hoy tiene cura
+- Ninguna prueba, porque las infecciones antiguas ya se habrían manifestado
+- Solo una prueba de hepatitis B, la única que transmitían los concentrados
+- Una biopsia hepática directa sin serologías previas
+X: Quienes recibieron transfusiones o hemoderivados antes de 1992, aproximadamente, tienen indicación de una prueba de hepatitis C si no se la han hecho; la infección puede ser silenciosa y los antivirales actuales la curan. La hepatitis B ya se cribaba desde principios de los setenta.
+q: A 58-year-old man with mild haemophilia who received factor concentrates in 1985 has never been tested for viruses. What should his GP offer?
+= A hepatitis C test (and HIV), because an old infection may remain silent and is now curable
+- No test, because old infections would already have become apparent
+- Only a hepatitis B test, the only virus transmitted by concentrates
+- A direct liver biopsy without prior serology
+x: People who received transfusions or blood products before about 1992 should be offered a hepatitis C test if they have not had one; the infection may be silent and current antivirals cure it. Hepatitis B had been screened for since the early 1970s.
+
+@guias-historia|est|historia/la-tragedia-de-la-sangre-contaminada-vih-y-hepatitis-c/|concentrados tratados con calor
+Q: ¿Qué medida, generalizada en 1984-1985, permitió inactivar el VIH en los concentrados de factor de la coagulación?
+= El tratamiento de los concentrados con calor
+- La introducción de los factores VIII y IX recombinantes
+- Las pruebas de ácidos nucleicos en las donaciones
+- Los antivirales de acción directa en los receptores
+X: En 1984-1985 se generalizaron los concentrados tratados con calor, que inactivan el VIH. Los recombinantes llegaron en 1992-1997 y las pruebas de ácidos nucleicos en 1999-2000.
+q: Which measure, widely adopted in 1984-1985, made it possible to inactivate HIV in clotting factor concentrates?
+= Heat treatment of the concentrates
+- The introduction of recombinant factors VIII and IX
+- Nucleic acid testing of donations
+- Direct-acting antivirals in recipients
+x: In 1984-1985 heat-treated concentrates, which inactivate HIV, became widespread. Recombinant products arrived in 1992-1997 and nucleic acid testing in 1999-2000.
+
+@guias-historia|est|personajes/charles-drew/|cultivos de cada lote antes del envío
+Q: Como director médico del programa «Blood for Britain» (1940-1941), ¿cómo resolvió Charles Drew el problema de la contaminación bacteriana del plasma?
+= Con técnica estéril estricta y cultivos de cada lote antes del envío
+- Añadiendo antibióticos a cada unidad de plasma antes del transporte
+- Enviando sangre total sin separar para evitar la manipulación
+- Irradiando el plasma con rayos X a su llegada al Reino Unido
+X: Drew convirtió un proyecto improvisado en un proceso fiable con técnica estéril estricta, cultivos de cada lote, normas escritas comunes y registro de donantes y lotes. El plasma, sin hematíes, se conserva más tiempo que la sangre total.
+q: As medical director of the "Blood for Britain" programme (1940-1941), how did Charles Drew solve the problem of bacterial contamination of plasma?
+= With strict sterile technique and cultures of every batch before shipment
+- By adding antibiotics to each unit of plasma before transport
+- By sending unseparated whole blood to avoid handling
+- By irradiating the plasma with X-rays on arrival in the United Kingdom
+x: Drew turned an improvised project into a reliable process with strict sterile technique, cultures of every batch, common written standards and records of donors and batches. Plasma, without red cells, keeps longer than whole blood.
+
+@guias-historia|est|personajes/charles-drew/|no existe ninguna diferencia científica
+Q: En 1941 el ejército estadounidense pidió a la Cruz Roja separar la sangre por raza. ¿Cuál fue la postura de Charles Drew?
+= La criticó públicamente porque no existe ninguna diferencia científica que justifique separarla
+- La apoyó porque los grupos sanguíneos son distintos en cada grupo étnico
+- La aceptó como medida temporal hasta disponer de plasma seco
+- No se pronunció, ya que entonces se dedicaba solo a la cirugía
+X: Drew criticó públicamente la medida: no hay ninguna diferencia científica entre la sangre de personas de distintos grupos étnicos que justifique separarla. Hoy se buscan más donantes negros, pero para encontrar sangre compatible, por ejemplo para personas con drepanocitosis.
+q: In 1941 the US Army asked the Red Cross to segregate blood by race. What was Charles Drew's position?
+= He publicly criticised it because there is no scientific difference that justifies separating it
+- He supported it because blood groups differ in each ethnic group
+- He accepted it as a temporary measure until dried plasma was available
+- He did not comment, as he was then devoted solely to surgery
+x: Drew publicly criticised the measure: there is no scientific difference between the blood of people of different ethnic groups that justifies separating it. Today more Black donors are sought, but to find compatible blood, for example for people with sickle cell disease.

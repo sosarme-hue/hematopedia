@@ -1,0 +1,39 @@
+REVISIÓN 12-12-2026: NO REVISADO. El cupo de búsqueda web se agotó antes de empezar este lote; sin correcciones. Todo lo siguiente sigue PENDIENTE.
+
+DUDAS T03 (datos no verificados del todo; revisar antes de publicar)
+
+09 Gestión de la sangre del paciente
+- Fowler AJ, Br J Surg 2015;102:1314-24: prevalencia de anemia preoperatoria ~39 % y ~950.000 pacientes, de memoria; comprobar cifra y paginación.
+- Meybohm, Ann Surg 2016 (~130.000 pacientes) y Leahy, Transfusion 2017 (>600.000 pacientes, reducción ~41 % de componentes): cifras de memoria.
+- Cochrane Carson 2021 (reducción ~40 % de transfundidos, >15.000 participantes): de memoria.
+- Umbrales AABB 2023 (7 / 7,5 cirugía cardiaca / 8 ortopedia o ECV): de memoria; MINT 2023 "tendencia a ~10 g/dL" formulado con prudencia.
+- POISE-3 (9,1 % vs 11,7 %; >9.500 pacientes) y Ker BMJ 2012 ("un tercio"): de memoria.
+- Shander, ICCAMS, Ann Surg 2023;277(4):581-90: título y paginación de memoria.
+- Kietaibl, ESAIC, Eur J Anaesthesiol 2023;40:226-304: paginación de memoria.
+- Criterios de ferropenia preoperatoria (ferritina <30, o <100 con IST <20 %): consenso habitual, orientativo.
+- Guía SETS 5.ª ed. 2015: comprobar si existe edición posterior.
+- Documento Sevilla, Med Intensiva 2013;37:259-83: paginación de memoria.
+
+10 Testigos de Jehová
+- "Más de ocho millones de miembros activos": cifra aproximada de la propia organización, no verificada para 2026.
+- Van Wolfswinkel, BJOG 2009;116:1103-10: cifras (mortalidad ~6 veces, morbilidad grave ~3 veces) confirmadas por búsqueda web; orden de autores (posible primer autor distinto) por comprobar.
+- Carson, Transfusion 2002;42:812-8 (mortalidad por debajo de Hb 5-6 g/dL): formulado de forma general.
+- Pattakos, Arch Intern Med 2012;172:1154-60: de memoria.
+- Klein AA, Anaesthesia 2016;71:829-42 y 2019;74:74-82: referencias de memoria.
+- Circular FGE 1/2012, LO 8/2015 y STC 154/2002: contenido resumido de memoria; revisar redacción jurídica.
+
+11 TPH visión general
+- ONT 2024 (3.844 TPH, 78,9 pmp, 2.246 auto, 1.598 alo, 748 no emparentado): confirmado por búsqueda web (nota de prensa del Ministerio). La búsqueda mencionó datos de 2025 (3.619 TPH) que no se incluyeron por no poder verificar la fuente.
+- EBMT 2022 (46.143 TPH, 41.854 pacientes, 689 centros, 58,8 % autólogos): confirmado por búsqueda web; volumen/páginas de Passweg BMT 2024 no verificados, se cita sin ellos.
+- ">40 millones de donantes en el mundo" (WMDA): aproximado.
+- Mortalidad no relacionada con la recaída 10-25 % alo y <2-3 % auto: rangos orientativos.
+- BMT CTN 1703 (52,7 % vs 34,9 %): de memoria.
+- Penack, Lancet Haematol 2024;11:e147-59 y Cordonnier ECIL 7, Lancet Infect Dis 2019;19:e200-12: paginación de memoria.
+- EN: mención a BSBMTCT y Anthony Nolan sin cifras.
+
+12 Trasplante autólogo
+- IFM 2009 (36 vs 50 meses), DETERMINATION (67,5 vs 46,2 meses), PERSEUS (84,3 % vs 67,7 % a 4 años): de memoria.
+- TRIANGLE: referencia (Lancet 2024;403:2293-306, 870 pacientes) confirmada por búsqueda web; existe un seguimiento de 4,5 años (Lancet 2026) cuyos resultados no se pudieron consultar.
+- Objetivo mínimo de 2 × 10^6 CD34+/kg: estándar habitual, orientativo.
+- Mortalidad del procedimiento <2-3 %: orientativa.
+- Dimopoulos EHA-ESMO, Ann Oncol 2021;32:309-22: comprobar si hay actualización 2025.

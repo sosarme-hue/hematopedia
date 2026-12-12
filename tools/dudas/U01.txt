@@ -1,0 +1,37 @@
+Dudas U01 (redactor U01, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada.
+
+01 Fiebre en el paciente con neutropenia / Fever in a patient with neutropenia
+- Sandherr M et al. 2024 update de la guía AGIHO (Lancet Reg Health Eur, online 31-01-2025): confirmado que existe; autor principal, título exacto, volumen y número de artículo no verificados.
+- No se encontró actualización de ESMO posterior a 2016 ni de NCCN con número de versión; NICE CG151 (2012): comprobar si sigue vigente o se ha sustituido.
+- No se confirmó un documento de consenso SEIMC/SEHH vigente sobre neutropenia febril; no se cita.
+- Kuderer 2006 (mortalidad 9,5 %, >41.000 ingresos), IDSA 2011 (10-50 % tumores sólidos, >80 % hematológicos; foco 20-30 %, bacteriemia 10-25 %): cifras recordadas, no releídas.
+- Puntuación MASCC y variables de CISNE: recordadas; puntos de corte CISNE (0 bajo, 1-2 intermedio, >=3 alto) no releídos.
+- Paginación de memoria: Klastersky 2000 y 2016, Taplitz 2018, Lehrnbecher 2023, Averbuch 2013, Aguilar-Guisado 2017, Carmona-Bayonas 2015, Aapro 2011, Gafter-Gvili 2012.
+
+02 Sangrado en una persona anticoagulada / Bleeding in a person on anticoagulants
+- "Cerca de un millón de anticoagulados orales en España": estimación habitual de sociedades científicas, sin fuente primaria comprobada.
+- Andexanet: retirada en EE. UU. (dic. 2025) confirmada en fuentes secundarias; mantenimiento de la autorización condicional en la UE (renovación CHMP abril 2025) no comprobado en la web de la EMA a diciembre de 2026.
+- Cifras de ANNEXA-I (67,0 vs 53,1 %; trombosis 10,3 vs 5,6 %) y de Ruff 2014 (HIC RR 0,48): recordadas.
+- HIC 0,3-0,5 %/año con ACOD y mortalidad >30-40 %: aproximadas.
+- Vidas medias (acenocumarol 8-11 h, warfarina 36-42 h, ACOD): orientativas, de fichas técnicas recordadas.
+- Protamina revierte ~60 % del anti-Xa de la HBPM: cifra habitual de revisiones.
+- NICE NG232 (2023): TC en 8 h a anticoagulados con traumatismo craneal, recordado.
+- Paginación de memoria: Kaatz 2015, Tomaselli 2020, Van Gelder 2024, Greenberg 2022, Connolly 2019/2024, Pollack 2017, Sarode 2013, HALT-IT 2020, Villanueva 2013.
+
+03 Sospecha de TVP o EP / Suspected DVT or PE
+- Guía AHA/ACC 2026 de EP aguda (Circulation 2026;153(12):e977-e1051): confirmada; autor principal no comprobado (se cita como corporativa). No se describen sus categorías clínicas por no haber podido verificarlas.
+- NICE NG158: año de la última actualización (2023) e inclusión de la regla PERC, recordados.
+- RIETE ">100.000 pacientes desde 2001" y URL riete.org: no verificados.
+- Prevalencia confirmada 10-20 % en Europa entre sospechas; síndrome postrombótico 20-50 %; EP silente en ~50 % de TVP proximal: aproximadas.
+- YEARS "14 % menos angio-TC", ADJUST-PE "0,3 %", sPESI 0 "~1 % mortalidad": recordadas.
+- Paginación de memoria: Wells 2003, van der Hulle 2017, Kearon 2019, Righini 2014, van der Pol 2019, Jiménez 2010, Büller 2009, Freund 2018, Lim 2018, Ortel 2020, Stevens 2021.
+
+04 Hemorragia en una persona con hemofilia / Bleeding in a person with haemophilia
+- "Alrededor de 3.000 personas con hemofilia en España": estimación no verificada (FEDHEMO/registro).
+- Tabla de niveles de factor de la WFH 2020 (Tabla 7-2 aprox.): reproducida de memoria; revisar cifras de mantenimiento y duraciones, sobre todo en hemofilia B.
+- Rezende 2024 (ISTH): confirmados año, revista y DOI; volumen y páginas no comprobados.
+- Inhibidores en 25-30 % de hemofilia A grave; distribución de hemorragias (70-80 % articulares, etc.): cifras habituales de la WFH, recordadas.
+- Estado regulatorio de fitusirán, concizumab y marstacimab en la UE/España: no se afirma; solo se describen precauciones generales de manejo de hemorragias.
+- Paginación de memoria: Iorio 2019, HAVEN 1 y 3, ATLAS-INH 2023, explorer7 2023, GENEr8-1 2022, HOPE-B 2023, SIPPET 2016.
+
+Revisión 12-12-2026: no se pudo revisar este lote; el cupo del buscador de la sesión estaba agotado. Todo lo anterior sigue SIN COMPROBAR.

@@ -1,0 +1,38 @@
+DUDAS S06 (datos no verificados del todo; revisar antes de publicar)
+Búsquedas web usadas: 1 (estudio de mezcla / TTPa). El resto, de memoria.
+
+21 Plaquetas altas
+- Griesshammer 1999 (J Intern Med 245:295-300): «~9 de cada 10 reactivas» de memoria (cifra original ≈ 88 %).
+- Bailey SER et al., Br J Gen Pract 2017;67:e405-13: cifras 11,6 % hombres y 6,2 % mujeres > 40 años de memoria; comprobar paginación y que la cohorte supera los 40.000 pacientes.
+- NICE NG12: se citan de forma genérica los supuestos de trombocitosis (radiografía de tórax, endoscopia, edades 40-55); comprobar texto y fecha de la última actualización.
+- Tefferi A, Vannucchi AM, Barbui T. ET 2024 update, Am J Hematol 2024;99(4):697-718: volumen/páginas no verificados.
+- Incidencia de trombocitemia esencial 1-2,5/100.000/año y porcentajes de JAK2 (55-60 %), CALR (20-25 %), MPL (3-5 %), triple negativa (10-15 %): rangos orientativos de la literatura.
+- Umbral de síndrome de von Willebrand adquirido (> 1.000-1.500 × 10⁹/L): orientativo.
+- Harrison CN et al., BSH 2010, BJH 149:352-75: comprobar paginación.
+
+22 Ferritina alta
+- Equivalencia 1 µg/L ≈ 8-10 mg de hierro de depósito: dato clásico, de memoria.
+- Prevalencia C282Y homocigosis 1/200-300 en norte de Europa y penetrancia 28 % hombres / 1 % mujeres (Allen, NEJM 2008): de memoria.
+- Objetivo de ferritina 50-100 µg/L en mantenimiento (EASL 2022): de memoria.
+- Valenti L et al., Nat Rev Endocrinol 2023;19:299-310: comprobar paginación; no se incluyeron los puntos de corte de los grados de hiperferritinemia metabólica por no estar seguro.
+- Girelli D et al., BIOIRON, Blood 2022;139:3018-29: comprobar paginación.
+- Donación de sangre de personas con hemocromatosis en España («algunos bancos de sangre aceptan»): no verificado; en el inglés se menciona NHSBT (creo que sí acepta), comprobar.
+- Rangos de ferritina en Still (> 3.000-5.000) y HLH (> 10.000): orientativos.
+
+23 VCM alto o bajo
+- Prevalencia de macrocitosis 2-4 % (Kaferle y Strzoda 2009): de memoria.
+- Rangos pediátricos de VCM y regla 70 + edad: orientativos.
+- NICE NG239 (2024): recomendaciones resumidas de memoria (B12 total o activa, MMA en indeterminados, tratar sin esperar con síntomas neurológicos).
+- GBD 2021 anemia (Gardner WM, Lancet Haematol 2023;10:e713-34): paginación de memoria; no se citan cifras en el texto.
+- OMS guía de puntos de corte de hemoglobina 2024: año de memoria.
+- Hoffbrand's Postgraduate Haematology 8.ª ed.: año (2024) no verificado.
+- Ryan K et al., BSH hemoglobinopatías, BJH 2010;149:35-49: comprobar paginación.
+
+24 Coagulación alargada
+- Revisión Semin Thromb Hemost 2023;49(6):571-9 (doi 10.1055/s-0042-1756196): localizada por búsqueda web, pero NO se verificó el autor ni el título exacto; se cita de forma genérica. Completar autor/título.
+- Roberts LN et al., ISTH SSC 2022, JTH 2022;20:39-47 y EASL CPG cirrosis J Hepatol 2022;76:1151-84: referencias de memoria; comprobar paginación.
+- Umbrales ISTH-BAT (≥ 4 hombres, ≥ 6 mujeres, ≥ 3 niños): de memoria (Elbatarny 2014).
+- Intervalos orientativos de TP, TTPa, TT y fibrinógeno: genéricos; dependen del laboratorio.
+- Sin dos fuentes 2022-2026 específicas de «coagulación alargada»: se usaron EASL 2022 e ISTH SSC 2022 (cirrosis) y la revisión de 2023 sobre mezclas.
+
+Revisión 12-12-2026: se agotó el cupo del buscador (límite de la sesión) tras 1 búsqueda; revisión NO realizada, todo lo anterior sigue pendiente. Corregido: nada.

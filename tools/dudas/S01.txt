@@ -1,0 +1,34 @@
+Revisión 12-12-2026 (verificador): NO REVISADO. El cupo del buscador web se agotó antes de empezar este lote; todo lo de abajo sigue pendiente.
+
+Lote S01 — datos no verificados con la fuente original (se citan de memoria; conviene comprobarlos)
+
+01 Cansancio y palidez
+- Umbrales OMS 2024 por edad (especialmente 12-14 años <120 g/L y embarazo 2.º trimestre <105 g/L): comprobar en la guía de la OMS de 2024.
+- GBD 2021 anemia (Gardner W et al., Lancet Haematol 2023;10:e713-34): prevalencia 24,3 % y 1.920 millones; comprobar paginación.
+- Iolascon A et al., HemaSphere 2024;8:e108 (recomendaciones EHA sobre ferropenia): comprobar volumen y número de artículo.
+- Guralnik 2004 (NHANES III): 11 % hombres, 10 % mujeres >65 años; un tercio sin causa explicada.
+- Gravedad orientativa (leve hasta ~110 g/L, moderada 80-109, grave <80) simplificada a partir de la OMS.
+- Carson JL et al. JAMA 2023;330:1892-902 (AABB 2023): comprobar paginación.
+
+02 Moratones con facilidad
+- Detalle de la puntuación de moratones en ISTH-BAT (>1 cm, ≥5, zonas no expuestas): resumido; comprobar redacción exacta del cuestionario.
+- Incidencia de hemofilia adquirida ~1,5 por millón y año (Tiede 2020).
+- Baker RI et al., J Thromb Haemost 2024;22:2059-70 (definición ISTH de BDUC): obtenido de búsqueda; título exacto por confirmar.
+- Pierce MC et al., JAMA Netw Open 2021;4:e215832 (TEN-4-FACESp): comprobar número de artículo.
+- Prevalencia de VWD (~1 % laboratorio, ~1/1.000 sintomáticos): cifra clásica, sin fuente concreta citada en el texto.
+
+03 Puntos rojos en la piel
+- Incidencia de PTI 2-5/100.000/año en niños y adultos: rango aproximado.
+- Scully M et al., NEJM 2024;390:1584-96 (ADAMTS13 recombinante en PTT congénita): comprobar paginación.
+- Ozen S et al. Rheumatology 2019;58:1607-16 (SHARE vasculitis IgA): comprobar paginación.
+- Zheng XL et al. JTH 2020;18:2486-95 (ISTH diagnóstico PTT): comprobar paginación.
+- Tabla de riesgo de sangrado por recuento plaquetario: orientativa, consenso clínico general.
+- Trombocitopenia por quinina de agua tónica: descrita en casos aislados.
+
+04 Sangrado de encías y nariz
+- Epidemiología de epistaxis (60 % a lo largo de la vida, ~6 % consultan, 90 % anteriores): cifras clásicas sin fuente específica en el texto (recogidas en la guía AAO-HNS 2020).
+- Prevalencia de THH ~1/5.000: rango publicado 1/5.000-1/8.000.
+- PATH-HHT (Al-Samkari H et al., NEJM 2024;391:1015-27): comprobar paginación.
+- OMS 2022 (Global oral health status report): periodontitis grave ~19 % de adultos, >1.000 millones.
+- ISTH-BAT: epistaxis puntúa si >5/año o >10 min: comprobar.
+- Se omitió deliberadamente citar el ensayo NoPAC (ácido tranexámico tópico en epistaxis) por no poder verificar sus datos.

@@ -1,0 +1,40 @@
+DUDAS O03 (datos no verificados del todo; revisar antes de publicar)
+
+09 Tricoleucemia / Hairy cell leukaemia
+- Incidencia ~0,3/100.000 (SEER), ~2 % de las leucemias, razón V:M ~4:1, mediana 55-60 años: de memoria (cifras clásicas).
+- España 100-150 casos/año y Reino Unido 150-250/año: estimación propia aplicando la tasa SEER, no dato de registro.
+- RC 75-90 % con análogos de purinas; SLP mediana >10-15 años tras cladribina: orientativas, de memoria.
+- Chihara JCO 2020;38:1527-38 (cladribina + rituximab simultáneo vs diferido): revista y paginación de memoria.
+- Vemurafenib + rituximab RC ~87 % (Tiacci NEJM 2021;384:1810-23): de memoria.
+- Dabrafenib + trametinib (Kreitman, Blood 2023;141:996-1006) ORR ~89 %, RC ~66 %: de memoria.
+- Rogers, Blood 2021 (ibrutinib): volumen 137 de memoria, paginación omitida.
+- Falini & Tiacci, NEJM 2024;391 (revisión): existencia y volumen no verificados; paginación omitida.
+- Parry-Jones, BSH, Br J Haematol 2020;191:730-7: paginación de memoria.
+- Moxetumomab pasudotox: aprobación FDA 2018 y retirada comercial en 2023, de memoria.
+- Umbrales de tratamiento (Hb <110 g/L, plaquetas <100, neutrófilos <1,0): según consenso Grever 2017, de memoria.
+
+10 Linfocitosis B monoclonal / Monoclonal B-cell lymphocytosis
+- Prevalencia 5-12 % en >40 años; >50 % en >90; LBM de recuento alto 0,5-1 % de adultos; 15-18 % en familiares de LLC: orientativas, de memoria.
+- Progresión de la LBM de recuento alto 1-2 %/año y ~1 %/año a necesitar tratamiento (cohorte Mayo): orientativas.
+- Shanafelt, Lancet Haematol 2015 (riesgo de hospitalización por infección): cita de memoria sin paginación; comprobar autor/año (también existe Moreira et al., Leukemia 2013).
+- Asociación con cáncer cutáneo no melanoma: formulada con prudencia («algunos estudios»).
+- Langerbeins, CLL12, Blood 2022;139:177-87: de memoria.
+- Nieto WG, Blood 2009;114:33-7 (Salamanca, 12 %): paginación de memoria.
+- No encontré fuentes específicas de LBM de 2022-2026 aparte de OMS 2022, ICC 2022 y CLL12 (2022).
+
+11 Leucemia de linfocitos grandes granulares / LGL leukaemia
+- 2-5 % de síndromes linfoproliferativos crónicos; incidencia <1/millón/año (Shah, Blood Cancer J 2016;6:e455): de memoria.
+- Neutropenia 70-80 % (grave ~40 %), AR 10-20 %, esplenomegalia 20-50 %, STAT3 ~40 %: orientativas.
+- E5998 (Loughran, Leukemia 2015;29:886-94): respuesta 38 % metotrexato (paso 1) y 64 % ciclofosfamida (paso 2) confirmadas por búsqueda web; paginación de memoria.
+- Ensayo francés metotrexato vs ciclofosfamida (NCT01976182): confirmada presentación oral en ASH 2024 por búsqueda web; no localicé sus resultados, por eso no se dan cifras.
+- Respuesta a ciclosporina «en torno a la mitad» y mediana de supervivencia >10 años: orientativas.
+- Moignet & Lamy, ASCO Educ Book 2018;38:616-25: paginación de memoria.
+- OMS 2022 renombra CLPD-NK como NK-LGLL: de memoria (coherente con la 5.ª edición).
+
+12 Linfomas: visión general / Lymphomas: overview
+- España 2025: 10.383 LNH y 1.732 Hodgkin, sexto tumor, supervivencia >75 % a 5 años: confirmado por búsqueda web (prensa que cita el informe SEOM 2025); no consulté el PDF original (URL genérica seom.org).
+- Globocan 2022 (LNH ~553.000 casos y ~250.000 muertes; Hodgkin ~83.000 y ~23.000): de memoria; comprobar en GCO.
+- Reino Unido ~14.000 LNH y ~2.100 Hodgkin/año (CRUK): de memoria.
+- Proporciones por subtipo (LBDCG 30-35 %, folicular ~20 %, manto 5-7 %, T 10-15 %): orientativas.
+- Pronósticos por tipo (Hodgkin >85-90 % localizado / ~80 % avanzado; LBDCG 60-70 % curación; folicular >15-20 años): orientativos.
+- Paginación de memoria: Herrera NEJM 2024;391:1379-89 (S1826), Borchmann Lancet 2024;404:341-52 (HD21), Westin NEJM 2023;389:148-57, Kamdar Lancet 2022;399:2294-308, Dickinson NEJM 2022;387:2220-31, Ansell NEJM 2022;387:310-20, Tilly NEJM 2022;386:351-63, Bray CA Cancer J Clin 2024;74:229-63.

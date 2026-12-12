@@ -1,0 +1,699 @@
+@sangre-sintomas-urgencias|est|la-sangre/vitamina-b12-folato-y-formacion-de-la-sangre/|trampa del metilfolato
+Q: Mujer de 70 años con anemia macrocítica a la que se plantea tratar solo con ácido fólico sin medir la vitamina B12. ¿Cuál es el principal riesgo de esta actitud?
+= Corregir en parte la anemia mientras progresa el daño neurológico de un déficit de B12
+- Provocar una sobrecarga de hierro por estimular en exceso la eritropoyesis
+- Desencadenar una hemólisis intravascular por exceso de folato circulante
+- Bloquear la absorción ileal de la vitamina B12 unida al factor intrínseco
+X: Por la «trampa del metilfolato», el ácido fólico a dosis altas puede mejorar la anemia de un déficit de B12 sin frenar la lesión de la mielina. No provoca sobrecarga de hierro ni bloquea la absorción de B12; por eso no se trata con fólico solo sin descartar antes un déficit de B12.
+q: A 70-year-old woman with macrocytic anaemia is to be treated with folic acid alone without measuring vitamin B12. What is the main risk of this approach?
+= Partially correcting the anaemia while the neurological damage of B12 deficiency progresses
+- Causing iron overload by excessively stimulating erythropoiesis
+- Triggering intravascular haemolysis because of excess circulating folate
+- Blocking ileal absorption of vitamin B12 bound to intrinsic factor
+x: Because of the "methylfolate trap", high-dose folic acid can improve the anaemia of B12 deficiency without halting myelin damage. It does not cause iron overload or block B12 absorption; that is why folic acid alone is not given without first excluding B12 deficiency.
+
+@sangre-sintomas-urgencias|est|la-sangre/vitamina-b12-folato-y-formacion-de-la-sangre/|Homocisteína alta, AMM normal
+Q: ¿Qué patrón de marcadores funcionales es característico del déficit aislado de folato?
+= Homocisteína alta con ácido metilmalónico normal
+- Homocisteína normal con ácido metilmalónico alto
+- Homocisteína y ácido metilmalónico ambos elevados
+- Homocisteína y ácido metilmalónico ambos normales
+X: El ácido metilmalónico depende de una reacción exclusiva de la B12 (metilmalonil-CoA mutasa), por lo que solo sube en el déficit de B12. En el déficit de folato sube la homocisteína con AMM normal; ambos altos orientan a déficit de B12.
+q: Which pattern of functional markers is characteristic of isolated folate deficiency?
+= High homocysteine with normal methylmalonic acid
+- Normal homocysteine with high methylmalonic acid
+- Both homocysteine and methylmalonic acid raised
+- Both homocysteine and methylmalonic acid normal
+x: Methylmalonic acid depends on a B12-only reaction (methylmalonyl-CoA mutase), so it rises only in B12 deficiency. In folate deficiency homocysteine rises with normal MMA; both being high points to B12 deficiency.
+
+@sangre-sintomas-urgencias|lab|la-sangre/vitamina-b12-folato-y-formacion-de-la-sangre/|cinco o más lóbulos
+Q: Al revisar el frotis de un paciente con VCM de 118 fL, ¿qué hallazgo en la serie blanca es uno de los primeros signos de anemia megaloblástica?
+= Neutrófilos hipersegmentados, con cinco o más lóbulos
+- Neutrófilos hipogranulares con núcleo bilobulado
+- Linfocitos atípicos con citoplasma basófilo amplio
+- Eosinófilos con gránulos gruesos y vacuolados
+X: Los neutrófilos hipersegmentados (cinco o más lóbulos), junto con los macroovalocitos, son típicos de la anemia megaloblástica y aparecen pronto. Los neutrófilos hipogranulares bilobulados sugieren displasia, no déficit vitamínico.
+q: When reviewing the blood film of a patient with an MCV of 118 fL, which white cell finding is one of the earliest signs of megaloblastic anaemia?
+= Hypersegmented neutrophils, with five or more lobes
+- Hypogranular neutrophils with a bilobed nucleus
+- Atypical lymphocytes with abundant basophilic cytoplasm
+- Eosinophils with coarse, vacuolated granules
+x: Hypersegmented neutrophils (five or more lobes), together with macro-ovalocytes, are typical of megaloblastic anaemia and appear early. Hypogranular bilobed neutrophils suggest dysplasia rather than vitamin deficiency.
+
+@sangre-sintomas-urgencias|est|sintomas/picor-generalizado/|picor acuagénico
+Q: Hombre de 58 años con picor punzante que aparece a los pocos minutos de ducharse, sin lesiones cutáneas, y cara roja con dolores de cabeza. ¿Qué diagnóstico debe descartarse en primer lugar?
+= Policitemia vera
+- Linfoma de Hodgkin
+- Colangitis biliar primaria
+- Dermatitis atópica del adulto
+X: El picor acuagénico, que aparece tras el contacto con el agua sin lesiones visibles, es típico de la policitemia vera y puede preceder en años al diagnóstico; se estudia con hemograma y JAK2 V617F. El Hodgkin causa picor intenso, pero no ligado a la ducha.
+q: A 58-year-old man has a prickling itch that starts a few minutes after showering, with no skin lesions, and a red face with headaches. Which diagnosis should be excluded first?
+= Polycythaemia vera
+- Hodgkin lymphoma
+- Primary biliary cholangitis
+- Adult atopic dermatitis
+x: Aquagenic pruritus, appearing after contact with water without visible lesions, is typical of polycythaemia vera and may precede the diagnosis by years; it is investigated with a full blood count and JAK2 V617F. Hodgkin lymphoma causes intense itch, but not linked to showering.
+
+@sangre-sintomas-urgencias|est|sintomas/picor-generalizado/|seis semanas o más
+Q: Según el Foro Internacional para el Estudio del Picor (IFSI), ¿a partir de qué duración se considera crónico un prurito?
+= Seis semanas o más
+- Dos semanas o más
+- Tres meses o más
+- Seis meses o más
+X: El IFSI define el prurito crónico como el que dura seis semanas o más y lo clasifica según el aspecto de la piel. A partir de ese plazo, si no hay causa evidente, está indicado un estudio básico con análisis.
+q: According to the International Forum for the Study of Itch (IFSI), from what duration is pruritus considered chronic?
+= Six weeks or more
+- Two weeks or more
+- Three months or more
+- Six months or more
+x: The IFSI defines chronic pruritus as itch lasting six weeks or more and classifies it by the appearance of the skin. Beyond that point, if there is no obvious cause, basic blood tests are indicated.
+
+@anemias|est|enfermedades/anemia-perniciosa/|ferropenia refractaria
+Q: Mujer de 45 años con tiroiditis de Hashimoto y anemia ferropénica que no mejora pese a tomar bien el hierro oral, sin pérdidas visibles. ¿Qué causa conviene buscar?
+= Gastritis autoinmune con aclorhidria
+- Talasemia minor no diagnosticada
+- Anemia de la enfermedad renal crónica
+- Déficit hereditario de transcobalamina
+X: La aclorhidria de la gastritis autoinmune dificulta absorber el hierro, y la ferropenia refractaria puede ser su primer signo, años antes del déficit de B12. Su asociación con la tiroiditis autoinmune refuerza la sospecha; la talasemia no explica una ferropenia.
+q: A 45-year-old woman with Hashimoto's thyroiditis has iron deficiency anaemia that does not improve despite good adherence to oral iron and no visible losses. Which cause should be sought?
+= Autoimmune gastritis with achlorhydria
+- Undiagnosed thalassaemia minor
+- Anaemia of chronic kidney disease
+- Hereditary transcobalamin deficiency
+x: The achlorhydria of autoimmune gastritis impairs iron absorption, and refractory iron deficiency can be its first sign, years before B12 deficiency. Its association with autoimmune thyroiditis strengthens the suspicion; thalassaemia does not explain iron deficiency.
+
+@anemias|est|enfermedades/anemia-perniciosa/|pero solo positivos en un
+Q: En el estudio de una anemia perniciosa, ¿qué afirmación sobre los anticuerpos antifactor intrínseco es correcta?
+= Son muy específicos, pero un resultado negativo no descarta la enfermedad
+- Son muy sensibles, pero aparecen a menudo en personas mayores sanas
+- Un resultado negativo descarta la anemia perniciosa con seguridad
+- Solo se positivizan cuando ya existe degeneración combinada subaguda
+X: Los anticuerpos antifactor intrínseco son muy específicos, pero solo son positivos en un 40-60 % de los casos, así que un negativo no excluye la enfermedad. Los sensibles y poco específicos son los anticélula parietal.
+q: When investigating pernicious anaemia, which statement about intrinsic factor antibodies is correct?
+= They are highly specific, but a negative result does not exclude the disease
+- They are highly sensitive, but often appear in healthy older people
+- A negative result reliably rules out pernicious anaemia
+- They only become positive once subacute combined degeneration exists
+x: Intrinsic factor antibodies are highly specific but positive in only 40-60% of cases, so a negative result does not exclude the disease. The sensitive but poorly specific antibodies are the parietal cell antibodies.
+
+@anemias|lab|enfermedades/anemia-perniciosa/|interferencia de los anticuerpos antifactor intrínseco
+Q: Un paciente con clínica muy sugestiva de anemia perniciosa tiene una B12 sérica normal en el analizador. ¿Qué explicación de laboratorio recoge la ficha?
+= Interferencia de los anticuerpos antifactor intrínseco con algunos analizadores
+- Hemólisis de la muestra por un tiempo de transporte prolongado
+- Contaminación del tubo con EDTA procedente de otro tubo
+- Exceso de holotranscobalamina por una dieta rica en hígado
+X: En la anemia perniciosa la B12 sérica puede salir falsamente normal porque los anticuerpos antifactor intrínseco interfieren con algunos analizadores. Si la sospecha es alta, se recurre a marcadores funcionales como el ácido metilmalónico.
+q: A patient with features highly suggestive of pernicious anaemia has a normal serum B12 on the analyser. Which laboratory explanation does the article give?
+= Interference by intrinsic factor antibodies with some analysers
+- Haemolysis of the sample due to prolonged transport time
+- Contamination of the tube with EDTA carried over from another tube
+- Excess holotranscobalamin from a liver-rich diet
+x: In pernicious anaemia serum B12 can be falsely normal because intrinsic factor antibodies interfere with some analysers. If suspicion is high, functional markers such as methylmalonic acid are used.
+
+@citopenias|est|enfermedades/agranulocitosis-por-farmacos/|pedir un hemograma urgente
+Q: Mujer de 72 años que toma metamizol desde hace dos semanas consulta por fiebre de 39 °C, escalofríos y dolor de garganta intenso. ¿Cuál es la actuación correcta en atención primaria?
+= Suspender el metamizol y hacer un hemograma urgente el mismo día
+- Pautar amoxicilina oral y revisar en 48 horas si no mejora
+- Mantener el metamizol para la fiebre y pedir un frotis faríngeo
+- Cambiar a otra pirazolona y solicitar un hemograma programado
+X: Ante fiebre o faringitis en alguien que toma un fármaco de riesgo hay que pensar en agranulocitosis, suspender el fármaco y pedir un hemograma urgente, no un antibiótico oral a ciegas. Otras pirazolonas tampoco deben usarse por la posible reacción cruzada.
+q: A 72-year-old woman who has been taking metamizole for two weeks presents with a fever of 39 °C, rigors and a severe sore throat. What is the correct action in primary care?
+= Stop the metamizole and obtain an urgent full blood count the same day
+- Prescribe oral amoxicillin and review in 48 hours if no better
+- Continue metamizole for the fever and request a throat swab
+- Switch to another pyrazolone and request a routine blood count
+x: Fever or pharyngitis in someone taking a high-risk drug should raise suspicion of agranulocytosis: stop the drug and request an urgent blood count rather than a blind oral antibiotic. Other pyrazolones should not be used either, because of possible cross-reactivity.
+
+@citopenias|est|enfermedades/agranulocitosis-por-farmacos/|por la posibilidad de reacción cruzada
+Q: Tras recuperarse de una agranulocitosis por tiamazol, una paciente sigue teniendo hipertiroidismo. ¿Qué recomienda la ficha?
+= Valorar yodo radiactivo o cirugía, sin pasar a propiltiouracilo
+- Cambiar a propiltiouracilo con hemogramas semanales de control
+- Reintroducir el tiamazol a dosis baja con factor estimulante de colonias
+- Mantener el tiamazol asociando un antihistamínico como premedicación
+X: Con los antitiroideos no se cambia de tiamazol a propiltiouracilo por la posibilidad de reacción cruzada; se valora yodo radiactivo o cirugía. La reexposición al fármaco causante está contraindicada.
+q: After recovering from methimazole (thiamazole)-induced agranulocytosis, a patient is still hyperthyroid. What does the article recommend?
+= Consider radioactive iodine or surgery, without switching to propylthiouracil
+- Switch to propylthiouracil with weekly blood count monitoring
+- Reintroduce methimazole at a low dose with colony-stimulating factor
+- Continue methimazole with an antihistamine as premedication
+x: With antithyroid drugs, methimazole is not switched to propylthiouracil because of possible cross-reactivity; radioactive iodine or surgery is considered. Re-exposure to the causative drug is contraindicated.
+
+@citopenias|lab|enfermedades/agranulocitosis-por-farmacos/|deja el fármaco y consulta el mismo día
+Q: La enfermera educa a un paciente que empieza clozapina sobre el riesgo de agranulocitosis. ¿Qué mensaje debe transmitirle?
+= Ante fiebre, escalofríos, dolor de garganta o llagas en la boca, dejar el fármaco y consultar el mismo día
+- Ante fiebre, tomar paracetamol y esperar al siguiente control analítico programado
+- Ante dolor de garganta, iniciar el antibiótico que tenga en casa y seguir con el fármaco
+- Ante llagas en la boca, reducir la dosis a la mitad durante una semana y vigilar
+X: El mensaje clave al prescribir es: si hay fiebre, escalofríos, dolor de garganta o llagas, se deja el fármaco y se consulta el mismo día para un hemograma. Esperar al control programado o seguir con el fármaco retrasa el diagnóstico de una urgencia.
+q: The nurse educates a patient starting clozapine about the risk of agranulocytosis. What message should be given?
+= With fever, chills, sore throat or mouth ulcers, stop the drug and seek care the same day
+- With fever, take paracetamol and wait for the next scheduled blood test
+- With a sore throat, start any antibiotic at home and continue the drug
+- With mouth ulcers, halve the dose for a week and keep watching
+x: The key message when prescribing is: with fever, chills, sore throat or ulcers, stop the drug and seek care the same day for a blood count. Waiting for the scheduled test or continuing the drug delays diagnosis of an emergency.
+
+@plaquetas|est|hemostasia/trombocitopenia-inducida-por-heparina/|Suspender toda la heparina
+Q: Hombre de 66 años en el día 7 tras una prótesis de rodilla con heparina de bajo peso molecular. Sus plaquetas bajan de 250 a 95 × 10⁹/L y presenta una trombosis venosa profunda nueva. ¿Qué actitud es la adecuada?
+= Suspender toda heparina e iniciar un anticoagulante no heparínico a dosis terapéutica
+- Pasar a heparina no fraccionada intravenosa con control del TTPa
+- Suspender la heparina y transfundir plaquetas antes de anticoagular
+- Iniciar acenocumarol de inmediato y retirar la heparina en 24 horas
+X: Caída de más del 50 % entre los días 5 y 10 con trombosis nueva da una escala 4T alta: se suspende toda heparina y se inicia un anticoagulante no heparínico aunque no haya sangrado. Cambiar a otra heparina no sirve por reactividad cruzada y no se transfunden plaquetas de forma profiláctica.
+q: A 66-year-old man is on day 7 after a knee replacement, receiving low-molecular-weight heparin. His platelets fall from 250 to 95 × 10⁹/L and he develops a new deep vein thrombosis. What is the appropriate approach?
+= Stop all heparin and start a non-heparin anticoagulant at therapeutic dose
+- Switch to intravenous unfractionated heparin monitored with the APTT
+- Stop the heparin and transfuse platelets before anticoagulating
+- Start acenocoumarol at once and withdraw heparin within 24 hours
+x: A fall of more than 50% between days 5 and 10 with new thrombosis gives a high 4T score: all heparin is stopped and a non-heparin anticoagulant is started even without bleeding. Switching to another heparin is useless because of cross-reactivity, and platelets are not transfused prophylactically.
+
+@plaquetas|est|hemostasia/trombocitopenia-inducida-por-heparina/|gangrena venosa de extremidades
+Q: ¿Por qué no se inicia un antagonista de la vitamina K durante la fase aguda de una trombocitopenia inducida por heparina?
+= Porque el descenso rápido de la proteína C puede causar gangrena venosa de extremidades
+- Porque los antagonistas de la vitamina K aumentan la producción de anticuerpos anti-PF4
+- Porque los antagonistas de la vitamina K provocan una caída adicional de las plaquetas
+- Porque los antagonistas de la vitamina K tienen reactividad cruzada con la heparina
+X: En la TIH aguda, iniciar acenocumarol o warfarina reduce bruscamente la proteína C y puede producir gangrena venosa de extremidades; si ya los tomaba, se revierte con vitamina K. Se esperan plaquetas > 150 × 10⁹/L para el paso a antivitamina K.
+q: Why is a vitamin K antagonist not started during the acute phase of heparin-induced thrombocytopenia?
+= Because the rapid fall in protein C can cause venous limb gangrene
+- Because vitamin K antagonists increase production of anti-PF4 antibodies
+- Because vitamin K antagonists cause a further fall in platelets
+- Because vitamin K antagonists cross-react with heparin
+x: In acute HIT, starting acenocoumarol or warfarin abruptly lowers protein C and can cause venous limb gangrene; if the patient was already taking one, it is reversed with vitamin K. Platelets above 150 × 10⁹/L are awaited before switching to a vitamin K antagonist.
+
+@plaquetas|lab|hemostasia/trombocitopenia-inducida-por-heparina/|catéteres recubiertos de heparina
+Q: En planta se sospecha una trombocitopenia inducida por heparina en un paciente portador de una vía central. ¿Qué cuidado de enfermería es imprescindible?
+= Retirar también los lavados de vías con heparina y los catéteres recubiertos de heparina
+- Mantener los lavados heparinizados, porque las dosis son demasiado bajas para influir
+- Sustituir los lavados con heparina no fraccionada por lavados con heparina de bajo peso molecular
+- Aumentar la frecuencia de los lavados heparinizados para prevenir la trombosis del catéter
+X: Suspender toda heparina incluye los lavados de vías, las heparinas de bajo peso molecular y los catéteres recubiertos de heparina, porque incluso exposiciones pequeñas mantienen la reacción. Cambiar a heparina de bajo peso molecular no sirve por reactividad cruzada.
+q: On the ward, heparin-induced thrombocytopenia is suspected in a patient with a central line. Which nursing measure is essential?
+= Also stop heparin line flushes and remove heparin-coated catheters
+- Continue heparinised flushes, as the doses are too low to matter
+- Replace unfractionated heparin flushes with low-molecular-weight heparin flushes
+- Increase the frequency of heparinised flushes to prevent catheter thrombosis
+x: Stopping all heparin includes line flushes, low-molecular-weight heparins and heparin-coated catheters, because even small exposures sustain the reaction. Switching to low-molecular-weight heparin is useless because of cross-reactivity.
+
+@hemorragicos|est|hemostasia/deficit-de-factor-xi/|judíos asquenazíes
+Q: Mujer de 30 años de ascendencia judía asquenazí con menstruaciones abundantes desde la menarquia y sangrado prolongado tras una extracción dental. Tiene TP normal y TTPa alargado. ¿Cuál es el diagnóstico más probable?
+= Déficit de factor XI
+- Hemofilia A leve
+- Déficit de factor XII
+- Déficit de factor VII
+X: El déficit de factor XI, de herencia autosómica y muy frecuente en judíos asquenazíes, causa sangrado en tejidos fibrinolíticos (boca, endometrio) con TTPa alargado y TP normal. El déficit de factor XII alarga el TTPa pero no sangra, y el de factor VII alarga el TP.
+q: A 30-year-old woman of Ashkenazi Jewish descent has had heavy periods since menarche and prolonged bleeding after a dental extraction. Her PT is normal and her APTT is prolonged. What is the most likely diagnosis?
+= Factor XI deficiency
+- Mild haemophilia A
+- Factor XII deficiency
+- Factor VII deficiency
+x: Factor XI deficiency, autosomally inherited and very common in Ashkenazi Jews, causes bleeding in fibrinolytic tissues (mouth, endometrium) with a prolonged APTT and normal PT. Factor XII deficiency prolongs the APTT but causes no bleeding, and factor VII deficiency prolongs the PT.
+
+@hemorragicos|est|hemostasia/deficit-de-factor-xi/|el nivel no predice bien el sangrado
+Q: ¿Cuál es la característica más importante del déficit de factor XI a la hora de planificar una cirugía?
+= El nivel de factor XI no predice bien el riesgo de sangrado individual
+- El riesgo de sangrado es nulo con niveles superiores al 20 %
+- Las hemartrosis espontáneas son la complicación más frecuente
+- La desmopresina normaliza los niveles de factor XI antes de operar
+X: En el déficit de factor XI la correlación entre nivel y gravedad clínica es débil, por lo que la historia hemorrágica y el tipo de procedimiento pesan tanto como el análisis. Las hemartrosis son excepcionales y la desmopresina no aumenta el factor XI.
+q: What is the most important feature of factor XI deficiency when planning surgery?
+= The factor XI level does not predict individual bleeding risk well
+- Bleeding risk is nil with levels above 20%
+- Spontaneous haemarthroses are the most common complication
+- Desmopressin normalises factor XI levels before surgery
+x: In factor XI deficiency the correlation between level and clinical severity is weak, so the bleeding history and the type of procedure weigh as much as the test. Haemarthroses are exceptional and desmopressin does not raise factor XI.
+
+@hemorragicos|lab|hemostasia/deficit-de-factor-xi/|Si no corrige, pensar en inhibidor o anticoagulante lúpico
+Q: En el laboratorio se estudia un TTPa alargado aislado mediante prueba de mezclas con plasma normal. ¿Qué resultado es el esperable en un déficit de factor XI?
+= El TTPa corrige con la mezcla
+- El TTPa no corrige con la mezcla
+- El TTPa solo corrige tras incubar dos horas
+- El TTPa se alarga más tras la mezcla
+X: En un déficit de factor la mezcla con plasma normal aporta el factor y el TTPa corrige. Si no corrige, hay que pensar en un inhibidor o en un anticoagulante lúpico; un inhibidor dependiente del tiempo sugiere hemofilia adquirida.
+q: In the laboratory an isolated prolonged APTT is investigated with a mixing study using normal plasma. What result is expected in factor XI deficiency?
+= The APTT corrects with mixing
+- The APTT does not correct with mixing
+- The APTT only corrects after two hours' incubation
+- The APTT becomes more prolonged after mixing
+x: In a factor deficiency, mixing with normal plasma supplies the factor and the APTT corrects. If it does not correct, an inhibitor or lupus anticoagulant should be considered; a time-dependent inhibitor suggests acquired haemophilia.
+
+@trombosis|est|hemostasia/trombosis-y-hormonas-anticonceptivos-y-terapia-hormonal/|Como primera elección entre las píldoras combinadas
+Q: Mujer de 28 años, no fumadora, con IMC normal y sin antecedentes personales ni familiares de trombosis, desea empezar una píldora combinada. ¿Qué gestágeno suele recomendarse como primera elección por su menor riesgo trombótico?
+= Levonorgestrel
+- Drospirenona
+- Gestodeno
+- Ciproterona
+X: Entre las combinadas, las de levonorgestrel (o noretisterona y norgestimato) tienen el menor riesgo, porque el levonorgestrel contrarresta en parte el efecto hepático del estrógeno. Gestodeno, drospirenona y ciproterona se asocian a más trombosis venosa.
+q: A 28-year-old non-smoking woman with a normal BMI and no personal or family history of thrombosis wishes to start a combined pill. Which progestogen is usually recommended first-line because of its lower thrombotic risk?
+= Levonorgestrel
+- Drospirenone
+- Gestodene
+- Cyproterone
+x: Among combined pills, those containing levonorgestrel (or norethisterone and norgestimate) carry the lowest risk, because levonorgestrel partly counteracts the hepatic effect of oestrogen. Gestodene, drospirenone and cyproterone are associated with more venous thrombosis.
+
+@trombosis|est|hemostasia/trombosis-y-hormonas-anticonceptivos-y-terapia-hormonal/|primer paso hepático
+Q: En una mujer menopáusica con antecedente de trombosis que necesita terapia hormonal por síntomas vasomotores intensos, ¿qué opción se aconseja y por qué?
+= Estradiol transdérmico, porque evita el primer paso hepático
+- Estrógeno oral a dosis baja, porque se elimina más rápido
+- Tibolona oral, porque no tiene ningún efecto sobre el ictus
+- Etinilestradiol vaginal, porque no se absorbe en absoluto
+X: El estradiol transdérmico llega a la sangre sin pasar primero por el hígado y, a dosis de menopausia, no altera de forma relevante la coagulación. El estrógeno oral, en cambio, duplica aproximadamente el riesgo de trombosis venosa.
+q: In a menopausal woman with a history of thrombosis who needs hormone therapy for severe vasomotor symptoms, which option is advised and why?
+= Transdermal oestradiol, because it avoids hepatic first-pass metabolism
+- Low-dose oral oestrogen, because it is eliminated more quickly
+- Oral tibolone, because it has no effect at all on stroke
+- Vaginal ethinylestradiol, because it is not absorbed at all
+x: Transdermal oestradiol reaches the blood without first passing through the liver and, at menopausal doses, does not meaningfully alter coagulation. Oral oestrogen, by contrast, roughly doubles the risk of venous thrombosis.
+
+@trombosis|est|hemostasia/trombosis-y-hormonas-anticonceptivos-y-terapia-hormonal/|planificar el cambio a un método sin estrógenos
+Q: Mujer de 34 años diagnosticada de trombosis venosa profunda mientras tomaba una píldora combinada; ya ha iniciado un anticoagulante oral directo. ¿Cuál es la orientación habitual sobre la anticoncepción?
+= Planificar durante la anticoagulación el cambio a un método sin estrógenos, como el DIU de levonorgestrel
+- Suspender hoy la píldora sin ofrecer otro método hasta terminar la anticoagulación
+- Mantener la píldora combinada indefinidamente, ya que el anticoagulante la protege
+- Cambiar a un anillo vaginal combinado, que tiene menos riesgo que la píldora
+X: Mantener la píldora durante la anticoagulación no parece aumentar las recurrencias, y retirarla bruscamente expone a un embarazo, que también es trombogénico; se planifica el cambio a un método sin estrógenos antes de suspender el anticoagulante. El anillo combinado sigue contraindicado.
+q: A 34-year-old woman was diagnosed with deep vein thrombosis while taking a combined pill; she has already started a direct oral anticoagulant. What is the usual approach to contraception?
+= Plan a switch to an oestrogen-free method, such as the levonorgestrel IUD, during anticoagulation
+- Stop the pill today without offering another method until anticoagulation ends
+- Continue the combined pill indefinitely, as the anticoagulant protects her
+- Switch to a combined vaginal ring, which carries less risk than the pill
+x: Continuing the pill during anticoagulation does not appear to increase recurrence, and stopping abruptly exposes her to pregnancy, which is also thrombogenic; a switch to an oestrogen-free method is planned before the anticoagulant is stopped. The combined ring remains contraindicated.
+
+@trombosis|est|hemostasia/antiagregantes-y-anticoagulantes-juntos/|Anticoagulante solo
+Q: Hombre de 74 años con fibrilación auricular al que se coloca un stent por un síndrome coronario agudo, sin riesgo isquémico especialmente alto. ¿Qué estrategia antitrombótica por defecto recogen las guías de la ESC?
+= Triple terapia hasta una semana, después anticoagulante con clopidogrel hasta los 12 meses y luego anticoagulante solo
+- Triple terapia durante 12 meses y después anticoagulante con aspirina de forma indefinida
+- Doble antiagregación con aspirina y ticagrelor durante 12 meses sin anticoagulante
+- Anticoagulante con prasugrel durante 6 meses y después aspirina sola de por vida
+X: La pauta por defecto es una triple terapia muy corta (hasta una semana; un mes si el riesgo isquémico es alto), anticoagulante con clopidogrel hasta 6-12 meses y después anticoagulante en monoterapia. Prolongar la triple terapia multiplica el sangrado sin beneficio claro.
+q: A 74-year-old man with atrial fibrillation has a stent placed for an acute coronary syndrome, without particularly high ischaemic risk. What default antithrombotic strategy do the ESC guidelines describe?
+= Triple therapy for up to one week, then anticoagulant plus clopidogrel to 12 months, then anticoagulant alone
+- Triple therapy for 12 months, then anticoagulant plus aspirin indefinitely
+- Dual antiplatelet therapy with aspirin and ticagrelor for 12 months without anticoagulant
+- Anticoagulant plus prasugrel for 6 months, then aspirin alone for life
+x: The default regimen is a very short triple therapy (up to one week; one month if ischaemic risk is high), anticoagulant plus clopidogrel up to 6-12 months and then anticoagulant monotherapy. Prolonging triple therapy multiplies bleeding without clear benefit.
+
+@trombosis|est|hemostasia/antiagregantes-y-anticoagulantes-juntos/|El P2Y12 de elección es el
+Q: Cuando hay que combinar un anticoagulante con un inhibidor de P2Y12, ¿cuál es el de elección?
+= Clopidogrel
+- Ticagrelor
+- Prasugrel
+- Ticlopidina
+X: El clopidogrel es el inhibidor de P2Y12 preferido en la terapia combinada; el prasugrel y el ticagrelor sangran más y se evitan en la triple terapia.
+q: When an anticoagulant has to be combined with a P2Y12 inhibitor, which is the agent of choice?
+= Clopidogrel
+- Ticagrelor
+- Prasugrel
+- Ticlopidine
+x: Clopidogrel is the preferred P2Y12 inhibitor in combination therapy; prasugrel and ticagrelor cause more bleeding and are avoided in triple therapy.
+
+@trombosis|est|hemostasia/antiagregantes-y-anticoagulantes-juntos/|Retirar la aspirina, comentándolo con quien la prescribió
+Q: Al conciliar la medicación de una mujer de 70 años anticoagulada por una trombosis venosa, se ve que toma aspirina «de siempre» sin infarto, ictus ni arteriopatía previos. ¿Qué actitud es la habitual?
+= Retirar la aspirina, comentándolo con quien la prescribió
+- Mantener la aspirina porque potencia el efecto del anticoagulante
+- Sustituir la aspirina por clopidogrel para reducir el sangrado
+- Reducir la dosis del anticoagulante para poder mantener la aspirina
+X: La aspirina en prevención primaria se retira mientras dure la anticoagulación: sumarla duplica aproximadamente el sangrado sin reducir las trombosis. El clopidogrel sangraría aún más con el anticoagulante.
+q: During medicines reconciliation for a 70-year-old woman anticoagulated for venous thrombosis, she is found to take long-standing aspirin with no previous myocardial infarction, stroke or arterial disease. What is the usual approach?
+= Stop the aspirin, discussing it with whoever prescribed it
+- Continue the aspirin because it enhances the anticoagulant effect
+- Replace the aspirin with clopidogrel to reduce bleeding
+- Reduce the anticoagulant dose so that aspirin can be continued
+x: Aspirin for primary prevention is stopped for the duration of anticoagulation: adding it roughly doubles bleeding without reducing thrombosis. Clopidogrel would cause even more bleeding alongside the anticoagulant.
+
+@linfomas-mieloma|est|oncologia/linfomas-t-perifericos/|anaplásico ALK positivo
+Q: Entre los linfomas T periféricos, ¿qué subtipo sistémico tiene mejor pronóstico y suele afectar a niños y adultos jóvenes?
+= Linfoma anaplásico de células grandes ALK positivo
+- Linfoma T periférico no especificado
+- Linfoma T asociado a enteropatía
+- Linfoma T hepatoesplénico
+X: El anaplásico ALK positivo, con CD30 intenso y t(2;5) NPM1::ALK, afecta a jóvenes y tiene una supervivencia a 5 años del 70-80 %. El no especificado ronda el 30-35 % y el hepatoesplénico tiene un pronóstico muy malo.
+q: Among peripheral T-cell lymphomas, which systemic subtype has the best prognosis and usually affects children and young adults?
+= ALK-positive anaplastic large cell lymphoma
+- Peripheral T-cell lymphoma, not otherwise specified
+- Enteropathy-associated T-cell lymphoma
+- Hepatosplenic T-cell lymphoma
+x: ALK-positive anaplastic lymphoma, with strong CD30 and t(2;5) NPM1::ALK, affects young people and has 5-year survival of 70-80%. The NOS subtype is around 30-35% and hepatosplenic lymphoma has a very poor prognosis.
+
+@linfomas-mieloma|est|oncologia/linfomas-t-perifericos/|bazo e hígado grandes sin adenopatías
+Q: Varón de 26 años con enfermedad de Crohn tratado con tiopurinas y un anti-TNF presenta fiebre, citopenias y bazo e hígado grandes sin adenopatías. ¿Qué linfoma T debe sospecharse?
+= Linfoma T hepatoesplénico
+- Linfoma NK/T extraganglionar
+- Leucemia/linfoma T del adulto
+- Linfoma angioinmunoblástico
+X: El linfoma T hepatoesplénico afecta a varones jóvenes inmunodeprimidos, sobre todo con tiopurinas y anti-TNF, con hepatoesplenomegalia sin adenopatías. El NK/T es nasal y ligado al VEB, y la leucemia/linfoma T del adulto se asocia al HTLV-1.
+q: A 26-year-old man with Crohn's disease treated with thiopurines and an anti-TNF agent presents with fever, cytopenias and an enlarged spleen and liver without lymphadenopathy. Which T-cell lymphoma should be suspected?
+= Hepatosplenic T-cell lymphoma
+- Extranodal NK/T-cell lymphoma
+- Adult T-cell leukaemia/lymphoma
+- Angioimmunoblastic T-cell lymphoma
+x: Hepatosplenic T-cell lymphoma affects young immunosuppressed men, especially on thiopurines and anti-TNF agents, with hepatosplenomegaly and no lymphadenopathy. NK/T lymphoma is nasal and EBV-related, and adult T-cell leukaemia/lymphoma is associated with HTLV-1.
+
+@leucemias|est|oncologia/mastocitosis-sistemica/|reacción grave a una picadura de avispa o abeja
+Q: Hombre de 45 años que tras una picadura de avispa sufrió hipotensión y desmayo sin ronchas; su triptasa sérica basal es de 28 ng/mL. ¿Qué diagnóstico debe estudiarse?
+= Mastocitosis sistémica
+- Alergia IgE aislada sin enfermedad de base
+- Urticaria crónica espontánea
+- Síndrome carcinoide
+X: Una anafilaxia grave por himenópteros, con hipotensión sin urticaria y triptasa basal superior a 20 ng/mL, obliga a descartar una mastocitosis sistémica (criterio menor de la OMS). En la alergia IgE aislada la triptasa basal es normal.
+q: A 45-year-old man had hypotension and fainted without hives after a wasp sting; his baseline serum tryptase is 28 ng/mL. Which diagnosis should be investigated?
+= Systemic mastocytosis
+- Isolated IgE allergy without underlying disease
+- Chronic spontaneous urticaria
+- Carcinoid syndrome
+x: Severe hymenoptera anaphylaxis, with hypotension without urticaria and a baseline tryptase above 20 ng/mL, requires systemic mastocytosis to be excluded (a WHO minor criterion). In isolated IgE allergy baseline tryptase is normal.
+
+@leucemias|est|oncologia/mastocitosis-sistemica/|en el exón 17
+Q: ¿Qué alteración molecular se encuentra en más del 90 % de los adultos con mastocitosis sistémica?
+= Mutación KIT D816V
+- Mutación JAK2 V617F
+- Fusión FIP1L1::PDGFRA
+- Fusión BCR::ABL1
+X: La mutación adquirida KIT D816V, en el exón 17, activa de forma permanente el receptor KIT y está presente en más del 90 % de los adultos. La fusión FIP1L1::PDGFRA es propia de neoplasias con eosinofilia que responden a imatinib.
+q: Which molecular abnormality is found in more than 90% of adults with systemic mastocytosis?
+= KIT D816V mutation
+- JAK2 V617F mutation
+- FIP1L1::PDGFRA fusion
+- BCR::ABL1 fusion
+x: The acquired KIT D816V mutation, in exon 17, permanently activates the KIT receptor and is present in more than 90% of adults. The FIP1L1::PDGFRA fusion belongs to eosinophilic neoplasms that respond to imatinib.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/sangre-de-cordon-umbilical/|el injerto tarda más
+Q: Frente a un donante adulto, ¿cuál es un inconveniente del trasplante de sangre de cordón umbilical?
+= Injerto de neutrófilos más lento y más infecciones precoces
+- Mayor frecuencia de enfermedad injerto contra receptor crónica
+- Exigencia de una compatibilidad HLA más estricta
+- Retraso de semanas para disponer de la unidad
+X: La unidad de cordón tiene 10-100 veces menos células, por lo que el injerto tarda más y hay más infecciones en los primeros meses. En cambio, tolera más diferencias HLA, da menos EICR crónica y está disponible de inmediato.
+q: Compared with an adult donor, what is a disadvantage of umbilical cord blood transplantation?
+= Slower neutrophil engraftment and more early infections
+- Higher frequency of chronic graft-versus-host disease
+- Requirement for stricter HLA matching
+- A delay of weeks before the unit is available
+x: A cord unit contains 10-100 times fewer cells, so engraftment takes longer and infections are more frequent in the first months. In contrast, it tolerates more HLA differences, causes less chronic GVHD and is available immediately.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/sangre-de-cordon-umbilical/|La probabilidad de usarla es muy baja
+Q: Una embarazada sana sin antecedentes familiares pregunta a su matrona si debe pagar un banco privado para guardar la sangre de cordón de su bebé como «seguro biológico». ¿Qué orientación recogen las guías?
+= Desaconsejarlo y ofrecer la donación altruista a un banco público
+- Recomendarlo, porque cura la mayoría de las leucemias infantiles
+- Recomendarlo solo si se hace un pinzamiento precoz del cordón
+- Desaconsejarlo porque la recogida es dolorosa para el recién nacido
+X: La probabilidad de usar la propia unidad es muy baja y no sirve en muchas enfermedades (puede contener células preleucémicas o la misma mutación), por lo que AAP y ACOG desaconsejan el banco privado. La recogida no duele y nunca se adelanta el pinzamiento para obtener más sangre.
+q: A healthy pregnant woman with no relevant family history asks her midwife whether she should pay a private bank to store her baby's cord blood as "biological insurance". What do the guidelines advise?
+= Advise against it and offer altruistic donation to a public bank
+- Recommend it, because it cures most childhood leukaemias
+- Recommend it only if early cord clamping is performed
+- Advise against it because collection is painful for the newborn
+x: The probability of using one's own unit is very low and it is useless in many diseases (it may contain preleukaemic cells or the same mutation), so the AAP and ACOG advise against private banking. Collection is painless and cord clamping is never brought forward to obtain more blood.
+
+@sangre-sintomas-urgencias|est|urgencias/plaquetas-muy-bajas-con-sangrado/|Sangrado relevante, necesidad de subir la cifra rápido
+Q: Mujer de 25 años con plaquetas de 6 × 10⁹/L, ampollas de sangre en la boca y epistaxis; el resto del hemograma y el frotis son normales. Se sospecha una PTI. ¿Qué tratamiento inicial es el más adecuado?
+= Corticoides junto con inmunoglobulinas intravenosas
+- Agonista del receptor de trombopoyetina en monoterapia
+- Transfusión de plaquetas aislada sin otro tratamiento
+- Esplenectomía urgente en las primeras 24 horas
+X: Ante una PTI con sangrado de mucosas se tratan con rapidez con corticoides e inmunoglobulinas, que suben la cifra en 1-3 días. Los agonistas de TPO tardan 1-2 semanas y la transfusión aislada dura horas porque los anticuerpos destruyen las plaquetas.
+q: A 25-year-old woman has a platelet count of 6 × 10⁹/L, blood blisters in the mouth and epistaxis; the rest of the blood count and the film are normal. ITP is suspected. What is the most appropriate initial treatment?
+= Corticosteroids together with intravenous immunoglobulin
+- A thrombopoietin receptor agonist as monotherapy
+- Platelet transfusion alone without other treatment
+- Urgent splenectomy within the first 24 hours
+x: ITP with mucosal bleeding is treated promptly with corticosteroids and immunoglobulin, which raise the count within 1-3 days. TPO agonists take 1-2 weeks and transfusion alone lasts only hours because antibodies destroy the platelets.
+
+@sangre-sintomas-urgencias|est|urgencias/plaquetas-muy-bajas-con-sangrado/|recambio plasmático urgente
+Q: En un paciente con plaquetas muy bajas, anemia con esquistocitos, LDH alta y confusión, ¿cuál es la actitud correcta?
+= Recambio plasmático urgente, sin transfundir plaquetas salvo hemorragia vital
+- Transfusión inmediata de plaquetas y observación sin otro tratamiento
+- Ácido tranexámico intravenoso y control del hemograma a las 24 horas
+- Agonista del receptor de trombopoyetina y alta con control ambulatorio
+X: El cuadro sugiere una púrpura trombótica trombocitopénica, con mortalidad muy alta sin recambio plasmático urgente. Las plaquetas no se transfunden salvo hemorragia que amenace la vida, porque pueden empeorar el cuadro.
+q: In a patient with a very low platelet count, anaemia with schistocytes, high LDH and confusion, what is the correct approach?
+= Urgent plasma exchange, without platelet transfusion unless bleeding is life-threatening
+- Immediate platelet transfusion and observation without other treatment
+- Intravenous tranexamic acid and a repeat blood count at 24 hours
+- A thrombopoietin receptor agonist and discharge with outpatient follow-up
+x: The picture suggests thrombotic thrombocytopenic purpura, which has very high mortality without urgent plasma exchange. Platelets are not transfused unless bleeding is life-threatening, because they may worsen the condition.
+
+@sangre-sintomas-urgencias|lab|urgencias/plaquetas-muy-bajas-con-sangrado/|cifra normal en citrato
+Q: El analizador informa 18 × 10⁹/L plaquetas en una persona asintomática, y en el frotis se ven agregados plaquetarios. ¿Qué debe hacer el laboratorio?
+= Sospechar falsa trombocitopenia por EDTA y repetir el recuento en tubo de citrato
+- Informar la cifra como crítica y recomendar transfusión urgente de plaquetas
+- Repetir el recuento en la misma muestra tras agitarla durante una hora
+- Solicitar directamente un aspirado de médula ósea por sospecha de aplasia
+X: Los agregados en el frotis de una persona sin síntomas sugieren falsa trombocitopenia por EDTA, presente en alrededor de 1 de cada 1.000 análisis; la cifra es normal en citrato. Transfundir o pedir médula sin confirmarlo sería un error.
+q: The analyser reports a platelet count of 18 × 10⁹/L in an asymptomatic person, and platelet clumps are seen on the film. What should the laboratory do?
+= Suspect EDTA pseudothrombocytopenia and repeat the count in a citrate tube
+- Report the count as critical and recommend urgent platelet transfusion
+- Repeat the count on the same sample after shaking it for one hour
+- Request a bone marrow aspirate directly for suspected aplasia
+x: Clumps on the film of a person without symptoms suggest EDTA pseudothrombocytopenia, found in about 1 in 1,000 tests; the count is normal in citrate. Transfusing or requesting a marrow without confirming this would be a mistake.
+
+@pruebas-tratamientos-farmacos|lab|pruebas/citometria-de-flujo-para-hpn/|No se usa médula ósea
+Q: ¿Qué muestra es la adecuada para la citometría de flujo de hemoglobinuria paroxística nocturna?
+= Sangre periférica en tubo de EDTA, procesada idealmente en 24-48 horas
+- Aspirado de médula ósea en tubo de heparina, procesado en 72 horas
+- Sangre periférica en tubo de citrato, congelada hasta su análisis
+- Orina de primera hora de la mañana para buscar hemosiderinuria
+X: Se usa sangre periférica en EDTA, sin ayuno, a temperatura ambiente y procesada pronto, porque los granulocitos se deterioran. No se usa médula ósea, ya que la expresión de las proteínas GPI cambia con la maduración y da lecturas engañosas.
+q: Which sample is appropriate for paroxysmal nocturnal haemoglobinuria flow cytometry?
+= Peripheral blood in an EDTA tube, ideally processed within 24-48 hours
+- Bone marrow aspirate in a heparin tube, processed within 72 hours
+- Peripheral blood in a citrate tube, frozen until analysis
+- Early-morning urine to look for haemosiderinuria
+x: Peripheral blood in EDTA is used, without fasting, at room temperature and processed promptly, because granulocytes deteriorate. Bone marrow is not used, as expression of GPI proteins changes with maturation and gives misleading readings.
+
+@pruebas-tratamientos-farmacos|est|pruebas/citometria-de-flujo-para-hpn/|La línea que mejor refleja el tamaño real del clon
+Q: En la citometría para HPN de un paciente con hemólisis activa y transfusiones recientes, ¿qué línea celular refleja mejor el tamaño real del clon?
+= Los granulocitos
+- Los hematíes
+- Los linfocitos
+- Las plaquetas
+X: El tamaño del clon se valora sobre todo en granulocitos (con FLAER y CD24). Los hematíes HPN lo infraestiman porque se destruyen por la hemólisis y se diluyen con las transfusiones.
+q: In PNH flow cytometry in a patient with active haemolysis and recent transfusions, which cell line best reflects the true clone size?
+= Granulocytes
+- Red cells
+- Lymphocytes
+- Platelets
+x: Clone size is assessed mainly in granulocytes (with FLAER and CD24). PNH red cells underestimate it because they are destroyed by haemolysis and diluted by transfusions.
+
+@pruebas-tratamientos-farmacos|est|pruebas/citometria-de-flujo-para-hpn/|Hemólisis con prueba de Coombs negativa
+Q: Hombre de 32 años con un síndrome de Budd-Chiari, LDH muy elevada, haptoglobina indetectable y prueba de Coombs directa negativa. ¿Qué prueba está especialmente indicada?
+= Citometría de flujo para HPN en sangre periférica
+- Estudio de mutación JAK2 V617F en médula ósea
+- Prueba de Ham con suero acidificado
+- Electroforesis de hemoglobina por HPLC
+X: Una trombosis en localización inusual con hemólisis intravascular y Coombs negativo es indicación clásica de citometría para HPN. La prueba de Ham está obsoleta y ha sido sustituida por la citometría con FLAER.
+q: A 32-year-old man has Budd-Chiari syndrome, a very high LDH, undetectable haptoglobin and a negative direct Coombs test. Which test is particularly indicated?
+= PNH flow cytometry on peripheral blood
+- JAK2 V617F mutation testing on bone marrow
+- Ham test with acidified serum
+- Haemoglobin electrophoresis by HPLC
+x: Thrombosis at an unusual site with intravascular haemolysis and a negative Coombs test is a classic indication for PNH flow cytometry. The Ham test is obsolete and has been replaced by FLAER-based cytometry.
+
+@pruebas-tratamientos-farmacos|lab|pruebas/pruebas-pretransfusionales-y-compatibilidad/|Extracción y etiquetado en el mismo acto
+Q: ¿Qué práctica es la correcta al extraer la muestra para grupo y escrutinio antes de una transfusión?
+= Identificar activamente al paciente y etiquetar el tubo a pie de cama en el mismo acto
+- Preparar las etiquetas impresas antes de la ronda para ganar tiempo con varios pacientes
+- Rellenar los tubos de varios pacientes a la vez y etiquetarlos después en el control
+- Comprobar solo el número de cama y etiquetar el tubo al llegar al laboratorio
+X: El paso clave ocurre a pie de cama: el paciente dice su nombre y fecha de nacimiento, se comprueba la pulsera y se extrae y etiqueta en el mismo acto. Las etiquetas preparadas antes o los tubos de varios pacientes a la vez favorecen el error «wrong blood in tube».
+q: What is the correct practice when taking the group and screen sample before a transfusion?
+= Actively identify the patient and label the tube at the bedside at the same time
+- Prepare printed labels before the round to save time with several patients
+- Fill tubes for several patients at once and label them later at the nurses' station
+- Check only the bed number and label the tube on arrival at the laboratory
+x: The key step happens at the bedside: the patient states their name and date of birth, the wristband is checked, and the sample is taken and labelled in one act. Pre-prepared labels or several patients' tubes at once favour "wrong blood in tube" errors.
+
+@pruebas-tratamientos-farmacos|lab|pruebas/pruebas-pretransfusionales-y-compatibilidad/|Transfundido o embarazada en los últimos 3 meses
+Q: Paciente de 80 años transfundido hace un mes al que se programa una nueva transfusión. ¿Cuál es la validez habitual de su muestra de grupo y escrutinio?
+= Hasta 72 horas
+- Hasta 7 días
+- Hasta 24 horas
+- Hasta 30 días
+X: Si ha habido transfusión o embarazo en los últimos 3 meses, la muestra vale hasta 72 horas porque pueden aparecer anticuerpos nuevos. La validez de 7 días se reserva, según protocolo, a pacientes sin transfusión ni embarazo reciente.
+q: An 80-year-old patient transfused one month ago is scheduled for another transfusion. What is the usual validity of his group and screen sample?
+= Up to 72 hours
+- Up to 7 days
+- Up to 24 hours
+- Up to 30 days
+x: If there has been a transfusion or pregnancy in the past 3 months, the sample is valid for up to 72 hours because new antibodies may appear. A 7-day validity is reserved, by local protocol, for patients without recent transfusion or pregnancy.
+
+@pruebas-tratamientos-farmacos|est|pruebas/pruebas-pretransfusionales-y-compatibilidad/|destruye los antígenos Kell
+Q: Mujer de 68 años con mieloma tratada con daratumumab necesita una transfusión y todos sus escrutinios y pruebas cruzadas salen positivos. El laboratorio trata los hematíes del panel con ditiotreitol (DTT). ¿Qué unidades se le servirán?
+= Unidades K negativas
+- Unidades RhD negativas
+- Unidades lavadas
+- Unidades irradiadas
+X: El anti-CD38 se une al CD38 de los hematíes del panel; el DTT elimina la interferencia pero destruye los antígenos Kell, por lo que se sirven unidades K negativas. Lo ideal es hacer un fenotipo o genotipo extendido antes de iniciar el fármaco.
+q: A 68-year-old woman with myeloma treated with daratumumab needs a transfusion, and all her antibody screens and crossmatches are positive. The laboratory treats the panel red cells with dithiothreitol (DTT). Which units will she receive?
+= K-negative units
+- RhD-negative units
+- Washed units
+- Irradiated units
+x: The anti-CD38 antibody binds CD38 on panel red cells; DTT removes the interference but destroys Kell antigens, so K-negative units are issued. Ideally an extended phenotype or genotype is performed before starting the drug.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/fibrinolisis-trombectomia-y-filtros-de-vena-cava/|Fibrinólisis sistémica
+Q: Mujer de 60 años con embolia pulmonar confirmada, tensión de 75/40 mmHg persistente y sin contraindicaciones hemorrágicas. ¿Qué tratamiento recomienda la ESC?
+= Fibrinólisis sistémica
+- Anticoagulación sola y vigilancia
+- Filtro de vena cava inferior
+- Alta precoz con anticoagulante oral
+X: La embolia de alto riesgo (shock o hipotensión persistente) tiene una recomendación fuerte de fibrinólisis sistémica; si está contraindicada o falla, embolectomía quirúrgica o por catéter. El filtro no trata la embolia y la anticoagulación sola es insuficiente en el shock.
+q: A 60-year-old woman with confirmed pulmonary embolism has persistent blood pressure of 75/40 mmHg and no bleeding contraindications. What treatment does the ESC recommend?
+= Systemic thrombolysis
+- Anticoagulation alone and monitoring
+- Inferior vena cava filter
+- Early discharge on an oral anticoagulant
+x: High-risk embolism (shock or persistent hypotension) carries a strong recommendation for systemic thrombolysis; if contraindicated or unsuccessful, surgical or catheter embolectomy. A filter does not treat the embolism and anticoagulation alone is insufficient in shock.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/fibrinolisis-trombectomia-y-filtros-de-vena-cava/|Por eso no se recomienda de entrada en este grupo
+Q: ¿Por qué no se recomienda la fibrinólisis de entrada en la embolia pulmonar de riesgo intermedio-alto, según el ensayo PEITHO?
+= Redujo el colapso hemodinámico, pero aumentó la hemorragia mayor y el ictus hemorrágico sin reducir la mortalidad
+- Aumentó la mortalidad a 7 días por recurrencia de la embolia frente a la anticoagulación sola
+- No modificó ningún resultado clínico y se asoció a más trombosis venosa en las piernas
+- Mejoró la supervivencia, pero solo en pacientes mayores de 75 años con insuficiencia renal
+X: En PEITHO la tenecteplasa redujo la muerte o el colapso a 7 días, pero multiplicó la hemorragia mayor y el ictus hemorrágico sin diferencia en mortalidad. Por eso en este grupo se anticoagula y se reserva la fibrinólisis de rescate si empeora.
+q: Why is thrombolysis not recommended upfront in intermediate-high-risk pulmonary embolism, according to the PEITHO trial?
+= It reduced haemodynamic collapse but increased major bleeding and haemorrhagic stroke without reducing mortality
+- It increased 7-day mortality from recurrent embolism compared with anticoagulation alone
+- It changed no clinical outcome and was associated with more leg deep vein thrombosis
+- It improved survival, but only in patients over 75 with renal impairment
+x: In PEITHO, tenecteplase reduced death or collapse at 7 days but multiplied major bleeding and haemorrhagic stroke with no difference in mortality. So in this group patients are anticoagulated and rescue thrombolysis is reserved for deterioration.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/fibrinolisis-trombectomia-y-filtros-de-vena-cava/|no puede anticoagularse
+Q: ¿Cuál es la indicación clara y compartida por las guías para colocar un filtro de vena cava inferior?
+= Trombosis venosa proximal aguda o embolia pulmonar en una persona que no puede anticoagularse
+- Profilaxis sistemática en pacientes con traumatismo grave o cirugía bariátrica
+- Añadirlo a una anticoagulación eficaz en toda embolia pulmonar con trombosis venosa
+- Trombosis venosa distal aislada en una persona mayor de 80 años bien anticoagulada
+X: La indicación clara es la trombosis proximal aguda o la embolia en quien no puede anticoagularse (hemorragia activa grave, cirugía inminente). PREPIC2 no mostró beneficio al añadirlo a la anticoagulación, ni el filtro profiláctico en trauma redujo la embolia y la muerte.
+q: What is the clear indication, shared by the guidelines, for placing an inferior vena cava filter?
+= Acute proximal deep vein thrombosis or pulmonary embolism in a person who cannot be anticoagulated
+- Routine prophylaxis in patients with major trauma or bariatric surgery
+- Adding it to effective anticoagulation in every pulmonary embolism with deep vein thrombosis
+- Isolated distal deep vein thrombosis in a well-anticoagulated person over 80
+x: The clear indication is acute proximal thrombosis or embolism in someone who cannot be anticoagulated (severe active bleeding, imminent surgery). PREPIC2 showed no benefit from adding it to anticoagulation, and prophylactic filters in trauma did not reduce embolism and death.
+
+@pruebas-tratamientos-farmacos|est|farmacos/agonistas-del-receptor-de-trombopoyetina/|Por eso no sirven para una hemorragia grave aguda
+Q: ¿Por qué los agonistas del receptor de trombopoyetina no son útiles en una hemorragia grave aguda por plaquetas bajas?
+= Porque las plaquetas empiezan a subir hacia los 5-7 días y alcanzan el máximo en 1-2 semanas
+- Porque destruyen las plaquetas transfundidas durante las primeras horas de tratamiento
+- Porque solo actúan después de una esplenectomía, al reducir el secuestro en el bazo
+- Porque bloquean la agregación plaquetaria durante los primeros días de tratamiento
+X: Al activar el receptor c-Mpl estimulan a los megacariocitos, pero el efecto tarda: las plaquetas suben hacia los 5-7 días. En la hemorragia grave se usan corticoides, inmunoglobulinas y transfusión de plaquetas.
+q: Why are thrombopoietin receptor agonists not useful in acute severe bleeding due to low platelets?
+= Because platelets start to rise at around 5-7 days and peak at 1-2 weeks
+- Because they destroy transfused platelets during the first hours of treatment
+- Because they only work after splenectomy, by reducing splenic sequestration
+- Because they block platelet aggregation during the first days of treatment
+x: By activating the c-Mpl receptor they stimulate megakaryocytes, but the effect takes time: platelets rise at around 5-7 days. In severe bleeding, corticosteroids, immunoglobulin and platelet transfusion are used.
+
+@pruebas-tratamientos-farmacos|lab|farmacos/agonistas-del-receptor-de-trombopoyetina/|Es una causa habitual de
+Q: Un paciente con PTI en tratamiento con eltrombopag no responde y la enfermera revisa cómo lo toma. ¿Qué consejo es el correcto?
+= Tomarlo al menos 2 horas antes o 4 horas después de lácteos, antiácidos o suplementos de calcio o hierro
+- Tomarlo siempre junto con un vaso de leche para proteger el estómago
+- Tomarlo con el suplemento de hierro para mejorar la producción de plaquetas
+- Tomarlo con un antiácido para reducir la irritación gástrica que produce
+X: El calcio, el magnesio, el hierro, el aluminio y otros cationes inactivan el eltrombopag, y esta es una causa habitual de falta de respuesta. A diferencia del avatrombopag, que se toma con comida, el eltrombopag debe separarse de lácteos y suplementos minerales.
+q: A patient with ITP on eltrombopag is not responding, and the nurse reviews how it is being taken. What advice is correct?
+= Take it at least 2 hours before or 4 hours after dairy products, antacids or calcium or iron supplements
+- Always take it with a glass of milk to protect the stomach
+- Take it with the iron supplement to improve platelet production
+- Take it with an antacid to reduce the gastric irritation it causes
+x: Calcium, magnesium, iron, aluminium and other cations inactivate eltrombopag, and this is a common cause of non-response. Unlike avatrombopag, which is taken with food, eltrombopag must be separated from dairy products and mineral supplements.
+
+@pruebas-tratamientos-farmacos|est|farmacos/agonistas-del-receptor-de-trombopoyetina/|aumentó las trombosis de la porta
+Q: Hombre de 62 años con cirrosis y plaquetas muy bajas que necesita una ligadura endoscópica de varices programada. ¿Qué agonista del receptor de trombopoyetina está autorizado para esta situación?
+= Avatrombopag
+- Eltrombopag
+- Romiplostim
+- Hetrombopag
+X: El avatrombopag y el lusutrombopag, dados unos días antes del procedimiento, reducen la necesidad de transfundir plaquetas en la hepatopatía crónica. El eltrombopag no se usa para esto porque en el ensayo ELEVATE aumentó las trombosis de la porta.
+q: A 62-year-old man with cirrhosis and a very low platelet count needs a scheduled endoscopic variceal band ligation. Which thrombopoietin receptor agonist is licensed for this situation?
+= Avatrombopag
+- Eltrombopag
+- Romiplostim
+- Hetrombopag
+x: Avatrombopag and lusutrombopag, given a few days before the procedure, reduce the need for platelet transfusion in chronic liver disease. Eltrombopag is not used for this because in the ELEVATE trial it increased portal vein thrombosis.
+
+@guias-historia|est|guias/guias-de-mieloma-imwg-eha-esmo-y-nccn/|biomarcadores de malignidad
+Q: ¿Cuál de los siguientes es un criterio SLiM (biomarcador de malignidad) que, según el IMWG 2014, define mieloma sin necesidad de daño orgánico CRAB?
+= Más de una lesión focal de al menos 5 mm en la resonancia magnética
+- Componente monoclonal sérico de al menos 30 g/L en la electroforesis
+- Células plasmáticas clonales en médula entre el 10 % y el 20 %
+- Cociente de cadenas ligeras libres implicada/no implicada superior a 10
+X: Los criterios SLiM son células plasmáticas clonales ≥ 60 %, cociente de cadenas ligeras ≥ 100 y más de una lesión focal ≥ 5 mm en RM. Un componente ≥ 30 g/L sin eventos definitorios corresponde a un mieloma quiescente.
+q: Which of the following is a SLiM criterion (biomarker of malignancy) that, according to IMWG 2014, defines myeloma without CRAB organ damage?
+= More than one focal lesion of at least 5 mm on magnetic resonance imaging
+- A serum monoclonal component of at least 30 g/L on electrophoresis
+- Clonal bone marrow plasma cells between 10% and 20%
+- An involved/uninvolved free light chain ratio above 10
+x: The SLiM criteria are clonal plasma cells ≥ 60%, a free light chain ratio ≥ 100 and more than one focal lesion ≥ 5 mm on MRI. A component ≥ 30 g/L without defining events corresponds to smouldering myeloma.
+
+@guias-historia|est|guias/guias-de-mieloma-imwg-eha-esmo-y-nccn/|TC de cuerpo entero de baja dosis
+Q: Según el IMWG (2019) y la EHA-EMN, ¿qué prueba de imagen debe sustituir a la serie ósea radiológica clásica en el estudio inicial del mieloma?
+= TC de cuerpo entero de baja dosis
+- Gammagrafía ósea con tecnecio
+- Densitometría ósea de columna y cadera
+- Ecografía abdominal y radiografía de tórax
+X: Las guías recomiendan la TC de cuerpo entero de baja dosis como prueba inicial, con PET-TC o RM de cuerpo entero como alternativas o complementos. La gammagrafía no es útil porque las lesiones del mieloma son líticas.
+q: According to the IMWG (2019) and EHA-EMN, which imaging test should replace the classic skeletal survey in the initial work-up of myeloma?
+= Whole-body low-dose CT
+- Technetium bone scintigraphy
+- Spine and hip bone densitometry
+- Abdominal ultrasound and chest X-ray
+x: The guidelines recommend whole-body low-dose CT as the initial test, with PET-CT or whole-body MRI as alternatives or complements. Bone scintigraphy is not useful because myeloma lesions are lytic.
+
+@guias-historia|est|historia/historia-de-la-transfusion-de-sangre/|Reuben Ottenberg
+Q: ¿Quién realizó en 1907, en el hospital Mount Sinai de Nueva York, la primera transfusión con pruebas cruzadas?
+= Reuben Ottenberg
+- Karl Landsteiner
+- James Blundell
+- Oswald Robertson
+X: Reuben Ottenberg hizo en 1907 la primera transfusión con pruebas cruzadas y señaló que los grupos se heredaban según Mendel. Landsteiner había descrito los grupos ABO en 1900-1901, y Blundell defendió la transfusión entre personas en el siglo XIX.
+q: Who performed the first crossmatched transfusion in 1907 at Mount Sinai Hospital in New York?
+= Reuben Ottenberg
+- Karl Landsteiner
+- James Blundell
+- Oswald Robertson
+x: Reuben Ottenberg performed the first crossmatched transfusion in 1907 and noted that blood groups were inherited according to Mendel. Landsteiner had described the ABO groups in 1900-1901, and Blundell championed human-to-human transfusion in the 19th century.
+
+@guias-historia|est|historia/historia-de-la-transfusion-de-sangre/|Servicio de Transfusión de Sangre
+Q: ¿Qué médico organizó desde agosto de 1936, durante la Guerra Civil española, el Servicio de Transfusión de Sangre de Barcelona con sangre conservada en frío y transportada al frente?
+= Frederic Duran i Jordà
+- Norman Bethune
+- Bernard Fantus
+- Charles Drew
+X: Frederic Duran i Jordà organizó en Barcelona un servicio con miles de donantes, controles de laboratorio, conservación en frío y transporte refrigerado. Bethune montó un servicio similar en Madrid y Fantus acuñó en Chicago el término «blood bank» en 1937.
+q: Which doctor organised the Barcelona Blood Transfusion Service from August 1936, during the Spanish Civil War, with cold-stored blood transported to the front?
+= Frederic Duran i Jordà
+- Norman Bethune
+- Bernard Fantus
+- Charles Drew
+x: Frederic Duran i Jordà organised in Barcelona a service with thousands of donors, laboratory checks, cold storage and refrigerated transport. Bethune set up a similar service in Madrid and Fantus coined the term "blood bank" in Chicago in 1937.
+
+@guias-historia|est|personajes/max-perutz/|reemplazo isomorfo
+Q: ¿Qué método ideó Max Perutz en 1953 para resolver el «problema de las fases» y descifrar la estructura de la hemoglobina?
+= El reemplazo isomorfo con átomos pesados como el mercurio
+- La electroforesis de hemoglobina en gel de almidón
+- La resonancia magnética nuclear de proteínas en disolución
+- La microscopía electrónica de cristales congelados
+X: Perutz fijó un átomo pesado (mercurio) en un punto de la molécula sin alterar el cristal y, comparando los patrones de difracción, dedujo las fases. El reemplazo isomorfo se convirtió en la herramienta universal de la cristalografía de proteínas.
+q: Which method did Max Perutz devise in 1953 to solve the "phase problem" and decipher the structure of haemoglobin?
+= Isomorphous replacement with heavy atoms such as mercury
+- Starch-gel haemoglobin electrophoresis
+- Nuclear magnetic resonance of proteins in solution
+- Electron microscopy of frozen crystals
+x: Perutz attached a heavy atom (mercury) at one point of the molecule without disturbing the crystal and, by comparing diffraction patterns, deduced the phases. Isomorphous replacement became the universal tool of protein crystallography.
+
+@guias-historia|est|personajes/max-perutz/|curva sigmoidea
+Q: ¿Qué explicó Perutz al demostrar que la hemoglobina existe en una forma tensa (T) y otra relajada (R)?
+= La curva sigmoidea de disociación del oxígeno y la cooperatividad entre subunidades
+- La herencia autosómica recesiva de la drepanocitosis y de las talasemias
+- El cambio de aminoácido β6 Glu→Val responsable de la hemoglobina S
+- La síntesis del grupo hemo en las mitocondrias de los eritroblastos
+X: El paso de la forma T, de baja afinidad, a la R, de alta afinidad, tras unirse dos o tres moléculas de oxígeno explica la curva sigmoidea. El cambio de aminoácido de la HbS lo halló Vernon Ingram en 1957, no Perutz.
+q: What did Perutz explain by showing that haemoglobin exists in a tense (T) form and a relaxed (R) form?
+= The sigmoid oxygen dissociation curve and cooperativity between subunits
+- The autosomal recessive inheritance of sickle cell disease and thalassaemias
+- The β6 Glu→Val amino acid change responsible for haemoglobin S
+- The synthesis of haem in the mitochondria of erythroblasts
+x: The switch from the low-affinity T form to the high-affinity R form after two or three oxygen molecules bind explains the sigmoid curve. The amino acid change in HbS was found by Vernon Ingram in 1957, not by Perutz.

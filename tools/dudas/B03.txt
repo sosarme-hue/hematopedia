@@ -1,0 +1,37 @@
+DUDAS B03 (datos no verificados con fuente primaria en esta sesión; se redactaron de memoria con formulación prudente)
+
+09 El metabolismo del hierro / Iron metabolism
+- Iolascon A et al. HemaSphere 2024;8(7):e108: volumen, número y paginación citados de memoria; el contenido (ferritina < 30 µg/L; hasta 100 µg/L con saturación < 20 % en inflamación) conviene contrastarlo.
+- Nemeth E, Ganz T. Annu Rev Med 2023;74:261-77: comprobar paginación.
+- Cifras de distribución del hierro corporal (depósitos 0,2-0,4 g en mujeres jóvenes, mioglobina 0,2-0,3 g) y "unos 4.500 átomos por molécula de ferritina": cifras de libro de texto, aproximadas.
+- Intervalos orientativos de hierro sérico, transferrina y ferritina: varían según laboratorio.
+- RNI británico de hierro (8,7 mg varones; 14,8 mg mujeres 19-50) citado de memoria (solo en la versión inglesa).
+- URL de la guía OMS 2020 de ferritina (item 9789240000124): no comprobada en línea.
+
+10 Vitamina B12, folato y formación de la sangre / Vitamin B12, folate and blood formation
+- Umbrales exactos de NICE NG239 (2024) para B12 total/activa (posible zona indeterminada 180-350 ng/L y 25-70 pmol/L): no se citan cifras en el texto por no poder verificarlos; solo se dice que define una zona dudosa y confirma con AMM.
+- "Zona dudosa hasta unos 220-260 pmol/L" para B12 total: aproximada.
+- Depósitos corporales de folato (10-30 mg) y fracción de holotranscobalamina (20-30 %): aproximados.
+- Prevalencia 6 % (< 60 años) y ~20 % (> 60 años) tomada de Hunt BMJ 2014 (cita de memoria).
+- RNI británico de B12 (1,5 µg/día) solo en la versión inglesa, de memoria.
+- Solo una fuente clínica de 2022-2026 propiamente sobre B12 (NICE NG239 2024); las otras recientes (OMS 2024, GBD 2023) son de anemia en general.
+
+11 El bazo y el sistema linfático / The spleen and the lymphatic system
+- Incidencia de infección fulminante posesplenectomía (0,2-0,4 %/año, riesgo vital ~5 %, mortalidad hasta 50 %): cifras clásicas de revisiones, no reverificadas.
+- Número de ganglios (500-700), peso del bazo (100-250 g), 5 % del gasto cardíaco, un tercio de las plaquetas: cifras de libro de texto.
+- Globocan 2022: > 600.000 casos nuevos de linfoma (aprox. 553.000 LNH + 82.000 LH): cifras de memoria.
+- Duración de la restricción deportiva tras mononucleosis (al menos 3-4 semanas): formulada de forma prudente; las recomendaciones varían.
+- Documento del Ministerio de Sanidad de vacunación en grupos de riesgo (2018 y actualizaciones): se cita sin URL; no se comprobó la versión vigente ni las vacunas antineumocócicas concretas actuales.
+- No se encontró (sin búsqueda) una actualización de la guía BSH de asplenia posterior a 2011.
+- Pozo AL et al. Blood Rev 2009;23:105-11: referencia de memoria.
+
+12 Los grupos sanguíneos / Blood groups
+- Número de sistemas ISBT: una búsqueda indicó 47 sistemas/366 antígenos a junio de 2024 y 48-49 sistemas/~400 antígenos en 2025-2026 (web ISBT en actualización); se escribió "más de 45 sistemas y cerca de 400 antígenos".
+- Distribución ABO/RhD en España (O ~40-45 %, A ~40-45 %, RhD negativo 15-18 %): cifras orientativas sin fuente primaria concreta; conviene citar un centro de transfusión o la Federación Española de Donantes.
+- Riesgo de TEV en grupo no O "1,5-2 veces" (Dentali 2012) y FVW/FVIII ~25 % más altos: aproximados.
+- Genotipado RHD fetal "se está extendiendo en España": sin dato de implantación por comunidades.
+- Ensayo RESTORE (hematíes cultivados, Reino Unido, inicio en 2022): sin referencia publicada citada.
+- Carson 2023 (AABB) citado como fuente general de transfusión; es la única fuente de 2022-2026.
+
+REVISIÓN 12-12-2026: revisión interrumpida por cupo de búsqueda agotado (tras 2 búsquedas). Queda pendiente todo lo anterior.
+Corregido: ficha 10 (ES/EN) fortificación con ácido fólico en Reino Unido (Bread and Flour (Amendment) Regulations 2024, 250 µg/100 g, desde el 13-12-2026; fuente FSA añadida) y «más de 80 países» sustituido por «decenas de países».

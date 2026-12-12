@@ -1,0 +1,34 @@
+P06 - Datos no verificados con fuente primaria en esta sesión (redactados de memoria o formulados de forma prudente)
+
+21 Escalas de riesgo (Wells, HAS-BLED, ISTH-BAT, 4T)
+- Riesgo de TEV a 3 meses con Wells improbable + dímero D negativo: formulado como «en torno al 1 % o menor», sin cifra exacta.
+- YEARS: reducción absoluta de angio-TC «en torno a un 14 %» (recuerdo del artículo; comprobar).
+- Estadístico C de HAS-BLED/ORBIT/VTE-BLEED «0,6-0,7»: aproximación general.
+- ESC 2024 FA: afirmación de que las escalas de sangrado no deben usarse para negar/retirar la anticoagulación y uso de CHA2DS2-VA (sin sexo); comprobar la clase exacta de recomendación.
+- Umbrales ISTH-BAT (≥4 hombres, ≥6 mujeres, ≥3 niños) de Elbatarny 2014: comprobar.
+- VPN de 4T baja ≈ 99,8 % (Cuker 2012): comprobar.
+- Paginación/volumen de las referencias (Van Gelder EHJ 2024;45(36):3314-3414, Freund JAMA 2018, Kearon NEJM 2019) no verificada en línea.
+
+22 Ecografía Doppler venosa y angio-TC pulmonar
+- Búsqueda web: no se encontró una guía ESC de embolia pulmonar posterior a 2019; si existe una nueva edición (2025-2026, ESC o AHA/ACC), habría que actualizar la cita.
+- Solo una fuente 2022-2026 clara (NICE NG158, actualización 2023) además de los manuales de contraste ESUR/ACR sin año fijo.
+- Sensibilidad/especificidad de la ecografía proximal formulada como «> 90-95 %» (sin cifra exacta de metaanálisis).
+- Johnson JAMA 2010: tasa de TEV ≈ 0,6 % (0,57 %) tras ecografía de toda la pierna negativa.
+- Artemis (van der Pol 2019): angio-TC evitada en ≈ 39 %; comprobar.
+- Dosis de radiación de la angio-TC «unos pocos mSv»: formulación prudente.
+- Recomendación ESUR de suspender metformina 48 h (FG < 30 o lesión renal aguda): comprobar la versión vigente.
+
+23 Aspirado y biopsia de médula ósea
+- Bain BJ, Br J Haematol 2003;121(6):949-951 (≈ 54.890 procedimientos, 0,05 % eventos adversos): comprobar datos bibliográficos.
+- Bain, Clark, Wilkins, Bone Marrow Pathology, 5.ª ed. 2019: comprobar edición/año.
+- Valores orientativos de médula normal (relación M:E 2:1-4:1, linfocitos hasta 15-20 %, células plasmáticas < 3-5 %, celularidad 100-edad ± 10-20 %): aproximaciones de manuales, varían según la fuente.
+- Consenso internacional PTI 2019 (Provan): médula no necesaria en PTI típica «sea cual sea la edad»: comprobar redacción exacta.
+- Longitud mínima del cilindro (≥ 1,5 cm ICSH 2008; ideal ≥ 2 cm).
+
+24 Citometría de flujo e inmunofenotipo
+- Valores orientativos de subpoblaciones linfocitarias en adultos: rangos aproximados, varían por laboratorio.
+- Sensibilidad de NGF EuroFlow ≈ 2 × 10⁻⁶ con > 10 millones de células (Flores-Montero 2017): comprobar.
+- Tiempos de estabilidad de la muestra (< 24 h, hasta 48 h): orientativo, depende de la aplicación.
+- Puntuación de Matutes (4-5 puntos apoya LLC): versión clásica con CD22; la modificada usa CD79b.
+
+Revisión 12-12-2026: se agotó el cupo del buscador (límite de la sesión) tras 1 búsqueda; revisión NO realizada, todo lo anterior sigue pendiente. Corregido: nada.

@@ -1,0 +1,29 @@
+REVISIÓN 12-12-2026: cupo del buscador agotado (límite global de WebSearch alcanzado) al empezar la revisión; no se pudo comprobar nada de este lote y no se ha corregido nada. Todo lo que sigue queda PENDIENTE.
+Corregido: nada.
+
+Lote I02 - datos no verificados del todo (12-12-2026)
+
+historia/04 Historia de la hemofilia (ES/EN)
+- Prevalencia al nacimiento 24,6/100.000 (A) y 5,0/100.000 (B) varones (Iorio 2019): cifras de memoria; comprobar.
+- Hipótesis de la mutación en la línea germinal del duque de Kent: propuesta, no demostrada (así se formula).
+- Episodio de Spała (1912): localización exacta de la hemorragia (retroperitoneal/muslo) según fuentes.
+- Fechas de autorización de factores recombinantes (1992-1997) y de la primera profilaxis de Nilsson (1958) aproximadas.
+- Referencia Mannucci PM, J Thromb Haemost 2023;21(3):403-412 (volumen/páginas sin verificar).
+- Pfizer abandonó Beqvez en 2025 (verificado en prensa sectorial; retirada UE 15-5-2025). Situación de Roctavian en 2026 no verificada, por eso no se menciona.
+
+historia/05 Sangre contaminada (ES/EN)
+- Cribado obligatorio del VIH en donaciones en España en 1987 (Orden de 1987): año de memoria; no verificado.
+- Cribado anti-VHC en España 1990-1991: formulado como rango.
+- No se da cifra de personas con hemofilia infectadas en España por falta de fuente oficial contrastada.
+- Cifras británicas (más de 30.000 infectados, ~3.000 muertes, ~1.250 con trastornos hemorrágicos y ~380 niños con VIH): de memoria del informe Langstaff 2024; comprobar.
+- Real Decreto 1945/1985 (hemodonación): número y año de memoria.
+- Japón (Naoto Kan, disculpa en 1996) y Francia (Garretta 4 años en 1992; CJR 1999): de memoria.
+- Riesgo residual "uno por varios millones de donaciones" formulado de forma genérica.
+
+historia/06 Anticoagulantes (ES/EN)
+- OCEANIC-STROKE (reducción del 26 %, NEJM 2026) y parada de LIBREXIA-ACS (14-11-2025): verificados con búsqueda en prensa; referencia NEJM citada sin autores ni páginas.
+- Referencia Piccini OCEANIC-AF NEJM 2025;392(1):23-32: volumen/páginas sin verificar.
+- Referencia Kirkwood 1983 Thromb Haemost 49:238-244 y Marcum 2000 J Hist Med 55:37-66: sin verificar páginas.
+- Detalles de la anécdota de Ed Carlson (distancia ~300 km, ~45 kg de heno) según relato tradicional de Link.
+- Año del recluta que sobrevivió a la warfarina (1951) y de la HBPM ("años 80") aproximados.
+- Estado regulatorio de los inhibidores del factor XI a diciembre de 2026 no verificado: se dice solo "siguen en evaluación".

@@ -1,0 +1,25 @@
+REVISIÓN 12-12-2026: NO revisado; el cupo del buscador se agotó antes de empezar este lote (PubMed tampoco accesible). Corregido: nada. Todo lo de abajo sigue pendiente.
+
+Lote U04 - datos no verificados o verificados solo parcialmente
+
+== urgencias/13-sobredosis-o-intoxicacion-por-anticoagulantes (ES/EN) ==
+- Proporción de población española anticoagulada (1-2 %): estimación de memoria, sin fuente concreta. Igual para la frase sobre el Reino Unido ("similar order") y las alertas del NHS sobre errores de dosificación (NPSA 2007, no citada).
+- Retirada de andexanet alfa (Andexxa) del mercado de EE. UU. en diciembre de 2025: comprobada con una búsqueda web (noticias secundarias: TCTMD, Becker's); no he leído el comunicado original de la FDA. Su situación en la UE (Ondexxya) y en España no está verificada; el texto remite a CIMA/AEMPS.
+- ANNEXA-I: cifras de la publicación de NEJM 2024 (hemostasia 67,0 % frente a 53,1 %; trombosis 10,3 % frente a 5,6 %) citadas de memoria y redondeadas; las fuentes secundarias de la FDA dan 14,6 % frente a 6,9 % (análisis posterior). Páginas 390:1745-55 sin confirmar.
+- ANNEXA-4 (2019): 92 % de reducción anti-Xa y 82 % de hemostasia buena o excelente, de memoria.
+- Sarode 2013: corrección rápida del INR 62,2 % frente a 9,6 %, de memoria.
+- Budnitz 2011: warfarina ~33 % de hospitalizaciones; "dos tercios por sobredosis no intencionadas" (referido al conjunto de fármacos), de memoria.
+- Kelkar 2018 (NEJM 379:1216-23): referencia bibliográfica de memoria; "cientos de casos y varias muertes" formulado de forma deliberadamente imprecisa.
+- Protamina neutraliza ~60 % de la actividad anti-Xa de las HBPM: dato clásico, sin fuente concreta citada.
+- Umbrales de INR de la tabla (4,5-5; 8-10) combinan BSH 2011 y ACCP 2012; formulados como orientativos.
+- Referencia MHRA sobre miconazol gel oral (EN): sin fecha ni URL concretas.
+
+== urgencias/14-hemorragia-en-el-nino-cuando-pensar-en-un-trastorno-de-la-coagulacion (ES/EN) ==
+- Solo una fuente de 2022-2026 bien verificada (Anderst, Pediatrics 2022, confirmada con búsqueda web). No encontré una revisión o guía pediátrica de 2023-2026 fiable para añadir sin riesgo de inventar.
+- TEN-4-FACESp: sensibilidad ~96 % y especificidad ~87 %, de memoria (Pierce, JAMA Netw Open 2021).
+- Incidencia de PTI infantil (2-5/100.000/año), prevalencia de VWD (1 % de laboratorio; ~1/1.000 sintomática), prevalencia de hemofilia al nacer (Iorio 2019: 24,6 y 5,0/100.000 varones), un tercio de casos sin antecedentes: de memoria.
+- "Unas 3.000 personas con hemofilia en España" (FEDHEMO) y "varios miles" en la UK National Haemophilia Database: aproximados, sin verificar.
+- Incidencia de hemorragia tardía por déficit de vitamina K sin profilaxis: formulada como "varios por 100.000" por no estar seguro de la cifra exacta (4-7/100.000 en la literatura).
+- Corte ISTH-BAT >= 3 en niños: confirmado en búsqueda (Elbatarny 2014 y artículos posteriores).
+- ACOG Committee Opinion 785 (2019): citada como fuente general; no he incluido la proporción exacta de trastornos hemorrágicos en adolescentes con menstruación abundante.
+- NICE CG89 y NG12: citadas sin año de última actualización.

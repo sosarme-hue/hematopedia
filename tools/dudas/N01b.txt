@@ -1,0 +1,12 @@
+N01b - Dudas pendientes (revisión 12-12-2026; se agotó el cupo de búsquedas tras 4 búsquedas)
+
+Ficha: novedades/04-inhibidores-del-factor-xi-la-nueva-generacion-de-anticoagulantes (ES y EN)
+- Asundexian: decisión final de la FDA no confirmada (las fuentes encontradas llegan a mayo de 2026: NDA aceptada con revisión prioritaria). Estado ante la EMA desconocido (sin constancia de autorización).
+- LILAC-TIMI 76 (abelacimab): sin comprobar si ya hay resultados.
+- OCEANIC-AFINA: existencia y diseño de memoria.
+- Osocimab: no se comprobó si Bayer lo ha abandonado formalmente.
+- Designaciones fast track de la FDA: de memoria (la de asundexian en FA, mayo de 2023, aparece en Healio).
+- Volumen/páginas de OCEANIC-AF (NEJM 2025;392:23-32) y AXIOMATIC-SSP (Lancet Neurol 2024;23:46-59): sin comprobar.
+- Adquisición de Anthos por Novartis en 2025: sin comprobar.
+
+Corregido: referencia OCEANIC-STROKE completa (Sharma, Dong, Hirano et al. NEJM 2026;394:1467-79, doi:10.1056/NEJMoa2513880) y hemorragia mayor 1,9 % vs 1,7 %; LIBREXIA-ACS (parado nov. 2025, publicado 2026: 5,4 % vs 5,1 %, HR 1,05); LIBREXIA-AF y LIBREXIA-STROKE con resultados esperados en 2027; retirada la mención a una supuesta aprobación FDA de noviembre de 2026 no confirmada.

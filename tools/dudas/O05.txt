@@ -1,0 +1,43 @@
+REVISIÓN 12-12-2026: no realizada; el cupo del buscador se agotó antes de empezar este lote. Todo lo siguiente sigue pendiente.
+
+Dudas O05 (redactor O05, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada.
+
+17 Linfoma de la zona marginal y MALT / Marginal zone and MALT lymphoma
+- Incidencia 1,5-2/100.000 (SEER) y proporción 7-10 % de los LNH: cifras de memoria, orientativas.
+- España y Reino Unido: sin cifras publicadas por subtipo; «varios cientos de casos al año» es una estimación propia por extrapolación.
+- Proporciones de subtipos (MALT 60-70 %, esplénico 20 %, ganglionar 10 %): de manual, aproximadas.
+- MALT-IPI (Thieblemont, Blood 2017;130:1409-17): supervivencia libre de evento a 5 años ~70/56/29 % recordada, no releída.
+- Zullo A et al. Clin Gastroenterol Hepatol 2010;8:105-10 (remisión ~77,5 % tras erradicación): autores y paginación por confirmar.
+- MAGNOLIA: tasa de respuesta ~68 % (revisión independiente) y cita Clin Cancer Res 2021;27:6323-32 por confirmar; existe análisis final posterior (Blood Adv 2023) no citado.
+- Zanubrutinib autorizado por la EMA para LZM en recaída en 2022 (creo que noviembre de 2022): confirmar fecha.
+- Retirada en EE. UU. de la indicación de ibrutinib en LZM (2023): confirmar fecha exacta.
+- Transformación a LBDCG 5-10 % y supervivencia a 10 años > 75-80 %: aproximadas.
+
+18 Linfoma de Burkitt / Burkitt lymphoma
+- Incidencia 0,3-0,4/100.000 y proporción ~1/3 de LNH infantiles en Europa: aproximadas.
+- Incidencia en África 4-10/100.000 niños: orientativa.
+- Chamuleau MED et al. Lancet Haematol 2023;10:e966-75 (HOVON/SAKK): comprobado por búsqueda (SLP 2 años 76 % vs 70 %, sin diferencias; menos infecciones con DA-EPOCH-R); paginación por confirmar.
+- Ribera JM et al. Cancer 2013;119:1660-8 (Burkimab): cita recordada, no verificada.
+- Roschewski M, Staudt LM, Wilson WH. NEJM 2022;387:1111-22: paginación por confirmar.
+- Roschewski JCO 2020;38:2519-29: SLE a 4 años ~85 %, de memoria.
+- Minard-Colin NEJM 2020: SLE a 3 años 93,9 % vs 82,3 % (redondeado a 94 % y 82 %).
+- Curación de recaídas «un cuarto a un tercio»: aproximada.
+
+19 Linfoma primario del SNC / Primary CNS lymphoma
+- Incidencia 0,4-0,5/100.000 (CBTRUS) y estimación de 200-250 casos/año en España: extrapolación propia.
+- EANO 2023 (Hoang-Xuan K et al. Neuro Oncol 2023;25:37-53): volumen y páginas por confirmar.
+- MATRix/IELSG43 (Illerhaus, Ferreri et al. Lancet, julio de 2026): confirmada su publicación por búsqueda; no se citan cifras porque no se pudo leer el artículo completo; DOI omitido.
+- Ferreri et al. Nat Rev Dis Primers 2023;9:29: cita recordada, por confirmar.
+- Fox CP et al. BJH 2019;184:348-63 (guía BSH): paginación por confirmar.
+- Proporción de afectación ocular (hasta 1/5) y progresión a SNC del linfoma vitreorretiniano (1/2-4/5): aproximadas.
+- «Más de la mitad vivos a 5 años» en jóvenes aptos: formulación prudente, sin cifra exacta.
+
+20 Linfomas T periféricos / Peripheral T-cell lymphomas
+- Frecuencias y supervivencias de la tabla tomadas de memoria del International T-cell Lymphoma Project (Vose 2008) y redondeadas; orientativas.
+- ECHELON-2 a 5 años (Horwitz, Ann Oncol 2022;33:288-98): SLP 51,4 % vs 43,0 %; SG 70,1 % vs 60,3 %, de memoria.
+- Guía BSH 2022 (Fox CP et al. BJH 2022;196:507-22): título exacto y paginación por confirmar.
+- Autorización europea de brentuximab + CHP solo para LACG sistémico (2020): de memoria.
+- Retirada de la indicación de romidepsina en LTP en EE. UU. (2021): de memoria.
+- Respuesta ~85 % (Pro B, JCO 2012) con brentuximab en LACG en recaída: aproximada (86 % en el ensayo).
+- Retirada de implantes texturizados del mercado europeo en 2018-2019: formulación general.
+- España/RU: «varios cientos de casos al año» es extrapolación propia.

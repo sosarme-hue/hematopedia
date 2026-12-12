@@ -1,0 +1,42 @@
+Dudas T01 (redactor T01, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada.
+
+01 Donación de sangre / Blood donation
+- Cifras 2023 (1.677.869 donaciones; 1.564.886 SC / 112.983 aféresis; índice ≈35/1.000; España SC ≈33 frente a media europea ≈37/1.000): tomadas de un resumen de búsqueda del Informe de actividad 2023; un PDF enlazado como informe 2024 da 34,66/1.000 (¿dato de 2024?). Confirmar en el PDF oficial.
+- Requisitos del Reino Unido (17-66 años primera donación, hasta 70 o más para habituales; intervalos 12/16 semanas; ≈470 mL): de memoria, comprobar en blood.co.uk.
+- «NHSBT necesita varios miles de donaciones al día»: formulación deliberadamente vaga.
+- NHSBT y medición de ferritina en donantes («en la década de 2020», solo versión EN): fecha no verificada.
+- Cribado universal de hepatitis E en el Reino Unido (versión EN): recordado, no releído.
+- Plazos de exclusión (vacunas vivas, embarazo 6 meses, cirugía/transfusión 4 meses, fármacos teratógenos): orientativos; comprobar en los Criterios básicos vigentes del Ministerio.
+- Hemocromatosis: aceptación de sangrías como donación varía por centro; no verificado en España.
+- Exclusión por residencia en el Reino Unido 1980-1996 (ECJv): no se menciona por no poder verificar la situación actual en España.
+- Kiss JE et al. JAMA 2015;313:575-83 (HEIRS): paginación de memoria. EDQM 21.ª ed. 2023: comprobar si ya existe 22.ª ed.
+- SETS 5.ª ed. 2015: comprobar si hay una edición posterior.
+
+02 Grupos sanguíneos y compatibilidad / Blood groups
+- Número de sistemas y antígenos ISBT («más de 40» y «más de 350»): formulación prudente; la cifra exacta cambia cada año.
+- Frecuencias ABO/RhD de España y Reino Unido: redondeadas de organizaciones de donantes, no verificadas en fuente primaria.
+- Genotipado RHD fetal «en algunas comunidades españolas»: no verificado qué comunidades lo ofrecen.
+- Proporción de fetos RhD negativos en madres RhD negativas (~40 %): estimación habitual.
+- Validez de muestras 72 h si embarazo/transfusión en 3 meses (BSH): recordado.
+- Paginación de Milkins 2013, White 2016, Qureshi 2014, Chapuy 2015, Sandler 2015, Robinson 2018 y Chou 2020: de memoria.
+- AABB Technical Manual 21.ª ed. 2023 (editores): comprobar.
+
+03 Transfusión de hematíes / Red cell transfusion
+- Leucorreducción universal en España: afirmada para España y Reino Unido; confirmar fecha y alcance en España.
+- MINT: 16,9 % frente a 14,5 % (RR ≈1,15; p≈0,07) recordado; comprobar.
+- Villanueva 2013: mortalidad 5 % frente a 9 % a 6 semanas; recordado.
+- Cochrane 2021 (Carson, CD002042): «reducción en torno al 40 % de exposición» y «más de 40 ensayos» aproximados.
+- HEMOTION (NEJM 2024;391:722-35) y TRAIN (JAMA 2024;332:1623-33): paginación de memoria.
+- Umbral de talasemia TIF 2021 (9,5-10,5 g/dL): recordado.
+- Indicaciones de irradiación (BSH 2020, Foukaneli): resumidas; CAR-T incluido según práctica habitual, comprobar.
+- Consentimiento escrito obligatorio en España salvo urgencia (Ley 41/2002 y normativa de hemoterapia): formulación general.
+
+04 Transfusión de plaquetas / Platelet transfusion
+- Metcalf RA et al. JAMA 2025 (AABB-ICTMG): sin volumen ni páginas; recomendaciones resumidas de la búsqueda (fuertes: <10 quimioterapia/alo-TPH, <25 neonatos consumo, <20 punción lumbar, no en dengue; condicionales: no profilaxis en auto-TPH/aplásica, <10 consumo adultos, <10 CVC compresible, <20/<50 radiología intervencionista, <50 cirugía mayor no neuroaxial). Revisar texto completo.
+- BSH 2017 (Estcourt): umbrales CVC <20, PL <40, neuroaxial <80, neurocirugía <100; recordados.
+- TOPPS 50 % frente a 43 %; PlaNeT-2 26 % frente a 19 %; PACER 4,8 % frente a 2,4 %: recordados.
+- Wandt Lancet 2012;380:1309-16: paginación de memoria.
+- Incremento esperado 20-40 × 10⁹/L por dosis adulta: orientativo.
+- Cultivo bacteriano de plaquetas por NHSBT (solo EN): recordado.
+
+[Revisión 12-12-2026] Sin comprobar: el buscador web agotó su cupo en la primera búsqueda del revisor (límite compartido de búsquedas por turno alcanzado). No se ha corregido nada; todos los puntos anteriores siguen pendientes.

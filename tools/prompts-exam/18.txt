@@ -1,0 +1,27 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 5 de Hematopedia (parte 2 de 4). Lee primero /home/user/hematopedia/tools/prompt-exam-hem.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/hematopedia/tools/exam/out/lote5/q2.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/la-sangre/18-infecciones-vacunas-y-personas-sin-bazo.md  → ref `la-sangre/infecciones-vacunas-y-personas-sin-bazo/`  → cat `sangre-sintomas-urgencias`  (Infecciones, vacunas y personas sin bazo)
+- src/es/sintomas/19-leucocitos-altos-o-bajos.md  → ref `sintomas/leucocitos-altos-o-bajos/`  → cat `sangre-sintomas-urgencias`  (Leucocitos altos o bajos)
+- src/es/enfermedades/15-deficit-de-glucosa-6-fosfato-deshidrogenasa.md  → ref `enfermedades/deficit-de-glucosa-6-fosfato-deshidrogenasa/`  → cat `anemias`  (Déficit de glucosa-6-fosfato deshidrogenasa (G6PD))
+- src/es/enfermedades/35-linfocitosis.md  → ref `enfermedades/linfocitosis/`  → cat `citopenias`  (Linfocitosis)
+- src/es/hemostasia/11-sindrome-hemolitico-uremico.md  → ref `hemostasia/sindrome-hemolitico-uremico/`  → cat `plaquetas`  (Síndrome hemolítico urémico)
+- src/es/hemostasia/31-trombosis-venosa-profunda.md  → ref `hemostasia/trombosis-venosa-profunda/`  → cat `trombosis`  (Trombosis venosa profunda)
+- src/es/hemostasia/51-sangrado-menstrual-abundante-y-trastornos-de-la-coagulacion.md  → ref `hemostasia/sangrado-menstrual-abundante-y-trastornos-de-la-coagulacion/`  → cat `hemorragicos`  (Sangrado menstrual abundante y trastornos de la coagulación)
+- src/es/oncologia/08-leucemia-linfocitica-cronica.md  → ref `oncologia/leucemia-linfocitica-cronica/`  → cat `leucemias`  (Leucemia linfocítica crónica)
+- src/es/oncologia/28-plasmocitoma.md  → ref `oncologia/plasmocitoma/`  → cat `linfomas-mieloma`  (Plasmocitoma)
+- src/es/transfusion-y-trasplante/02-grupos-sanguineos-y-compatibilidad.md  → ref `transfusion-y-trasplante/grupos-sanguineos-y-compatibilidad/`  → cat `transfusion-trasplante`  (Grupos sanguíneos y compatibilidad)
+- src/es/transfusion-y-trasplante/22-hematologia-y-embarazo.md  → ref `transfusion-y-trasplante/hematologia-y-embarazo/`  → cat `transfusion-trasplante`  (Hematología y embarazo)
+- src/es/urgencias/13-sobredosis-o-intoxicacion-por-anticoagulantes.md  → ref `urgencias/sobredosis-o-intoxicacion-por-anticoagulantes/`  → cat `sangre-sintomas-urgencias`  (Sobredosis o intoxicación por anticoagulantes)
+- src/es/pruebas/19-pruebas-viscoelasticas.md  → ref `pruebas/pruebas-viscoelasticas/`  → cat `pruebas-tratamientos-farmacos`  (Pruebas viscoelásticas (tromboelastografía))
+- src/es/tratamientos/07-sangrias-y-quelacion-del-hierro.md  → ref `tratamientos/sangrias-y-quelacion-del-hierro/`  → cat `pruebas-tratamientos-farmacos`  (Sangrías y quelación del hierro)
+- src/es/tratamientos/27-terapias-celulares-car-t-el-proceso.md  → ref `tratamientos/terapias-celulares-car-t-el-proceso/`  → cat `pruebas-tratamientos-farmacos`  (Terapias celulares CAR-T: el proceso)
+- src/es/farmacos/18-lenalidomida-pomalidomida-y-talidomida.md  → ref `farmacos/lenalidomida-pomalidomida-y-talidomida/`  → cat `pruebas-tratamientos-farmacos`  (Lenalidomida, pomalidomida y talidomida)
+- src/es/novedades/02-edicion-genetica-crispr-en-drepanocitosis-y-talasemia.md  → ref `novedades/edicion-genetica-crispr-en-drepanocitosis-y-talasemia/`  → cat `guias-historia`  (Edición genética CRISPR en drepanocitosis y talasemia)
+- src/es/historia/10-historia-de-la-drepanocitosis-la-primera-enfermedad-molecular.md  → ref `historia/historia-de-la-drepanocitosis-la-primera-enfermedad-molecular/`  → cat `guias-historia`  (Historia de la drepanocitosis: la primera enfermedad molecular)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de hemostasia, coagulación, trombosis y anticoagulación, que Alex considera el área principal. De las 50, exactamente 10 deben ser de laboratorio y enfermería (nivel `lab`, con la cat indicada para la ficha): preanalítica y tubos, interpretación del hemograma, frotis y coagulación, control del INR, administración de heparina, cuidados de catéteres, seguridad transfusional, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/hematopedia && python3 tools/examenes/parse.py tools/exam/out/lote5 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

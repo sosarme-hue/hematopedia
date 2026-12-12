@@ -1,0 +1,45 @@
+REVISIÓN 12-12-2026: el cupo de búsquedas web se agotó (límite compartido) tras una sola búsqueda; PubMed y E-utilities no son accesibles desde esta sesión. Revisión detenida según el encargo: todo lo que sigue queda PENDIENTE de comprobar. Correcciones: ninguna.
+
+Dudas E05 (datos no verificados del todo en esta sesión; revisar si es posible)
+
+Verificado con búsqueda web: aprobación FDA de mitapivat (Aqvesme) para anemia de alfa y beta talasemia en adultos (23-24 dic 2025; ENERGIZE 42 % vs 2 %, ENERGIZE-T 30 % vs 13 %, advertencia hepática y REMS); TIF TDT 5.ª ed. (Musallam et al., HemaSphere 2025;9:e70095); anemia falciforme incluida en el cribado neonatal común del SNS por la Orden SSI/2065/2014.
+
+17 Esferocitosis hereditaria y otras membranopatías
+- Prevalencia 1/2.000 (BSH 2011) y rango 1/2.000-1/5.000: datos clásicos, de memoria.
+- Proporciones por gen (ANK1 ~50 %, etc.) y "tres de cada cuatro familias dominantes": cifras clásicas aproximadas.
+- Tabla de gravedad adaptada de BSH 2004/2011: rangos de Hb, reticulocitos y bilirrubina de memoria (pueden diferir algo del original).
+- Sensibilidad/especificidad de EMA "en torno al 90-95 %": aproximado según series.
+- Frecuencia de eliptocitosis en Europa (1/2.000-4.000) y de ovalocitosis del sudeste asiático: aproximadas.
+- Mitapivat en membranopatías: existencia de ensayos de fase 2 recordada, sin verificar detalles.
+- No encontré una revisión específica de EH de 2022-2026 verificada; las fuentes recientes citadas son GBD Anaemia 2023 y ACTIVATE 2022 (pertinencia indirecta). Páginas de Bolton-Maggs 2012, King 2015, Iolascon 2017, Perrotta 2008, Risinger 2020, Andolfo 2018, Gallagher 2017, Davies 2011 de memoria.
+
+18 Drepanocitosis
+- GBD 2021 SCD (Lancet Haematol 2023;10:e585-99): 7,74 millones, +41 %, 515.000 nacimientos, 376.000 muertes atribuibles: de memoria; páginas sin comprobar.
+- Reino Unido "15.000-17.000 personas": estimación NHS aproximada.
+- España: inicio del cribado en Madrid a principios de los 2000 (2003) y ausencia de cifra nacional: de memoria.
+- Ictus 11 % antes de 20 años (Ohene-Frempong 1998), PROPS 84 %, STOP 92 %: datos clásicos de memoria.
+- Exa-cel: 29/30 libres de CVO (CLIMB SCD-121), FDA dic 2023, CE condicional feb 2024, NICE (acceso gestionado) principios de 2025: de memoria.
+- Revocación de crizanlizumab por la CE (2023) y retirada mundial de voxelotor (sept 2024): de memoria, no verificadas en esta sesión.
+- Gluckman 2017: SLE a 5 años ~91 %: de memoria.
+- Guía SEHOP 2019 de enfermedad de células falciformes: existencia recordada; título exacto sin comprobar.
+- ">95 % de niños llegan a adultos en países de ingresos altos": basado en cohortes (Dallas, Londres), aproximado.
+
+19 Alfa talasemia
+- Frecuencias de portadores (-α3.7 >30-40 % en partes de África, India, SE asiático) y Papúa Nueva Guinea: aproximadas.
+- Tabla de VCM/HCM por genotipo y Hb en HbH (8-10 g/dL delecional, 7-9 no delecional), HbH 5-30 %: valores orientativos de memoria.
+- Musallam KM et al. "α-thalassemia: a practical overview", Blood Rev 2024: título y año recordados; volumen y páginas no comprobados (citado sin ellos).
+- ENERGIZE publicado en Lancet 2025 (Taher AT et al.): revista y año no comprobados; citado sin volumen.
+- Título y edición de la guía TIF NTDT 2.ª ed. 2017 (incluye HbH) de memoria.
+- Fucharoen & Viprakasit, ASH Education 2009:26-34: páginas de memoria.
+- Afirmación de que mitapivat es el "primer fármaco aprobado específicamente para la alfa talasemia": según la nota de la FDA recogida en la búsqueda.
+
+20 Beta talasemia
+- 1,5 % de portadores (80-90 millones): cifra clásica.
+- España: portadores "del orden del 1-2 % según la zona" y "unos pocos centenares" con formas graves: estimaciones aproximadas, sin fuente nacional reciente verificada.
+- Reino Unido "alrededor de un millar" con talasemia grave (National Haemoglobinopathy Register): aproximado.
+- BELIEVE 21,4 % vs 4,5 %; BEYOND 77 % vs 0 % (Lancet Haematol 2022;9:e733-44); CLIMB THAL-111 32/35 (91 %): de memoria.
+- Beti-cel: FDA ago 2022; retirada del mercado europeo por bluebird (2021-2022): de memoria.
+- NICE recomendó exa-cel para TDT en 2024: de memoria.
+- Baronciani 2016 (Bone Marrow Transplant 51:536-41): supervivencia libre de talasemia >85-90 % en niños con hermano HLA idéntico: aproximado.
+- Hb pretransfusional 9,5-10,5 g/dL, inicio de quelación tras 10-20 transfusiones o ferritina >1.000 µg/L, T2* <20 y <10 ms: valores habituales de las guías TIF, sin cotejar con el texto de la 5.ª edición.
+- Autorización europea de luspatercept para TDT y NTDT en adultos: de memoria (2020 y 2023).

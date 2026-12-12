@@ -1,0 +1,36 @@
+REVISIÓN 12-12-2026: no realizada; el cupo del buscador se agotó antes de empezar este lote. Todo lo siguiente sigue pendiente.
+
+Dudas I01 (redactor I01, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada.
+
+01 Historia de la hematología / History of haematology
+- Fechas de Swammerdam (~1658, publicado póstumamente) y de Malpighi (corpúsculos en erizo, década de 1660): de memoria, de fuentes secundarias.
+- Arinkin y la punción esternal "a finales de los años veinte" (1927-1929): fecha aproximada.
+- Wintrobe: hematocrito e índices "1929-1934": rango aproximado.
+- Coulter: patente de 1953 (solicitud 1949): fecha recordada, no releída.
+- British Society for Haematology fundada en 1960 (solo en la versión inglesa): no verificado.
+- Pierre Louis (1835) y la sangría en la neumonía: dato clásico, no releído.
+- Paginación de memoria: Doyle 2006 (Br J Haematol 133:375-381), Brewer 2006 (133:251-258), Kampen 2012 (Leuk Res 36:6-13), Coller 2015 (Blood 126:2548-2560), Kay 2016 (Microbiol Spectr 4(4)).
+- Bence Jones y Macintyre (década de 1840, caso de 1845): formulado de forma general.
+
+02 Historia de la transfusión / History of blood transfusion
+- Donaciones en España 2023 (1.677.869; 35,4/1.000 hab.): verificado en búsqueda (Informe de actividad 2023 y nota de prensa del Ministerio de Sanidad, junio de 2024).
+- OMS 2023: "unos 118 millones de donaciones" al año: cifra recordada de la nota descriptiva, no releída.
+- Infected Blood Inquiry (mayo 2024): ">30.000 infectados, ~3.000 muertes": cifras recordadas del informe, no releídas.
+- Prohibición en París (1668): se formuló como "exigió autorización de la Facultad de Medicina"; las fuentes discrepan sobre la fecha exacta de la prohibición total (1668-1670).
+- Blundell: "aproximadamente la mitad de sus pacientes sobrevivieron" (aprox.; ~10 transfusiones conocidas).
+- Lane 1840 (niño con hemofilia, con ayuda de Blundell): de memoria.
+- Bethune: servicio en Madrid desde diciembre de 1936: fecha aproximada.
+- Real Decreto 1945/1985 (donación altruista): número y año de memoria; no comprobado en el BOE.
+- Duran-Jordà, Lancet 1939;1:773-775 y Learoyd, Transfus Med 2012;22(5): paginación no verificada (Learoyd citado sin páginas).
+- Conservación de hematíes "5-6 semanas según la solución": orientativo (35-42 días habituales con SAGM/CPD-A1).
+
+03 Historia de la coagulación / History of coagulation
+- Comité internacional de nomenclatura creado en 1954 y numeración completa "a comienzos de los sesenta" (tabla: 1962): fecha aproximada.
+- Factor VII "hacia 1951" (Alexander y cols., SPCA; Owren): aproximado.
+- Factor X: Telfer 1956 (Prower) y Hougie 1957 (Stuart): de memoria.
+- Proteína S (Seattle, 1977) y Egeberg 1965 (déficit de antitrombina): de memoria.
+- Østerud y Rapaport 1977 (TF-VIIa activa el IX): de memoria.
+- Hartert, tromboelastografía 1948: de memoria.
+- Ruff CT et al. (AZALEA-TIMI 71) NEJM 2025;392(4):361-371: volumen y páginas no verificados.
+- OCEANIC-AF (asundexián, detenido por menor eficacia que apixabán): no se cita referencia formal por dudas de año/paginación.
+- Owren, Lancet 1947;1(6449):446-448 y Biggs, BMJ 1952;2(4799):1378-1382: números de fascículo de memoria.

@@ -1,0 +1,699 @@
+@sangre-sintomas-urgencias|est|la-sangre/prevenir-la-anemia-por-falta-de-hierro/|hemorragia digestiva hasta que se demuestre lo contrario
+Q: Varón de 58 años, con dieta variada y sin síntomas digestivos, al que se detecta una ferropenia sin causa aparente. ¿Cuál es la actitud correcta?
+= Considerarla una hemorragia digestiva mientras no se demuestre lo contrario y estudiar estómago y colon
+- Pautar hierro oral y repetir el análisis en un año sin más estudios
+- Recomendar más carne roja y legumbres y no hacer más pruebas
+- Atribuirla a una absorción baja propia de la edad y vigilar la ferritina
+X: En un varón o una mujer posmenopáusica, la ferropenia sin explicación clara se considera una hemorragia digestiva hasta que se demuestre lo contrario, y la BSG recomienda gastroscopia, colonoscopia y descartar celiaquía. Dar hierro sin buscar la causa puede retrasar el diagnóstico de un cáncer de colon.
+q: A 58-year-old man with a varied diet and no gastrointestinal symptoms is found to have iron deficiency with no obvious cause. What is the correct approach?
+= Regard it as gastrointestinal bleeding until proven otherwise and investigate the stomach and colon
+- Prescribe oral iron and repeat the blood test in a year without further investigation
+- Advise more red meat and pulses and carry out no further tests
+- Attribute it to the low absorption typical of age and monitor the ferritin
+x: In a man or a postmenopausal woman, unexplained iron deficiency is considered gastrointestinal bleeding until proven otherwise, and the BSG recommends gastroscopy, colonoscopy and exclusion of coeliac disease. Giving iron without looking for the cause can delay the diagnosis of colon cancer.
+
+@sangre-sintomas-urgencias|est|la-sangre/prevenir-la-anemia-por-falta-de-hierro/|pinzamiento tardío del cordón
+Q: ¿Qué medida en el momento del parto, recomendada por la OMS desde 2014, mejora los depósitos de hierro del lactante a los 3-6 meses?
+= El pinzamiento tardío del cordón umbilical si el bebé no necesita reanimación
+- El pinzamiento inmediato del cordón para reducir la ictericia neonatal
+- La administración sistemática de hierro intravenoso a todos los recién nacidos
+- La sustitución de la lactancia materna por leche de vaca entera
+X: Pinzar el cordón al menos un minuto después, o cuando deja de latir, transfiere sangre placentaria rica en hierro; la revisión Cochrane mostró mejores depósitos a los 3-6 meses. La leche de vaca entera como bebida principal antes del año debe evitarse.
+q: Which measure at the time of birth, recommended by the WHO since 2014, improves the infant's iron stores at 3-6 months?
+= Delayed umbilical cord clamping if the baby does not need resuscitation
+- Immediate cord clamping to reduce neonatal jaundice
+- Routine intravenous iron for all newborns
+- Replacing breastfeeding with whole cow's milk
+x: Clamping the cord at least one minute later, or when it stops pulsating, transfers iron-rich placental blood; the Cochrane review showed better stores at 3-6 months. Whole cow's milk as the main drink before one year of age should be avoided.
+
+@sangre-sintomas-urgencias|lab|la-sangre/prevenir-la-anemia-por-falta-de-hierro/|tomarlo en días alternos
+Q: Una enfermera educa a una paciente que empieza hierro oral y se queja de molestias digestivas. Según los estudios de absorción, ¿qué información es correcta?
+= Una dosis eleva la hepcidina unas 24 horas, por lo que tomarlo en días alternos puede absorberse igual con menos molestias
+- Debe tomarse siempre junto con té o café para mejorar su tolerancia
+- Conviene tomarlo con suplementos de calcio para proteger el estómago
+- Puede suspenderse en cuanto se normalice la hemoglobina
+X: Los estudios de Moretti y Stoffel mostraron que cada dosis aumenta la hepcidina durante unas 24 horas, de modo que la pauta en días alternos puede absorberse igual de bien con menos molestias. El té, el café y el calcio reducen la absorción, y el tratamiento debe seguir tras normalizar la hemoglobina para rellenar los depósitos.
+q: A nurse is educating a patient starting oral iron who complains of gastrointestinal upset. According to absorption studies, which information is correct?
+= One dose raises hepcidin for about 24 hours, so taking it on alternate days may be absorbed as well with fewer side effects
+- It should always be taken with tea or coffee to improve tolerance
+- It is best taken with calcium supplements to protect the stomach
+- It can be stopped as soon as the haemoglobin returns to normal
+x: The Moretti and Stoffel studies showed that each dose raises hepcidin for about 24 hours, so alternate-day dosing may be absorbed just as well with fewer side effects. Tea, coffee and calcium reduce absorption, and treatment should continue after the haemoglobin normalises to replenish stores.
+
+@sangre-sintomas-urgencias|est|sintomas/cara-roja-y-dolor-de-cabeza-por-exceso-de-sangre/|normal o alta en las secundarias
+Q: Varón de 62 años con plétora facial, picor intenso tras la ducha, esplenomegalia y hematocrito persistentemente alto. ¿Qué resultado de la eritropoyetina sérica apoya una policitemia vera?
+= Eritropoyetina baja
+- Eritropoyetina alta por hipoxia
+- Eritropoyetina normal-alta con saturación baja
+- Eritropoyetina indetectable solo tras sangrías
+X: La eritropoyetina sérica es baja en la policitemia vera y normal o alta en las eritrocitosis secundarias; es el criterio menor de la OMS 2022. Una EPO alta con hipoxia orienta a EPOC o apnea del sueño.
+q: A 62-year-old man has facial plethora, intense itching after showering, splenomegaly and a persistently raised haematocrit. Which serum erythropoietin result supports polycythaemia vera?
+= Low erythropoietin
+- High erythropoietin due to hypoxia
+- Normal-to-high erythropoietin with low saturation
+- Undetectable erythropoietin only after venesection
+x: Serum erythropoietin is low in polycythaemia vera and normal or high in secondary erythrocytosis; it is the WHO 2022 minor criterion. A high EPO with hypoxia points towards COPD or sleep apnoea.
+
+@sangre-sintomas-urgencias|est|sintomas/cara-roja-y-dolor-de-cabeza-por-exceso-de-sangre/|hematocrito < 45 %
+Q: En la policitemia vera, ¿qué objetivo de hematocrito con sangrías apoyó el ensayo CYTO-PV para reducir la muerte cardiovascular y la trombosis mayor?
+= Mantener el hematocrito por debajo del 45 %
+- Mantener el hematocrito entre el 45 % y el 50 %
+- Mantener el hematocrito por debajo del 52 % en varones
+- Mantener el hematocrito por debajo del 54 %, como con testosterona
+X: En CYTO-PV, mantener el hematocrito < 45 % redujo la muerte cardiovascular o la trombosis mayor al 2,7 % frente al 9,8 % con 45-50 %. El umbral del 54 % es el de la Endocrine Society para reducir o suspender la testosterona.
+q: In polycythaemia vera, which haematocrit target with venesection did the CYTO-PV trial support to reduce cardiovascular death and major thrombosis?
+= Keeping the haematocrit below 45%
+- Keeping the haematocrit between 45% and 50%
+- Keeping the haematocrit below 52% in men
+- Keeping the haematocrit below 54%, as with testosterone
+x: In CYTO-PV, keeping the haematocrit < 45% reduced cardiovascular death or major thrombosis to 2.7% compared with 9.8% at 45-50%. The 54% threshold is the Endocrine Society's cut-off for reducing or stopping testosterone.
+
+@sangre-sintomas-urgencias|lab|sintomas/cara-roja-y-dolor-de-cabeza-por-exceso-de-sangre/|sin compresión prolongada del brazo
+Q: Un hemograma rutinario muestra un hematocrito alto aislado en un adulto asintomático. Desde el punto de vista preanalítico, ¿cómo debe repetirse?
+= Con el paciente bien hidratado y sin compresión prolongada del brazo
+- En ayunas de 24 horas para concentrar mejor la muestra
+- Tras mantener el torniquete varios minutos para localizar bien la vena
+- En tubo de citrato en lugar de EDTA para evitar la hemoconcentración
+X: Un único valor alto hay que repetirlo bien hidratado y sin compresión prolongada del brazo, porque la deshidratación y el torniquete mantenido falsean al alza el hematocrito. La falsa eritrocitosis por deshidratación o diuréticos es una de las causas más frecuentes.
+q: A routine full blood count shows an isolated high haematocrit in an asymptomatic adult. From a pre-analytical point of view, how should it be repeated?
+= With the patient well hydrated and without prolonged compression of the arm
+- After a 24-hour fast to concentrate the sample better
+- After leaving the tourniquet on for several minutes to find the vein easily
+- In a citrate tube instead of EDTA to avoid haemoconcentration
+x: A single high value should be repeated with the patient well hydrated and without prolonged arm compression, because dehydration and a prolonged tourniquet falsely raise the haematocrit. Spurious erythrocytosis due to dehydration or diuretics is one of the most frequent causes.
+
+@anemias|est|enfermedades/anemias-hemoliticas-vision-general/|haptoglobina baja
+Q: ¿Qué combinación analítica es la más característica de una anemia hemolítica?
+= Reticulocitos altos, LDH y bilirrubina indirecta elevadas y haptoglobina baja
+- Reticulocitos bajos, LDH normal y haptoglobina elevada
+- Bilirrubina directa alta, enzimas hepáticas elevadas y reticulocitos normales
+- Ferritina baja, VCM bajo y ADE alta con haptoglobina normal
+X: La hemólisis se confirma con reticulocitos altos, LDH y bilirrubina indirecta elevadas y haptoglobina baja o indetectable. Ferritina y VCM bajos con ADE alta orientan a ferropenia, no a hemólisis.
+q: Which combination of laboratory results is most characteristic of haemolytic anaemia?
+= Raised reticulocytes, raised LDH and indirect bilirubin, and low haptoglobin
+- Low reticulocytes, normal LDH and raised haptoglobin
+- Raised direct bilirubin, raised liver enzymes and normal reticulocytes
+- Low ferritin, low MCV and high RDW with normal haptoglobin
+x: Haemolysis is confirmed by raised reticulocytes, raised LDH and indirect bilirubin, and low or undetectable haptoglobin. Low ferritin and MCV with a high RDW point to iron deficiency, not haemolysis.
+
+@anemias|est|enfermedades/anemias-hemoliticas-vision-general/|No transfundir plaquetas
+Q: Mujer de 34 años con anemia, LDH muy alta, esquistocitos en el frotis, trombocitopenia intensa y confusión, sin sangrado activo. ¿Qué actitud es incorrecta?
+= Transfundir plaquetas de forma inmediata para corregir la trombocitopenia
+- Derivarla a urgencias hospitalarias el mismo día
+- Solicitar la actividad de ADAMTS13 ante la sospecha de microangiopatía
+- Considerar el recambio plasmático urgente si se confirma una PTT
+X: Hemólisis con esquistocitos y plaquetas bajas sugiere PTT o SHU y es una urgencia; en la sospecha de PTT no se deben transfundir plaquetas salvo hemorragia grave. El recambio plasmático urgente es el tratamiento de la PTT adquirida.
+q: A 34-year-old woman has anaemia, very high LDH, schistocytes on the blood film, severe thrombocytopenia and confusion, with no active bleeding. Which action is incorrect?
+= Transfusing platelets immediately to correct the thrombocytopenia
+- Referring her to hospital emergency services the same day
+- Requesting ADAMTS13 activity given the suspicion of microangiopathy
+- Considering urgent plasma exchange if TTP is confirmed
+x: Haemolysis with schistocytes and low platelets suggests TTP or HUS and is an emergency; in suspected TTP platelets should not be transfused except for severe bleeding. Urgent plasma exchange is the treatment of acquired TTP.
+
+@anemias|lab|enfermedades/anemias-hemoliticas-vision-general/|Células mordidas
+Q: En el frotis de un varón con hemólisis aguda tras comer habas, el técnico de laboratorio observa células mordidas y en ampolla. ¿A qué orienta este hallazgo?
+= Déficit de G6PD u oxidación del hematíe
+- Esferocitosis hereditaria
+- Microangiopatía trombótica
+- Enfermedad por crioaglutininas
+X: Las células mordidas y en ampolla, con cuerpos de Heinz en tinción especial, orientan a déficit de G6PD u oxidación; el favismo es una hemólisis oxidativa, no una alergia. Los esquistocitos orientan a microangiopatía y la aglutinación a crioaglutininas.
+q: On the blood film of a man with acute haemolysis after eating broad beans, the laboratory scientist sees bite cells and blister cells. What does this finding suggest?
+= G6PD deficiency or oxidative red cell damage
+- Hereditary spherocytosis
+- Thrombotic microangiopathy
+- Cold agglutinin disease
+x: Bite and blister cells, with Heinz bodies on special staining, suggest G6PD deficiency or oxidative damage; favism is an oxidative haemolysis, not an allergy. Schistocytes suggest microangiopathy and agglutination suggests cold agglutinins.
+
+@citopenias|est|enfermedades/anemia-de-diamond-blackfan/|antes de transfundir
+Q: Lactante de 2 meses, muy pálido, con anemia macrocítica, reticulocitos muy bajos y leucocitos y plaquetas normales. Si se sospecha una anemia de Diamond-Blackfan, ¿qué debe hacerse antes de la primera transfusión?
+= Extraer muestras para adenosina desaminasa eritrocitaria, hemoglobina fetal y estudio genético
+- Iniciar hierro oral por si se trata de una ferropenia
+- Empezar corticoides orales a dosis plenas de inmediato
+- Esperar a la recuperación espontánea como en la eritroblastopenia transitoria
+X: La eADA, elevada en alrededor del 80-85 %, debe medirse antes de transfundir, junto con la HbF y el estudio genético, porque la transfusión los falsea. Los corticoides se retrasan hasta después del año de vida y el hierro «por si acaso» está contraindicado.
+q: A 2-month-old infant is very pale, with macrocytic anaemia, very low reticulocytes and normal white cells and platelets. If Diamond-Blackfan anaemia is suspected, what should be done before the first transfusion?
+= Take samples for erythrocyte adenosine deaminase, fetal haemoglobin and genetic testing
+- Start oral iron in case it is iron deficiency
+- Start full-dose oral corticosteroids immediately
+- Wait for spontaneous recovery as in transient erythroblastopenia
+x: eADA, raised in about 80-85%, should be measured before transfusion, together with HbF and genetic testing, because transfusion makes them unreliable. Corticosteroids are delayed until after the first year of life and giving iron "just in case" is contraindicated.
+
+@citopenias|est|enfermedades/anemia-de-diamond-blackfan/|único tratamiento curativo de la anemia
+Q: En la anemia de Diamond-Blackfan, ¿cuál es el único tratamiento curativo de la anemia?
+= El trasplante de progenitores hematopoyéticos
+- Los corticoides orales a dosis mínima eficaz
+- Las transfusiones crónicas con quelación del hierro
+- La leucina por vía oral
+X: El trasplante es el único tratamiento curativo de la anemia, con mejores resultados con hermano HLA idéntico no portador y en menores de 10 años, aunque no corrige el riesgo de tumores sólidos. Los corticoides controlan pero no curan, y la leucina sigue en investigación.
+q: In Diamond-Blackfan anaemia, what is the only curative treatment for the anaemia?
+= Haematopoietic stem cell transplantation
+- Oral corticosteroids at the lowest effective dose
+- Chronic transfusions with iron chelation
+- Oral leucine
+x: Transplantation is the only curative treatment for the anaemia, with the best results from a non-carrier HLA-identical sibling and in children under 10, although it does not correct the risk of solid tumours. Corticosteroids control but do not cure, and leucine is still investigational.
+
+@plaquetas|est|hemostasia/sindrome-de-bernard-soulier/|añadir plasma normal o VWF no la corrige
+Q: Niño de 8 años con epistaxis de repetición, plaquetas bajas y gigantes y TP y TTPa normales. La agregometría muestra ausencia de aglutinación con ristocetina. ¿Qué dato distingue un síndrome de Bernard-Soulier de una enfermedad de Von Willebrand?
+= Añadir plasma normal o factor de Von Willebrand no corrige la aglutinación
+- La agregación con ADP y colágeno está ausente
+- La respuesta a ristocetina a dosis baja está aumentada
+- El TTPa está alargado por el descenso del factor VIII
+X: En el Bernard-Soulier el defecto está en el receptor plaquetario GPIb, por lo que añadir plasma normal o VWF no corrige la falta de aglutinación; el estudio de Von Willebrand es normal. La respuesta aumentada a ristocetina a dosis baja es propia del Von Willebrand tipo 2B y del pseudo-Von Willebrand.
+q: An 8-year-old boy has recurrent epistaxis, low and giant platelets, and normal PT and APTT. Aggregometry shows absent agglutination with ristocetin. Which finding distinguishes Bernard-Soulier syndrome from von Willebrand disease?
+= Adding normal plasma or von Willebrand factor does not correct the agglutination
+- Aggregation with ADP and collagen is absent
+- The response to low-dose ristocetin is increased
+- The APTT is prolonged because of reduced factor VIII
+x: In Bernard-Soulier syndrome the defect is in the platelet receptor GPIb, so adding normal plasma or VWF does not correct the absent agglutination; von Willebrand testing is normal. An increased response to low-dose ristocetin is typical of type 2B and platelet-type pseudo-von Willebrand disease.
+
+@plaquetas|lab|hemostasia/sindrome-de-bernard-soulier/|clasifican las plaquetas gigantes como hematíes
+Q: En una persona con síndrome de Bernard-Soulier, ¿por qué el recuento automático de plaquetas no es fiable?
+= Porque el contador clasifica las plaquetas gigantes como hematíes e infraestima el recuento
+- Porque el EDTA destruye las plaquetas gigantes en pocos minutos
+- Porque el contador sobrestima el recuento al contar fragmentos de hematíes
+- Porque las plaquetas gigantes se agregan con el citrato
+X: Los contadores automáticos infraestiman el recuento al clasificar las plaquetas gigantes como hematíes, y a menudo no calculan el volumen plaquetario; el recuento manual o inmunológico es más fiable. Por eso no hay que fiarse del recuento automático en estos pacientes.
+q: In a person with Bernard-Soulier syndrome, why is the automated platelet count unreliable?
+= Because the analyser classifies giant platelets as red cells and underestimates the count
+- Because EDTA destroys giant platelets within a few minutes
+- Because the analyser overestimates the count by counting red cell fragments
+- Because giant platelets aggregate in citrate
+x: Automated analysers underestimate the count by classifying giant platelets as red cells, and often fail to calculate the platelet volume; a manual or immunological count is more reliable. The automated count should therefore not be trusted in these patients.
+
+@plaquetas|est|hemostasia/sindrome-de-bernard-soulier/|no sirven
+Q: Mujer de 40 años diagnosticada años atrás de PTI que nunca ha respondido a corticoides ni inmunoglobulinas; el frotis muestra plaquetas gigantes y el estudio genético confirma un Bernard-Soulier monoalélico. ¿Qué medida debe evitarse?
+= Indicar una esplenectomía
+- Usar ácido tranexámico en el sangrado mucoso
+- Pactar un plan hemostático escrito antes de cirugías
+- Tratar la ferropenia por pérdidas menstruales
+X: En el Bernard-Soulier los corticoides, las inmunoglobulinas y la esplenectomía no sirven, y en formas monoalélicas confundidas con PTI se han hecho esplenectomías innecesarias. El ácido tranexámico es seguro y eficaz en el sangrado mucoso.
+q: A 40-year-old woman, diagnosed years ago with ITP that has never responded to corticosteroids or immunoglobulins, has giant platelets on the film and genetic testing confirms monoallelic Bernard-Soulier syndrome. Which measure should be avoided?
+= Recommending splenectomy
+- Using tranexamic acid for mucosal bleeding
+- Agreeing a written haemostatic plan before surgery
+- Treating iron deficiency due to menstrual losses
+x: In Bernard-Soulier syndrome corticosteroids, immunoglobulins and splenectomy do not work, and unnecessary splenectomies have been performed in monoallelic forms mistaken for ITP. Tranexamic acid is safe and effective for mucosal bleeding.
+
+@hemorragicos|est|hemostasia/telangiectasia-hemorragica-hereditaria/|Ecocardiograma transtorácico con contraste de burbujas
+Q: Una mujer de 26 años consulta por epistaxis espontáneas desde la adolescencia, telangiectasias en labios y lengua y una madre con el mismo cuadro. ¿Qué prueba de cribado recomienda la guía internacional de 2020 para buscar malformaciones arteriovenosas pulmonares?
+= Ecocardiograma transtorácico con contraste de burbujas
+- Biopsia hepática percutánea
+- Serie ósea radiológica completa
+- Estudio de coagulación con TP y TTPa
+X: Con tres criterios de Curaçao el diagnóstico es definitivo, y la guía de 2020 indica cribar las MAV pulmonares con ecocardiograma transtorácico con contraste de burbujas, que se repite cada 5-10 años si es negativo. La biopsia hepática está desaconsejada por riesgo de sangrado y la coagulación es normal en la THH.
+q: A 26-year-old woman presents with a history of spontaneous nosebleeds since adolescence, telangiectasias on her lips and tongue, and a mother with the same picture. Which screening test does the 2020 international guideline recommend to look for pulmonary arteriovenous malformations?
+= Transthoracic contrast (bubble) echocardiography
+- Percutaneous liver biopsy
+- Full radiological skeletal survey
+- Coagulation screen with PT and APTT
+x: With three Curaçao criteria the diagnosis is definite, and the 2020 guideline recommends screening for pulmonary AVMs with transthoracic bubble contrast echocardiography, repeated every 5-10 years if negative. Liver biopsy is discouraged because of bleeding risk and coagulation is normal in HHT.
+
+@hemorragicos|est|hemostasia/telangiectasia-hemorragica-hereditaria/|no contraindica
+Q: Un varón de 64 años con telangiectasia hemorrágica hereditaria desarrolla una fibrilación auricular con indicación clara de anticoagulación. Según la guía de 2020, ¿qué es correcto?
+= La THH no contraindica la anticoagulación cuando hay una indicación clara, aunque puede aumentar las epistaxis
+- La anticoagulación está contraindicada de por vida en cualquier forma de THH
+- Debe asociarse doble antiagregación en lugar de anticoagular
+- Solo puede anticoagularse tras el cierre quirúrgico de ambas fosas nasales
+X: La guía de 2020 indica que la THH no contraindica la anticoagulación ni la antiagregación con indicación clara, individualizando y evitando en general la doble antiagregación. Es un mito que con THH no pueda tomarse nunca un anticoagulante.
+q: A 64-year-old man with hereditary haemorrhagic telangiectasia develops atrial fibrillation with a clear indication for anticoagulation. According to the 2020 guideline, which statement is correct?
+= HHT does not contraindicate anticoagulation when there is a clear indication, although it may increase nosebleeds
+- Anticoagulation is contraindicated for life in any form of HHT
+- Dual antiplatelet therapy should be used instead of anticoagulation
+- Anticoagulation is only possible after surgical closure of both nostrils
+x: The 2020 guideline states that HHT does not contraindicate anticoagulation or antiplatelet therapy when clearly indicated, individualising treatment and generally avoiding dual antiplatelet therapy. It is a myth that a person with HHT can never take an anticoagulant.
+
+@hemorragicos|lab|hemostasia/telangiectasia-hemorragica-hereditaria/|filtros en vías venosas
+Q: Una paciente con telangiectasia hemorrágica hereditaria y malformaciones arteriovenosas pulmonares ingresa para recibir hierro intravenoso. ¿Qué precaución de enfermería es específica de su enfermedad?
+= Usar filtros de aire en las vías venosas para evitar embolias paradójicas
+- Usar taponamientos nasales no reabsorbibles de forma preventiva
+- Evitar la vía periférica y canalizar siempre una vía central
+- Administrar el hierro solo por vía intramuscular
+X: Las MAV pulmonares eliminan el filtro pulmonar y permiten embolias paradójicas que causan ictus o absceso cerebral, por lo que se usan filtros en las vías venosas. Los tapones no reabsorbibles arrancan telangiectasias al retirarlos.
+q: A patient with hereditary haemorrhagic telangiectasia and pulmonary arteriovenous malformations is admitted to receive intravenous iron. Which nursing precaution is specific to her condition?
+= Using air filters on intravenous lines to prevent paradoxical embolism
+- Using non-absorbable nasal packs preventively
+- Avoiding peripheral access and always inserting a central line
+- Giving the iron only by intramuscular injection
+x: Pulmonary AVMs bypass the lung filter and allow paradoxical emboli that cause stroke or brain abscess, so filters are used on intravenous lines. Non-absorbable packs tear off telangiectasias when removed.
+
+@hemorragicos|est|hemostasia/hemorragia-obstetrica/|en las 3 primeras horas
+Q: Según el ensayo WOMAN, ¿cuándo debe administrarse el ácido tranexámico en una hemorragia posparto clínica para obtener el mayor beneficio?
+= Lo antes posible y siempre dentro de las 3 primeras horas
+- Solo si persiste el sangrado tras 6 horas de oxitócicos
+- De forma diferida a las 24 horas para evitar trombosis
+- Únicamente tras la histerectomía como rescate
+X: En WOMAN el ácido tranexámico redujo la muerte por hemorragia, con mayor beneficio si se daba en las 3 primeras horas y sin aumentar las trombosis. Retrasarlo más allá de las 3 horas es uno de los errores que hay que evitar.
+q: According to the WOMAN trial, when should tranexamic acid be given in clinical postpartum haemorrhage to obtain the greatest benefit?
+= As soon as possible and always within the first 3 hours
+- Only if bleeding persists after 6 hours of uterotonics
+- Delayed until 24 hours to avoid thrombosis
+- Only after hysterectomy as rescue therapy
+x: In WOMAN, tranexamic acid reduced death due to bleeding, with greater benefit if given within the first 3 hours and without increasing thrombosis. Delaying it beyond 3 hours is one of the errors to avoid.
+
+@hemorragicos|est|hemostasia/hemorragia-obstetrica/|bajo y predictor de hemorragia grave
+Q: Puérpera de 31 años con hemorragia posparto activa y un fibrinógeno de Clauss de 2 g/L. ¿Cómo debe interpretarse este valor?
+= Es bajo para una gestante y predice hemorragia grave; con sangrado activo debe reponerse
+- Es normal porque está dentro del intervalo de los adultos no gestantes
+- Es alto y obliga a iniciar heparina de bajo peso molecular
+- Solo tiene valor si el TP y el TTPa están alargados
+X: El fibrinógeno de la embarazada es más alto que el de la población general, de modo que 2 g/L es bajo y predictor de hemorragia grave; con sangrado activo y fibrinógeno < 2 g/L se repone con concentrado o crioprecipitado. Es además el factor que antes cae a niveles críticos.
+q: A 31-year-old postpartum woman has active postpartum haemorrhage and a Clauss fibrinogen of 2 g/L. How should this value be interpreted?
+= It is low for a pregnant woman and predicts severe haemorrhage; with active bleeding it should be replaced
+- It is normal because it lies within the range for non-pregnant adults
+- It is high and requires starting low-molecular-weight heparin
+- It is only meaningful if the PT and APTT are prolonged
+x: Fibrinogen in pregnancy is higher than in the general population, so 2 g/L is low and predicts severe haemorrhage; with active bleeding and fibrinogen < 2 g/L it is replaced with concentrate or cryoprecipitate. It is also the first factor to fall to critical levels.
+
+@hemorragicos|lab|hemostasia/hemorragia-obstetrica/|estimación visual subestima
+Q: En la sala de partos, una matrona debe cuantificar el sangrado tras un parto vaginal. ¿Qué método recomiendan las guías?
+= Medir la pérdida con paños o bolsas calibradas o pesando compresas y gasas
+- Estimar la pérdida a simple vista, que es el método más fiable
+- Esperar a que aparezca hipotensión para confirmar una pérdida importante
+- Basarse solo en la hemoglobina extraída a las 24 horas
+X: La estimación visual subestima la pérdida, por lo que se mide con paños o bolsas calibradas o pesando el material; en E-MOTIVE, el paño calibrado con el paquete de medidas redujo la HPP grave. En mujeres jóvenes la hipotensión aparece tarde.
+q: In the delivery room, a midwife must quantify blood loss after a vaginal birth. Which method do the guidelines recommend?
+= Measuring the loss with calibrated drapes or bags or by weighing pads and swabs
+- Estimating the loss visually, which is the most reliable method
+- Waiting for hypotension to confirm a significant loss
+- Relying only on the haemoglobin taken at 24 hours
+x: Visual estimation underestimates blood loss, so it is measured with calibrated drapes or bags or by weighing materials; in E-MOTIVE, the calibrated drape plus the care bundle reduced severe PPH. In young women hypotension appears late.
+
+@leucemias|est|oncologia/leucemia-linfoblastica-aguda-t/|masa en el mediastino
+Q: Adolescente de 16 años con tos seca de semanas, falta de aire que empeora al tumbarse, hinchazón de cara y cuello y leucocitos muy altos con blastos. ¿Qué diagnóstico es el más probable?
+= Leucemia linfoblástica aguda T con masa mediastínica
+- Leucemia linfoblástica aguda B del lactante
+- Mononucleosis infecciosa con linfocitos activados
+- Linfoma T periférico de linfocitos maduros
+X: La LLA T predomina en varones adolescentes y forma con frecuencia una masa en el mediastino que da ortopnea y síndrome de vena cava superior, a menudo con hiperleucocitosis. Los linfomas T periféricos son de linfocitos maduros y de edad avanzada.
+q: A 16-year-old has had a dry cough for weeks, breathlessness that worsens when lying down, swelling of the face and neck, and a very high white cell count with blasts. What is the most likely diagnosis?
+= T-cell acute lymphoblastic leukaemia with a mediastinal mass
+- Infant B-cell acute lymphoblastic leukaemia
+- Infectious mononucleosis with activated lymphocytes
+- Peripheral T-cell lymphoma of mature lymphocytes
+x: T-ALL predominates in adolescent males and often forms a mediastinal mass causing orthopnoea and superior vena cava syndrome, frequently with hyperleucocytosis. Peripheral T-cell lymphomas are of mature lymphocytes and occur in older people.
+
+@leucemias|est|oncologia/leucemia-linfoblastica-aguda-t/|no sirven en la LLA T
+Q: ¿Por qué el blinatumomab y el inotuzumab, que han cambiado el tratamiento de la LLA B, no se usan en la LLA T?
+= Porque sus dianas, CD19 y CD22, son antígenos de linfocitos B
+- Porque producen fratricidio entre las células tratadas
+- Porque no atraviesan la barrera hematoencefálica
+- Porque solo están autorizados en mayores de 60 años
+X: Blinatumomab e inotuzumab actúan sobre CD19 y CD22, propios de linfocitos B, por lo que no sirven en la LLA T. El fratricidio es el problema de las CAR-T dirigidas contra antígenos T como CD7 o CD5.
+q: Why are blinatumomab and inotuzumab, which have changed the treatment of B-ALL, not used in T-ALL?
+= Because their targets, CD19 and CD22, are B-lymphocyte antigens
+- Because they cause fratricide among the treated cells
+- Because they do not cross the blood-brain barrier
+- Because they are only licensed for people over 60
+x: Blinatumomab and inotuzumab act on CD19 and CD22, which are B-cell antigens, so they are of no use in T-ALL. Fratricide is the problem of CAR-T cells directed against T antigens such as CD7 or CD5.
+
+@leucemias|est|oncologia/leucemia-linfoblastica-aguda-t/|no se deben dar corticoides
+Q: Un médico de familia ve a un joven con adenopatías y una masa mediastínica sin diagnóstico. ¿Qué error debe evitar?
+= Dar corticoides «para probar» antes de tener el diagnóstico
+- Pedir una radiografía de tórax y un hemograma el mismo día
+- Derivarlo a urgencias hospitalarias si tiene estridor u ortopnea
+- Evitar la sedación sin valoración previa por anestesia
+X: Los corticoides pueden reducir la masa en horas, pero dificultan o impiden el diagnóstico y pueden desencadenar una lisis tumoral. La masa mediastínica con estridor o disnea al tumbarse obliga a ir a urgencias el mismo día.
+q: A GP sees a young man with lymphadenopathy and an undiagnosed mediastinal mass. Which error should be avoided?
+= Giving corticosteroids "as a trial" before a diagnosis is made
+- Requesting a chest X-ray and full blood count the same day
+- Referring him to hospital emergency services if he has stridor or orthopnoea
+- Avoiding sedation without prior anaesthetic assessment
+x: Corticosteroids can shrink the mass within hours, but they hinder or prevent the diagnosis and can trigger tumour lysis. A mediastinal mass with stridor or breathlessness on lying down requires same-day emergency referral.
+
+@linfomas-mieloma|est|oncologia/mieloma-quiescente/|10-59 %
+Q: Varón de 67 años asintomático con un componente M IgG de 34 g/L, un 22 % de células plasmáticas clonales en médula, hemoglobina, calcio y creatinina normales y sin lesiones en la imagen. ¿Cuál es el diagnóstico según el IMWG?
+= Mieloma quiescente
+- Gammapatía monoclonal de significado incierto
+- Mieloma múltiple activo que requiere tratamiento
+- Plasmocitoma solitario
+X: El mieloma quiescente exige proteína M ≥ 30 g/L y/o un 10-59 % de células plasmáticas clonales, sin eventos CRAB ni SLiM. La GMSI tiene proteína M < 30 g/L y menos del 10 % de células plasmáticas.
+q: An asymptomatic 67-year-old man has an IgG M-protein of 34 g/L, 22% clonal plasma cells in the marrow, normal haemoglobin, calcium and creatinine, and no lesions on imaging. What is the diagnosis according to the IMWG?
+= Smouldering myeloma
+- Monoclonal gammopathy of undetermined significance
+- Active multiple myeloma requiring treatment
+- Solitary plasmacytoma
+x: Smouldering myeloma requires an M-protein ≥ 30 g/L and/or 10-59% clonal plasma cells, without CRAB or SLiM events. MGUS has an M-protein < 30 g/L and fewer than 10% plasma cells.
+
+@linfomas-mieloma|est|oncologia/mieloma-quiescente/|Más de una lesión focal
+Q: En una persona con criterios de mieloma quiescente, ¿qué hallazgo obliga a reclasificarla como mieloma activo aunque no tenga síntomas?
+= Más de una lesión focal de 5 mm o más en la resonancia magnética
+- Una proteína M de 25 g/L estable durante un año
+- Un 15 % de células plasmáticas clonales en médula
+- Un cociente de cadenas ligeras de 15
+X: Los biomarcadores SLiM (≥ 60 % de células plasmáticas, cociente de cadenas ligeras ≥ 100 y más de una lesión focal en la resonancia) definen mieloma activo aunque no haya síntomas. Un 15 % de células plasmáticas está dentro del rango del quiescente.
+q: In a person meeting the criteria for smouldering myeloma, which finding requires reclassification as active myeloma even without symptoms?
+= More than one focal lesion of 5 mm or more on MRI
+- An M-protein of 25 g/L stable for a year
+- 15% clonal plasma cells in the marrow
+- A light-chain ratio of 15
+x: The SLiM biomarkers (≥ 60% plasma cells, light-chain ratio ≥ 100 and more than one focal lesion on MRI) define active myeloma even without symptoms. 15% plasma cells is within the smouldering range.
+
+@linfomas-mieloma|est|oncologia/mieloma-quiescente/|vigilancia activa
+Q: Mujer de 70 años con mieloma quiescente de riesgo bajo según el modelo de la Clínica Mayo. ¿Cuál es el manejo estándar?
+= Vigilancia activa sin fármacos con análisis periódicos e imagen
+- Daratumumab subcutáneo durante 3 años
+- Lenalidomida con dexametasona de forma indefinida
+- Trasplante autólogo de progenitores tras inducción
+X: En el riesgo bajo o intermedio el estándar es la vigilancia activa, porque ningún tratamiento ha demostrado beneficio claro y todos tienen efectos adversos. El daratumumab subcutáneo está autorizado para el mieloma quiescente de alto riesgo.
+q: A 70-year-old woman has low-risk smouldering myeloma according to the Mayo Clinic model. What is the standard management?
+= Active surveillance without drugs, with periodic blood tests and imaging
+- Subcutaneous daratumumab for 3 years
+- Lenalidomide with dexamethasone indefinitely
+- Autologous stem cell transplant after induction
+x: In low- or intermediate-risk disease the standard is active surveillance, because no treatment has shown clear benefit and all have side effects. Subcutaneous daratumumab is licensed for high-risk smouldering myeloma.
+
+@leucemias|lab|oncologia/sindrome-de-lisis-tumoral-e-hiperleucocitosis/|y procesarse enseguida
+Q: Un paciente con linfoma de Burkitt ha recibido rasburicasa. ¿Cómo debe manejarse la muestra para medir el ácido úrico?
+= Enviarla en hielo y procesarla enseguida, porque la rasburicasa sigue degradando el ácido úrico en el tubo
+- Dejarla a temperatura ambiente varias horas para que se estabilice
+- Extraerla en tubo de citrato para frenar la acción de la rasburicasa
+- Congelarla y procesarla al día siguiente junto con el resto de la bioquímica
+X: La rasburicasa sigue degradando el ácido úrico dentro del tubo, por lo que la muestra debe ir en hielo y procesarse de inmediato o el resultado será falsamente bajo. Enfermería extrae esta muestra en hielo en los horarios previstos.
+q: A patient with Burkitt lymphoma has received rasburicase. How should the sample for uric acid measurement be handled?
+= Sent on ice and processed immediately, because rasburicase keeps degrading uric acid in the tube
+- Left at room temperature for several hours to stabilise
+- Taken in a citrate tube to stop the action of rasburicase
+- Frozen and processed the next day with the rest of the biochemistry
+x: Rasburicase continues to break down uric acid inside the tube, so the sample must be sent on ice and processed immediately, otherwise the result will be falsely low. Nurses take this sample on ice at the scheduled times.
+
+@leucemias|est|oncologia/sindrome-de-lisis-tumoral-e-hiperleucocitosis/|provoca hemólisis y metahemoglobinemia
+Q: Varón de 45 años de origen mediterráneo con leucemia linfoblástica aguda de alto riesgo de lisis tumoral. Antes de pautar rasburicasa profiláctica, ¿qué conviene descartar?
+= Un déficit de G6PD, porque la rasburicasa provoca hemólisis y metahemoglobinemia
+- Una alergia al alopurinol, porque ambos comparten mecanismo
+- Una hipercalcemia, porque la rasburicasa eleva el calcio
+- Una infección por citomegalovirus, porque la reactiva
+X: La rasburicasa transforma el ácido úrico en alantoína y está contraindicada en el déficit de G6PD por hemólisis y metahemoglobinemia; se recomienda descartarlo en personas de origen africano, mediterráneo, de Oriente Medio o del sur de Asia. El alopurinol actúa de otro modo: inhibe la xantina oxidasa.
+q: A 45-year-old man of Mediterranean origin has acute lymphoblastic leukaemia at high risk of tumour lysis. Before prescribing prophylactic rasburicase, what should be excluded?
+= G6PD deficiency, because rasburicase causes haemolysis and methaemoglobinaemia
+- An allopurinol allergy, because both share the same mechanism
+- Hypercalcaemia, because rasburicase raises calcium
+- Cytomegalovirus infection, because it reactivates it
+x: Rasburicase converts uric acid into allantoin and is contraindicated in G6PD deficiency because of haemolysis and methaemoglobinaemia; testing is recommended in people of African, Mediterranean, Middle Eastern or South Asian origin. Allopurinol works differently, by inhibiting xanthine oxidase.
+
+@leucemias|est|oncologia/sindrome-de-lisis-tumoral-e-hiperleucocitosis/|evitan las transfusiones de hematíes
+Q: Mujer de 50 años con leucemia mieloide aguda, 180 × 10⁹/L leucocitos, disnea, hipoxemia y hemoglobina de 7,5 g/dL. ¿Qué medida de soporte es la adecuada mientras se inicia la citorreducción?
+= Evitar transfusiones de hematíes innecesarias y transfundir plaquetas con umbrales más altos
+- Transfundir hematíes de inmediato para corregir la anemia y mejorar la oxigenación
+- Pautar diuréticos intensivos para reducir el edema pulmonar
+- Alcalinizar la orina con bicarbonato para prevenir la lisis
+X: En la hiperleucocitosis se evitan las transfusiones de hematíes innecesarias porque aumentan la viscosidad, y las plaquetas se transfunden con umbrales más altos para prevenir la hemorragia cerebral. La alcalinización urinaria ya no se recomienda.
+q: A 50-year-old woman with acute myeloid leukaemia has a white cell count of 180 × 10⁹/L, breathlessness, hypoxaemia and a haemoglobin of 7.5 g/dL. Which supportive measure is appropriate while cytoreduction is started?
+= Avoiding unnecessary red cell transfusions and transfusing platelets at higher thresholds
+- Transfusing red cells immediately to correct the anaemia and improve oxygenation
+- Giving intensive diuretics to reduce pulmonary oedema
+- Alkalinising the urine with bicarbonate to prevent lysis
+x: In hyperleucocytosis unnecessary red cell transfusions are avoided because they increase viscosity, and platelets are transfused at higher thresholds to prevent cerebral haemorrhage. Urinary alkalinisation is no longer recommended.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/infecciones-tras-el-trasplante-y-en-el-paciente-inmunodeprimido/|Letermovir
+Q: ¿Qué fármaco se usa como profilaxis del citomegalovirus en los receptores seropositivos de un alotrasplante de progenitores hematopoyéticos?
+= Letermovir
+- Fluconazol
+- Cotrimoxazol
+- Oseltamivir
+X: El letermovir es la profilaxis del CMV en receptores seropositivos de alotrasplante, y en su ensayo de registro la infección clínicamente significativa bajó del 60,6 % al 37,5 %. El cotrimoxazol se usa frente a Pneumocystis y el fluconazol frente a hongos.
+q: Which drug is used as cytomegalovirus prophylaxis in seropositive recipients of an allogeneic haematopoietic stem cell transplant?
+= Letermovir
+- Fluconazole
+- Co-trimoxazole
+- Oseltamivir
+x: Letermovir is CMV prophylaxis in seropositive allogeneic transplant recipients, and in its registration trial clinically significant infection fell from 60.6% to 37.5%. Co-trimoxazole is used against Pneumocystis and fluconazole against fungi.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/infecciones-tras-el-trasplante-y-en-el-paciente-inmunodeprimido/|No antes de los
+Q: Varón de 40 años con un alotrasplante hace 14 meses, sin EICR activa, que pregunta si puede recibir la triple vírica. ¿Qué es correcto?
+= Las vacunas vivas no se administran antes de los 24 meses tras el trasplante
+- Puede recibirla ya, porque han pasado más de 12 meses
+- Las vacunas vivas están contraindicadas de por vida tras un trasplante
+- Puede ponérsela si toma aciclovir profiláctico
+X: La triple vírica y la varicela no se administran antes de los 24 meses, sin EICR activa ni inmunosupresión en el último año y pasado un tiempo desde las inmunoglobulinas. Tras el trasplante hay que revacunar como si se empezara de cero.
+q: A 40-year-old man who had an allogeneic transplant 14 months ago, with no active GVHD, asks whether he can have the MMR vaccine. Which statement is correct?
+= Live vaccines are not given before 24 months after transplantation
+- He can have it now, because more than 12 months have passed
+- Live vaccines are contraindicated for life after a transplant
+- He can have it if he is taking prophylactic aciclovir
+x: MMR and varicella vaccines are not given before 24 months, and only without active GVHD or immunosuppression in the last year and after an interval since immunoglobulins. After transplantation patients must be revaccinated as if starting from scratch.
+
+@transfusion-trasplante|lab|transfusion-y-trasplante/infecciones-tras-el-trasplante-y-en-el-paciente-inmunodeprimido/|por vía rectal
+Q: Una enfermera educa a un paciente neutropénico tras un trasplante que vuelve a su domicilio. ¿Qué recomendación es correcta?
+= No tomarse la temperatura por vía rectal ni usar supositorios o enemas durante la neutropenia
+- Tomar paracetamol ante la fiebre y esperar a ver si cede antes de llamar
+- Consumir quesos de leche cruda para reforzar la flora intestinal
+- Encargarse personalmente de limpiar el arenero del gato
+X: Durante la neutropenia no se toma la temperatura por vía rectal ni se usan supositorios o enemas; además, el paracetamol puede enmascarar una infección grave. Deben evitarse la leche sin pasteurizar y el contacto con excrementos de animales por riesgo de toxoplasma.
+q: A nurse is educating a neutropenic post-transplant patient who is going home. Which advice is correct?
+= Do not take the temperature rectally or use suppositories or enemas during neutropenia
+- Take paracetamol for fever and wait to see if it settles before calling
+- Eat raw-milk cheeses to strengthen the gut flora
+- Personally clean the cat's litter tray
+x: During neutropenia the temperature must not be taken rectally and suppositories or enemas must not be used; paracetamol can also mask a serious infection. Unpasteurised milk and contact with animal faeces should be avoided because of the toxoplasma risk.
+
+@sangre-sintomas-urgencias|est|urgencias/compresion-medular-e-hipercalcemia-en-el-mieloma/|resonancia magnética de toda la columna
+Q: Varón de 69 años con mieloma múltiple que consulta por dolor dorsal progresivo, nocturno, y hormigueo y torpeza en las piernas desde hace dos días. Además de dar corticoides de inmediato, ¿qué prueba es la de elección?
+= Resonancia magnética de toda la columna en las primeras horas
+- Gammagrafía ósea con tecnecio
+- Radiografía simple de la zona dolorosa
+- Densitometría ósea de columna lumbar
+X: La resonancia de toda la columna es la prueba de elección porque puede haber compresión en varios niveles; NICE pide hacerla lo antes posible y en un máximo de 24 horas con síntomas neurológicos. En el mieloma la gammagrafía ósea suele ser normal porque apenas se forma hueso nuevo.
+q: A 69-year-old man with multiple myeloma presents with progressive, nocturnal thoracic back pain and tingling and clumsiness in his legs for two days. In addition to giving corticosteroids immediately, what is the investigation of choice?
+= MRI of the whole spine within the first hours
+- Technetium bone scan
+- Plain X-ray of the painful area
+- Lumbar spine bone densitometry
+x: Whole-spine MRI is the investigation of choice because compression may occur at several levels; NICE asks for it as soon as possible and within 24 hours when there are neurological symptoms. In myeloma the bone scan is usually normal because little new bone is formed.
+
+@sangre-sintomas-urgencias|est|urgencias/compresion-medular-e-hipercalcemia-en-el-mieloma/|muy radiosensible
+Q: En la compresión medular por mieloma sin inestabilidad de la columna ni fragmentos óseos en el canal, ¿cuál es el tratamiento principal en la mayoría de los casos?
+= La radioterapia, porque el mieloma es muy radiosensible
+- La laminectomía descompresiva urgente en todos los casos
+- La vertebroplastia o cifoplastia
+- El reposo absoluto con analgesia y control en consulta
+X: El mieloma es muy radiosensible y la radioterapia es el tratamiento principal; la cirugía se reserva para la inestabilidad, los fragmentos óseos, el deterioro durante la radioterapia o la falta de diagnóstico. La vertebroplastia es para fracturas sin compresión medular.
+q: In spinal cord compression due to myeloma without spinal instability or bone fragments in the canal, what is the main treatment in most cases?
+= Radiotherapy, because myeloma is highly radiosensitive
+- Urgent decompressive laminectomy in every case
+- Vertebroplasty or kyphoplasty
+- Strict bed rest with analgesia and clinic follow-up
+x: Myeloma is highly radiosensitive and radiotherapy is the main treatment; surgery is reserved for instability, bone fragments, deterioration during radiotherapy or lack of a diagnosis. Vertebroplasty is for fractures without cord compression.
+
+@sangre-sintomas-urgencias|est|urgencias/compresion-medular-e-hipercalcemia-en-el-mieloma/|pseudohipercalcemia
+Q: Mujer de 72 años con mieloma IgA, calcio total alto y albúmina normal, pero sin síntomas de hipercalcemia. ¿Qué determinación conviene hacer?
+= Calcio iónico, porque algunas paraproteínas se unen al calcio y dan cifras totales falsamente altas
+- Gammagrafía ósea para valorar la resorción
+- Hormona paratiroidea, que estará elevada en la hipercalcemia del mieloma
+- Vitamina B12, porque su exceso eleva el calcio
+X: En el mieloma conviene medir el calcio iónico, porque algunas paraproteínas se unen al calcio y producen pseudohipercalcemia, y la albúmina baja da cifras falsamente normales. En la hipercalcemia del mieloma la PTH está suprimida.
+q: A 72-year-old woman with IgA myeloma has a high total calcium and normal albumin but no symptoms of hypercalcaemia. Which measurement is advisable?
+= Ionised calcium, because some paraproteins bind calcium and give falsely high total values
+- A bone scan to assess resorption
+- Parathyroid hormone, which will be raised in myeloma hypercalcaemia
+- Vitamin B12, because an excess raises calcium
+x: In myeloma ionised calcium should be measured, because some paraproteins bind calcium and cause pseudohypercalcaemia, while low albumin gives falsely normal values. In myeloma hypercalcaemia PTH is suppressed.
+
+@pruebas-tratamientos-farmacos|lab|pruebas/funcion-plaquetaria/|No se envían por tubo neumático
+Q: Se extraen tubos de citrato sódico al 3,2 % para una agregometría por transmisión de luz. ¿Qué manejo preanalítico es el correcto?
+= No enviarlos por tubo neumático, no refrigerarlos y analizarlos en menos de 4 horas
+- Refrigerarlos a 4 °C hasta el día siguiente para estabilizar las plaquetas
+- Enviarlos por tubo neumático para acortar el tiempo hasta el laboratorio
+- Centrifugarlos y congelar el plasma para procesarlo en lote semanal
+X: La muestra debe analizarse fresca, a temperatura ambiente y en menos de 4 horas, sin tubo neumático ni refrigeración; por eso la prueba se hace con cita y en el hospital que tiene el laboratorio. También se desecha el primer tubo y se evita el bombeo con el puño.
+q: Tubes of 3.2% sodium citrate are taken for light transmission aggregometry. Which pre-analytical handling is correct?
+= Do not send them by pneumatic tube, do not refrigerate them and analyse them within 4 hours
+- Refrigerate them at 4 °C until the next day to stabilise the platelets
+- Send them by pneumatic tube to shorten the time to the laboratory
+- Centrifuge them and freeze the plasma for weekly batch processing
+x: The sample must be analysed fresh, at room temperature and within 4 hours, without pneumatic tube transport or refrigeration; this is why the test is booked and done in the hospital with the laboratory. The first tube is also discarded and fist pumping is avoided.
+
+@pruebas-tratamientos-farmacos|est|pruebas/funcion-plaquetaria/|Recuento y tamaño normales
+Q: Niña de 6 años con sangrado mucocutáneo, recuento y tamaño de plaquetas normales y agregometría con respuesta ausente a ADP, colágeno, adrenalina y ácido araquidónico pero normal a ristocetina. ¿Qué trastorno sugiere este patrón?
+= Trombastenia de Glanzmann
+- Síndrome de Bernard-Soulier
+- Enfermedad de von Willebrand tipo 2B
+- Defecto de gránulos densos
+X: La ausencia de agregación con todos los agonistas salvo la ristocetina, con recuento y tamaño normales, es el patrón de la trombastenia de Glanzmann (falta la GPIIb/IIIa). En el Bernard-Soulier ocurre lo contrario: falla solo la ristocetina, con plaquetas grandes.
+q: A 6-year-old girl has mucocutaneous bleeding, a normal platelet count and size, and aggregometry with absent responses to ADP, collagen, adrenaline and arachidonic acid but a normal response to ristocetin. Which disorder does this pattern suggest?
+= Glanzmann thrombasthenia
+- Bernard-Soulier syndrome
+- Type 2B von Willebrand disease
+- Dense granule defect
+x: Absent aggregation with all agonists except ristocetin, with a normal count and size, is the pattern of Glanzmann thrombasthenia (GPIIb/IIIa is missing). Bernard-Soulier syndrome shows the opposite: only ristocetin fails, with large platelets.
+
+@pruebas-tratamientos-farmacos|est|pruebas/funcion-plaquetaria/|repasar todos los fármacos
+Q: Mujer de 38 años que niega tomar aspirina y cuya agregometría muestra respuesta ausente al ácido araquidónico con respuesta normal al análogo del tromboxano. ¿Cuál es el siguiente paso más adecuado?
+= Repasar todos los fármacos, incluidos analgésicos sin receta y antigripales, y repetir la prueba
+- Diagnosticar un defecto hereditario de la ciclooxigenasa sin más estudios
+- Solicitar de entrada un estudio genético por secuenciación masiva
+- Indicar transfusión de plaquetas antes de cualquier procedimiento
+X: Un patrón de «aspirina» en alguien que dice no tomarla obliga a repasar todos los fármacos, porque es la causa más frecuente de un resultado alterado, y un resultado anormal se repite antes de etiquetar a nadie. Diagnosticar un defecto hereditario sin repetir sería prematuro.
+q: A 38-year-old woman denies taking aspirin, and her aggregometry shows an absent response to arachidonic acid with a normal response to the thromboxane analogue. What is the most appropriate next step?
+= Review all medicines, including over-the-counter painkillers and cold remedies, and repeat the test
+- Diagnose an inherited cyclooxygenase defect without further tests
+- Request next-generation sequencing straight away
+- Recommend platelet transfusion before any procedure
+x: An "aspirin" pattern in someone who says they do not take it requires a review of all medicines, as this is the most frequent cause of an abnormal result, and an abnormal result is repeated before labelling anyone. Diagnosing an inherited defect without repeating would be premature.
+
+@pruebas-tratamientos-farmacos|lab|tratamientos/factores-de-crecimiento-granulocitario/|nunca el mismo día
+Q: Una enfermera enseña a un paciente a autoinyectarse filgrastim tras un ciclo de quimioterapia. ¿Cuándo debe empezar?
+= Entre 24 y 72 horas después de terminar la quimioterapia, nunca el mismo día
+- El mismo día de la quimioterapia, justo antes de la infusión
+- En las 24 horas previas al ciclo para preparar la médula
+- Solo cuando aparezca fiebre durante el nadir
+X: El G-CSF se inicia de 24 a 72 horas después de la quimioterapia; ponerlo el mismo día o en las 24 horas previas estimula precursores que la quimioterapia destruiría y puede empeorar la neutropenia. Ponerlo el mismo día es uno de los errores frecuentes.
+q: A nurse is teaching a patient to self-inject filgrastim after a cycle of chemotherapy. When should it be started?
+= Between 24 and 72 hours after finishing chemotherapy, never on the same day
+- On the day of chemotherapy, just before the infusion
+- In the 24 hours before the cycle to prime the marrow
+- Only when fever appears during the nadir
+x: G-CSF is started 24 to 72 hours after chemotherapy; giving it on the same day or in the previous 24 hours stimulates precursors that chemotherapy would destroy and may worsen the neutropenia. Giving it on the same day is one of the common errors.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/factores-de-crecimiento-granulocitario/|Profilaxis primaria
+Q: ¿Cuándo recomiendan las guías la profilaxis primaria con G-CSF desde el primer ciclo de quimioterapia?
+= Cuando el riesgo de neutropenia febril del esquema es igual o superior al 20 %
+- Cuando el riesgo de neutropenia febril del esquema es inferior al 10 %
+- En todos los pacientes que reciben ABVD por linfoma de Hodgkin
+- Solo después de un primer episodio de neutropenia febril
+X: Con un riesgo ≥ 20 % se indica profilaxis primaria desde el primer ciclo; entre el 10 y el 20 % se valora según factores del paciente, y por debajo del 10 % no se usa de rutina. Tras un episodio previo se habla de profilaxis secundaria, y con ABVD su uso no es rutinario.
+q: When do the guidelines recommend primary prophylaxis with G-CSF from the first cycle of chemotherapy?
+= When the febrile neutropenia risk of the regimen is 20% or higher
+- When the febrile neutropenia risk of the regimen is below 10%
+- In all patients receiving ABVD for Hodgkin lymphoma
+- Only after a first episode of febrile neutropenia
+x: With a risk ≥ 20%, primary prophylaxis is given from the first cycle; between 10% and 20% it depends on patient factors, and below 10% it is not routine. After a previous episode it is called secondary prophylaxis, and with ABVD it is not routine.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/factores-de-crecimiento-granulocitario/|Rotura del bazo
+Q: Varón de 35 años, donante sano de progenitores, que en el cuarto día de filgrastim presenta dolor intenso en la parte alta izquierda del abdomen irradiado al hombro izquierdo. ¿Qué complicación hay que descartar de urgencia?
+= Rotura del bazo
+- Dolor óseo esperable por el G-CSF
+- Síndrome de Sweet
+- Leucocitosis reactiva sin importancia
+X: La rotura del bazo es rara pero grave, y el dolor en el hombro izquierdo o en la parte alta izquierda del abdomen obliga a ir a urgencias. El dolor óseo es el efecto adverso más frecuente, pero afecta a espalda, pelvis, esternón y piernas.
+q: A 35-year-old healthy stem cell donor develops severe left upper abdominal pain radiating to the left shoulder on the fourth day of filgrastim. Which complication must be urgently excluded?
+= Splenic rupture
+- Expected bone pain due to G-CSF
+- Sweet syndrome
+- Unimportant reactive leucocytosis
+x: Splenic rupture is rare but serious, and pain in the left shoulder or left upper abdomen requires emergency assessment. Bone pain is the most frequent side effect, but it affects the back, pelvis, sternum and legs.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/inmunomoduladores-y-agentes-hipometilantes/|la respuesta suele tardar 4-6 ciclos
+Q: Un paciente de 76 años con neoplasia mielodisplásica de alto riesgo, no candidato a trasplante, que tras dos ciclos de azacitidina no ha mejorado sus cifras. ¿Qué actitud es la adecuada?
+= Continuar el tratamiento, porque la respuesta a la azacitidina suele tardar 4-6 ciclos
+- Suspenderla por ineficaz y pasar a cuidados paliativos exclusivos
+- Cambiar a azacitidina oral, que es equivalente y actúa antes
+- Añadir lenalidomida, indicada en todos los SMD de alto riesgo
+X: Juzgar la azacitidina ineficaz tras uno o dos ciclos es un error frecuente, porque la respuesta suele tardar 4-6 ciclos y las citopenias pueden empeorar al principio. La azacitidina oral tiene otro esquema e indicaciones y no es intercambiable con la subcutánea.
+q: A 76-year-old man with high-risk myelodysplastic neoplasm, not a transplant candidate, shows no improvement in his blood counts after two cycles of azacitidine. What is the appropriate approach?
+= Continue treatment, because the response to azacitidine usually takes 4-6 cycles
+- Stop it as ineffective and move to purely palliative care
+- Switch to oral azacitidine, which is equivalent and acts faster
+- Add lenalidomide, which is indicated in all high-risk MDS
+x: Judging azacitidine ineffective after one or two cycles is a common error, because the response usually takes 4-6 cycles and cytopenias may worsen at first. Oral azacitidine has a different schedule and indications and is not interchangeable with the subcutaneous form.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/inmunomoduladores-y-agentes-hipometilantes/|programa de prevención de embarazo
+Q: Mujer de 42 años con mieloma múltiple que va a iniciar lenalidomida de mantenimiento. ¿Qué precaución es obligatoria por el efecto teratógeno del fármaco?
+= Incluirla en un programa de prevención de embarazo con anticoncepción eficaz y pruebas de embarazo periódicas
+- Suspender la tromboprofilaxis para evitar sangrados durante el tratamiento
+- Recomendar que done sangre periódicamente para reducir la viscosidad
+- Indicar que puede abrir las cápsulas y compartirlas con su pareja
+X: Los IMiD son teratógenos y se dispensan dentro de un programa de prevención de embarazo, con anticoncepción eficaz y pruebas periódicas; no se dona sangre durante el tratamiento. Además, la lenalidomida aumenta el riesgo de trombosis y la tromboprofilaxis no debe suspenderse.
+q: A 42-year-old woman with multiple myeloma is about to start maintenance lenalidomide. Which precaution is mandatory because of the drug's teratogenic effect?
+= Enrolling her in a pregnancy prevention programme with effective contraception and regular pregnancy tests
+- Stopping thromboprophylaxis to avoid bleeding during treatment
+- Advising her to donate blood regularly to reduce viscosity
+- Telling her she may open the capsules and share them with her partner
+x: IMiDs are teratogenic and are dispensed within a pregnancy prevention programme, with effective contraception and regular tests; blood must not be donated during treatment. Lenalidomide also increases the risk of thrombosis, and thromboprophylaxis must not be stopped.
+
+@pruebas-tratamientos-farmacos|est|farmacos/farmacos-que-alteran-la-sangre-hematotoxicidad/|metamizol
+Q: Una paciente de 70 años que toma metamizol desde hace tres semanas por dolor lumbar y consulta por fiebre de 38,8 °C, dolor de garganta y llagas en la boca. ¿Cuál es la actitud correcta?
+= Sospechar una agranulocitosis, suspender el metamizol y remitirla a urgencias para un hemograma el mismo día
+- Pautar amoxicilina oral y revisar en una semana
+- Mantener el metamizol para controlar la fiebre y el dolor
+- Atribuirlo a una faringitis vírica y recomendar solo antitérmicos
+X: Fiebre, dolor de garganta o llagas en la boca durante un tratamiento con metamizol obligan a suspenderlo y descartar una agranulocitosis; con neutrófilos < 0,5 × 10⁹/L y fiebre la derivación es a urgencias el mismo día. No preguntar por el metamizol porque es solo un analgésico es un error frecuente.
+q: A 70-year-old woman who has been taking metamizole for three weeks for low back pain presents with a fever of 38.8 °C, sore throat and mouth ulcers. What is the correct approach?
+= Suspect agranulocytosis, stop the metamizole and refer her to the emergency department for a same-day blood count
+- Prescribe oral amoxicillin and review in a week
+- Continue metamizole to control the fever and pain
+- Attribute it to viral pharyngitis and advise antipyretics only
+x: Fever, sore throat or mouth ulcers during metamizole treatment require stopping it and excluding agranulocytosis; with neutrophils < 0.5 × 10⁹/L and fever, same-day emergency referral is needed. Failing to ask about metamizole because it is just a painkiller is a common error.
+
+@pruebas-tratamientos-farmacos|est|farmacos/farmacos-que-alteran-la-sangre-hematotoxicidad/|TPMT
+Q: Antes de iniciar azatioprina en un paciente con enfermedad inflamatoria intestinal, ¿qué estudio farmacogenético se recomienda para prevenir la mielotoxicidad?
+= La actividad o el genotipo de TPMT, y NUDT15 en población asiática
+- El genotipo de DPYD
+- La actividad de G6PD
+- El genotipo de CYP2C19
+X: Antes de la azatioprina o la mercaptopurina se recomienda conocer la TPMT (y NUDT15, frecuente en población asiática) y hacer hemogramas periódicos. El DPYD se estudia antes de las fluoropirimidinas y la G6PD antes de la rasburicasa o la primaquina.
+q: Before starting azathioprine in a patient with inflammatory bowel disease, which pharmacogenetic test is recommended to prevent myelotoxicity?
+= TPMT activity or genotype, and NUDT15 in Asian populations
+- DPYD genotype
+- G6PD activity
+- CYP2C19 genotype
+x: Before azathioprine or mercaptopurine, TPMT (and NUDT15, common in Asian populations) should be known and regular blood counts performed. DPYD is tested before fluoropyrimidines and G6PD before rasburicase or primaquine.
+
+@pruebas-tratamientos-farmacos|est|farmacos/farmacos-que-alteran-la-sangre-hematotoxicidad/|no mejora con oxígeno
+Q: Tras aplicar benzocaína tópica antes de una endoscopia, un paciente presenta labios azulados y una saturación por pulsioximetría baja que no mejora con oxígeno. ¿Qué sospecha diagnóstica es la más probable?
+= Metahemoglobinemia
+- Agranulocitosis
+- Trombocitopenia inducida por heparina
+- Anemia megaloblástica
+X: La benzocaína y la prilocaína tópicas, la dapsona, los nitritos y la rasburicasa pueden producir metahemoglobinemia, con cianosis y saturación baja que no mejora con oxígeno; es motivo de urgencias. La anemia megaloblástica se relaciona con metotrexato, metformina u óxido nitroso.
+q: After topical benzocaine is applied before an endoscopy, a patient develops bluish lips and a low pulse oximetry saturation that does not improve with oxygen. What is the most likely diagnosis?
+= Methaemoglobinaemia
+- Agranulocytosis
+- Heparin-induced thrombocytopenia
+- Megaloblastic anaemia
+x: Topical benzocaine and prilocaine, dapsone, nitrites and rasburicase can cause methaemoglobinaemia, with cyanosis and low saturation that does not improve with oxygen; it requires emergency assessment. Megaloblastic anaemia is related to methotrexate, metformin or nitrous oxide.
+
+@guias-historia|est|guias/guias-de-drepanocitosis-y-talasemia/|Doppler transcraneal
+Q: Niño de 5 años con drepanocitosis HbSS. ¿Qué prueba anual recomiendan las guías entre los 2 y los 16 años para prevenir el ictus?
+= Doppler transcraneal
+- Resonancia magnética cerebral anual
+- Electroencefalograma
+- TC craneal sin contraste
+X: Las guías ASH 2020 y NHLBI recomiendan Doppler transcraneal anual de los 2 a los 16 años en HbSS y HbSβ⁰; una velocidad ≥ 200 cm/s indica riesgo alto de ictus y lleva a transfusión crónica. La resonancia se reserva para cribar infartos silentes al menos una vez en la edad escolar.
+q: A 5-year-old boy has HbSS sickle cell disease. Which annual test do the guidelines recommend between the ages of 2 and 16 to prevent stroke?
+= Transcranial Doppler
+- Annual brain MRI
+- Electroencephalogram
+- Non-contrast head CT
+x: The ASH 2020 and NHLBI guidelines recommend annual transcranial Doppler from 2 to 16 years in HbSS and HbSβ⁰; a velocity ≥ 200 cm/s indicates a high stroke risk and leads to chronic transfusion. MRI is reserved for screening silent infarcts at least once during school age.
+
+@guias-historia|est|guias/guias-de-drepanocitosis-y-talasemia/|fenotipada
+Q: Según las guías de la ASH y la BSH, ¿cómo deben ser los hematíes que se transfunden a una persona con drepanocitosis?
+= Fenotipados, compatibles al menos para los antígenos Rh y K
+- Compatibles solo en ABO, porque la aloinmunización es rara
+- Irradiados y lavados en todos los casos, sin fenotipado
+- De donante familiar directo para reducir el riesgo de infecciones
+X: La transfusión en la drepanocitosis debe ser fenotipada, al menos para Rh (C, E o C/c, E/e) y K, porque la aloinmunización es frecuente y puede causar reacciones hemolíticas tardías graves. Compatibilizar solo el ABO no basta.
+q: According to the ASH and BSH guidelines, what kind of red cells should be transfused to a person with sickle cell disease?
+= Phenotyped red cells, matched at least for Rh and K antigens
+- ABO-matched only, because alloimmunisation is rare
+- Irradiated and washed in all cases, without phenotyping
+- From a directed family donor to reduce the risk of infection
+x: Transfusion in sickle cell disease must be phenotyped, at least for Rh (C, E or C/c, E/e) and K, because alloimmunisation is common and can cause severe delayed haemolytic reactions. ABO matching alone is not enough.
+
+@guias-historia|est|historia/historia-de-la-anemia-perniciosa-y-la-vitamina-b12/|factor intrínseco
+Q: ¿Qué demostró en 1929 William Castle con su célebre autoexperimento de carne «predigerida» por su propio jugo gástrico?
+= Que el estómago sano aporta un factor intrínseco necesario para aprovechar el principio activo de la carne
+- Que el hígado crudo acelera la regeneración de la sangre en perros sangrados
+- Que la vitamina B12 cristalina contiene cobalto
+- Que la anemia perniciosa responde a la levadura
+X: Castle comprobó que la carne mezclada con jugo gástrico sano producía respuesta y la carne sola no, y formuló la teoría de los factores extrínseco e intrínseco. Lo del hígado en perros fue obra de Whipple, y el factor de la levadura, de Lucy Wills.
+q: What did William Castle demonstrate in 1929 with his famous self-experiment using meat "predigested" by his own gastric juice?
+= That a healthy stomach provides an intrinsic factor needed to use the active principle in meat
+- That raw liver accelerates blood regeneration in bled dogs
+- That crystalline vitamin B12 contains cobalt
+- That pernicious anaemia responds to yeast
+x: Castle showed that meat mixed with healthy gastric juice produced a response while meat alone did not, and formulated the theory of extrinsic and intrinsic factors. The liver work in dogs was by Whipple, and the yeast factor by Lucy Wills.
+
+@guias-historia|est|historia/historia-de-la-anemia-perniciosa-y-la-vitamina-b12/|sin descartar antes
+Q: Mujer de 66 años con anemia megaloblástica sin estudio previo de vitaminas. ¿Qué lección histórica aplicada a la consulta es correcta?
+= No tratar con ácido fólico sin descartar antes un déficit de vitamina B12, porque puede empeorar la lesión medular
+- Tratar primero con hierro, porque la anemia perniciosa es ferropénica
+- Esperar a que aparezca un VCM alto antes de pedir la vitamina B12
+- Recomendar comer hígado a diario, que basta para corregir el déficit
+X: Cuando llegó el ácido fólico se vio que corregía la anemia de la anemia perniciosa mientras empeoraba la lesión medular; de ahí la regla de no darlo sin descartar el déficit de B12. El daño neurológico puede aparecer sin anemia ni VCM alto, y hoy la dieta no basta porque el problema es la absorción.
+q: A 66-year-old woman has megaloblastic anaemia with no previous vitamin testing. Which historical lesson applied to clinical practice is correct?
+= Do not treat with folic acid without first excluding vitamin B12 deficiency, as it may worsen spinal cord damage
+- Treat first with iron, because pernicious anaemia is due to iron deficiency
+- Wait for a high MCV before requesting vitamin B12
+- Advise eating liver daily, which is enough to correct the deficiency
+x: When folic acid became available it was seen to correct the anaemia of pernicious anaemia while spinal cord damage worsened; hence the rule not to give it without excluding B12 deficiency. Neurological damage can appear without anaemia or a high MCV, and diet is not enough today because the problem is absorption.

@@ -1,0 +1,5 @@
+person-george-minot-william-murphy|George Hoyt Whipple|William Parry Murphy|Nobel 1934 medicine
+noveda-adamts13-recombinante-y-cap|ADAMTS13|schistocytes
+noveda-rebalanceo-de-la-hemostasia|tissue factor pathway inhibitor|antithrombin
+noveda-menin-idh-y-flt3-terapias-d|IDH1 structure|FLT3
+noveda-hematopoyesis-clonal-y-ries|atherosclerosis artery|coronary artery plaque

@@ -1,0 +1,43 @@
+Dudas P08 (redactor P08, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada.
+
+29 Cadenas ligeras libres en suero / Serum free light chains
+- Verificado por búsqueda: iStopMM (Long TE et al., Blood Cancer J 2022;12:133): 75.422 cribados; con FG < 60, 60 % kappa y 21 % lambda fuera de rango; cociente fuera de 0,26-1,65 en 9 % y fuera de 0,37-3,10 en 0,7 %.
+- Intervalos Katzmann 2002 (3,3-19,4; 5,7-26,3; 0,26-1,65) e intervalo renal Hutchison 2008 (0,37-3,10): de memoria, ampliamente citados.
+- Pesos moleculares (≈25/50 kDa) y producción kappa:lambda ≈ 2:1: datos de libro, de memoria.
+- Prevalencia de GMSI de cadenas ligeras ≈0,8 % en > 50 años (Dispenzieri, Lancet 2010): de memoria.
+- Umbral «cadena implicada > 500 mg/L» como sospecha de nefropatía por cilindros: orientativo (cifras usadas en IMWG/consensos renales), no releído.
+- Sensibilidad del panel sérico («casi la totalidad de los mielomas»): formulado de forma vaga a propósito (Katzmann 2009, no citado).
+- NICE NG12/NG35: que recomienden proteinograma + sFLC ante sospecha de mieloma; NG12 podría citar electroforesis y Bence Jones en orina; comprobar redacción vigente.
+- Murray DL 2021 (espectrometría de masas IMWG): revista y volumen (Blood Cancer J 2021;11:24) de memoria.
+- Paginación de las referencias de memoria (Bradwell 2001, Katzmann 2002, Hutchison 2008, Kumar 2012, Mateos 2020).
+
+30 Biopsia de ganglio y PET-TC / Lymph node biopsy and PET-CT
+- Dosis efectiva de PET-TC (10-20 mSv) y radiación natural en España (2-3 mSv/año): aproximadas.
+- Umbral de glucemia EANM (~200 mg/dL / 11 mmol/L): de memoria (EANM 2015).
+- Resultados RATHL y RAPID descritos cualitativamente (sin cifras) a propósito.
+- «Más de 80 entidades» de linfoma en OMS 2022/ICC 2022: aproximación prudente.
+- Calibre de la aguja gruesa (14-18 G): orientativo.
+- GELTAMO y revisión centralizada: formulación genérica, no verificada.
+- Guías ESMO citadas (Hodgkin 2018, DLBCL 2015): comprobar si existen actualizaciones ESMO más recientes (posible DLBCL 2024/2025) y sustituirlas.
+- NCCN versiones 2025-2026: no comprobado el número exacto de versión.
+
+31 Pruebas pretransfusionales / Pre-transfusion testing
+- Validez de muestra 72 h y < 4 meses en neonatos: según BSH 2013 (Milkins); comprobar si hay actualización BSH posterior (posible guía BSH de compatibilidad más reciente).
+- Validez «hasta 7 días» sin transfusión/embarazo reciente: muy variable según protocolo local.
+- Tiempos orientativos de las pruebas (5-15 min, 30-45 min…): aproximados.
+- Comprobación ABO a pie de cama en «muchos hospitales» españoles: no cuantificado.
+- Chapuy CI et al. Transfusion 2015 (daratumumab y DTT): autores y paginación de memoria.
+- AABB Technical Manual 21.ª ed. 2023 y editores: de memoria.
+- Estándares CAT: no se indica edición (no verificada la vigente). Guía SETS 5.ª ed. 2015: comprobar si hay edición posterior.
+- SHOT Annual Report 2024: año de la edición más reciente no comprobado.
+
+32 Tipaje HLA / HLA typing
+- REDMO «más de medio millón» de donantes y WMDA «más de 40 millones»: no verificados con los informes más recientes.
+- Edades de inscripción: España 18-40; Anthony Nolan 16-30; NHSBT 17-40: de memoria.
+- Gragert 2014: 75 % europeos y 16-19 % algunos grupos africanos/latinoamericanos: de memoria.
+- Little AM et al., guía BSHI 2021 (título exacto, volumen y páginas) y Barker DJ et al., NAR 2023 (IPD-IMGT/HLA): referencias de memoria, verificar.
+- EBMT Handbook 8.ª ed. 2024 (editores Sureda, Corbacioglu, Greco, Kröger, Carreras): verificar número de edición.
+- Shaw BE et al. JCO 2021 (MMUD con ciclofosfamida postrasplante): paginación de memoria.
+- Abacavir: obligatoriedad del cribado HLA-B*57:01 según ficha técnica (EMA): de memoria.
+
+Revisión 12-12-2026: no realizada; el buscador agotó el cupo (límite compartido de búsquedas) antes de empezar este lote. Sin correcciones; todo lo anterior sigue pendiente.

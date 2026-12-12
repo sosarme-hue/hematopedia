@@ -1,0 +1,37 @@
+REVISIÓN 12-12-2026: el cupo de búsquedas web se agotó (límite compartido) tras una sola búsqueda; PubMed y E-utilities no son accesibles desde esta sesión. Revisión detenida según el encargo: todo lo que sigue queda PENDIENTE de comprobar. Correcciones: ninguna.
+
+K01 — datos no verificados con fuente primaria (redactados de forma prudente)
+
+01 Antonie van Leeuwenhoek
+- Fecha exacta de la carta de 1674 sobre los glóbulos rojos (se cita solo el año).
+- Estimación de tamaño del hematíe comparándolo con un grano de arena: formulada de forma genérica ("del mismo orden que 7-8 µm").
+- Legado a la Royal Society de un armario con 26 microscopios (hoy perdidos): dato de biografías, no comprobado en fuente primaria.
+- Número de cartas a la Royal Society ("cerca de 200") y de lentes (>500): cifras aproximadas habituales.
+
+02 William Harvey
+- Examen de las acusadas de brujería de Lancashire (1634): dato de biografías (Keynes), no verificado aquí.
+- Causa de la muerte ("probablemente un ictus").
+- Ribatti 2009, J Angiogenes Res 1:3: citado sin DOI.
+
+03 Rudolf Virchow
+- Medalla Copley 1892 (campo premio): recordado, no comprobado.
+- Paciente de 1845 descrita como cocinera de 50 años.
+- Páginas de Froriep's Notizen 1845;36:151-156 y Bennett 1845;64:413-423: citadas de memoria.
+
+04 Paul Ehrlich
+- Año de la descripción de los mastocitos (tesis de 1878) y de la clasificación de 1879.
+- Bain BJ, Blood Cells 6.ª ed. 2022: edición/año no verificados.
+- Juicio por difamación de 1914 relacionado con el Salvarsán: detalle no verificado.
+
+05 Karl Landsteiner
+- Frecuencias ABO en España (≈45/42/9-10/3-4 %) y RhD negativo ≈15 %: orientativas, sin fuente oficial concreta comprobada.
+- Año de llegada al Instituto Rockefeller (1922 vs 1923 según fuentes).
+- Referencias Schwarz & Dorner 2003 (BJH 121:556-565) y Owen 2000 (Genetics 155:995-998): volumen/páginas de memoria.
+- Número de sistemas ISBT (se dice "más de 40").
+
+06 Thomas Hodgkin
+- Revisión de Fox (1926): número exacto de casos confirmados (se dice "una parte").
+- "Solo ocho personas asistieron a la sesión" (anécdota habitual, presentada como "según se cuenta").
+- Wilks 1865, Guy's Hosp Rep 11:56-67: páginas de memoria.
+- Herrera 2024 NEJM 391:1379-1389 (S1826): volumen/páginas de memoria. HD21 (Lancet 2024;404:341-352) sí verificado por búsqueda.
+- Proporción del linfoma de Hodgkin (~10 % de los linfomas) y supervivencia >80 %: cifras generales sin fuente específica de 2022-2026 citada.

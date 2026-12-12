@@ -1,0 +1,19 @@
+Fotos de Hematopedia: créditos y elecciones dudosas (revisar si se quiere)
+==========================================================================
+Segunda tanda (12-12-2026). Las 256 claves de la primera tanda se conservaron sin cambiar de imagen;
+solo se limpiaron algunos nombres de autor mediante tools/fotos_hem_autores.json.
+
+- person-janet-rowley: no hay retrato libre en Commons; se usa una imagen del cromosoma Filadelfia (AFIP, dominio público).
+- person-jay-mclean-y-la-heparina: "Jay Mclean.jpg" con licencia "Copyrighted free use" (Dr. Brockbank). Verificar la procedencia.
+- hemost-purpuras-vasculares-y-fragi: "Purpura2.JPG" muestra la pierna de un niño con púrpura (no identificable). Autor según Commons: Okwikikim (Wikipedia en inglés).
+- oncolo-crioglobulinemia: "Cryoglobulinemia.jpg" (Madhero88) es una foto clínica de lesiones cutáneas, sin cara.
+- sintom-picor-generalizado: "Itch 02.jpg" (mano rascando un brazo), CC BY-SA 3.0.
+- oncolo-gammapatia-monoclonal-de-si: gráfica de electroforesis (puede llevar rótulos en el eje).
+- hemost-portadoras-de-hemofilia-y-m: cuadro de Punnett (CC0) con símbolos genéticos.
+- transf-testigos-de-jehova-y-altern: foto de la US Navy de un recuperador de sangre usado con un maniquí de entrenamiento.
+- urgenc-plaquetas-muy-bajas-con-san: foto USMC de componentes sanguíneos; el campo de autor de Commons está vacío (se acredita U.S. Marine Corps).
+- transf-infecciones-tras-el-traspla: micrografía de CMV de los CDC; el autor sale de la ficha de Commons (Dr. Edwin P. Ewing, Jr.).
+- pregun-es-peligroso-recibir-una-tr y transf-transfusion-de-hematies (primera tanda): dos fotos distintas de la misma serie de la US Navy (Valkyrie), muy parecidas.
+- enferm-deficit-de-vitamina-b12: la primera tanda tenía la cianocobalamina 3D; el agente anterior quería cambiarla por un neutrófilo hipersegmentado. Se ha mantenido la cianocobalamina (no se rehace lo ya hecho).
+- Unsplash: crédito y licencia Unsplash. Kari Bjorn Photography pide enlazar karibjorn.com (no se usa ninguna foto suya).
+- tools/fetch_imgs.py (heredado de Orlpedia) llevaba User-Agent de Orlpedia; corregido a Hematopedia.

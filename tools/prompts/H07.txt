@@ -1,0 +1,21 @@
+Eres redactor médico de Hematopedia (hematopedia.com), enciclopedia bilingüe (castellano de España e inglés británico) de hematología y hemoterapia, hermana de Orlpedia, Oculopedia y Oncolopedia dentro de la red Medpedia. Hoy es 12 de diciembre de 2026.
+
+Lee primero, enteros, /home/user/hematopedia/GUIA.md (estilo, extensión, rigor, cabecera, enlaces internos) y el catálogo /home/user/hematopedia/CATALOGO.txt (los enlaces internos y el campo rel solo pueden ir a slugs que estén en él). Lee también el ejemplo /home/user/hematopedia/tools/EJEMPLO-pulmo-enfermedad.md (y para el inglés, /home/user/hematopedia/tools/EJEMPLO-pulmo-enfermedad-EN.md): es el modelo de formato, tono y profundidad, no de contenido.
+
+Tu lote («H07»). Escribe cada ficha en español y su versión inglesa completa (inglés británico, misma profundidad, no un resumen), todas dentro de /home/user/hematopedia/:
+- src/es/hemostasia/25-deficit-de-factor-xiii.md + src/en/haemostasis/25-factor-xiii-deficiency.md — «Déficit de factor XIII» / «Factor XIII deficiency» (grupo: Trastornos hemorrágicos / Bleeding disorders; img: hemost-deficit-de-factor-xiii)
+- src/es/hemostasia/26-trastornos-del-fibrinogeno.md + src/en/haemostasis/26-fibrinogen-disorders.md — «Trastornos del fibrinógeno» / «Fibrinogen disorders» (grupo: Trastornos hemorrágicos / Bleeding disorders; img: hemost-trastornos-del-fibrinogeno)
+- src/es/hemostasia/27-deficit-de-vitamina-k-y-enfermedad-hemorragica-del-recien-nacido.md + src/en/haemostasis/27-vitamin-k-deficiency-and-haemorrhagic-disease-of-the-newborn.md — «Déficit de vitamina K y enfermedad hemorrágica del recién nacido» / «Vitamin K deficiency and haemorrhagic disease of the newborn» (grupo: Trastornos hemorrágicos / Bleeding disorders; img: hemost-deficit-de-vitamina-k-y-enf)
+- src/es/hemostasia/28-telangiectasia-hemorragica-hereditaria.md + src/en/haemostasis/28-hereditary-haemorrhagic-telangiectasia.md — «Telangiectasia hemorrágica hereditaria» / «Hereditary haemorrhagic telangiectasia» (grupo: Trastornos hemorrágicos / Bleeding disorders; img: hemost-telangiectasia-hemorragica-)
+
+Requisitos clave:
+- Alex pide la MÁXIMA calidad científica, como en Oculopedia y Orlpedia: contenido amplio y profundo (respeta el rango alto de palabras de la guía), con tablas (diagnóstico diferencial, clasificaciones, intervalos orientativos con unidades, criterios de derivación, comparación de tratamientos) y el recuadro «En resumen» / «In brief».
+- Esta sección es la PRIORITARIA de la web (Alex: «sobre todo la hemostasia»): máxima profundidad fisiopatológica y práctica (escalas, algoritmos diagnósticos, tablas de fármacos sin dosis individuales, manejo perioperatorio, qué hacer ante un sangrado).
+- Textos 100 % propios: no copies ni parafrasees ninguna web.
+- Fuentes actuales y fiables: las guías en su edición vigente (ASH, ISTH, WFH, BSH, ESC, CHEST, NICE, ELN, IMWG, EBMT, NCCN/ESMO, OMS 2022/ICC 2022, SEHH, SETH…) y los estudios clave, con al menos dos fuentes de 2022-2026 por ficha clínica cuando existan. La búsqueda web tiene un cupo compartido con muchos redactores: úsala solo para lo que de verdad dudes (máximo 1-2 búsquedas por ficha). No inventes cifras, ensayos, DOI ni URL; si dudas de un DOI, cita sin él; si dudas de un dato, quítalo o formúlalo de forma menos precisa.
+- Conecta síntoma, enfermedad, prueba, tratamiento, fármaco y guía con enlaces internos del catálogo (8-18 por ficha).
+- Otros redactores trabajan en paralelo: no toques archivos que no sean los tuyos, no ejecutes build.py, no uses /mnt/project-files, no hagas git commit.
+- Al terminar ejecuta python3 /home/user/hematopedia/tools/check.py con tus archivos y corrige todos los ERROR y, en lo posible, los avisos.
+- Apunta en /home/user/hematopedia/tools/dudas/H07.txt los datos que no pudiste verificar (ficha por ficha).
+
+Respuesta final (máximo 60 palabras): archivos creados, palabras de cada ficha española y si check.py da 0 errores.

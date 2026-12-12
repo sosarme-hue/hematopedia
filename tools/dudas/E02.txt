@@ -1,0 +1,36 @@
+DUDAS E02 (datos no verificados del todo; revisar antes de publicar)
+
+05 Déficit de vitamina B12
+- Comprobado (12-12-2026): umbrales NICE NG239 de B12 total (< 180 / 180-350 / > 350 ng/L) y activa (< 25 / 25-70 / > 70 pmol/L); NICE no fija cifra única de AMM (se quitó el umbral 0,45 µmol/L de la tabla y se remite al laboratorio). Wolffenbuttel BMJ 2023;383:e071725 confirmado.
+- Corregido: «hasta una cuarta parte» ahora atribuido a Lindenbaum (NEJM 1988;318:1720-8; 28 %), añadida a Fuentes (ES y EN).
+- Pendiente: paginación de Aroda (JCEM 2016;101:1754-61) y URL de MHRA Drug Safety Update 2022, sin comprobar.
+- España: no se encontró estudio nacional representativo; se dejó sin cifra.
+
+06 Déficit de folato
+- Reino Unido: enriquecimiento obligatorio de la harina con ácido fólico aprobado en 2024 y aplicación "a finales de 2026": fecha exacta no verificada.
+- "Más de 50 países con enriquecimiento obligatorio": cifra orientativa (probablemente más de 60); comprobar.
+- Umbrales de folato sérico (< 3 µg/L / 7 nmol/L; zona 3-4 µg/L) y eritrocitario (< 151 µg/L; OMS 2015 > 400 µg/L / 906 nmol/L): de memoria.
+- USPSTF 2023, JAMA 2023;330:454-9: comprobar paginación.
+- Estudios españoles sobre inicio tardío del ácido fólico en embarazadas: mencionados de forma genérica, sin cita concreta.
+- Green R, Datta Mitra A. Med Clin North Am 2017;101:297-317: comprobar.
+
+07 Anemia perniciosa
+- Prevalencia de gastritis autoinmune 0,5-2 % (Lenti, Nat Rev Dis Primers 2020): de memoria.
+- Sensibilidad/especificidad de anticuerpos (anti-FI 40-60 % / > 95 %; anti-células parietales 80-90 %, positivos en 5-10 % de mayores sanos): rangos orientativos de la literatura.
+- Riesgo de cáncer gástrico ~7 veces (Vannella, APT 2013;37:375-82): de memoria (RR 6,8).
+- MAPS II: vigilancia cada 3-5 años en gastritis autoinmune: de memoria; comprobar redacción exacta.
+- Esposito G et al., Nutrients 2022;14:1672: referencia no verificada (título y número de artículo).
+- Gen CBLIF (antes GIF): nomenclatura actual a confirmar.
+- NICE NG239: recomendación de anticuerpos antifactor intrínseco en todo déficit confirmado sin causa evidente y vía IM como estándar en la anemia perniciosa: de memoria.
+
+08 Anemia en la enfermedad renal crónica
+- KDIGO 2026 (Kidney Int 2026;109(1S):S1-S99): existencia y publicación confirmadas por búsqueda web; NO se verificaron sus recomendaciones concretas (no se citan umbrales de 2026; los umbrales de hierro de la tabla son de KDIGO 2012 y NICE).
+- UK Kidney Association, guía de anemia de la ERC (2025): localizada en PubMed (PMID 40240983) por búsqueda; revista y año exactos no comprobados.
+- NICE NG203: Hb objetivo 100-120 g/L, %HRC > 6 %, CHr < 29 pg, TSAT < 20 % + ferritina < 100, buscar anemia si FGe < 45: de memoria (heredado de NG8).
+- Stauffer y Fan, PLoS One 2014 (15,4 %; 17,4 / 50,3 / 53,4 % por estadio): de memoria.
+- Autorizaciones: roxadustat UE 2021, vadadustat UE 2023, daprodustat FDA 2023 (solo diálisis): de memoria; no se verificó financiación en España ni la evaluación NICE de roxadustat (TA807), mencionada sin detalles.
+- Efecto de los iSGLT2 sobre la hemoglobina/anemia en análisis secundarios: formulado de forma genérica, sin cita.
+- Ferritina < 200 µg/L como déficit absoluto en hemodiálisis: umbral orientativo clásico.
+
+ESTADO DE LA REVISIÓN (12-12-2026): se agotó el cupo del buscador web (límite compartido de la sesión) tras revisar solo la ficha 05; las fichas 06, 07 y 08 siguen sin comprobar (puntos de arriba).
+Corregido: 05 ES/EN — fila del AMM en la tabla de umbrales y cita de Lindenbaum 1988 añadida.

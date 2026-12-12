@@ -1,0 +1,41 @@
+Lote U02 - datos no verificados del todo (búsquedas hechas: guía AABB-ICTMG 2025 de transfusión de plaquetas; guía BSH 2023 de PTT; cribado neonatal de drepanocitosis en la cartera común del SNS)
+
+05 Plaquetas muy bajas con sangrado
+- Incidencia de PTI "2-4/100.000 adultos/año": cifra habitual de las revisiones, de memoria.
+- Neunert 2015 JTH (HIC 0,4 % niños, 1,4 % adultos): cifras de memoria.
+- Falsa trombocitopenia por EDTA "alrededor de 1 de cada 1.000 análisis": aproximación de memoria (la literatura da 0,03-0,2 %).
+- Referencia GEPTI (Lozano ML et al., Med Clin (Barc) 2021): autores y año de memoria; sin volumen ni páginas.
+- A-TREAT (Gernsheimer, Blood 2022;140:1254-62): volumen y páginas de memoria. TREATT (Estcourt, Lancet Haematol 2022): primer autor y año de memoria, sin páginas.
+- AABB-ICTMG 2025 (JAMA): confirmados el umbral profiláctico < 10 × 10⁹/L y el DOI; lista de autores (Metcalf, Nahirniak, Guyatt) de memoria.
+- Hoffbrand's Postgraduate Haematology 8.ª ed.: año y editores no comprobados (se citan sin ellos).
+- "Muchos laboratorios llaman por debajo de 20 × 10⁹/L": práctica variable según el centro.
+
+06 PTT: urgencia
+- Incidencia de PTTi "2-6 casos por millón y año", "95 % inmune / 5 % congénita en adultos" y "recae en un tercio": cifras habituales, de memoria.
+- Mortalidad actual "< 5-10 %" con rituximab y caplacizumab: aproximación.
+- HERCULES: 145 pacientes, combinado 12 % frente a 49 % (reducción del 74 %): de memoria.
+- Pascual Izquierdo C et al., Blood Adv 2022 (registro español, caplacizumab): título y conclusión de memoria; sin volumen ni páginas.
+- ADAMTS13 recombinante: aprobación FDA noviembre de 2023 (de memoria); aprobación UE (creo que 2024) citada sin fecha concreta.
+- Umbral de ADAMTS13 para rituximab anticipado "10-20 %": aproximación.
+- Confirmados por búsqueda: BSH 2023 (Br J Haematol 2023;203:546-63, doi 10.1111/bjh.19026) y la atención en centros regionales del NHS England.
+
+07 Crisis drepanocítica y síndrome torácico agudo
+- GBD 2021 (7,7 millones; 515.000 nacimientos): de memoria.
+- Reino Unido "15.000-20.000 personas": rango aproximado.
+- Informe NCEPOD "A Sickle Crisis?" (2024) e informe parlamentario "No One's Listening" (2021, solo en la versión inglesa): de memoria.
+- Vichinsky 2000 (≈ mitad de los episodios durante ingreso por dolor; necesidad de ventilación): de memoria, sin cifras exactas en el texto.
+- Objetivo de saturación "≈ 95 % o más" (BSH 2015): de memoria; no comprobé si la guía BSH de 2015 ha sido actualizada.
+- Guía SEHOP 2019 de enfermedad de células falciformes: título y año aproximados.
+- Retirada de la autorización de crizanlizumab en la UE (2023) y retirada mundial de voxelotor (2024): de memoria.
+- Exa-cel: autorización Reino Unido y EE. UU. 2023, UE 2024 (condicional); CLIMB-121 (Frangoul NEJM 2024;390:1649-62): de memoria. No se menciona financiación en España por no poder confirmarla.
+- Confirmado: la anemia falciforme figura en el programa común de cribado neonatal del SNS (no pude confirmar la orden concreta que la incluyó).
+
+08 Anemia grave de instauración rápida
+- Incidencia de hemorragia digestiva alta ("varias decenas por 100.000") y mortalidad "2-10 %": aproximaciones.
+- G6PD "≈ 400 millones" y AHAI "1-3/100.000 adultos/año": cifras habituales, de memoria.
+- MINT (3.504 pacientes; 16,9 % frente a 14,5 %) y Villanueva 2013 (95 % frente a 91 %): de memoria.
+- Umbrales AABB 2023 (7; 7,5 cirugía cardiaca; 8 ortopedia/enfermedad cardiovascular): de memoria.
+- Guía OMS 2024 de puntos de corte de hemoglobina: no comprobé los umbrales concretos revisados; se menciona de forma genérica.
+- Guía SETS 5.ª ed. 2015 y ATLS 10.ª ed. 2018: ediciones de memoria.
+
+REVISIÓN 12-12-2026: no revisado; el cupo del buscador (límite compartido de la sesión) se agotó antes de empezar este lote y PubMed no es accesible desde la sesión. Corregido: nada. Todo lo anterior sigue pendiente.

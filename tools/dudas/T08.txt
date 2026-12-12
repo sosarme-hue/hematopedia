@@ -1,0 +1,19 @@
+T08 — Datos no verificados con búsqueda web (redactado de memoria; revisar)
+
+Ficha 29 Enfermería hematológica / Haematology nursing
+- Gorski LA et al., INS Infusion Therapy Standards of Practice 9.ª ed., J Infus Nurs 2024;47(1S):S1-S285: paginación aproximada.
+- López-Briz E et al., Cochrane 2022 (heparina frente a suero salino para sellado de CVC): año de la última actualización y conclusión "sin diferencias claras" no comprobados; citado sin número de artículo.
+- Robinson S et al., BSH administration of blood components, Transfus Med 2018;28:3-21: páginas no comprobadas.
+- SHOT: se cita genéricamente ("informes anuales más recientes"), sin año concreto.
+- Elad S et al., MASCC/ISOO mucositis, Cancer 2020;126:4423-31: paginación aproximada; recomendaciones (crioterapia con melfalán, fotobiomodulación en TPH) de memoria.
+- Hayden PJ et al., Ann Oncol 2022;33:259-75: páginas aproximadas.
+- EBMT Handbook 8.ª ed. 2024 (Sureda A et al., eds.): editores y edición de memoria. Libro de enfermería EBMT (Kenyon, Babic, 2018): puede existir una 2.ª ed. posterior.
+- IPT español de ACOD 2016 (UT_ACOD/V5): umbral TRT < 65 % Rosendaal (o < 60 % método directo) de memoria; código del informe no comprobado.
+- Afirmación de que la dieta neutropénica estricta no reduce infecciones: basada en revisiones sistemáticas conocidas, sin cita concreta.
+- Recomendación OMS de preparar la vincristina en minibolsa: de memoria (alerta OMS 2007 / ISMP), sin cita.
+- Escala de triaje UKONS 24 h: mencionada sin cita.
+- No se nombran asociaciones españolas de enfermería hematológica por no poder confirmar su denominación exacta.
+- Periodo de permanencia cerca del centro y sin conducir tras CAR-T: formulado de forma genérica porque las fichas técnicas han cambiado (FDA 2025 redujo plazos); no se da cifra.
+
+ESTADO DE LA REVISIÓN (12-12-2026): NO revisado. Se agotó el cupo del buscador web (límite compartido de la sesión) antes de empezar este lote; todos los puntos de arriba siguen pendientes.
+Corregido: nada.

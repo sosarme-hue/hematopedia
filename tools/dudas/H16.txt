@@ -1,0 +1,29 @@
+SIN REVISAR (12-12-2026): el cupo de búsqueda web se agotó antes de empezar este lote y PubMed/NCBI no es accesible desde la sesión; no se ha hecho ninguna corrección. Siguen pendientes todos los puntos de abajo.
+
+H16 — datos no verificados con certeza (diciembre de 2026)
+
+61 duracion-del-tratamiento-anticoagulante-tras-una-trombosis
+- RENOVE (Lancet 2025;405:725-35): cifras comprobadas con una búsqueda (2,2 % vs 1,8 % recurrencia; 9,9 % vs 15,2 % sangrado clínicamente relevante; no inferioridad no alcanzada). El dato de peor resultado con IMC ≥ 30 procede de un metaanálisis secundario; se formula como «por confirmar».
+- API-CAT (Mahé I, NEJM 2025): citado sin volumen ni páginas; las cifras exactas no se dan en el texto.
+- «≈ 4 % de recaídas mortales» (Khan BMJ 2019) y cifras de recaída 10/16/25/36 %: de memoria, sin comprobar en el original.
+- Hemorragia mayor en fase extendida «1-2 por 100 personas-año» (Khan Ann Intern Med 2021): aproximado.
+- HERDOO2: recaída ≈ 3 %/año en mujeres con 0-1 puntos (REVERSE II): de memoria.
+- Duración de la trombosis venosa superficial «unas 6 semanas» (CALISTO, 45 días) y trombosis esplácnica/cerebral «3-12 meses»: orientativas.
+- RIETE: no se dan cifras exactas de pacientes incluidos («decenas de miles»).
+- ISTH: «10 millones de episodios anuales» en el mundo (cifra del World Thrombosis Day); sin fuente primaria citada.
+
+62 anticoagulacion-en-personas-mayores-con-insuficiencia-renal-o-con-obesidad
+- Porcentajes de eliminación renal (dabigatrán ≈ 80 %, edoxabán ≈ 50 %, rivaroxabán ≈ 33 %, apixabán ≈ 27 %): valores habituales de las fichas técnicas, no recomprobados.
+- Tabla de uso según aclaramiento en la UE (sobre todo apixabán y rivaroxabán 15-29 mL/min, fondaparinux): simplificada; conviene cotejar con CIMA.
+- FRAIL-AF (Circulation 2024;149:279-89) y AXADIA-AFNET 8 (Circulation 2023;147:296-309): páginas de memoria.
+- ORBIT-AF II (JACC 2016;68:2597-604): referencia de memoria; la proporción de infradosificación no se cuantifica en el texto.
+- Riesgo de sangrado mayor «2-4 % anual» en > 75 años con ACOD: aproximado.
+- Recomendaciones ISTH 2021 sobre dabigatrán/edoxabán en obesidad y cirugía bariátrica: formuladas de forma general.
+- No se menciona el informe de posicionamiento terapéutico español de los ACOD por no poder comprobar su versión vigente.
+
+63 antiagregantes-y-anticoagulantes-juntos
+- «5-10 % de los pacientes con stent tienen indicación de anticoagulación»: cifra habitual en revisiones, sin fuente primaria citada.
+- Registro danés (Hansen 2010): multiplicadores aproximados (≈ ×2, ×3, > ×3), de memoria.
+- EPIC-CAD (NEJM 2024;391:2075-86): 6,8 % vs 16,2 % de memoria; páginas de memoria.
+- Duración de la terapia doble tras stent programado (6 meses) y posibilidad de acortar a 3 meses: según ESC 2024 de síndrome coronario crónico, de memoria.
+- Duración de la anticoagulación del trombo ventricular «3-6 meses»: orientativa.

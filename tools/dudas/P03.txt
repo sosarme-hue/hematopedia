@@ -1,0 +1,45 @@
+DUDAS P03 (datos no verificados del todo; revisar antes de publicar)
+
+09 Prueba de antiglobulina directa (Coombs)
+- PAD positiva en donantes sanos "1/1.000 a 1/14.000" y mayor en hospitalizados: cifras clásicas de la literatura (Parker y Tormey 2017, entre otros), de memoria.
+- AHAI con PAD negativa "5-10 %" (hasta ~11 % en algunas series): rango orientativo; búsqueda web lo apoya sin cita exacta.
+- Umbral de detección en tubo "unos cientos de moléculas de IgG por hematíe": formulado de forma imprecisa a propósito.
+- Parker V, Tormey CA, Arch Pathol Lab Med 2017;141(2):305-310: paginación de memoria.
+- Röth A et al. CADENZA, Blood 2022;140(9):980-991: paginación de memoria.
+- AABB Technical Manual 21.ª ed. 2023: editores citados de memoria.
+- Guía SETS 5.ª ed. 2015: comprobar si hay edición posterior.
+- Garratty G, Blood Rev 2010;24(4-5):143-150: paginación de memoria.
+- No se encontró una guía específica de PAD 2022-2026; las fuentes recientes son CADENZA 2022 y AABB 2023.
+
+10 Electroforesis y HPLC de hemoglobina
+- BSH 2023 "Significant haemoglobinopathies" Br J Haematol 2023;201:1047-1065: confirmado por búsqueda web (autores no comprobados; se cita sin ellos). No verificados sus umbrales exactos de HbA2.
+- Umbrales HbA2 (>3,5 %; zona límite 3,3-3,9 %), HbS 35-40 % en rasgo, HbE 25-30 %, HbF en PHHF 15-30 % y delta-beta 5-20 %: rangos orientativos de manuales (Bain).
+- "≈5 % de la población mundial portadora" (Modell y Darlison 2008) y "7,7 millones con drepanocitosis en 2021" (GBD 2021, Lancet Haematol 2023;10(8):e585-e599): de memoria.
+- Orden SSI/2065/2014 (inclusión de la drepanocitosis en el cribado neonatal común): de memoria.
+- Cribado prenatal en Inglaterra "antes de las 10 semanas" con cuestionario de origen familiar: de memoria.
+- Stephens AD et al., ICSH HbA2, Int J Lab Hematol 2012;34(1):1-13: paginación de memoria.
+- Bain BJ, Haemoglobinopathy Diagnosis 3.ª ed. 2020: año de memoria.
+- Manual de laboratorio del NHS SCT Screening Programme: citado sin URL (no comprobada).
+
+11 Citometría de flujo para HPN
+- Incidencia 1-1,5 por millón/año (registro de Yorkshire): de memoria (resumen ASH de Hill et al.).
+- "Aproximadamente la mitad" de las anemias aplásicas con clon HPN al diagnóstico: orientativo.
+- Guías ICCS/ESCCA 2018 (Illingworth, Sutherland et al., Cytometry B 2018;94(1)): confirmada la serie por búsqueda web; títulos y páginas exactos no verificados (se citan sin páginas). No se encontró actualización 2023-2024.
+- Sensibilidad 0,01 % (alta sensibilidad) frente a 1 % (rutina): confirmado por búsqueda web.
+- Estabilidad de la muestra (24-48 h): orientativa.
+- Hall C et al., Blood 2003 (umbral >50 % granulocitos y trombosis): de memoria.
+- Iptacopán APPLY-PNH (Peffault de Latour, NEJM 2024;390(11):994-1008), PEGASUS (NEJM 2021;384:1028-37), Risitano BJH 2022;196:288-303, Brodsky Blood 2021;137:1304-9: paginación de memoria.
+- No se cita guía española de HPN (no verificada su edición vigente).
+
+12 Tiempo de protrombina, INR y TTPa
+- ICSH 2024 sobre pruebas de mezclas (Int J Lab Hematol 2024;46(5):777-788): confirmado por búsqueda web; autores no comprobados (citado como ICSH).
+- Baker P et al., BSH 2020, laboratory aspects of assays in haemostasis and thrombosis: año confirmado; volumen/páginas no verificados (citado solo con volumen 191(3), comprobar).
+- Douxfils J et al., ICSH 2021 DOAC, Thromb Haemost 2021;121(8):1008-1020: de memoria.
+- Estabilidad preanalítica (TP 24 h, TTPa 4 h, HNF 1 h) y ajuste del citrato con Hto >55 %: CLSI H21-A5, de memoria.
+- TRT ≥70 % (ESC 2024) y criterios del IPT de ACOD 2016 (TRT insuficiente; en el IPT: <65 % Rosendaal o <60 % método directo, no puesto en el texto): de memoria.
+- Umbral de sensibilidad del TTPa (factor < 30-40 %): orientativo, depende del reactivo.
+- INR de prótesis mecánicas 2,5-3,5: orientativo (guía ESC/EACTS 2021 de valvulopatías).
+- Intervalos de referencia de TP/TTPa: orientativos.
+- Fuentes 2022-2026: ICSH 2024 y ESC 2024; el resto es anterior pero vigente.
+
+REVISIÓN 12-12-2026: no realizada; el cupo del buscador se agotó antes de empezar este lote. Todo lo anterior sigue pendiente. Corregido: nada.

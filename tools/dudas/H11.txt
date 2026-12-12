@@ -1,0 +1,41 @@
+Lote H11 — datos no verificados o formulados con prudencia (12-12-2026)
+
+41 Factor V Leiden y mutación de la protrombina
+- Prevalencias por región (FVL 4-8 % norte/centro de Europa, 2-4 % sur; protrombina 1-2 % norte, 2-4 % sur) y en España (2-4 %): orientativas, de memoria (Rees 1995, Rosendaal 1998); no comprobadas en estudios españoles concretos.
+- EN: «roughly 1 in 20 white British people» portadores de FVL: cifra aproximada no verificada.
+- Frecuencia de homocigosis (1/1.000-5.000) y de doble heterocigosis: aproximadas.
+- Riesgos relativos de la tabla (homocigoto 10-20; doble heterocigoto 4-6; ACO + FVL 15-35; THS oral + FVL 7-15; embarazo + FVL 5-10): rangos de la literatura de memoria; varían mucho entre estudios.
+- Riesgo de recurrencia 1,3-1,6 veces (Marchiori 2007): cifra aproximada.
+- Antigüedad de las variantes (20.000-30.000 años): aproximada.
+- Recomendaciones ASH 2023 sobre a quién estudiar: resumidas en términos generales; no se comprobó el texto literal de cada recomendación. Páginas de la guía BSH 2022 (Br J Haematol 198:443-58) y autores: de memoria.
+- Recomendaciones ASH 2018 de embarazo (profilaxis posparto en homocigotas; anteparto si además historia familiar): de memoria.
+
+42 Trombosis asociada al cáncer
+- Mulder 2021 (Blood): «unas nueve veces mayor el primer año»: de memoria, no comprobado.
+- «Alrededor del 20 % de las ETV en personas con cáncer» y «5 % de cáncer en el año siguiente a ETV no provocada»: cifras clásicas aproximadas.
+- API-CAT: verificado por búsqueda (NEJM 2025, 1.766 pacientes, 2,1 % vs 2,8 %; sangrado 12,1 % vs 15,6 %); citado sin volumen ni páginas.
+- Umbral de plaquetas ≥ 50 × 10⁹/L para anticoagulación completa (orientación ISTH): de memoria.
+- Aumento de dosis de HBPM del 20-25 % en recurrencia: práctica habitual, de memoria.
+- Datos sobre menos hemorragia intracraneal con ACOD en gliomas: estudios observacionales, formulado con prudencia.
+- Volúmenes y páginas de ESMO 2023, ASCO 2023, ITAC 2022, ESC 2022: de memoria.
+
+43 Trombosis y hormonas
+- Cifras por 10.000 mujeres/año por método: de la revisión EMA 2013-2014 (de memoria); categoría del anillo/parche y de ciproterona aproximadas.
+- Medroxiprogesterona «alrededor del doble»: aproximado.
+- Categorías UKMEC/OMS de la tabla: de memoria (UKMEC 2016 modificada 2019); no se comprobó si hay una edición posterior de UKMEC ni la edición vigente de la OMS (citada como «edición vigente»). La tabla avisa de que hay que consultar la edición vigente.
+- NICE NG23 «actualizada en 2024»: de memoria.
+- Nota informativa AEMPS (2014) sobre anticonceptivos combinados: título aproximado; URL genérica.
+- Riesgo con estetrol/drospirenona y con estradiol en combinados: datos limitados, formulado con prudencia.
+
+44 Trombosis arterial y hematología
+- «10-15 % de los ictus isquémicos en menores de 50 años»: aproximado.
+- INE: enfermedades circulatorias ≈ una de cada cuatro defunciones en España; EN: ≈ una cuarta parte en Reino Unido: aproximados, sin año concreto.
+- «Una de cada cinco personas con PV o TE con trombosis al diagnóstico o antes»: aproximado de series clásicas.
+- «11 % de ictus antes de los 20 años en anemia falciforme» (Ohene-Frempong 1998): de memoria; no citado en fuentes.
+- CYTO-PV: «unas cuatro veces menos» muerte CV/trombosis mayor (2,7 % vs 9,8 %): de memoria.
+- PROACT Xa (apixabán en válvula On-X, 2023) mencionado sin cita en Fuentes.
+- Umbrales de plaquetas para simplificar o suspender la antiagregación (≈ 50 y ≈ 25-30 × 10⁹/L): orientativos, no de una guía concreta.
+- Medidas EMA 2022 sobre inhibidores de JAK en enfermedades inflamatorias: de memoria.
+- Inhibidores del factor XI: se dice solo que algunos ensayos en FA fueron desfavorables frente a apixabán (OCEANIC-AF), sin detallar estado de LIBREXIA.
+
+Revisión 12-12-2026: se agotó el cupo del buscador (límite de la sesión) tras 1 búsqueda; revisión NO realizada, todo lo anterior sigue pendiente. Corregido: nada.

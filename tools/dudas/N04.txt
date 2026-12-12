@@ -1,0 +1,15 @@
+N04 — Datos no verificados
+
+Ficha: novedades/13-sangre-artificial-y-plaquetas-cultivadas-en-laboratorio (y advances/13-artificial-blood-and-lab-grown-platelets)
+- RESTORE: no se encontraron resultados finales publicados (búsqueda dic. 2026 solo devolvió notas de 2022). Se redacta como "no conocemos resultados definitivos publicados"; comprobar si ya existen.
+- Cifra de donaciones en España ("más de un millón y medio al año"): formulada de forma aproximada, sin verificar el último informe del Ministerio.
+- OMS: 118 millones de donaciones/año y ~40 % en países de ingresos altos (hoja informativa 2023): de memoria, no verificada en esta sesión.
+- iPLAT1 (Sugimoto, Blood 2022): antígeno concreto (HPA-1) y paginación de memoria; en el texto se dice "un antígeno plaquetario".
+- Vesículas de hemoglobina del grupo de Hiromi Sakai (Nara): inicio de estudios en voluntarios sanos (hacia 2025) no verificado.
+- Plaquetas refrigeradas: autorización en EE. UU. (FDA, ~2023, hasta 14 días en hemorragia activa) y en Noruega formulada de forma genérica; no verificada.
+- Producto HBOC bovino autorizado en Sudáfrica (2001) y Rusia: de memoria.
+- Perfluorocarbono aprobado por la FDA en 1989 y retirado años después (Fluosol-DA, retirada ~1994): de memoria.
+- Jensen et al., Nat Microbiol 2024: autores y título de memoria; sin volumen/páginas.
+- Programas de sangre total O de título bajo en ambulancias aéreas del Reino Unido (versión inglesa): no verificado en detalle.
+
+[Revisión 12-12-2026] Sin comprobar: el buscador web agotó su cupo en la primera búsqueda del revisor (límite compartido de búsquedas por turno alcanzado). No se ha corregido nada; todos los puntos anteriores siguen pendientes.

@@ -1,0 +1,38 @@
+DUDAS P05 (datos no verificados del todo; revisar antes de publicar)
+Única búsqueda web: referencia ICSH 2021 (Douxfils, Thromb Haemost 2021;121:1008-20), confirmada. Todo lo demás, de memoria.
+
+17 Estudio de trombofilia
+- Prevalencias y riesgos relativos de la tabla (AT 0,02-0,2 %, PC 0,2-0,5 %, PS 0,03-0,1 %, FVL 3-7 % norte de Europa y ~2-3 % en España, PT 1-3 %; RR orientativos): de memoria (Connors NEJM 2017, BSH 2022); comprobar sobre todo la cifra española del FVL.
+- Recomendaciones ASH 2023 (estudiar en TEV por factor transitorio no quirúrgico u hormonal, localizaciones inusuales al plantear suspender, familiares con trombofilia de alto riesgo ante estrógenos o embarazo; no en TEV quirúrgica ni con cáncer): resumidas de memoria; comprobar los matices exactos de cada recomendación.
+- NICE NG158 (antifosfolípidos y hereditaria con familiar de primer grado si se plantea suspender): de memoria.
+- Aumento de recurrencia 1,2-1,5 veces con FVL/PT heterocigotos: orientativo (metaanálisis Segal 2009 y otros).
+- Umbrales de interpretación de AT/PC/PS (70-140 %, < 50-55 %): orientativos; dependen del laboratorio.
+- Tiempos de espera tras AVK (2-4 semanas), ACOD (2-3 días) y posparto (6-12 semanas): prácticas habituales, no cifras de una guía concreta.
+- Hicks LK et al., Blood 2013;122:3879-83 (ASH Choosing Wisely): comprobar paginación.
+- Kearon C et al., JTH 2016;14:1480-3: comprobar paginación.
+
+18 Anticoagulante lúpico y antifosfolípidos
+- Umbrales ACR/EULAR 2023 (moderado 40-79, alto ≥ 80 unidades) y el mayor peso del AL persistente y de la IgG: de memoria; no se detallan los puntos.
+- CLSI H60-A 2014: año de memoria.
+- Descripción del anticoagulante lúpico «en los años cincuenta» (Conley y Hartmann, 1952): de memoria.
+- Keeling D et al., BJH 2012;157:47-58: comprobar paginación.
+- Aspirina en portadores de alto riesgo (EULAR 2019): formulado como decisión individual.
+
+19 Pruebas viscoelásticas
+- Umbrales ROTEM (FIBTEM A5 < 8-10 mm; EXTEM A5 < 35 mm; EXTEM CT > ~80 s; ML > 15 %) y TEG LY30 > 3 %: orientativos de algoritmos publicados; varían según equipo y centro.
+- Contribución fibrinógeno 20-30 % / plaquetas 70-80 % a la firmeza: orientativa.
+- Cochrane Wikkelsø 2016: se omitieron cifras (RR mortalidad) por no poder verificarlas.
+- iTACTIC sin diferencias en el objetivo principal: de memoria; no se dan cifras.
+- OBS2: publicado en Br J Anaesth 2017;119:411-21 (de memoria); corregida en el texto una primera atribución errónea a Blood.
+- De Pietri, Hepatology 2016;63:566-73; Weber, Anesthesiology 2012;117:531-47; Gonzalez, Ann Surg 2016;263:1051-9; Hartert, Klin Wochenschr 1948;26:577-83: comprobar paginaciones.
+- NICE DG13 (2014): comprobar si sigue vigente o ha sido actualizada.
+
+20 Anti-Xa y ACOD
+- Objetivos anti-Xa de HBPM (0,6-1,0 c/12 h; 1,0-2,0 c/24 h; profilaxis 0,2-0,5) y HNF 0,3-0,7 UI/mL: de memoria (CHEST 2012); dependen del producto.
+- Umbrales ACOD < 30 / 30-50 / > 50 ng/mL: ISTH SSC 2016 (Levy) y grupos perioperatorios, de memoria. Umbral < 50 ng/mL para trombólisis: formulado como «algunos protocolos».
+- ANNEXA-I (Connolly, NEJM 2024;390:1745-55): resultado cualitativo; no se dan cifras. No se menciona la situación comercial actual de andexanet (no verificada).
+- Interferencia de andexanet con los ensayos anti-Xa y del ACOD residual al pasar a heparina: de memoria, formulado de forma general.
+- Variabilidad de hasta 10 veces en concentraciones de ACOD: orientativa.
+- Baglin T et al., BJH 2006;133:19-34; Steffel, Europace 2021;23:1612-76: comprobar paginación.
+
+Revisión 12-12-2026: no revisado; el cupo del buscador se agotó antes de empezar este lote (PubMed/NCBI tampoco accesibles). Corregido: nada. Sigue todo pendiente.

@@ -1,0 +1,41 @@
+Dudas F04 (redactor F04, 12-12-2026). Datos no verificados con la fuente primaria o formulados de forma aproximada.
+
+13 Quelantes del hierro / Iron chelators
+- TIF 5.ª ed. 2025 (HemaSphere 2025;9:e70095) confirmada por búsqueda; los umbrales concretos de inicio (ferritina >1.000 µg/L, 10-20 unidades, LIC ≥3 mg/g) son los clásicos de ediciones previas, no releídos en la 5.ª ed.
+- Guía TIF de talasemia no dependiente de transfusión: no verificada la edición vigente (citada sin número de edición); umbrales LIC ≥5 mg/g y ferritina ≥800 µg/L recordados.
+- Tasa de agranulocitosis con deferiprona (~1 %/año) y vidas medias de los tres fármacos: cifras de manual/ficha técnica, de memoria.
+- Modell 2008 (J Cardiovasc Magn Reson 2008;10:42): descrito cualitativamente; no se dan cifras.
+- Paginación de Cappellini 2006, Pennell 2006 y 2014 (CORDELIA), Tanner 2007, Taher 2012 (THALASSA), Angelucci 2020 (TELESTO) y Kattamis 2022 (Lancet): de memoria.
+- Umbral de reducción de dosis (ferritina 500-1.000 µg/L) y frecuencias de control: orientativos.
+- "Activadores de la piruvato cinasa en aprobación para talasemia" (mitapivat): estado regulatorio en UE/España no verificado; formulado de forma vaga.
+- Situación UK (UK Thalassaemia Society standards): no verificada la edición.
+
+14 Rituximab
+- Patel 2012 (21 % adultos, 26 % niños en remisión a 5 años): recordado.
+- Respuestas en AHAI caliente (~75 % vs ~1/3, Birgens 2013 y Michel 2017) y en crioaglutininas (~50 % monoterapia, >70 % con bendamustina): aproximadas.
+- Lozano ML et al., GEPTI, Med Clin (Barc) 2021: año y título exactos no verificados; sin volumen/páginas.
+- Dutt T et al. BSH TTP/TMA guideline, Br J Haematol 2023: autor y año recordados, sin volumen/páginas; verificar.
+- Sutimlimab: autorización UE en 2022 (recordada, noviembre de 2022).
+- Rilzabrutinib "opción nueva" en PTI: estado de aprobación (FDA/EMA 2025) no verificado; no se da fecha.
+- Contracepción 12 meses tras la última dosis: según ficha técnica recordada.
+- Políticas de NHS England para rituximab en PTI/AHAI/PTT: mencionadas de forma genérica.
+
+15 Hematotoxicidad
+- Nota de la AEMPS sobre metamizol de 2018: contenido resumido de memoria (tratamientos cortos, dosis mínima, precaución en mayores y poblaciones susceptibles).
+- Revisión del PRAC sobre metamizol: confirmada por búsqueda la nota de la EMA; la fecha (2024, probablemente septiembre) no apareció en los resultados.
+- Mortalidad de la agranulocitosis (~5 %, Andersohn 2007), riesgo con antitiroideos (2-5 por mil) y clozapina (0,8 % el primer año, Alvir 1993): recordados.
+- Recomendación de la EMA/AEMPS de 2020 sobre DPYD y alerta de la EMA de 2019 sobre metotrexato: citadas sin URL.
+- Haanen J et al. ESMO 2022, Ann Oncol 2022;33:1217-38: paginación de memoria.
+- "DPYD rutinario en el NHS" (versión inglesa): no verificado en detalle.
+- Afirmación de que España está entre los países europeos de mayor consumo de metamizol y que está retirado/restringido en Reino Unido, EE. UU. y países nórdicos: conocida, sin fuente concreta citada.
+
+16 ITC en la LMC
+- ELN 2025 (Apperley JF et al., Leukemia 2025;39:1797-813) confirmada por búsqueda; los hitos de la tabla son los de ELN 2020 y la búsqueda indica que ELN 2025 flexibiliza el cambio por hitos no alcanzados; no se leyó el texto completo (requisitos exactos de retirada en ELN 2025 no comprobados).
+- ASC4FIRST: MMR a 48 semanas ~68 % vs ~49 %, recordado; aprobación FDA en primera línea (octubre de 2024) recordada.
+- Asciminib en la UE: autorización 2022 para ≥2 ITC previos; no se pudo verificar si la EMA ya amplió la indicación a primera línea ni su financiación en España (formulado de forma condicional).
+- Genéricos de ITC distintos de imatinib en España: formulado de forma genérica, sin verificar cuáles.
+- Incidencia de 1-2/100.000/año; síndrome de retirada "hasta un tercio": aproximados.
+- Nombre del grupo español (GELMC de la SEHH): recordado.
+- Paginación de los ensayos (IRIS, ASCEMBL, ENESTnd, DASISION, BFORE, OPTIC, EURO-SKI, Bower, Marin, Khoury): de memoria.
+
+Revisión 12-12-2026: no realizada; el buscador agotó el cupo (límite compartido de búsquedas) antes de empezar este lote. Sin correcciones; todo lo anterior sigue pendiente.

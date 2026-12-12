@@ -1,0 +1,13 @@
+K05 — Dudas y datos no verificados
+
+Ficha 25 «La reina Victoria y el zarévich Alexéi» / «Queen Victoria and Tsarevich Alexei»
+- Rogaev et al. Science 2009;326:817: verificado por búsqueda. No verifiqué la localización exacta de la mutación (se suele citar intrón 3, IVS3-3A>G); en el texto se describe solo como alteración del corte y empalme.
+- La hermana portadora identificada (María o Anastasia) es objeto de debate; se escribe «una de sus hermanas».
+- Paginación y volumen de Stevens 1999 (Br J Haematol 105:25-32), Gill 1994 (Nat Genet 6:130-135), Biggs 1952 (BMJ 2:1378-1382), Iorio 2019 y van Galen 2021: citados de memoria, sin DOI.
+- Lista de ~10 descendientes varones con hemofilia: de memoria (fuentes de divulgación histórica); fechas de Waldemar, Enrique de Prusia, Leopoldo Mountbatten y vizconde de Trematon no comprobadas en fuente primaria.
+- Sangrado umbilical de Alexéi «a las pocas semanas»: dato de biografías, sin fecha exacta comprobada.
+- Hipótesis de la aspirina en la crisis de Spała: presentada solo como hipótesis.
+- Prevalencia al nacer de hemofilia B ~5/100.000 varones (Iorio 2019): de memoria.
+- Recuento de palabras ES (1741 según check.py, incluidas tablas y fuentes) supera el rango 700-1100 de personajes; se priorizó la «máxima calidad» pedida.
+
+--- Revisión 12-12-2026: cupo de búsqueda web agotado (límite compartido) al empezar; PubMed no accesible desde la sesión. Sin correcciones; todo lo anterior sigue pendiente de comprobar.

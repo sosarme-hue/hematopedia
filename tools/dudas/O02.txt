@@ -1,0 +1,47 @@
+REVISIÓN 12-12-2026: NO REVISADO. El cupo de búsqueda web se agotó antes de empezar este lote; sin correcciones. Todo lo siguiente sigue PENDIENTE.
+
+DUDAS O02 (datos no verificados del todo; revisar antes de publicar)
+
+Búsquedas web realizadas: 2 (ELN 2025 LMC: cita confirmada, Leukemia 2025;39:1797-813, doi 10.1038/s41375-025-02664-w; iwCLL: no hay revisión posterior a 2018, existe revisión de Hallek en Am J Hematol 2025 y guía GELLC en Med Clin).
+
+05 Leucemia linfoblástica aguda T
+- Proporciones 10-15 % LLA infantil / 20-25 % adulto, NOTCH1/FBXW7 > 50-60 %, ETP 10-15 %: orientativas, de memoria.
+- COG AALL0434 (Dunsmore JCO 2020;38:3282-93): SLE a 5 años ~88 % vs ~82 %: de memoria.
+- Supervivencias: adultos jóvenes 60-70 %, > 60 años 20-30 %, recaída 20-40 %: orientativas.
+- Subtipos provisionales ICC 2022 por oncogén (lista exacta): de memoria; revisar.
+- Umbral de blastos medulares para leucemia vs linfoma (20-25 %): convencional; revisar redacción OMS/ICC.
+- Gökbuget, ELN 2024 LLA adultos, Blood 2024;143:1891-902; Pan J JCO 2021;39:3340-51; Marks & Rowntree Blood 2017;129:1134-42: paginación de memoria.
+- Reino Unido 400-450 leucemias infantiles/año (versión inglesa): orientativo.
+
+06 Leucemia aguda en la infancia
+- RETI-SEHOP ~1.100 cánceres/año en < 15 años, ~30 % leucemias (300-350/año), supervivencia > 80 %: orientativas, de memoria.
+- Incidencia 4-5/100.000 niños/año: orientativa.
+- AALL1731 (Gupta, NEJM 2025;392:875-91): SLE a 3 años 96,0 % vs 87,9 %: de memoria; comprobar paginación.
+- Interfant-21 + blinatumomab (van der Sluis, NEJM 2023;388:1572-81): de memoria.
+- Síndrome de Down: riesgo LLA x10-20, TAM ~10 %, 20-30 % progresan: orientativas. Bhatnagar et al. Curr Hematol Malig Rep 2016;11:333-41: referencia no verificada.
+- Tabla de valores de referencia pediátricos: orientativa (manuales de pediatría); revisar.
+- Supervivencias por subtipo (lactante KMT2A 40-60 %, ML-DS 80-90 %, LMA 65-75 %): orientativas.
+- Tisagenlecleucel: indicación UE hasta 25 años; ARI-0001 en España (exención hospitalaria, autorizado en adultos > 25 años; en niños no comprobado): el texto lo cita sin edad; revisar.
+- Prestación CUME (España): existe (RD 1148/2011); no detallada. Reino Unido: Young Lives vs Cancer (antes CLIC Sargent), 400-500 niños/año, ensayos ALLTogether1 y Myechild: orientativos.
+- Inaba & Pui J Clin Med 2021;10:1926: referencia de memoria.
+
+07 Leucemia mieloide crónica
+- EUTOS (Hoffmann, Leukemia 2015;29:1336-43): incidencia ~1/100.000 y mediana 56 años: de memoria.
+- España ~500 casos/año: estimación propia a partir de la incidencia. Reino Unido ~800/año (versión inglesa): de memoria.
+- Bower JCO 2016: pérdida de esperanza de vida < 3 años: orientativo.
+- ASC4FIRST: RMM a 48 semanas ~68 % vs 49 %; FDA primera línea octubre 2024: de memoria. Situación EMA/AEMPS en primera línea NO verificada (se remite a CIMA).
+- ASCEMBL: RMM 24 semanas ~25 % vs 13 %: de memoria.
+- EURO-SKI 61 % a 6 meses y 50 % a 2 años: de memoria.
+- Criterios de suspensión e hitos: tomados de ELN 2020; no he leído el texto completo de ELN 2025 (solo el resumen: flexibiliza el cambio tras no alcanzar hitos y prefiere reducir dosis por toxicidad). Revisar si ELN 2025 cambió los umbrales de duración del ITC o de MR4.
+- Criterios de fase blástica/acelerada OMS 2022 vs ICC 2022: de memoria (el texto evita el umbral exacto de linfoblastos).
+- Progresión ~1 %/año en los primeros años: orientativo.
+
+08 Leucemia linfocítica crónica
+- Incidencia 4-5/100.000, mediana 70 años, España ~2.000 casos/año (estimación propia), Reino Unido 3.500-4.000/año (versión inglesa): orientativos.
+- Riesgo familiar x8 (Goldin, Haematologica 2009): de memoria.
+- CLL-IPI: puntuación y supervivencias 93 %/23 %: de memoria.
+- CLL14 a 6 años 53,1 % vs 21,7 % (Al-Sawaf, Blood 2024): de memoria; paginación no incluida.
+- AMPLIFY (Brown, NEJM 2025): resultado citado de forma cualitativa; paginación no incluida. Situación EMA/AEMPS de acalabrutinib-venetoclax no verificada (no se menciona).
+- Liso-cel en LLC: aprobación FDA 2024 (de memoria); no se menciona EMA.
+- Hallek Am J Hematol 2025 (revisión anual; confirmada su existencia por búsqueda, sin paginación). Guía GELLC en Med Clin (Barc) 2024-2025: existencia confirmada por búsqueda; autores y paginación no comprobados.
+- Proporciones de AHAI (5-10 %), PTI (1-5 %), Richter (2-10 %), TP53 (5-10 % al diagnóstico), IGHV no mutado (~40 %): orientativas.

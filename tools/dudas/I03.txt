@@ -1,0 +1,28 @@
+Lote I03 — datos no verificados del todo (se citan de forma prudente)
+
+07 Historia de la anemia perniciosa y la vitamina B12
+- Kass L. "William B. Castle and intrinsic factor", Ann Intern Med 1978;89:983-991: volumen y páginas de memoria.
+- Combe: caso presentado en 1822 y publicado en 1824 (fechas habituales en la literatura histórica; no contrastadas con el original).
+- Cantidad de hígado de la dieta de Minot y Murphy dada de forma aproximada (1/4-1/2 kg/día).
+- Dato de 1968 (~1 % de absorción pasiva de B12 oral; Berlin et al.) citado sin referencia.
+- Momento exacto de la retirada de la prueba de Schilling ("comienzos del siglo XXI") aproximado.
+- No se comprobó el detalle de lo que dice NICE NG239 (2024) sobre la vía oral en la anemia perniciosa; se formula en términos generales.
+
+08 Historia de la leucemia: de Virchow al imatinib
+- Bennett 1845, Edinb Med Surg J vol. 64: se citan sin páginas.
+- Lissauer 1865 (solución de Fowler), Senn 1902-1903 (radioterapia), Ebstein 1889 y Friedreich 1857: fechas de la historiografía clásica (Piller 2001), no contrastadas con los originales.
+- Supervivencia de la LPA (">80-90 % de quienes superan las primeras semanas") y "esperanza de vida próxima a la normal" en LMC formulados de forma orientativa.
+- Contribución española (PETHEMA, GELLC) mencionada sin años ni ensayos concretos.
+
+09 Historia del trasplante de médula ósea
+- Primer trasplante en España (1976, Sant Pau, niña de 14 años, gemela idéntica, equipo de Isabel Badell y Andrés Domingo Albós): según una nota de prensa del 30.º aniversario (2006); año deducido del aniversario.
+- "Más de 40 millones de donantes en registros" (WMDA): cifra de memoria.
+- Thomas ED. A history of haemopoietic cell transplantation. Br J Haematol 1999;105:330-339: referencia de memoria.
+- EBMT Handbook 2024 (8.ª ed., editores Sureda, Corbacioglu, Greco, Kröger, Carreras): edición y editores de memoria.
+- Bortin 1970 (Transplantation 9:571-587) y Mathé 1963 (BMJ 2:1633-1635): volumen/páginas de memoria.
+- Detalles del accidente de Vinča (número de receptores de médula, un fallecido) formulados de forma general.
+- Paciente de Gluckman "vivo más de tres décadas después": según informaciones de prensa, no verificado en 2026.
+- No se dan cifras anuales de trasplantes en España (ONT) por no poder verificarlas.
+
+ESTADO DE LA REVISIÓN (12-12-2026): NO revisado. Se agotó el cupo del buscador web (límite compartido de la sesión) antes de empezar este lote; todos los puntos de arriba siguen pendientes.
+Corregido: nada.

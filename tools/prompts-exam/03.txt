@@ -1,0 +1,28 @@
+Encargo: escribir 50 preguntas tipo test bilingües (ES/EN) para el examen nº 1 de Hematopedia (parte 3 de 4). Lee primero /home/user/hematopedia/tools/prompt-exam-hem.txt (formato y reglas) y síguelo al pie de la letra.
+
+Escribe el resultado en /home/user/hematopedia/tools/exam/out/lote1/q3.txt (crea la carpeta si no existe).
+
+Fichas que te tocan (léelas enteras; las preguntas salen de su contenido):
+- src/es/la-sangre/03-los-globulos-rojos-y-la-hemoglobina.md  → ref `la-sangre/los-globulos-rojos-y-la-hemoglobina/`  → cat `sangre-sintomas-urgencias`  (Los glóbulos rojos y la hemoglobina)
+- src/es/sintomas/04-sangrado-de-encias-y-nariz.md  → ref `sintomas/sangrado-de-encias-y-nariz/`  → cat `sangre-sintomas-urgencias`  (Sangrado de encías y nariz)
+- src/es/sintomas/24-coagulacion-alargada-en-un-analisis.md  → ref `sintomas/coagulacion-alargada-en-un-analisis/`  → cat `sangre-sintomas-urgencias`  (Coagulación alargada en un análisis)
+- src/es/enfermedades/20-beta-talasemia.md  → ref `enfermedades/beta-talasemia/`  → cat `anemias`  (Beta talasemia)
+- src/es/enfermedades/40-asplenia-e-hipoesplenismo.md  → ref `enfermedades/asplenia-e-hipoesplenismo/`  → cat `citopenias`  (Asplenia e hipoesplenismo)
+- src/es/hemostasia/16-hemofilia-b.md  → ref `hemostasia/hemofilia-b/`  → cat `hemorragicos`  (Hemofilia B)
+- src/es/hemostasia/36-trombosis-venosa-de-miembros-superiores-y-por-cateter.md  → ref `hemostasia/trombosis-venosa-de-miembros-superiores-y-por-cateter/`  → cat `trombosis`  (Trombosis venosa de miembros superiores y por catéter)
+- src/es/hemostasia/56-vivir-con-anticoagulantes.md  → ref `hemostasia/vivir-con-anticoagulantes/`  → cat `trombosis`  (Vivir con anticoagulantes)
+- src/es/oncologia/13-linfoma-de-hodgkin.md  → ref `oncologia/linfoma-de-hodgkin/`  → cat `linfomas-mieloma`  (Linfoma de Hodgkin)
+- src/es/oncologia/33-neoplasias-mielodisplasicas.md  → ref `oncologia/neoplasias-mielodisplasicas/`  → cat `leucemias`  (Neoplasias mielodisplásicas (síndromes mielodisplásicos))
+- src/es/transfusion-y-trasplante/07-seguridad-transfusional-y-hemovigilancia.md  → ref `transfusion-y-trasplante/seguridad-transfusional-y-hemovigilancia/`  → cat `transfusion-trasplante`  (Seguridad transfusional y hemovigilancia)
+- src/es/transfusion-y-trasplante/27-consejo-genetico-en-hematologia.md  → ref `transfusion-y-trasplante/consejo-genetico-en-hematologia/`  → cat `transfusion-trasplante`  (Consejo genético en hematología)
+- src/es/pruebas/04-frotis-de-sangre-periferica.md  → ref `pruebas/frotis-de-sangre-periferica/`  → cat `pruebas-tratamientos-farmacos`  (Frotis de sangre periférica)
+- src/es/pruebas/24-citometria-de-flujo-e-inmunofenotipo.md  → ref `pruebas/citometria-de-flujo-e-inmunofenotipo/`  → cat `pruebas-tratamientos-farmacos`  (Citometría de flujo e inmunofenotipo)
+- src/es/tratamientos/12-reversion-de-la-anticoagulacion.md  → ref `tratamientos/reversion-de-la-anticoagulacion/`  → cat `pruebas-tratamientos-farmacos`  (Reversión de la anticoagulación)
+- src/es/farmacos/03-anticoagulantes-orales-directos-apixaban-rivaroxaban-edoxaban-y-dabigatran.md  → ref `farmacos/anticoagulantes-orales-directos-apixaban-rivaroxaban-edoxaban-y-dabigatran/`  → cat `pruebas-tratamientos-farmacos`  (Anticoagulantes orales directos: apixabán, rivaroxabán, edoxabán y dabigatrán)
+- src/es/guias/01-sehh-y-seth-sociedades-espanolas-de-hematologia-y-trombosis.md  → ref `guias/sehh-y-seth-sociedades-espanolas-de-hematologia-y-trombosis/`  → cat `guias-historia`  (SEHH y SETH: sociedades españolas de hematología y trombosis)
+- src/es/novedades/08-menin-idh-y-flt3-terapias-dirigidas-en-la-lma.md  → ref `novedades/menin-idh-y-flt3-terapias-dirigidas-en-la-lma/`  → cat `guias-historia`  (Menin, IDH y FLT3: terapias dirigidas en la LMA)
+- src/es/personajes/02-william-harvey.md  → ref `personajes/william-harvey/`  → cat `guias-historia`  (William Harvey)
+
+Reparto: unas 2-3 preguntas por ficha hasta llegar exactamente a 50; da prioridad (3 preguntas) a las fichas de hemostasia, coagulación, trombosis y anticoagulación, que Alex considera el área principal. De las 50, exactamente 10 deben ser de laboratorio y enfermería (nivel `lab`, con la cat indicada para la ficha): preanalítica y tubos, interpretación del hemograma, frotis y coagulación, control del INR, administración de heparina, cuidados de catéteres, seguridad transfusional, educación del paciente, sacadas de estas mismas fichas. Las otras 40 llevan nivel `est`. Al menos 15 con caso clínico breve.
+Comprueba con: cd /home/user/hematopedia && python3 tools/examenes/parse.py tools/exam/out/lote1 dist
+(ignora avisos de los archivos q*.txt de compañeros). No toques ningún otro archivo, no ejecutes build.py ni uses /mnt/project-files. Responde en 2 líneas: archivo escrito, número de preguntas y si parse.py da avisos.

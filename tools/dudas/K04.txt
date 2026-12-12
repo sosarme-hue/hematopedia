@@ -1,0 +1,47 @@
+Revisión 12-12-2026 (verificador): NO REVISADO. El cupo del buscador web se agotó antes de empezar este lote; todo lo de abajo sigue pendiente.
+
+Lote K04 — datos no verificados con fuente primaria (fichas de personajes 19-24, ES y EN)
+
+19 Edward Donnall Thomas
+- Lista de colaboradores de Seattle (Storb, Neiman, Fefer, Clift, Buckner) y fecha exacta del traslado al Fred Hutchinson (1975): de memoria.
+- Trasplante de donante no emparentado de 1979 (publicado por Hansen et al., NEJM 1980): atribuido "a su grupo", sin verificar detalles.
+- Cifra EBMT ">40.000 trasplantes/año en Europa" y "varios miles en España (ONT)": formuladas de forma aproximada; conviene sustituir por la cifra de la última encuesta EBMT/memoria ONT.
+- Medalla Nacional de la Ciencia en 1990: no verificada.
+- Primer trasplante alogénico en España en 1976 (Clínic, Rozman): confirmado por Gran Enciclopèdia Catalana y Fundació Carreras.
+
+20 Brian Druker
+- "53 de 54 pacientes con respuesta hematológica completa a dosis >=300 mg" (NEJM 2001) y supervivencia IRIS 10 años 83,3 %: de memoria, muy citadas.
+- Premio Tang 2018 (con Tony Hunter y John Mendelsohn): no verificado con la web oficial.
+- Paginación y volumen del artículo ASC4FIRST (Hochhaus, NEJM 2024;391:885-898): sin verificar.
+- Portada de Time (mayo de 2001): de memoria.
+- No se cita ELN 2025 de LMC porque no se pudo confirmar su publicación; se cita ELN 2020.
+
+21 Janet Rowley
+- Que se casara "al día siguiente de licenciarse" y la espera de casi un año por la cuota de mujeres: tomado de biografías divulgativas, no de fuente primaria.
+- Estancia en Oxford 1970-1971 y anécdota de la mesa del comedor: relato de la propia Rowley en entrevistas; sin fuente concreta citada.
+- Que se trate de la t(8;21) descrita en 1973: de memoria.
+
+22 Carl June
+- Año de nacimiento (1953): no confirmado en la búsqueda.
+- Formación en trasplante en el Fred Hutchinson de Seattle y trabajo en el Naval Medical Research Institute: de memoria.
+- Bill Ludwig "funcionario de prisiones jubilado": de memoria.
+- Fecha de la muerte de su primera esposa (2001): de memoria.
+- Autorización del ARI-0001 por la AEMPS en 2021 (exención hospitalaria): de memoria (creo que febrero de 2021).
+- EN: recomendación de NICE para tisagenlecleucel en LLA (Cancer Drugs Fund, finales de 2018): de memoria.
+- Comunicado FDA sobre neoplasias T (noviembre 2023, advertencia en ficha 2024): de memoria.
+- Premio Breakthrough 2024 y academias (IOM 2012, NAS 2020): confirmados (Penn Medicine).
+
+23 Ciril Rozman
+- No se encontró si vive o ha fallecido: se ha puesto "n. 1929". REVISAR antes de publicar.
+- Nacimiento (19-6-1929, Liubliana), llegada a Cataluña (1948), licenciatura 1954, doctorado 1957, cátedras Salamanca 1967 y Barcelona 1969, primer TMO alogénico 1976, vicepresidente de la Fundació Carreras, director de Medicina Clínica: confirmados (Gran Enciclopèdia Catalana, Haematologica, fcarreras.org).
+- Fecha de la muerte de Pere Farreras (1968) y que Rozman asumiera la codirección del tratado tras ella: no se ha puesto el año en el texto; detalle no verificado.
+- Edición 19.ª del Farreras-Rozman (2020, dirs. Rozman y Cardellach): de memoria.
+- Honoris causa por la Universidad Católica de Valencia: confirmado (fcarreras.org); otros premios no verificados y omitidos.
+- Participación del Clínic en el ICGC (genoma de la LLC): de memoria.
+- Referencias 5-7 citadas sin año ni URL exacta.
+
+24 Alexis Carrel
+- Anécdotas de Sadi Carnot y de la bordadora de Lyon: relatos tradicionales, presentados como tales.
+- Transfusión de 1908 a la hija de Adrian Lambert (arteria radial del padre a vena de la pierna): de memoria; mes (marzo) sin verificar.
+- Renombramiento de la facultad de Lyon (1996, Laennec): de memoria.
+- Paginación de Lyon Méd 1902 y de Dutkowski 2008: sin verificar.

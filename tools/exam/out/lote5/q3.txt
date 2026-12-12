@@ -1,0 +1,699 @@
+@plaquetas|est|hemostasia/trombocitopenia-trombotica-inducida-por-vacunas/|no se administra heparina
+Q: En 2021, un hombre de 40 años acude 12 días después de la primera dosis de la vacuna ChAdOx1 con cefalea intensa progresiva, plaquetas de 60 × 10⁹/L y dímero D muy elevado. ¿Qué actitud inicial es correcta mientras se confirma el diagnóstico?
+= No administrar heparina ni transfundir plaquetas e iniciar inmunoglobulinas intravenosas sin esperar a los anticuerpos
+- Iniciar heparina no fraccionada intravenosa y transfundir plaquetas para prevenir la hemorragia cerebral
+- Esperar al resultado del ELISA anti-PF4 antes de iniciar cualquier tratamiento específico
+- Pautar ácido acetilsalicílico y repetir el hemograma en una semana en atención primaria
+X: Ante la sospecha de VITT no se administra heparina ni se transfunden plaquetas hasta descartarla, y las inmunoglobulinas intravenosas a dosis altas no se retrasan a la espera de los anticuerpos. La transfusión de plaquetas puede alimentar la trombosis y se reserva para hemorragia grave o cirugía urgente.
+q: In 2021, a 40-year-old man presents 12 days after his first dose of the ChAdOx1 vaccine with a severe, worsening headache, a platelet count of 60 × 10⁹/L and a markedly raised D-dimer. What is the correct initial approach while the diagnosis is being confirmed?
+= Give no heparin and no platelet transfusion, and start intravenous immunoglobulin without waiting for the antibodies
+- Start intravenous unfractionated heparin and transfuse platelets to prevent cerebral haemorrhage
+- Wait for the anti-PF4 ELISA result before starting any specific treatment
+- Prescribe aspirin and repeat the full blood count in a week in primary care
+x: When VITT is suspected, heparin is not given and platelets are not transfused until it has been ruled out, and high-dose intravenous immunoglobulin is not delayed while awaiting antibody results. Platelet transfusion may fuel thrombosis and is reserved for severe bleeding or urgent surgery.
+
+@plaquetas|est|hemostasia/trombocitopenia-trombotica-inducida-por-vacunas/|ELISA anti-PF4
+Q: ¿Qué prueba de laboratorio se usa para detectar los anticuerpos de la trombocitopenia trombótica inducida por vacunas (VITT)?
+= El ELISA anti-PF4, porque los inmunoensayos rápidos de la TIH son con frecuencia negativos
+- El inmunoensayo rápido por aglutinación de la TIH, que basta para descartarla si es negativo
+- La actividad de ADAMTS13, que es inferior al 10 % en la mayoría de los casos
+- La prueba de Coombs directa, positiva por anticuerpos unidos a las plaquetas
+X: El ELISA anti-PF4 es positivo en la gran mayoría de los casos de VITT; los inmunoensayos rápidos usados para la TIH (aglutinación o quimioluminiscencia) son a menudo negativos y no sirven para descartarla. La ADAMTS13 < 10 % es propia de la PTT.
+q: Which laboratory test is used to detect the antibodies of vaccine-induced immune thrombotic thrombocytopenia (VITT)?
+= The anti-PF4 ELISA, because rapid HIT immunoassays are often negative
+- The rapid agglutination HIT immunoassay, which is enough to rule it out if negative
+- ADAMTS13 activity, which is below 10 % in most cases
+- The direct Coombs test, positive because of antibodies bound to platelets
+x: The anti-PF4 ELISA is positive in the vast majority of VITT cases; the rapid immunoassays used for HIT (agglutination or chemiluminescence) are often negative and cannot rule it out. ADAMTS13 < 10 % is typical of TTP.
+
+@plaquetas|est|hemostasia/trombocitopenia-trombotica-inducida-por-vacunas/|posterior y progresivo
+Q: ¿Qué rasgo diferencia el dolor de cabeza de la VITT de las molestias habituales tras la vacunación?
+= Aparece entre 5 y 30 días después de la vacuna y es progresivo
+- Aparece en las primeras 24 horas y cede con paracetamol
+- Se acompaña siempre de fiebre alta durante los 3 primeros días
+- Es leve y mejora al tumbarse, a diferencia de la cefalea vacunal
+X: Las molestias habituales (fiebre, dolor muscular, cefalea leve) aparecen en los primeros 1-3 días y desaparecen solas; el dolor de cabeza de la VITT es posterior y progresivo, típicamente entre 5 y 30 días tras la vacuna, y empeora al tumbarse.
+q: Which feature distinguishes the headache of VITT from the usual symptoms after vaccination?
+= It appears 5 to 30 days after the vaccine and is progressive
+- It appears within the first 24 hours and settles with paracetamol
+- It is always accompanied by high fever during the first 3 days
+- It is mild and improves on lying down, unlike the vaccine headache
+x: The usual reactions (fever, muscle aches, mild headache) appear in the first 1-3 days and resolve on their own; the headache of VITT comes later and is progressive, typically 5 to 30 days after the vaccine, and worsens on lying down.
+
+@trombosis|est|hemostasia/embolia-pulmonar/|no se debe retrasar la derivación
+Q: Mujer de 46 años que consulta en su centro de salud por falta de aire brusca y dolor pleurítico 10 días después de una cirugía de rodilla; tiene taquicardia. ¿Qué debe hacer el médico de familia?
+= Derivarla de forma urgente al hospital sin esperar a un dímero D
+- Pedir un dímero D en el centro de salud y citarla con el resultado
+- Solicitar una radiografía de tórax y descartar la embolia si es normal
+- Iniciar un antiinflamatorio y revisarla en 48 horas
+X: Ante una sospecha de EP que no sea de probabilidad muy baja, la derivación es urgente y no se debe retrasar esperando un dímero D. Una radiografía o un ECG normales no descartan la embolia.
+q: A 46-year-old woman attends her GP practice with sudden breathlessness and pleuritic chest pain 10 days after knee surgery; she is tachycardic. What should the GP do?
+= Refer her urgently to hospital without waiting for a D-dimer
+- Request a D-dimer at the practice and book her in with the result
+- Request a chest X-ray and rule out embolism if it is normal
+- Start an anti-inflammatory and review her in 48 hours
+x: When PE is suspected and the probability is not very low, referral is urgent and should not be delayed while waiting for a D-dimer. A normal chest X-ray or ECG does not rule out embolism.
+
+@trombosis|est|hemostasia/embolia-pulmonar/|reperfusión de rescate si empeora
+Q: Hombre de 71 años con embolia pulmonar confirmada, presión arterial normal, sPESI de 1 punto, dilatación del ventrículo derecho en la angio-TC y troponina elevada. Según la ESC 2019, ¿cuál es el manejo orientativo?
+= Ingreso con monitorización y anticoagulación, reservando la reperfusión de rescate si empeora
+- Fibrinólisis sistémica inmediata, porque el ventrículo derecho está dilatado
+- Alta precoz con anticoagulante oral directo y control en atención primaria
+- Colocación de un filtro de vena cava como primera medida
+X: Es una EP de riesgo intermedio-alto (sPESI ≥ 1, disfunción del VD y troponina elevada): ingreso monitorizado, anticoagulación y reperfusión de rescate si empeora. En el ensayo PEITHO la fibrinólisis sistemática redujo la descompensación a costa de más sangrado grave e ictus hemorrágico.
+q: A 71-year-old man has confirmed pulmonary embolism, normal blood pressure, an sPESI of 1 point, right ventricular dilatation on CT pulmonary angiography and a raised troponin. According to ESC 2019, what is the suggested management?
+= Admission with monitoring and anticoagulation, reserving rescue reperfusion if he deteriorates
+- Immediate systemic thrombolysis, because the right ventricle is dilated
+- Early discharge on a direct oral anticoagulant with follow-up in primary care
+- Insertion of an inferior vena cava filter as the first measure
+x: This is intermediate-high-risk PE (sPESI ≥ 1, RV dysfunction and raised troponin): monitored admission, anticoagulation and rescue reperfusion if he deteriorates. In the PEITHO trial, routine thrombolysis reduced decompensation at the cost of more major bleeding and haemorrhagic stroke.
+
+@trombosis|est|hemostasia/embolia-pulmonar/|umbral ajustado por edad
+Q: En una mujer de 75 años con embolia pulmonar improbable según la escala de Wells, ¿qué umbral de dímero D permite descartarla según el ajuste por edad?
+= 750 ng/mL FEU, es decir, la edad multiplicada por 10
+- 500 ng/mL FEU, igual que en cualquier adulto
+- 1.000 ng/mL FEU, el umbral fijo para mayores de 65 años
+- 1.500 ng/mL FEU, el doble del valor habitual
+X: El umbral ajustado por edad (edad × 10 ng/mL FEU en mayores de 50 años) permitió descartar la EP sin TC en más personas mayores (ADJUST-PE, 2014). El umbral de 1.000 ng/mL corresponde al algoritmo YEARS cuando no hay ningún criterio, no al ajuste por edad.
+q: In a 75-year-old woman with pulmonary embolism unlikely according to the Wells score, which D-dimer cut-off allows it to be ruled out using age adjustment?
+= 750 ng/mL FEU, that is, age multiplied by 10
+- 500 ng/mL FEU, the same as for any adult
+- 1,000 ng/mL FEU, the fixed cut-off for people over 65
+- 1,500 ng/mL FEU, double the usual value
+x: The age-adjusted cut-off (age × 10 ng/mL FEU in people over 50) allowed PE to be ruled out without CT in more older people (ADJUST-PE, 2014). The 1,000 ng/mL cut-off belongs to the YEARS algorithm when no criteria are present, not to age adjustment.
+
+@hemorragicos|est|hemostasia/coagulopatia-de-la-enfermedad-hepatica/|sea cual sea el INR
+Q: Hombre de 62 años con cirrosis, INR de 1,9 y plaquetas de 70 × 10⁹/L, que necesita una paracentesis por ascitis. ¿Qué se recomienda respecto a la hemostasia?
+= Hacerla sin corrección profiláctica, porque es un procedimiento de bajo riesgo
+- Transfundir plasma antes para normalizar el INR por debajo de 1,5
+- Transfundir plaquetas hasta superar 100 × 10⁹/L antes de la punción
+- Administrar factor VII activado recombinante una hora antes
+X: En procedimientos de bajo riesgo como la paracentesis no se hace corrección profiláctica, sea cual sea el INR o la cifra habitual de plaquetas. El plasma corrige poco el INR, no mejora la generación de trombina y aumenta el volumen y la presión portal.
+q: A 62-year-old man with cirrhosis, an INR of 1.9 and platelets of 70 × 10⁹/L needs a paracentesis for ascites. What is recommended regarding haemostasis?
+= Perform it without prophylactic correction, because it is a low-risk procedure
+- Transfuse plasma beforehand to bring the INR below 1.5
+- Transfuse platelets to above 100 × 10⁹/L before the procedure
+- Give recombinant activated factor VII one hour beforehand
+x: For low-risk procedures such as paracentesis, no prophylactic correction is made, whatever the INR or the person's usual platelet count. Plasma barely corrects the INR, does not improve thrombin generation and increases volume and portal pressure.
+
+@hemorragicos|est|hemostasia/coagulopatia-de-la-enfermedad-hepatica/|no los anticoagulantes naturales
+Q: ¿Por qué un INR alargado en la cirrosis no predice el riesgo de sangrar en un procedimiento?
+= Porque solo refleja los factores procoagulantes y no los anticoagulantes naturales, que también están bajos
+- Porque en la cirrosis el INR está falsamente alargado por el exceso de bilirrubina en la muestra
+- Porque los factores de la coagulación están normales y el INR depende solo de las plaquetas
+- Porque el INR solo se altera cuando hay déficit de vitamina K asociado
+X: El TP, el INR y el TTPa miden los factores procoagulantes, no los anticoagulantes naturales (antitrombina, proteínas C y S) que también bajan; por eso la hemostasia está reequilibrada. El INR es un buen marcador pronóstico (Child-Pugh, MELD), pero no del riesgo hemorrágico.
+q: Why does a prolonged INR in cirrhosis not predict the risk of bleeding during a procedure?
+= Because it reflects only the procoagulant factors and not the natural anticoagulants, which are also low
+- Because in cirrhosis the INR is falsely prolonged by excess bilirubin in the sample
+- Because clotting factors are normal and the INR depends only on platelets
+- Because the INR is only altered when there is associated vitamin K deficiency
+x: PT, INR and APTT measure procoagulant factors, not the natural anticoagulants (antithrombin, proteins C and S) that also fall; this is why haemostasis is rebalanced. The INR is a good prognostic marker (Child-Pugh, MELD) but not a marker of bleeding risk.
+
+@hemorragicos|est|hemostasia/coagulopatia-de-la-enfermedad-hepatica/|Factor VIII alto
+Q: En una persona con cirrosis, TP alargado y plaquetas bajas, ¿qué dato de laboratorio ayuda a distinguir la hemostasia reequilibrada de una coagulación intravascular diseminada?
+= El factor VIII, que es normal o alto en la cirrosis y suele bajar en la CID
+- El TTPa, que está muy alargado en la cirrosis y es normal en la CID
+- El dímero D, que es normal en la CID y muy alto en la cirrosis
+- El fibrinógeno, que sube de forma rápida en la CID y baja en la cirrosis
+X: El factor VIII no se fabrica solo en el hígado y en la cirrosis está normal o alto, mientras que en la CID suele bajar, junto con una caída rápida de plaquetas y fibrinógeno y un dímero D muy alto.
+q: In a person with cirrhosis, prolonged PT and low platelets, which laboratory finding helps distinguish rebalanced haemostasis from disseminated intravascular coagulation?
+= Factor VIII, which is normal or high in cirrhosis and usually falls in DIC
+- The APTT, which is markedly prolonged in cirrhosis and normal in DIC
+- D-dimer, which is normal in DIC and very high in cirrhosis
+- Fibrinogen, which rises rapidly in DIC and falls in cirrhosis
+x: Factor VIII is not made only in the liver and is normal or high in cirrhosis, whereas in DIC it usually falls, together with a rapid drop in platelets and fibrinogen and a very high D-dimer.
+
+@sangre-sintomas-urgencias|est|urgencias/hemorragia-en-el-nino-cuando-pensar-en-un-trastorno-de-la-coagulacion/|posible sepsis meningocócica
+Q: Niño de 3 años con fiebre de 39 °C, decaimiento y manchas puntiformes rojas que no desaparecen al presionar con un vaso. ¿Qué hay que hacer?
+= Llamar al 112 o acudir de inmediato a urgencias por posible sepsis meningocócica
+- Dar ibuprofeno y observar la evolución de las manchas en casa durante 24 horas
+- Pedir un hemograma programado en el centro de salud para la semana siguiente
+- Aplicar frío local y consultar si las manchas persisten más de tres días
+X: Las petequias con fiebre o mal estado pueden indicar una sepsis meningocócica y exigen valoración inmediata (112 si está decaído). Además, no se debe dar ibuprofeno ni aspirina a un niño con sangrado o moratones sin causa.
+q: A 3-year-old boy has a temperature of 39 °C, is lethargic and has pinpoint red spots that do not fade when a glass is pressed on them. What should be done?
+= Call 112 or go to the emergency department immediately because of possible meningococcal sepsis
+- Give ibuprofen and watch how the spots evolve at home for 24 hours
+- Book a routine full blood count at the health centre for the following week
+- Apply a cold compress and seek advice if the spots last more than three days
+x: Petechiae with fever or a child who looks unwell may indicate meningococcal sepsis and need immediate assessment (112 if the child is lethargic). Ibuprofen or aspirin should also not be given to a child with unexplained bleeding or bruising.
+
+@sangre-sintomas-urgencias|est|urgencias/hemorragia-en-el-nino-cuando-pensar-en-un-trastorno-de-la-coagulacion/|bebé que no se desplaza
+Q: Lactante de 3 meses, que aún no se voltea ni gatea, llevado a consulta por un moratón en la mejilla sin explicación clara. ¿Cómo debe valorarse?
+= Es un hallazgo de alarma que obliga a estudiarlo y a descartar lesiones no accidentales
+- Es un moratón habitual de la edad que no requiere ninguna actuación
+- Solo debe estudiarse si hay antecedentes familiares de hemofilia
+- Basta con tranquilizar a la familia y revisarlo si aparecen más moratones
+X: Cualquier moratón o sangrado en un bebé que no se desplaza es una señal de alarma («el bebé que no se desplaza, no se amorata»); la regla TEN-4-FACESp incluye las mejillas y cualquier moratón en menores de 4,99 meses. Se estudia la coagulación y se valora el maltrato, porque ambas cosas pueden coexistir.
+q: A 3-month-old baby, who cannot yet roll over or crawl, is brought in with a bruise on the cheek and no clear explanation. How should this be assessed?
+= It is a red-flag finding that requires investigation and exclusion of non-accidental injury
+- It is a normal bruise for this age that needs no action
+- It only needs investigating if there is a family history of haemophilia
+- It is enough to reassure the family and review if more bruises appear
+x: Any bruise or bleeding in a baby who is not yet mobile is a red flag ("those who don't cruise rarely bruise"); the TEN-4-FACESp rule includes the cheeks and any bruise in infants under 4.99 months. Coagulation is investigated and abuse is assessed, as both can coexist.
+
+@sangre-sintomas-urgencias|lab|urgencias/hemorragia-en-el-nino-cuando-pensar-en-un-trastorno-de-la-coagulacion/|aguja fina y presión prolongada
+Q: La enfermera pediátrica va a vacunar a un niño de 2 años con hemofilia A grave. ¿Cómo debe administrar la vacuna?
+= Por vía subcutánea, con aguja fina y presión prolongada en el punto de inyección
+- Por vía intramuscular profunda en el muslo, con masaje posterior para dispersarla
+- Por vía intramuscular, tras administrar ibuprofeno para evitar el dolor
+- Solo en el hospital, por vía intravenosa junto con el concentrado de factor
+X: En niños con un trastorno de la coagulación conocido la vacunación se hace por vía subcutánea con aguja fina y presión prolongada; las inyecciones intramusculares se evitan por riesgo de hematoma, y el ibuprofeno está desaconsejado.
+q: The paediatric nurse is about to vaccinate a 2-year-old boy with severe haemophilia A. How should the vaccine be given?
+= Subcutaneously, with a fine needle and prolonged pressure on the injection site
+- Deep intramuscularly into the thigh, followed by massage to disperse it
+- Intramuscularly, after giving ibuprofen to prevent pain
+- Only in hospital, intravenously together with the factor concentrate
+x: In children with a known bleeding disorder, vaccines are given subcutaneously with a fine needle and prolonged pressure; intramuscular injections are avoided because of the risk of haematoma, and ibuprofen is not advised.
+
+@pruebas-tratamientos-farmacos|lab|pruebas/anti-xa-y-medicion-de-anticoagulantes-directos/|unas 4 horas tras la inyección
+Q: Se solicita una actividad anti-Xa a una embarazada con válvula cardiaca mecánica tratada con heparina de bajo peso molecular subcutánea. ¿Cuándo debe hacerse la extracción?
+= En el pico, unas 4 horas después de la inyección, anotando la hora de la dosis
+- Justo antes de la siguiente dosis, sin necesidad de anotar la hora
+- En cualquier momento del día, porque los niveles son estables
+- A los 30 minutos de la inyección, cuando la concentración es máxima
+X: El anti-Xa de la heparina de bajo peso molecular se mide en el pico, unas 4 horas tras la inyección subcutánea (entre 3 y 5), y es decisivo anotar la hora de la última dosis y de la extracción. Las válvulas mecánicas en el embarazo son una de sus indicaciones.
+q: An anti-Xa level is requested for a pregnant woman with a mechanical heart valve on subcutaneous low-molecular-weight heparin. When should the sample be taken?
+= At the peak, about 4 hours after the injection, recording the time of the dose
+- Just before the next dose, with no need to record the time
+- At any time of day, because levels are stable
+- 30 minutes after the injection, when the concentration is highest
+x: The anti-Xa level for low-molecular-weight heparin is measured at the peak, about 4 hours after the subcutaneous injection (between 3 and 5), and recording the time of the last dose and of the sample is essential. Mechanical valves in pregnancy are one of its indications.
+
+@pruebas-tratamientos-farmacos|lab|pruebas/anti-xa-y-medicion-de-anticoagulantes-directos/|centrifugar en la primera hora
+Q: ¿Qué cuidado preanalítico es importante en una muestra para medir el anti-Xa de un paciente con heparina no fraccionada?
+= Tubo de citrato bien lleno y centrifugado en la primera hora, porque las plaquetas neutralizan la heparina si la muestra espera
+- Tubo de EDTA lila, que conserva mejor la heparina durante 24 horas
+- Tubo seco con gel, para poder añadir después otras pruebas bioquímicas
+- Refrigerar la sangre entera durante la noche y procesarla al día siguiente
+X: El anti-Xa se mide en tubo de citrato sódico al 3,2 % bien lleno y procesado en pocas horas; conviene centrifugar en la primera hora porque la heparina no fraccionada se neutraliza in vitro por las plaquetas si la muestra espera demasiado.
+q: Which pre-analytical precaution is important for a sample to measure the anti-Xa level of a patient on unfractionated heparin?
+= A well-filled citrate tube centrifuged within the first hour, because platelets neutralise heparin if the sample is left waiting
+- A lavender EDTA tube, which preserves heparin better for 24 hours
+- A plain gel tube, so that other biochemistry tests can be added later
+- Refrigerating the whole blood overnight and processing it the next day
+x: Anti-Xa is measured in a well-filled 3.2 % sodium citrate tube processed within a few hours; it should ideally be centrifuged within the first hour because unfractionated heparin is neutralised in vitro by platelets if the sample waits too long.
+
+@pruebas-tratamientos-farmacos|est|pruebas/anti-xa-y-medicion-de-anticoagulantes-directos/|Se considera administrar el antídoto específico
+Q: Hombre de 79 años en tratamiento con apixabán que ingresa con una hemorragia digestiva grave; el anti-Xa calibrado para apixabán es de 140 ng/mL. ¿Cómo se interpreta según la ISTH?
+= Queda fármaco relevante y se considera administrar el antídoto específico
+- El nivel está dentro del intervalo terapéutico y no cambia la actitud
+- Indica que el apixabán ya no tiene efecto y se puede reanudar
+- Hay que confirmarlo con el INR antes de tomar decisiones
+X: Con hemorragia grave y concentración de ACOD > 50 ng/mL se considera el antídoto específico (ISTH SSC 2016). Para los ACOD no existe un intervalo terapéutico validado, y el INR nunca sirve para valorarlos.
+q: A 79-year-old man on apixaban is admitted with severe gastrointestinal bleeding; the apixaban-calibrated anti-Xa level is 140 ng/mL. How is this interpreted according to the ISTH?
+= A relevant amount of drug remains and the specific antidote should be considered
+- The level is within the therapeutic range and does not change management
+- It shows that apixaban no longer has any effect and can be restarted
+- It must be confirmed with the INR before any decision is made
+x: With severe bleeding and a DOAC concentration > 50 ng/mL, the specific antidote is considered (ISTH SSC 2016). There is no validated therapeutic range for DOACs, and the INR is never useful for assessing them.
+
+@guias-historia|est|novedades/rebalanceo-de-la-hemostasia-fitusiran-concizumab-y-marstacimab/|ARN pequeño de interferencia
+Q: ¿Cómo actúa el fitusirán en la profilaxis de la hemofilia?
+= Es un ARN pequeño de interferencia que reduce la síntesis hepática de antitrombina
+- Es un anticuerpo biespecífico que imita al factor VIII activado
+- Es un anticuerpo monoclonal que bloquea el inhibidor de la vía del factor tisular
+- Es un vector viral que aporta una copia funcional del gen del factor IX
+X: El fitusirán es un siRNA que silencia la síntesis hepática de antitrombina; concizumab y marstacimab bloquean el TFPI y el emicizumab imita al factor VIIIa. La pauta actual mantiene la antitrombina entre el 15 % y el 35 % por el riesgo de trombosis.
+q: How does fitusiran work in haemophilia prophylaxis?
+= It is a small interfering RNA that reduces hepatic synthesis of antithrombin
+- It is a bispecific antibody that mimics activated factor VIII
+- It is a monoclonal antibody that blocks tissue factor pathway inhibitor
+- It is a viral vector that provides a functional copy of the factor IX gene
+x: Fitusiran is an siRNA that silences hepatic antithrombin synthesis; concizumab and marstacimab block TFPI and emicizumab mimics factor VIIIa. The current regimen keeps antithrombin between 15 % and 35 % because of the risk of thrombosis.
+
+@guias-historia|est|novedades/rebalanceo-de-la-hemostasia-fitusiran-concizumab-y-marstacimab/|sirven igual para la hemofilia A y la B
+Q: Frente a reponer el factor que falta, ¿qué ventaja principal tienen los fármacos de rebalanceo de la hemostasia?
+= Como no dependen del factor que falta, sirven para la hemofilia A y la B y funcionan aunque haya inhibidores
+- Corrigen el TTPa y permiten vigilar su efecto con las pruebas de coagulación habituales
+- Eliminan por completo el riesgo de sangrado y la necesidad de factor ante cirugías
+- Carecen de riesgo trombótico, porque no modifican los anticoagulantes naturales
+X: Al reducir los frenos naturales (antitrombina o TFPI) en lugar de reponer factor, sirven igual para la hemofilia A y la B y funcionan con inhibidores. No eliminan del todo el sangrado, su monitorización es imperfecta y su principal preocupación es precisamente la trombosis.
+q: Compared with replacing the missing factor, what is the main advantage of haemostatic rebalancing drugs?
+= As they do not depend on the missing factor, they work for haemophilia A and B and even when inhibitors are present
+- They correct the APTT and allow their effect to be monitored with routine clotting tests
+- They completely eliminate the risk of bleeding and the need for factor before surgery
+- They carry no thrombotic risk, because they do not alter the natural anticoagulants
+x: By reducing the natural brakes (antithrombin or TFPI) rather than replacing factor, they work equally for haemophilia A and B and in the presence of inhibitors. They do not abolish bleeding, monitoring is imperfect and their main concern is precisely thrombosis.
+
+@guias-historia|est|novedades/rebalanceo-de-la-hemostasia-fitusiran-concizumab-y-marstacimab/|dosis más bajas
+Q: Varón de 30 años con hemofilia A en profilaxis con concizumab que sufre un sangrado muscular importante. ¿Qué precaución hay que tener al tratarlo con factor o agentes de bypass?
+= Usar dosis más bajas de lo habitual según el plan escrito de la unidad, por riesgo de trombosis
+- Usar dosis más altas de lo habitual, porque el concizumab reduce la respuesta al factor
+- Suspender el concizumab durante un mes antes de administrar cualquier factor
+- Evitar cualquier factor y tratar solo con reposo y hielo
+X: Con los fármacos de rebalanceo, los sangrados importantes o las cirugías se tratan con factor o bypass a dosis más bajas de lo habitual y según el plan escrito de la unidad de hemofilia, porque la combinación aumenta el riesgo de trombosis; los eventos de los ensayos aparecieron sobre todo al combinar con dosis altas.
+q: A 30-year-old man with haemophilia A on concizumab prophylaxis has a significant muscle bleed. What precaution is needed when treating him with factor or bypassing agents?
+= Use lower doses than usual following the haemophilia centre's written plan, because of the risk of thrombosis
+- Use higher doses than usual, because concizumab reduces the response to factor
+- Stop concizumab for a month before giving any factor
+- Avoid all factor and treat only with rest and ice
+x: With rebalancing drugs, major bleeds or surgery are treated with factor or bypassing agents at lower doses than usual and according to the haemophilia centre's written plan, because the combination increases the risk of thrombosis; the events in the trials occurred mainly when combined with high doses.
+
+@sangre-sintomas-urgencias|lab|sintomas/plaquetas-bajas/|repitiendo el recuento en un tubo de
+Q: Un analizador da 45 × 10⁹/L plaquetas en un hemograma de rutina de una persona sin ningún síntoma de sangrado. ¿Qué debe hacer el laboratorio para descartar una seudotrombocitopenia?
+= Revisar el frotis buscando agregados y repetir el recuento en un tubo de citrato
+- Repetir el recuento en otro tubo de EDTA lila de la misma extracción
+- Informar el resultado sin más, porque los analizadores no se equivocan con las plaquetas
+- Pedir directamente un aspirado de médula ósea para confirmar la cifra
+X: El EDTA puede agrupar las plaquetas y el analizador las cuenta mal (seudotrombocitopenia); se confirma mirando el frotis (grumos de plaquetas) y repitiendo el recuento en un tubo de citrato o de heparina. Repetirlo en EDTA reproduciría el mismo artefacto.
+q: An analyser reports a platelet count of 45 × 10⁹/L on a routine full blood count from a person with no bleeding symptoms. What should the laboratory do to rule out pseudothrombocytopenia?
+= Review the blood film for clumps and repeat the count in a citrate tube
+- Repeat the count in another lavender EDTA tube from the same draw
+- Report the result as it is, because analysers do not make mistakes with platelets
+- Request a bone marrow aspirate straight away to confirm the count
+x: EDTA can make platelets clump so that the analyser miscounts them (pseudothrombocytopenia); this is confirmed by examining the film (platelet clumps) and repeating the count in a citrate or heparin tube. Repeating it in EDTA would reproduce the same artefact.
+
+@sangre-sintomas-urgencias|est|sintomas/plaquetas-bajas/|suspende toda heparina
+Q: Hombre de 68 años ingresado tras una cirugía de cadera, con heparina desde hace 7 días, cuyas plaquetas bajan de 250 a 100 × 10⁹/L. La escala 4T es intermedia. ¿Qué se debe hacer?
+= Suspender toda heparina, cambiar a otro anticoagulante y contactar con hematología en el día
+- Mantener la heparina y transfundir plaquetas para evitar el sangrado
+- Suspender la anticoagulación por completo hasta que se normalicen las plaquetas
+- Cambiar de heparina no fraccionada a heparina de bajo peso molecular
+X: La TIH suele aparecer 5-10 días tras empezar la heparina con una caída de plaquetas de más del 50 %; ante la sospecha se suspende toda heparina y se cambia a otro anticoagulante, porque paradójicamente produce trombosis. No se transfunden plaquetas salvo hemorragia grave.
+q: A 68-year-old man admitted after hip surgery, on heparin for 7 days, has a platelet fall from 250 to 100 × 10⁹/L. The 4Ts score is intermediate. What should be done?
+= Stop all heparin, switch to another anticoagulant and contact haematology the same day
+- Continue heparin and transfuse platelets to prevent bleeding
+- Stop anticoagulation completely until platelets return to normal
+- Switch from unfractionated heparin to low-molecular-weight heparin
+x: HIT usually appears 5-10 days after starting heparin, with a platelet fall of more than 50 %; when suspected, all heparin is stopped and another anticoagulant is started, because it paradoxically causes thrombosis. Platelets are not transfused except for severe bleeding.
+
+@sangre-sintomas-urgencias|est|sintomas/plaquetas-bajas/|repetir en 1-3 meses
+Q: Mujer de 45 años, asintomática, con plaquetas de 125 × 10⁹/L en dos análisis, resto del hemograma normal y sin hallazgos en la exploración. ¿Qué actitud es la adecuada?
+= Control en atención primaria, repetir en 1-3 meses y buscar causas comunes
+- Derivación urgente a hematología el mismo día
+- Aspirado de médula ósea para descartar una leucemia
+- Iniciar corticoides por sospecha de trombocitopenia inmune
+X: Unas plaquetas de 100-150 × 10⁹/L aisladas y estables sin síntomas se controlan en atención primaria repitiendo en 1-3 meses y buscando causas comunes (fármacos, alcohol, hígado, virus). Alrededor del 2,5 % de las personas sanas tienen cifras algo por debajo de 150.
+q: A 45-year-old asymptomatic woman has platelets of 125 × 10⁹/L on two tests, with an otherwise normal full blood count and normal examination. What is the appropriate approach?
+= Follow-up in primary care, repeating in 1-3 months and looking for common causes
+- Urgent same-day referral to haematology
+- Bone marrow aspirate to rule out leukaemia
+- Start corticosteroids for suspected immune thrombocytopenia
+x: Isolated, stable platelets of 100-150 × 10⁹/L without symptoms are followed up in primary care, repeating in 1-3 months and looking for common causes (drugs, alcohol, liver, viruses). About 2.5 % of healthy people have counts slightly below 150.
+
+@sangre-sintomas-urgencias|lab|la-sangre/hematologia-laboratorio-enfermeria-y-atencion-primaria-quien-hace-que/|tiempos falsamente alargados
+Q: ¿Qué error preanalítico es típico de un tubo de tapón azul claro (citrato sódico 3,2 %) poco lleno?
+= Tiempos de coagulación falsamente alargados por exceso de anticoagulante
+- Seudotrombocitopenia por agregación de las plaquetas
+- Potasio y LDH falsamente elevados por hemólisis
+- Tiempos de coagulación falsamente acortados por activación del coágulo
+X: El tubo de citrato exige una proporción 1:9 con la sangre; si se llena poco, sobra anticoagulante y los tiempos (TP, INR, TTPa) salen falsamente alargados. La seudotrombocitopenia es propia del EDTA y la hemólisis altera el potasio y la LDH del tubo seco.
+q: Which pre-analytical error is typical of an under-filled light blue top tube (3.2 % sodium citrate)?
+= Falsely prolonged clotting times because of excess anticoagulant
+- Pseudothrombocytopenia due to platelet clumping
+- Falsely raised potassium and LDH due to haemolysis
+- Falsely shortened clotting times due to clot activation
+x: The citrate tube requires a 1:9 ratio with blood; if under-filled, there is excess anticoagulant and the times (PT, INR, APTT) come out falsely prolonged. Pseudothrombocytopenia is typical of EDTA, and haemolysis alters potassium and LDH in the plain tube.
+
+@sangre-sintomas-urgencias|est|la-sangre/hematologia-laboratorio-enfermeria-y-atencion-primaria-quien-hace-que/|1 de cada 20 personas sanas
+Q: Un paciente sano está preocupado porque uno de los parámetros de su análisis sale ligeramente fuera de rango. ¿Qué explicación es correcta?
+= Los intervalos se calculan con el 95 % central de personas sanas, así que 1 de cada 20 sanos queda fuera en cada prueba
+- Cualquier valor fuera de rango indica una enfermedad que debe estudiar el hematólogo
+- Los intervalos de referencia son idénticos en todos los laboratorios, edades y sexos
+- Un valor aislado fuera de rango tiene más valor que la tendencia en el tiempo
+X: Por definición, 1 de cada 20 personas sanas queda fuera del intervalo en cada prueba, y con 20 parámetros la probabilidad de tener alguno «alterado» ronda el 64 %. Los intervalos dependen del laboratorio, la edad, el sexo y otros factores, y la tendencia vale más que un valor aislado.
+q: A healthy patient is worried because one of the results on his blood test is slightly outside the reference range. Which explanation is correct?
+= Ranges are calculated from the central 95 % of healthy people, so 1 in 20 healthy people falls outside on each test
+- Any out-of-range value indicates a disease that must be investigated by a haematologist
+- Reference ranges are identical in all laboratories, ages and sexes
+- A single out-of-range value is more informative than the trend over time
+x: By definition, 1 in 20 healthy people falls outside the range on each test, and with 20 parameters the probability of at least one "abnormal" result is about 64 %. Ranges depend on the laboratory, age, sex and other factors, and the trend matters more than a single value.
+
+@sangre-sintomas-urgencias|est|la-sangre/hematologia-laboratorio-enfermeria-y-atencion-primaria-quien-hace-que/|Blastos en sangre periférica
+Q: Médico de familia que recibe el hemograma de un hombre de 60 años con cansancio, en el que el laboratorio informa de blastos en sangre periférica. ¿Con qué prioridad debe derivarlo?
+= Urgente, a urgencias hospitalarias el mismo día
+- Vía rápida de sospecha de cáncer, con cita en unas semanas
+- Preferente a hematología, en las próximas semanas
+- Normal, tras repetir el hemograma en tres meses
+X: Los blastos en sangre periférica son un criterio de derivación urgente el mismo día, igual que la pancitopenia no explicada o las plaquetas < 20 × 10⁹/L. No debe retrasarse la derivación urgente esperando una cita programada.
+q: A GP receives the full blood count of a 60-year-old man with tiredness, in which the laboratory reports blasts in the peripheral blood. With what priority should he be referred?
+= Urgently, to the hospital emergency department the same day
+- Via the suspected cancer fast-track pathway, with an appointment in a few weeks
+- Soon to haematology, within the next few weeks
+- Routinely, after repeating the full blood count in three months
+x: Blasts in the peripheral blood are a criterion for urgent same-day referral, as are unexplained pancytopenia or platelets < 20 × 10⁹/L. Urgent referral should not be delayed while waiting for a scheduled appointment.
+
+@anemias|est|enfermedades/deficit-de-piruvato-cinasa-y-otras-enzimopatias/|Actividad enzimática de la PK
+Q: Mujer de 22 años con anemia hemolítica crónica con Coombs negativo, sin esferocitos ni hemoglobina anómala, antecedentes de ictericia neonatal y ferritina alta sin haber sido transfundida. ¿Qué estudio confirma la sospecha más probable?
+= La actividad enzimática de la piruvato cinasa en hematíes junto con el estudio genético de PKLR
+- La prueba de EMA y la ectacitometría para confirmar una esferocitosis hereditaria
+- La citometría de flujo para hemoglobinuria paroxística nocturna como única prueba
+- La electroforesis de hemoglobina para confirmar una beta talasemia
+X: Una anemia hemolítica crónica no esferocítica con Coombs negativo y sobrecarga de hierro sin transfusiones sugiere déficit de piruvato cinasa; el consenso de 2019 recomienda combinar la actividad enzimática de la PK con el estudio genético de PKLR, tras descartar otras causas.
+q: A 22-year-old woman has chronic Coombs-negative haemolytic anaemia, with no spherocytes or abnormal haemoglobin, a history of neonatal jaundice and high ferritin without ever having been transfused. Which investigation confirms the most likely diagnosis?
+= Red cell pyruvate kinase enzyme activity together with genetic testing of PKLR
+- EMA binding test and ektacytometry to confirm hereditary spherocytosis
+- Flow cytometry for paroxysmal nocturnal haemoglobinuria as the only test
+- Haemoglobin electrophoresis to confirm beta thalassaemia
+x: Chronic non-spherocytic Coombs-negative haemolytic anaemia with iron overload without transfusion suggests pyruvate kinase deficiency; the 2019 consensus recommends combining PK enzyme activity with genetic testing of PKLR, after excluding other causes.
+
+@anemias|est|enfermedades/deficit-de-piruvato-cinasa-y-otras-enzimopatias/|esperar al menos 2-3 meses
+Q: ¿Por qué no debe medirse la actividad de la piruvato cinasa poco después de una transfusión de hematíes?
+= Porque los hematíes del donante pueden dar un resultado falsamente normal; hay que esperar al menos 2-3 meses
+- Porque la transfusión inactiva la enzima y da un resultado falsamente bajo durante años
+- Porque la transfusión provoca una hemólisis que impide procesar la muestra
+- Porque la actividad enzimática solo puede medirse en ayunas y sin tratamiento
+X: Una transfusión reciente aporta hematíes con enzima normal y puede enmascarar el déficit, por lo que conviene esperar al menos 2-3 meses; la reticulocitosis y la contaminación por leucocitos también pueden dar valores falsamente normales. En pacientes muy transfundidos es especialmente útil el estudio genético.
+q: Why should pyruvate kinase activity not be measured shortly after a red cell transfusion?
+= Because donor red cells may give a falsely normal result; at least 2-3 months should pass
+- Because transfusion inactivates the enzyme and gives a falsely low result for years
+- Because transfusion causes haemolysis that prevents the sample being processed
+- Because enzyme activity can only be measured when fasting and off treatment
+x: A recent transfusion supplies red cells with normal enzyme and may mask the deficiency, so it is advisable to wait at least 2-3 months; reticulocytosis and leucocyte contamination can also give falsely normal values. In heavily transfused patients, genetic testing is particularly useful.
+
+@anemias|est|enfermedades/deficit-de-piruvato-cinasa-y-otras-enzimopatias/|No debe suspenderse bruscamente
+Q: ¿Qué precaución práctica es importante con el mitapivat en adultos con déficit de piruvato cinasa?
+= No debe suspenderse bruscamente, porque se han descrito hemólisis agudas al retirarlo de golpe
+- Debe evitarse en personas con variantes de cambio de aminoácido, que no responden
+- Debe administrarse por vía intravenosa en el hospital de día cada mes
+- Debe combinarse siempre con hierro oral para potenciar su efecto
+X: El mitapivat, activador alostérico oral de la PK, se retira de forma escalonada porque la suspensión brusca puede causar hemólisis aguda. No funciona en personas con dos variantes que anulan la proteína, y el hierro sin ferropenia demostrada puede agravar la sobrecarga.
+q: Which practical precaution is important with mitapivat in adults with pyruvate kinase deficiency?
+= It must not be stopped abruptly, because acute haemolysis has been described on sudden withdrawal
+- It should be avoided in people with missense variants, who do not respond
+- It must be given intravenously in the day unit every month
+- It should always be combined with oral iron to enhance its effect
+x: Mitapivat, an oral allosteric activator of PK, is withdrawn gradually because abrupt discontinuation can cause acute haemolysis. It does not work in people with two variants that abolish the protein, and iron without proven deficiency may worsen overload.
+
+@citopenias|est|enfermedades/eosinofilia/|hiperinfestación
+Q: Hombre de 52 años nacido en Ecuador, que vive en España desde hace 20 años, con eosinófilos de 1,1 × 10⁹/L; su reumatólogo quiere iniciar corticoides. ¿Qué debe hacerse antes?
+= Descartar la estrongiloidosis o tratarla de forma empírica con ivermectina
+- Nada, porque tras 20 años en España no puede persistir ningún parásito
+- Iniciar los corticoides, que además normalizarán los eosinófilos
+- Pedir un aspirado de médula ósea antes de cualquier tratamiento
+X: El Strongyloides puede persistir décadas, y los corticoides pueden desencadenar una hiperinfestación potencialmente mortal; por eso se descarta con serología o se trata de forma empírica con ivermectina antes de empezarlos. Bajar los eosinófilos con corticoides puede además ocultar la causa.
+q: A 52-year-old man born in Ecuador, who has lived in Spain for 20 years, has an eosinophil count of 1.1 × 10⁹/L; his rheumatologist wants to start corticosteroids. What should be done first?
+= Rule out strongyloidiasis or treat it empirically with ivermectin
+- Nothing, because no parasite can persist after 20 years in Spain
+- Start the corticosteroids, which will also normalise the eosinophils
+- Request a bone marrow aspirate before any treatment
+x: Strongyloides can persist for decades, and corticosteroids can trigger potentially fatal hyperinfection; it is therefore excluded by serology or treated empirically with ivermectin before starting them. Lowering eosinophils with corticosteroids may also mask the cause.
+
+@citopenias|est|enfermedades/eosinofilia/|responden de forma espectacular
+Q: Varón de 45 años con hipereosinofilia persistente, esplenomegalia y triptasa y vitamina B12 elevadas; el estudio molecular detecta la fusión FIP1L1::PDGFRA. ¿Qué tratamiento es de elección?
+= Imatinib, al que responden de forma espectacular las formas con PDGFRA
+- Pemigatinib, indicado de primera línea en las fusiones de PDGFRA
+- Ivermectina empírica, por sospecha de parasitosis oculta
+- Mepolizumab en monoterapia como único tratamiento posible
+X: Las neoplasias con reordenamiento de PDGFRA o PDGFRB responden de forma espectacular al imatinib, a dosis más bajas que en la leucemia mieloide crónica. El pemigatinib se usa en las formas con FGFR1 en recaída o refractariedad.
+q: A 45-year-old man has persistent hypereosinophilia, splenomegaly and raised tryptase and vitamin B12; molecular testing detects the FIP1L1::PDGFRA fusion. What is the treatment of choice?
+= Imatinib, to which PDGFRA-rearranged forms respond dramatically
+- Pemigatinib, indicated first line for PDGFRA fusions
+- Empirical ivermectin, for suspected hidden parasitic infection
+- Mepolizumab monotherapy as the only possible treatment
+x: Neoplasms with PDGFRA or PDGFRB rearrangements respond dramatically to imatinib, at lower doses than in chronic myeloid leukaemia. Pemigatinib is used in relapsed or refractory FGFR1-rearranged forms.
+
+@citopenias|lab|enfermedades/eosinofilia/|congelar el pescado
+Q: La enfermera de atención primaria hace educación sanitaria a una persona con eosinofilia que come a menudo boquerones en vinagre caseros. ¿Qué consejo previene la anisakiasis?
+= Congelar previamente el pescado que se vaya a comer crudo, en vinagre o poco cocinado
+- Lavar el pescado con abundante agua fría antes de prepararlo
+- Marinarlo en vinagre durante al menos 24 horas, que elimina el parásito
+- Tomar el pescado crudo solo si es de piscifactoría y salado
+X: Congelar el pescado que se vaya a consumir crudo, en vinagre o poco cocinado previene la anisakiasis (la normativa española exige congelación previa en restauración). El vinagre o el lavado no eliminan el parásito.
+q: The primary care nurse is giving health education to a person with eosinophilia who often eats home-made anchovies in vinegar. Which advice prevents anisakiasis?
+= Freeze beforehand any fish that will be eaten raw, in vinegar or undercooked
+- Wash the fish with plenty of cold water before preparing it
+- Marinate it in vinegar for at least 24 hours, which kills the parasite
+- Eat raw fish only if it is farmed and salted
+x: Freezing fish that will be eaten raw, in vinegar or undercooked prevents anisakiasis (Spanish regulations require prior freezing in restaurants). Vinegar or washing does not eliminate the parasite.
+
+@leucemias|est|oncologia/tricoleucemia/|monocitos casi ausentes
+Q: Varón de 58 años con cansancio, neumonías repetidas y esplenomegalia sin adenopatías periféricas; el hemograma muestra pancitopenia con monocitos casi ausentes. ¿Qué diagnóstico debe sospecharse?
+= Tricoleucemia
+- Leucemia linfocítica crónica
+- Anemia aplásica
+- Leucemia mieloide crónica
+X: La pancitopenia con monocitopenia y esplenomegalia sin adenopatías es característica de la tricoleucemia, que tiene casi siempre la mutación BRAF V600E. La anemia aplásica no da bazo grande y la LLC cursa con linfocitosis y adenopatías.
+q: A 58-year-old man has tiredness, recurrent pneumonia and splenomegaly without peripheral lymphadenopathy; his full blood count shows pancytopenia with almost absent monocytes. Which diagnosis should be suspected?
+= Hairy cell leukaemia
+- Chronic lymphocytic leukaemia
+- Aplastic anaemia
+- Chronic myeloid leukaemia
+x: Pancytopenia with monocytopenia and splenomegaly without lymphadenopathy is characteristic of hairy cell leukaemia, which almost always carries the BRAF V600E mutation. Aplastic anaemia does not cause an enlarged spleen, and CLL presents with lymphocytosis and lymphadenopathy.
+
+@leucemias|est|oncologia/tricoleucemia/|análogo de purinas
+Q: ¿Cuál es el tratamiento de primera línea de la tricoleucemia clásica cuando cumple criterios de tratamiento?
+= Un análogo de purinas (cladribina o pentostatina), a menudo con rituximab
+- Un inhibidor de BRAF en monoterapia de forma indefinida
+- La esplenectomía como primera opción en todos los casos
+- Quimioterapia intensiva de inducción como en la leucemia aguda
+X: La primera línea es un análogo de purinas, con remisiones completas en el 75-90 %, y añadir rituximab simultáneo aumenta las remisiones sin enfermedad residual. Los inhibidores de BRAF se reservan sobre todo para las recaídas, y la esplenectomía es hoy excepcional.
+q: What is the first-line treatment of classic hairy cell leukaemia when treatment criteria are met?
+= A purine analogue (cladribine or pentostatin), often with rituximab
+- A BRAF inhibitor as indefinite monotherapy
+- Splenectomy as the first option in all cases
+- Intensive induction chemotherapy as in acute leukaemia
+x: First-line treatment is a purine analogue, with complete remissions in 75-90 %, and adding concurrent rituximab increases remissions without residual disease. BRAF inhibitors are mainly reserved for relapse, and splenectomy is now exceptional.
+
+@leucemias|est|oncologia/tricoleucemia/|vacunas de virus vivos
+Q: Una persona tratada con cladribina por tricoleucemia va a viajar y pregunta por sus vacunas. ¿Qué es correcto?
+= No debe recibir vacunas de virus vivos, como la de la fiebre amarilla
+- Puede recibir cualquier vacuna, porque la cladribina no afecta a la inmunidad
+- Debe evitar la vacuna de la gripe y la antineumocócica durante cinco años
+- Solo puede recibir vacunas vivas atenuadas, que son las más eficaces
+X: Los análogos de purinas producen una inmunodepresión profunda y prolongada, por lo que no se administran vacunas de virus vivos (fiebre amarilla, varicela atenuada). Las vacunas inactivadas son seguras, aunque responden mejor antes del tratamiento o tras la recuperación inmunitaria.
+q: A person treated with cladribine for hairy cell leukaemia is going to travel and asks about vaccines. Which statement is correct?
+= Live virus vaccines, such as yellow fever vaccine, must not be given
+- Any vaccine can be given, because cladribine does not affect immunity
+- Influenza and pneumococcal vaccines should be avoided for five years
+- Only live attenuated vaccines can be given, as they are the most effective
+x: Purine analogues cause profound and prolonged immunosuppression, so live virus vaccines (yellow fever, live attenuated varicella) are not given. Inactivated vaccines are safe, although they work better before treatment or after immune recovery.
+
+@linfomas-mieloma|est|oncologia/amiloidosis-al/|cadenas ligeras libres en suero
+Q: Hombre de 64 años sin diabetes con síndrome nefrótico, lengua grande con huellas dentales y un ecocardiograma con paredes engrosadas y voltajes bajos en el ECG. ¿Qué estudio inicial busca la causa más probable?
+= Electroforesis e inmunofijación en suero y orina junto con cadenas ligeras libres en suero
+- Electroforesis de proteínas en suero aislada, suficiente si es normal
+- Gammagrafía ósea con difosfonatos, que basta para el diagnóstico
+- Anticuerpos anti-PLA2R para confirmar una glomerulonefritis membranosa
+X: El cuadro sugiere amiloidosis AL; la combinación de electroforesis e inmunofijación en suero y orina con cadenas ligeras libres detecta la proteína monoclonal en más del 95 % de los casos. La electroforesis sola es insuficiente porque el componente suele ser pequeño.
+q: A 64-year-old man without diabetes has nephrotic syndrome, an enlarged tongue with tooth marks and an echocardiogram showing thickened walls, with low voltages on the ECG. Which initial investigation looks for the most likely cause?
+= Serum and urine electrophoresis and immunofixation together with serum free light chains
+- Serum protein electrophoresis alone, which is enough if normal
+- Bone scintigraphy with diphosphonates, which is enough for diagnosis
+- Anti-PLA2R antibodies to confirm membranous glomerulonephritis
+x: The picture suggests AL amyloidosis; combining serum and urine electrophoresis and immunofixation with free light chains detects the monoclonal protein in more than 95 % of cases. Electrophoresis alone is insufficient because the component is usually small.
+
+@linfomas-mieloma|est|oncologia/amiloidosis-al/|espectrometría de masas
+Q: Varón de 79 años con miocardiopatía infiltrativa, captación cardiaca intensa en la gammagrafía con difosfonatos y una pequeña gammapatía monoclonal. ¿Cómo debe establecerse el tipo de amiloide?
+= Con biopsia y tipado del amiloide, idealmente por espectrometría de masas
+- Con la gammagrafía, que confirma por sí sola una amiloidosis por transtiretina
+- Con la gammapatía, que demuestra por sí sola una amiloidosis AL
+- Con la tinción de rojo Congo, que distingue los tipos de amiloide
+X: Encontrar una proteína monoclonal no demuestra que sea AL (10-20 % de los hombres mayores con ATTR tienen una GMSI), y con proteína monoclonal la gammagrafía no basta: se necesita biopsia con tipado, cuya técnica de referencia es la espectrometría de masas. El rojo Congo confirma amiloide, pero no su tipo.
+q: A 79-year-old man has an infiltrative cardiomyopathy, intense cardiac uptake on diphosphonate scintigraphy and a small monoclonal gammopathy. How should the type of amyloid be established?
+= By biopsy with amyloid typing, ideally by mass spectrometry
+- By the scintigraphy, which alone confirms transthyretin amyloidosis
+- By the gammopathy, which alone proves AL amyloidosis
+- By Congo red staining, which distinguishes the types of amyloid
+x: Finding a monoclonal protein does not prove AL (10-20 % of older men with ATTR have an MGUS), and when a monoclonal protein is present scintigraphy is not enough: biopsy with typing is needed, and the reference technique is mass spectrometry. Congo red confirms amyloid, but not its type.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/transfusion-de-hematies/|transfundir con hemoglobina
+Q: Mujer de 63 años ingresada por neumonía, hemodinámicamente estable, sin cardiopatía ni sangrado, con hemoglobina de 7,8 g/dL. ¿Qué indica la estrategia recomendada por AABB 2023?
+= No transfundir, porque en el adulto hospitalizado estable el umbral es < 7 g/dL
+- Transfundir dos unidades para mantener la hemoglobina por encima de 10 g/dL
+- Transfundir una unidad, porque todo paciente ingresado con < 8 g/dL lo necesita
+- Transfundir hasta normalizar la hemoglobina antes del alta
+X: La estrategia restrictiva indica transfundir en adultos hospitalizados estables con hemoglobina < 7 g/dL (< 8 en cirugía ortopédica o enfermedad cardiovascular previa). La antigua regla de mantener 10 g/dL se abandonó tras ensayos como TRICC.
+q: A 63-year-old woman admitted with pneumonia, haemodynamically stable, with no heart disease or bleeding, has a haemoglobin of 7.8 g/dL. What does the strategy recommended by AABB 2023 indicate?
+= Do not transfuse, because in a stable hospitalised adult the threshold is < 7 g/dL
+- Transfuse two units to keep haemoglobin above 10 g/dL
+- Transfuse one unit, because every inpatient with < 8 g/dL needs it
+- Transfuse until haemoglobin is normal before discharge
+x: The restrictive strategy recommends transfusion in stable hospitalised adults with haemoglobin < 7 g/dL (< 8 in orthopaedic surgery or pre-existing cardiovascular disease). The old rule of maintaining 10 g/dL was abandoned after trials such as TRICC.
+
+@transfusion-trasplante|lab|transfusion-y-trasplante/transfusion-de-hematies/|momento en que suelen aparecer
+Q: Durante una transfusión de concentrado de hematíes, ¿cuándo debe la enfermera repetir las constantes tras las basales, además de al terminar?
+= A los 15 minutos de iniciarla, cuando suelen aparecer las reacciones graves
+- Solo al terminar la unidad, porque las reacciones aparecen al final
+- Cada 4 horas, siguiendo el horario habitual de la planta
+- A las 24 horas, cuando aparecen las reacciones hemolíticas agudas
+X: Se toman constantes basales, de nuevo a los 15 minutos (momento en que suelen aparecer las reacciones graves) y al terminar, con ritmo lento al inicio. Las reacciones hemolíticas tardías aparecen días después.
+q: During a red cell transfusion, when should the nurse repeat the observations after the baseline set, in addition to at the end?
+= At 15 minutes after starting, when severe reactions usually appear
+- Only at the end of the unit, because reactions appear at the end
+- Every 4 hours, following the usual ward schedule
+- At 24 hours, when acute haemolytic reactions appear
+x: Baseline observations are taken, then again at 15 minutes (when severe reactions usually appear) and at the end, with a slow rate at the start. Delayed haemolytic reactions appear days later.
+
+@transfusion-trasplante|lab|transfusion-y-trasplante/transfusion-de-hematies/|desde que sale de la nevera
+Q: ¿Qué norma de administración se aplica a una unidad de concentrado de hematíes en cuanto al tiempo?
+= Debe terminar de pasar antes de 4 horas desde que sale de la nevera
+- Puede quedarse a temperatura ambiente hasta 24 horas antes de usarse
+- Debe pasar siempre en menos de 15 minutos para evitar la hemólisis
+- Puede volver a la nevera y reutilizarse si no se ha terminado en el día
+X: Una unidad suele pasar en 1,5-3 horas y debe terminar antes de 4 horas desde que sale de la nevera. Se conserva a 2-6 °C hasta 35-42 días según la solución aditiva.
+q: Which administration rule applies to a unit of red cell concentrate regarding time?
+= It must finish running within 4 hours of leaving the fridge
+- It can stay at room temperature for up to 24 hours before use
+- It must always run in under 15 minutes to avoid haemolysis
+- It can go back into the fridge and be reused if not finished that day
+x: A unit usually runs over 1.5-3 hours and must be completed within 4 hours of leaving the fridge. It is stored at 2-6 °C for 35-42 days depending on the additive solution.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/fragilidad-y-paciente-mayor-en-hematologia/|no son por sí mismas una contraindicación
+Q: Mujer de 83 años con fibrilación auricular y dos caídas en el último año, sin otras contraindicaciones. Su familia pide retirar el anticoagulante. ¿Qué es correcto?
+= Las caídas no son por sí mismas una contraindicación para anticoagular
+- Debe retirarse el anticoagulante en toda persona mayor de 80 años que se cae
+- Hay que cambiar siempre a ácido acetilsalicílico, que es más seguro en mayores
+- Debe sustituirse de rutina la antivitamina K por un anticoagulante directo si es frágil
+X: Las caídas, por sí solas, no contraindican la anticoagulación: habría que caerse muchísimas veces al año para que el riesgo de hematoma cerebral superase el beneficio. En personas frágiles bien controladas con antivitamina K, FRAIL-AF mostró más hemorragias al cambiar a un ACOD.
+q: An 83-year-old woman with atrial fibrillation has had two falls in the past year and has no other contraindications. Her family asks for the anticoagulant to be stopped. Which statement is correct?
+= Falls are not in themselves a contraindication to anticoagulation
+- The anticoagulant should be stopped in anyone over 80 who falls
+- She should always be switched to aspirin, which is safer in older people
+- A vitamin K antagonist should be routinely replaced by a direct anticoagulant if she is frail
+x: Falls alone do not contraindicate anticoagulation: a person would have to fall a great many times a year for the risk of brain haemorrhage to outweigh the benefit. In frail people well controlled on a vitamin K antagonist, FRAIL-AF showed more bleeding after switching to a DOAC.
+
+@transfusion-trasplante|est|transfusion-y-trasplante/fragilidad-y-paciente-mayor-en-hematologia/|Como cribado rápido se usa
+Q: Según ASCO y SIOG, ¿qué herramienta se usa como cribado rápido para decidir si una persona mayor con cáncer de la sangre necesita una valoración geriátrica completa?
+= El cuestionario G8, de ocho preguntas
+- El índice HCT-CI de comorbilidad para trasplante
+- Los criterios de Ferrara para la leucemia mieloide aguda
+- La edad cronológica mayor de 75 años
+X: El G8 es un cribado rápido de ocho preguntas; una puntuación de 14 o menos indica que conviene una valoración geriátrica completa. El HCT-CI y los criterios de Ferrara son escalas específicas, y la edad sola dice poco de la capacidad para tolerar un tratamiento.
+q: According to ASCO and SIOG, which tool is used as a quick screen to decide whether an older person with a blood cancer needs a full geriatric assessment?
+= The G8 questionnaire, with eight questions
+- The HCT-CI comorbidity index for transplantation
+- The Ferrara criteria for acute myeloid leukaemia
+- Chronological age over 75 years
+x: The G8 is a quick eight-question screen; a score of 14 or less indicates that a full geriatric assessment is advisable. The HCT-CI and Ferrara criteria are specific scores, and age alone says little about the ability to tolerate treatment.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/esplenectomia/|vacunar al menos
+Q: En una esplenectomía programada por trombocitopenia inmune, ¿cuándo deben administrarse las vacunas frente a bacterias encapsuladas?
+= Al menos 2 semanas antes de la cirugía
+- El mismo día de la intervención, en quirófano
+- Solo si aparece una infección tras la esplenectomía
+- Un año después, cuando se recupera la inmunidad
+X: Antes de una esplenectomía programada hay que vacunar al menos 2 semanas antes; si la cirugía es urgente, se vacuna a partir de las 2 semanas después (o antes del alta si se teme perder el seguimiento). El riesgo de sepsis fulminante es mayor en los primeros 2 años.
+q: In a planned splenectomy for immune thrombocytopenia, when should the vaccines against encapsulated bacteria be given?
+= At least 2 weeks before surgery
+- On the day of the operation, in theatre
+- Only if an infection develops after splenectomy
+- One year later, once immunity has recovered
+x: Before a planned splenectomy, vaccines should be given at least 2 weeks beforehand; if surgery is urgent, they are given from 2 weeks afterwards (or before discharge if follow-up may be lost). The risk of overwhelming sepsis is highest in the first 2 years.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/esplenectomia/|Contraindicada en la estomatocitosis hereditaria
+Q: ¿En qué anemia hemolítica congénita está contraindicada la esplenectomía por su riesgo trombótico muy alto?
+= Estomatocitosis hereditaria (xerocitosis)
+- Esferocitosis hereditaria grave
+- Déficit de piruvato cinasa
+- Eliptocitosis hereditaria grave
+X: La esplenectomía está contraindicada en la estomatocitosis hereditaria por su riesgo trombótico muy alto, y confundirla con una esferocitosis es un error frecuente. En la esferocitosis corrige la anemia en casi todos y en el déficit de PK da respuesta parcial.
+q: In which congenital haemolytic anaemia is splenectomy contraindicated because of a very high thrombotic risk?
+= Hereditary stomatocytosis (xerocytosis)
+- Severe hereditary spherocytosis
+- Pyruvate kinase deficiency
+- Severe hereditary elliptocytosis
+x: Splenectomy is contraindicated in hereditary stomatocytosis because of a very high thrombotic risk, and mistaking it for spherocytosis is a common error. In spherocytosis it corrects the anaemia in almost all patients, and in PK deficiency it gives a partial response.
+
+@pruebas-tratamientos-farmacos|lab|tratamientos/esplenectomia/|antibiótico de reserva
+Q: La enfermera de atención primaria educa a un paciente esplenectomizado. ¿Qué debe hacer si presenta fiebre de 38 °C o más con escalofríos?
+= Tomar el antibiótico de reserva y acudir de inmediato a urgencias o llamar al 112
+- Tomar paracetamol y esperar 48 horas a ver cómo evoluciona
+- Pedir cita con su médico de familia para la semana siguiente
+- Esperar a que aparezcan manchas en la piel antes de consultar
+X: Quien no tiene bazo debe tomar el antibiótico de reserva ante fiebre o escalofríos y buscar atención urgente sin esperar, por el riesgo de sepsis fulminante postesplenectomía, que en horas puede llevar a shock. El riesgo no desaparece nunca.
+q: The primary care nurse is educating a patient who has had a splenectomy. What should he do if he develops a temperature of 38 °C or more with chills?
+= Take his standby antibiotic and go to the emergency department immediately or call 112
+- Take paracetamol and wait 48 hours to see how it develops
+- Book an appointment with his GP for the following week
+- Wait for a skin rash to appear before seeking advice
+x: A person without a spleen should take the standby antibiotic for fever or chills and seek urgent care without waiting, because of the risk of overwhelming post-splenectomy sepsis, which can progress to shock within hours. The risk never disappears.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/terapia-genica-y-edicion-genetica-en-hemoglobinopatias/|potenciador eritroide
+Q: ¿Cuál es el mecanismo del exagamglogén autotemcel (exa-cel) en la drepanocitosis y la beta talasemia?
+= Edita con CRISPR-Cas9 el potenciador eritroide de BCL11A para que vuelva a fabricarse hemoglobina fetal
+- Inserta con un vector lentiviral un gen de beta globina modificado antifalciforme
+- Corrige directamente la mutación del gen HBB dentro del cuerpo, sin quimioterapia
+- Silencia la síntesis de cadenas alfa con un ARN de interferencia administrado por vía subcutánea
+X: Exa-cel corta con CRISPR-Cas9 el potenciador eritroide de BCL11A, el interruptor que apaga la HbF tras el nacimiento, y la HbF vuelve a fabricarse. La inserción de un gen βA-T87Q por vector lentiviral corresponde a betibeglogén y lovotibeglogén.
+q: What is the mechanism of exagamglogene autotemcel (exa-cel) in sickle cell disease and beta thalassaemia?
+= It uses CRISPR-Cas9 to edit the erythroid enhancer of BCL11A so that fetal haemoglobin is produced again
+- It inserts a modified anti-sickling beta globin gene with a lentiviral vector
+- It directly corrects the HBB gene mutation inside the body, without chemotherapy
+- It silences alpha chain synthesis with a subcutaneously administered interfering RNA
+x: Exa-cel uses CRISPR-Cas9 to cut the erythroid enhancer of BCL11A, the switch that turns off HbF after birth, so that HbF is produced again. Insertion of a βA-T87Q gene with a lentiviral vector corresponds to betibeglogene and lovotibeglogene.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/terapia-genica-y-edicion-genetica-en-hemoglobinopatias/|se evita el G-CSF
+Q: Joven de 19 años con drepanocitosis grave que va a recibir terapia génica. ¿Cómo se movilizan sus progenitores hematopoyéticos para la aféresis?
+= Con plerixafor, evitando el G-CSF porque puede desencadenar crisis graves
+- Con G-CSF a dosis altas, igual que en cualquier donante sano
+- No hace falta movilizarlos, porque se extraen por punción de cresta ilíaca tras el busulfán
+- Con hidroxiurea a dosis altas durante los meses previos a la aféresis
+X: En la drepanocitosis la movilización se hace con plerixafor y se evita el G-CSF, que puede desencadenar crisis graves; además se suspende la hidroxiurea y a menudo se necesitan varios ciclos de aféresis. Usar G-CSF es uno de los errores frecuentes.
+q: A 19-year-old with severe sickle cell disease is going to receive gene therapy. How are his haematopoietic stem cells mobilised for apheresis?
+= With plerixafor, avoiding G-CSF because it can trigger severe crises
+- With high-dose G-CSF, as in any healthy donor
+- They do not need mobilising, as they are harvested from the iliac crest after busulfan
+- With high-dose hydroxycarbamide during the months before apheresis
+x: In sickle cell disease mobilisation uses plerixafor and avoids G-CSF, which can trigger severe crises; hydroxycarbamide is also stopped and several apheresis cycles are often needed. Using G-CSF is one of the common errors.
+
+@pruebas-tratamientos-farmacos|lab|farmacos/inhibidores-del-proteasoma-y-anticuerpos-anti-cd38/|ditiotreitol
+Q: El técnico del banco de sangre recibe una muestra de un paciente con mieloma tratado con daratumumab: el escrutinio de anticuerpos es positivo con todos los hematíes del panel. ¿Cómo se resuelve habitualmente?
+= Tratando los hematíes de reactivo con ditiotreitol y transfundiendo sangre Kell negativa
+- Repitiendo el grupo ABO, que estará alterado por el anticuerpo
+- Suspendiendo cualquier transfusión durante un año
+- Transfundiendo sangre O negativa sin pruebas, porque es universal
+X: El daratumumab se une al CD38 de los hematíes reactivos y da un falso positivo panreactivo que puede durar hasta seis meses. El banco trata los hematíes con ditiotreitol (DTT), que destruye el CD38 y también el antígeno Kell, por lo que se transfunde sangre Kell negativa; el ABO y el RhD no se alteran.
+q: The blood bank scientist receives a sample from a myeloma patient treated with daratumumab: the antibody screen is positive with every red cell in the panel. How is this usually resolved?
+= By treating the reagent red cells with dithiothreitol and transfusing Kell-negative blood
+- By repeating the ABO group, which will be altered by the antibody
+- By withholding all transfusion for a year
+- By transfusing O-negative blood without testing, because it is universal
+x: Daratumumab binds to CD38 on reagent red cells and gives a panreactive false positive that can last up to six months. The blood bank treats the cells with dithiothreitol (DTT), which destroys CD38 and also the Kell antigen, so Kell-negative blood is transfused; ABO and RhD are not affected.
+
+@pruebas-tratamientos-farmacos|est|farmacos/inhibidores-del-proteasoma-y-anticuerpos-anti-cd38/|Profilaxis con aciclovir o valaciclovir
+Q: ¿Qué profilaxis se pauta de forma sistemática en los pacientes tratados con bortezomib por el riesgo infeccioso característico de los inhibidores del proteasoma?
+= Aciclovir o valaciclovir frente al herpes zóster
+- Fluconazol frente a la candidiasis invasiva
+- Isoniazida frente a la tuberculosis latente
+- Inmunoglobulinas intravenosas mensuales desde el inicio
+X: Los inhibidores del proteasoma aumentan mucho el riesgo de herpes zóster, por lo que se hace profilaxis con aciclovir o valaciclovir de forma sistemática; suspenderla por cuenta propia es un error frecuente. Las inmunoglobulinas se reservan para infecciones de repetición con hipogammaglobulinemia.
+q: Which prophylaxis is routinely prescribed in patients treated with bortezomib because of the characteristic infection risk of proteasome inhibitors?
+= Aciclovir or valaciclovir against herpes zoster
+- Fluconazole against invasive candidiasis
+- Isoniazid against latent tuberculosis
+- Monthly intravenous immunoglobulin from the start
+x: Proteasome inhibitors greatly increase the risk of herpes zoster, so prophylaxis with aciclovir or valaciclovir is routine; stopping it on one's own is a common error. Immunoglobulin is reserved for recurrent infections with hypogammaglobulinaemia.
+
+@pruebas-tratamientos-farmacos|est|farmacos/inhibidores-del-proteasoma-y-anticuerpos-anti-cd38/|mucha menos neuropatía
+Q: Según el ensayo de Moreau de 2011, ¿qué cambio en la administración del bortezomib redujo la neuropatía periférica sin perder eficacia?
+= Pasar de la vía intravenosa a la subcutánea
+- Sustituirlo por carfilzomib en todos los pacientes
+- Administrarlo solo por vía oral una vez por semana
+- Añadir talidomida para proteger los nervios
+X: El bortezomib subcutáneo tuvo igual eficacia y mucha menos neuropatía que el intravenoso (grado ≥ 2: en torno al 24 % frente al 41 %). El carfilzomib apenas da neuropatía, pero su toxicidad es cardiovascular, y la talidomida suma neurotoxicidad.
+q: According to Moreau's 2011 trial, which change in the administration of bortezomib reduced peripheral neuropathy without loss of efficacy?
+= Switching from the intravenous to the subcutaneous route
+- Replacing it with carfilzomib in all patients
+- Giving it only orally once a week
+- Adding thalidomide to protect the nerves
+x: Subcutaneous bortezomib was as effective as intravenous with much less neuropathy (grade ≥ 2: around 24 % versus 41 %). Carfilzomib causes little neuropathy but its toxicity is cardiovascular, and thalidomide adds neurotoxicity.
+
+@guias-historia|est|historia/historia-de-los-linfomas-y-del-linfoma-de-hodgkin/|primer virus asociado a un cáncer humano
+Q: ¿Qué descubrimiento se hizo en 1964 en las células del tumor descrito por Denis Burkitt en niños africanos?
+= El virus de Epstein-Barr, el primer virus asociado a un cáncer humano
+- La translocación de BCL2, primera alteración genética de un linfoma
+- El Helicobacter pylori, primera bacteria asociada a un linfoma
+- La célula de Reed-Sternberg, que define la enfermedad de Hodgkin
+X: Epstein, Achong y Barr identificaron en 1964, con microscopio electrónico, partículas víricas en células del linfoma de Burkitt: el virus de Epstein-Barr, primer virus asociado a un cáncer humano. Burkitt había observado que el tumor coincidía con las zonas de malaria endémica.
+q: What was discovered in 1964 in the cells of the tumour described by Denis Burkitt in African children?
+= Epstein-Barr virus, the first virus associated with a human cancer
+- The BCL2 translocation, the first genetic abnormality of a lymphoma
+- Helicobacter pylori, the first bacterium associated with lymphoma
+- The Reed-Sternberg cell, which defines Hodgkin disease
+x: In 1964 Epstein, Achong and Barr identified viral particles in Burkitt lymphoma cells by electron microscopy: Epstein-Barr virus, the first virus associated with a human cancer. Burkitt had noticed that the tumour matched areas of endemic malaria.
+
+@guias-historia|est|historia/historia-de-los-linfomas-y-del-linfoma-de-hodgkin/|del centro germinal
+Q: ¿De qué células derivan las células de Reed-Sternberg del linfoma de Hodgkin, según los estudios de células individuales de 1994?
+= De linfocitos B del centro germinal que han perdido su programa normal
+- De linfocitos T citotóxicos activados por el virus de Epstein-Barr
+- De macrófagos del ganglio que fagocitan restos de tuberculosis
+- De células plasmáticas de la médula ósea que migran al ganglio
+X: Las grandes células binucleadas descritas por Sternberg (1898) y Reed (1902) fueron un misterio durante casi un siglo, hasta que en 1994 el estudio por PCR de células individuales demostró que derivan de linfocitos B del centro germinal. Reed demostró además que la enfermedad no era tuberculosis.
+q: From which cells do the Reed-Sternberg cells of Hodgkin lymphoma derive, according to the single-cell studies of 1994?
+= From germinal centre B lymphocytes that have lost their normal programme
+- From cytotoxic T lymphocytes activated by Epstein-Barr virus
+- From lymph node macrophages that engulf tuberculous debris
+- From bone marrow plasma cells that migrate to the lymph node
+x: The large binucleate cells described by Sternberg (1898) and Reed (1902) were a mystery for almost a century, until in 1994 single-cell PCR studies showed that they derive from germinal centre B lymphocytes. Reed also showed that the disease was not tuberculosis.

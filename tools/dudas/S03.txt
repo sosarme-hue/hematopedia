@@ -1,0 +1,39 @@
+DUDAS S03 (datos no verificados del todo; revisar antes de publicar)
+
+09 Fiebre e infecciones de repetición
+- NICE CG151 vigente (comprobado por búsqueda web: revisada en enero de 2020, sin sustituir).
+- Klastersky ESMO 2016 y Taplitz ASCO/IDSA 2018: referencias de memoria; comprobar paginación y si ESMO ha publicado una actualización posterior de neutropenia febril.
+- Jolles S et al., Eur J Haematol 2021;106:439-49: de memoria; comprobar título y páginas.
+- Merz LE et al., Blood Adv 2023;7:317-20: de memoria; comprobar paginación.
+- Tangye IUIS 2022 "más de 480 errores congénitos" (485 en la publicación): de memoria.
+- Nota AEMPS sobre metamizol y agranulocitosis: año 2018 de memoria; sin número exacto ni URL específica (se enlaza la portada de la AEMPS).
+- Intervalo de neutrófilos 1,8-7,5 × 10⁹/L e IgG 7-16 g/L: orientativos, varían según laboratorio.
+- NCCN Prevention and Treatment of Cancer-Related Infections: versión no comprobada (se cita «versión vigente»).
+
+10 Sudores nocturnos y pérdida de peso
+- Nicholson BD et al., BJGP 2018 (revisión sistemática) y BMJ 2020;370:m2651: el umbral del 3 % superado en hombres ≥ 50 y mujeres ≥ 60 es de memoria; comprobar la formulación exacta y las páginas de BJGP (68:e311-22).
+- Criterios iwCLL 2018 de síntomas constitucionales: de memoria (fiebre ≥ 38 °C ≥ 2 semanas, sudores > 1 mes, pérdida ≥ 10 % en 6 meses).
+- Campo ICC linfoides Blood 2022;140:1229-53 y Alaggio Leukemia 2022;36:1720-48: paginación de memoria.
+- NICE NG12: no se ha comprobado la fecha de la última actualización (se cita «2015, con actualizaciones posteriores»).
+- ESMO Hodgkin 2018: comprobar si hay una actualización posterior.
+
+11 Picor generalizado
+- Proporción de pacientes con policitemia vera y picor acuagénico («hasta un tercio o más»): las series varían mucho (≈ 30-70 %); formulado de forma prudente.
+- Frecuencia del picor en el linfoma de Hodgkin: se dejó sin cifra («una parte considerable»).
+- Matterne U et al., Acta Derm Venereol 2011 (13,5 % punto, 22 % vida): de memoria; comprobar.
+- Butler DC et al., «Chronic pruritus: a review», JAMA 2024: citado sin volumen ni páginas; confirmar referencia.
+- Weisshaar E et al., guía europea S2k Acta Derm Venereol 2019;99:469-506: comprobar si hay actualización más reciente.
+- Triptasa basal habitual < 11,4 ng/mL y criterio menor > 20 ng/mL (OMS 2022): de memoria.
+- Marchetti ELN 2021, Lancet Haematol 2022;9:e301-11: paginación de memoria; la inclusión del prurito intratable como indicación de citorreducción es de memoria.
+
+12 Dolor de huesos
+- Kyle 2003: dolor óseo 58 % y anemia 73 % de memoria (cifras clásicas ampliamente citadas).
+- Mieloma ≈ 1 % de los cánceres y ≈ 10 % de las neoplasias hematológicas: cifra general, sin fuente española concreta (no se dio incidencia de REDECAN por no poder verificarla).
+- Dimopoulos MA et al., EHA-EMN guidelines, Nat Rev Clin Oncol 2025: citada sin volumen ni páginas; confirmar que existe con ese título y año.
+- Rajkumar SV, «Multiple myeloma: 2024 update…», Am J Hematol 2024: citada sin páginas.
+- Cowan AJ et al., JAMA 2022;327:464-77: paginación de memoria.
+- Jones OY et al., Pediatrics 2006;117:e840-4: de memoria; comprobar.
+- NICE NG12 (mayores de 60 con dolor óseo persistente: hemograma, calcio, VSG/viscosidad): de memoria.
+- Frecuencia del dolor óseo como síntoma inicial de la LLA infantil: se omitió la cifra por no poder verificarla.
+
+REVISIÓN 12-12-2026: no realizada; el cupo del buscador se agotó antes de empezar este lote. Todo lo anterior sigue pendiente. Corregido: nada.

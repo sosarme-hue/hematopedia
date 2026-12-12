@@ -1,0 +1,27 @@
+DUDAS G04 (datos no verificados con certeza)
+
+guias/13-guias-de-drepanocitosis-y-talasemia (y EN 13)
+- Verificado por búsqueda: TIF 5.ª ed. 2025 (Musallam et al., HemaSphere 2025;9(3):e70095).
+- Guía SEHOP de enfermedad de células falciformes pediátrica: año 2019 citado de memoria (título exacto y edición por confirmar).
+- Cribado neonatal en España: Madrid desde 2003 y extensión al resto de comunidades/cartera común del SNS; no se comprobó el estado actual por comunidades ni la norma estatal.
+- TIF NTDT 3.ª ed. 2023: año por confirmar.
+- Cifras orientativas TIF (Hb pretransfusional 9,5-10,5; 11-12 g/dL con cardiopatía; quelación tras 10-20 transfusiones o ferritina > 1.000; T2* < 20/< 10 ms; TNDT LIC ≥ 5 mg/g o ferritina ≥ 800) tomadas de ediciones previas de la TIF; confirmar que la 5.ª ed. no las modifica.
+- Estándares británicos (Sickle Cell Society 2018): recomendación de hidroxiurea desde 9 meses atribuida de memoria.
+- NICE y exa-cel con acceso gestionado (TDT 2024, SCD 2025): fechas por confirmar.
+- Fecha de autorización condicional de exa-cel por la EMA (2024) y revocación de crizanlizumab por la EMA (2023): de memoria, coherentes con lo conocido.
+- Páginas de algunas referencias (Davis BA 2017 partes I y II 176:179-209; BELIEVE 382:1219-31) citadas de memoria.
+- Trasplante de hermano HLA idéntico en talasemia "curativo en más del 90 %": cifra aproximada habitual en la literatura, sin referencia concreta.
+
+guias/14-guias-de-pti-y-ptt (y EN 14)
+- Verificado por búsqueda: rilzabrutinib (Wayrilz) autorizado en la UE (EPAR EMA), ensayo con 202 adultos. Fecha exacta de la decisión de la Comisión no comprobada (se ha escrito "desde 2025").
+- Referencia del ensayo LUNA 3: revista y datos bibliográficos no verificados; citado sin revista.
+- GEPTI 2021 (Lozano ML et al., Med Clin (Barc) 2021;157:191-8): título y páginas de memoria; puede existir actualización posterior del GEPTI no comprobada.
+- "21 recomendaciones" de la guía ASH 2019 de PTI: de memoria.
+- Incidencias orientativas (PTI 2-4/100.000 adultos/año; PTT 2-6/millón/año): rangos aproximados de la literatura.
+- Guía BSH de PTT: se cita la de 2012; no se comprobó si la BSH ha publicado una actualización completa posterior.
+- Registro Español de PTT del Grupo Español de Aféresis: existencia conocida; no se citan documentos de consenso españoles concretos por no poder verificarlos.
+- Fechas de aprobación de ADAMTS13 recombinante (FDA nov. 2023, EMA 2024): de memoria.
+- Umbral de plaquetas para epidural (70-80 × 10⁹/L) y parto (≥ 50): según ICR 2019, de memoria.
+
+ESTADO DE LA REVISIÓN (12-12-2026): NO revisado. Se agotó el cupo del buscador web (límite compartido de la sesión) antes de empezar este lote; todos los puntos de arriba siguen pendientes.
+Corregido: nada.

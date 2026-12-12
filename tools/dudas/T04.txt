@@ -1,0 +1,42 @@
+DUDAS T04 (datos no verificados del todo; revisar antes de publicar)
+
+13 Trasplante alogénico y búsqueda de donante
+- ONT 2023: 3.717 TPH, 1.464 alogénicos (832 emparentados, 632 no emparentados), >30 alo/millón: confirmado por búsqueda web (nota de prensa del Ministerio, id=6455). No consulté la memoria TPH 2024.
+- REDMO: 515.450 donantes (sept. 2025) y 30.010 altas en 2024: confirmado por búsqueda web (La Moncloa/Sanidad).
+- Europa (EBMT) >45.000 TPH/año y ~19.000 alogénicos: de memoria (Passweg, BMT 2024); falta volumen/páginas.
+- WMDA >40 millones de donantes: de memoria.
+- Reino Unido ~1.700-1.800 alogénicos/año: de memoria, aproximado (solo orientativo).
+- Edades de inscripción REDMO 18-40 (permanencia hasta 60) y Anthony Nolan 16-30: de memoria.
+- Mortalidad no relacionada con la recaída al año "<10 % a >25 %": orientativa.
+- Paginaciones de Snowden 2022, Penack 2024, Bolaños-Meade 2023, Anasetti 2012, Marty 2017, Sorror 2005, Majhail 2012: de memoria.
+- Existencia de una actualización posterior de las recomendaciones de seguimiento a largo plazo de Majhail 2012: no comprobada (se cita "y sus actualizaciones").
+
+14 Sangre de cordón umbilical
+- 57.385 unidades en 7 bancos públicos y ~10 % del total mundial: nota del Ministerio (id=3053) sin año claro (probablemente de hace una década); el inventario actual puede ser distinto. Proyecto Ready To Ship (junio 2023): confirmado por búsqueda.
+- >700.000-800.000 unidades públicas en el mundo y "decenas de miles" de trasplantes de cordón: de memoria, orientativo.
+- Umbrales de selección (CNT ≥2,5-3 × 10⁷/kg; CD34 ≥1,5 × 10⁵/kg): orientativos; comprobar en Politikos 2020 (páginas de memoria).
+- Probabilidad de uso autólogo 1/20.000-1/250.000 (AAP 2017): de memoria.
+- Omidubicel: aprobación FDA abril 2023 y 12 vs 22 días (Horwitz, Blood 2021): de memoria; no autorizado en UE/RU según mi conocimiento.
+- Normativa española: que el RDL 9/2014 mantenga la obligación de que las unidades de bancos privados estén disponibles para cualquier paciente (uso "solidario"): de memoria; comprobar redacción exacta.
+- RCOG Scientific Impact Paper n.º 2 sobre bancos de cordón (versión EN): número y edición vigente no comprobados. Licencia HTA de bancos privados en RU: de memoria.
+- Volumen de sangre de cordón 50-150 mL: orientativo.
+
+15 Terapia CAR-T
+- Indicaciones UE de cada producto: resumen general de memoria; comprobar fichas técnicas EMA/CIMA vigentes (p. ej., indicaciones de Breyanzi en LLC/LF/LCM en la UE).
+- Obe-cel (Aucatzyl): aprobación FDA noviembre 2024 confirmada de memoria; situación EMA/AEMPS no comprobada (no se afirma).
+- ARI-0001: autorización AEMPS en 2021 en exención hospitalaria para LLA-B >25 años: de memoria.
+- Cifras de ensayos (ELIANA 81 %, ZUMA-1 82/54 % y ~40 % a 5 años, ZUMA-7 8,3 vs 2,0, TRANSFORM 10,1 vs 2,3, ZUMA-2 93/67 %, ZUMA-5 >90 %, KarMMa-3 13,3 vs 4,4, CARTITUDE-4 76 vs 49 %): de memoria (cifras muy citadas). Paginaciones de memoria.
+- SLC 40-90 % y grado ≥3 2-15 %: orientativo.
+- Advertencias FDA/EMA 2024 sobre linfomas T secundarios: de memoria.
+- Vacunas tras CAR-T (inactivadas desde 6 meses; vivas ≥1 año) y no conducir 8 semanas: según recomendaciones EBMT y fichas técnicas, de memoria.
+- Primera niña tratada (2012, Filadelfia) en remisión >10 años: de memoria.
+
+16 Enfermedad injerto contra receptor
+- Incidencias (aguda II-IV 30-50 %, III-IV 10-20 %, crónica 30-50 %): orientativas.
+- Kröger 2016 (69 % vs 32 %), REACH2 (62 vs 39 %), REACH3 (49,7 vs 25,6 %, redondeado a 50 vs 26 %): de memoria.
+- Tabla MAGIC: umbrales de memoria; comprobar en Harris 2016.
+- Ruxolitinib autorizado en la UE en 2022 para EICR ≥12 años: de memoria.
+- Belumosudil (FDA 2021), axatilimab (FDA 2024), producto de células mesenquimales para niños (FDA diciembre 2024, remestemcel-L): de memoria; situación en la UE/España no comprobada (no se afirma).
+- NICE: existencia y sentido de la evaluación de ruxolitinib en EICR (versión EN, fuente 14) no comprobados; se cita sin afirmar recomendación.
+- Grupos de riesgo para irradiación (BSH 2020, incluida bendamustina): de memoria.
+- Paginaciones (Harris 2016, Jagasia 2015, Cutler 2021, Bergeron 2017, Foukaneli 2020, Billingham 1966): de memoria.
