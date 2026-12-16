@@ -29,4 +29,4 @@ Hematopedia is an educational encyclopedia. **A laboratory result needs clinical
 
 ## Contact
 
-[partenopides@gmail.com](mailto:partenopides@gmail.com)
+[info@medpedia.net](mailto:info@medpedia.net)

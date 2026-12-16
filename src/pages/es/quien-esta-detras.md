@@ -29,4 +29,4 @@ Hematopedia es una enciclopedia divulgativa. **Un resultado analítico necesita 
 
 ## Contacto
 
-[partenopides@gmail.com](mailto:partenopides@gmail.com)
+[info@medpedia.net](mailto:info@medpedia.net)
